@@ -1,0 +1,500 @@
+2708735	Turnover or hot pocket, meatless
+2708736	Turnover or hot pocket, beef
+2708737	Turnover or hot pocket, ham
+2708738	Turnover or hot pocket, pizza pocket, meat
+2708739	Turnover or hot pocket, pizza pocket
+2708740	Turnover or hot pocket, chicken
+2708741	Turnover, seafood
+2708742	Turnover or lean pocket
+2708743	Turnover or breakfast pocket, egg
+2708744	Biscuit with gravy
+2708745	Chicken cornbread
+2708746	Cornmeal dressing with chicken or turkey and vegetables
+2708747	Dressing with oysters
+2708748	Dressing with chicken or turkey and vegetables
+2708749	Dressing with meat and vegetables
+2708750	Lasagna with meat
+2708751	Lasagna with meat, canned
+2708752	Lasagna with meat, from restaurant
+2708753	Lasagna with meat, home recipe
+2708754	Lasagna with meat, frozen
+2708755	Lasagna with meat and spinach
+2708756	Lasagna with chicken or turkey
+2708757	Lasagna, with chicken or turkey, and spinach
+2708758	Lasagna, meatless
+2708759	Lasagna, meatless, with vegetables
+2708760	Ravioli, NS as to filling, no sauce
+2708761	Ravioli, NS as to filling, with tomato sauce
+2708762	Ravioli, NS as to filling, with cream sauce
+2708763	Ravioli, meat-filled, no sauce
+2708764	Ravioli, meat-filled, with tomato sauce or meat sauce
+2708765	Ravioli, meat-filled, with tomato sauce or meat sauce, canned
+2708766	Ravioli, meat-filled, with cream sauce
+2708767	Ravioli, cheese-filled, no sauce
+2708768	Ravioli, cheese-filled, with tomato sauce
+2708769	Ravioli, cheese-filled, with tomato sauce, canned
+2708770	Ravioli, cheese-filled, with meat sauce
+2708771	Ravioli, cheese-filled, with cream sauce
+2708772	Ravioli, cheese and spinach-filled, no sauce
+2708773	Ravioli, cheese and spinach-filled, with cream sauce
+2708774	Ravioli, cheese and spinach filled, with tomato sauce
+2708775	Manicotti, cheese-filled, no sauce
+2708776	Manicotti, cheese-filled, with tomato sauce, meatless
+2708777	Manicotti, cheese-filled, with meat sauce
+2708778	Manicotti, vegetable- and cheese-filled, with tomato sauce, meatless
+2708779	Stuffed shells, cheese-filled, no sauce
+2708780	Stuffed shells, cheese-filled, with tomato sauce, meatless
+2708781	Stuffed shells, cheese-filled, with meat sauce
+2708782	Stuffed shells, cheese- and spinach- filled, no sauce
+2708783	Stuffed shells, with chicken, with tomato sauce
+2708784	Stuffed shells, with fish and/or shellfish, with tomato sauce
+2708785	Tortellini, meat-filled, with tomato sauce
+2708786	Tortellini, meat-filled, with tomato sauce, canned
+2708787	Tortellini, cheese-filled, meatless, with tomato sauce
+2708788	Tortellini, cheese-filled, meatless, with tomato sauce, canned
+2708789	Tortellini, cheese-filled, meatless, with vinaigrette dressing
+2708790	Tortellini, meat-filled, no sauce
+2708791	Tortellini, cheese-filled, with cream sauce
+2708792	Tortellini, cheese-filled, no sauce
+2708793	Tortellini, spinach-filled, with tomato sauce
+2708794	Tortellini, spinach-filled, no sauce
+2708795	Cannelloni, cheese- and spinach-filled, no sauce
+2708796	Chow fun noodles with meat and vegetables
+2708797	Chow fun noodles with vegetables, meatless
+2708798	Lo mein, NFS
+2708799	Lo mein, meatless
+2708800	Lo mein, with shrimp
+2708801	Lo mein, with pork
+2708802	Lo mein, with beef
+2708803	Lo mein, with chicken
+2708804	Pad Thai, NFS
+2708805	Pad Thai, meatless
+2708806	Pad Thai with chicken
+2708807	Pad Thai with seafood
+2708808	Pad Thai with meat
+2708809	Adobo, with noodles
+2708810	Macaroni with tuna, Puerto Rican style
+2708811	Macaroni or noodles with cheese
+2708812	Macaroni or noodles with cheese, from restaurant
+2708813	Macaroni or noodles with cheese, made from packaged mix
+2708814	Macaroni or noodles with cheese, canned
+2708815	Macaroni or noodles with cheese, Easy Mac type
+2708816	Macaroni or noodles with cheese, made from reduced fat packaged mix
+2708817	Macaroni or noodles with cheese and tuna
+2708818	Macaroni or noodles with cheese and meat
+2708819	Macaroni or noodles with cheese and meat, prepared from Hamburger Helper mix
+2708820	Macaroni or noodles with cheese and tomato
+2708821	Macaroni or noodles with cheese and frankfurters or hot dogs
+2708822	Macaroni or noodles with cheese and egg
+2708823	Macaroni or noodles with cheese and chicken or turkey
+2708824	Macaroni or noodles with cheese, whole grain
+2708825	Pasta with tomato-based sauce, cheese and meat
+2708826	Pasta with tomato-based sauce and cheese
+2708827	Pasta with vegetables, no sauce or dressing
+2708828	Pasta with sauce, NFS
+2708829	Pasta with sauce, meatless, school lunch
+2708830	Pasta with tomato-based sauce, restaurant
+2708831	Pasta with tomato-based sauce, home recipe
+2708832	Pasta with tomato-based sauce, ready-to-heat
+2708833	Pasta with tomato-based sauce, and added vegetables, restaurant
+2708834	Pasta with tomato-based sauce, and added vegetables, home recipe
+2708835	Pasta with tomato-based sauce, and added vegetables, ready-to-heat
+2708836	Pasta with sauce and meat, from school lunch
+2708837	Pasta with tomato-based sauce and meat, restaurant
+2708838	Pasta with tomato-based sauce and meat, home recipe
+2708839	Pasta with tomato-based sauce and meat, ready-to-heat
+2708840	Pasta with tomato-based sauce, meat, and added vegetables, restaurant
+2708841	Pasta with tomato-based sauce, meat, and added vegetables, home recipe
+2708842	Pasta with tomato-based sauce, meat, and added vegetables, ready-to-heat
+2708843	Pasta with tomato-based sauce and poultry, restaurant
+2708844	Pasta with tomato-based sauce and poultry, home recipe
+2708845	Pasta with tomato-based sauce and poultry, ready-to-heat
+2708846	Pasta with tomato-based sauce, poultry, and added vegetables, restaurant
+2708847	Pasta with tomato-based sauce, poultry, and added vegetables, home recipe
+2708848	Pasta with tomato-based sauce, poultry, and added vegetables, ready-to-heat
+2708849	Pasta with tomato-based sauce and seafood, restaurant
+2708850	Pasta with tomato-based sauce and seafood, home recipe
+2708851	Pasta with tomato-based sauce and seafood, ready-to-heat
+2708852	Pasta with tomato-based sauce, seafood, and added vegetables, restaurant
+2708853	Pasta with tomato-based sauce, seafood, and added vegetables, home recipe
+2708854	Pasta with tomato-based sauce, seafood, and added vegetables, ready-to-heat
+2708855	Pasta with cream sauce, restaurant
+2708856	Pasta with cream sauce, home recipe
+2708857	Pasta with cream sauce, ready-to-heat
+2708858	Pasta with cream sauce and added vegetables, restaurant
+2708859	Pasta with cream sauce and added vegetables, from home recipe
+2708860	Pasta with cream sauce and added vegetables, ready-to-heat
+2708861	Pasta with cream sauce and meat, restaurant
+2708862	Pasta with cream sauce and meat, home recipe
+2708863	Pasta with cream sauce and meat, ready-to-heat
+2708864	Pasta with cream sauce, meat, and added vegetables, restaurant
+2708865	Pasta with cream sauce, meat, and added vegetables, home recipe
+2708866	Pasta with cream sauce, meat, and added vegetables, ready-to-heat
+2708867	Pasta with cream sauce and poultry, restaurant
+2708868	Pasta with cream sauce and poultry, home recipe
+2708869	Pasta with cream sauce and poultry, ready-to-heat
+2708870	Pasta with cream sauce, poultry, and added vegetables, restaurant
+2708871	Pasta with cream sauce, poultry, and added vegetables, home recipe
+2708872	Pasta with cream sauce, poultry, and added vegetables, ready-to-heat
+2708873	Pasta with cream sauce and seafood, restaurant
+2708874	Pasta with cream sauce and seafood, home recipe
+2708875	Pasta with cream sauce and seafood, ready-to-heat
+2708876	Pasta with cream sauce, seafood, and added vegetables, restaurant
+2708877	Pasta with cream sauce, seafood, and added vegetables, home recipe
+2708878	Pasta with cream sauce, seafood, and added vegetables, ready-to-heat
+2708879	Pasta, whole grain, with tomato-based sauce, restaurant
+2708880	Pasta, whole grain, with tomato-based sauce, home recipe
+2708881	Pasta, whole grain, with tomato-based sauce, ready-to-heat
+2708882	Pasta, whole grain, with tomato-based sauce and added vegetables, restaurant
+2708883	Pasta, whole grain, with tomato-based sauce and added vegetables, home recipe
+2708884	Pasta, whole grain, with tomato-based sauce and added vegetables, ready-to-heat
+2708885	Pasta, whole grain, with tomato-based sauce and meat, restaurant
+2708886	Pasta, whole grain, with tomato-based sauce and meat, home recipe
+2708887	Pasta, whole grain, with tomato-based sauce and meat, ready-to-heat
+2708888	Pasta, whole grain, with tomato-based sauce, meat, and added vegetables, restaurant
+2708889	Pasta, whole grain, with tomato-based sauce, meat, and added vegetables, home recipe
+2708890	Pasta, whole grain, with tomato-based sauce, meat, and added vegetables, ready-to-heat
+2708891	Pasta, whole grain, with tomato-based sauce and poultry, restaurant
+2708892	Pasta, whole grain, with tomato-based sauce and poultry, home recipe
+2708893	Pasta, whole grain, with tomato-based sauce and poultry, ready-to-heat
+2708894	Pasta, whole grain, with tomato-based sauce, poultry, and added vegetables, restaurant
+2708895	Pasta, whole grain, with tomato-based sauce, poultry, and added vegetables, home recipe
+2708896	Pasta, whole grain, with tomato-based sauce, poultry, and added vegetables, ready-to-heat
+2708897	Pasta, whole grain, with tomato-based sauce and seafood, restaurant
+2708898	Pasta, whole grain, with tomato-based sauce and seafood, home recipe
+2708899	Pasta, whole grain, with tomato-based sauce and seafood, ready-to-heat
+2708900	Pasta, whole grain, with tomato-based sauce, seafood, and added vegetables, restaurant
+2708901	Pasta, whole grain, with tomato-based sauce, seafood, and added vegetables, home recipe
+2708902	Pasta, whole grain, with tomato-based sauce, seafood, and added vegetables, ready-to-heat
+2708903	Pasta, whole grain, with cream sauce, restaurant
+2708904	Pasta, whole grain, with cream sauce, home recipe
+2708905	Pasta, whole grain, with cream sauce, ready-to-heat
+2708906	Pasta, whole grain, with cream sauce, and added vegetables, restaurant
+2708907	Pasta, whole grain, with cream sauce, and added vegetables, home recipe
+2708908	Pasta, whole grain, with cream sauce, and added vegetables, ready-to-heat
+2708909	Pasta, whole grain, with cream sauce and meat, restaurant
+2708910	Pasta, whole grain, with cream sauce and meat, home recipe
+2708911	Pasta, whole grain, with cream sauce and meat, ready-to-heat
+2708912	Pasta, whole grain, with cream sauce, meat, and added vegetables, restaurant
+2708913	Pasta, whole grain, with cream sauce, meat, and added vegetables, home recipe
+2708914	Pasta, whole grain, with cream sauce, meat, and added vegetables, ready-to-heat
+2708915	Pasta, whole grain, with cream sauce and poultry, restaurant
+2708916	Pasta, whole grain, with cream sauce and poultry, home recipe
+2708917	Pasta, whole grain, with cream sauce and poultry, ready-to-heat
+2708918	Pasta, whole grain, with cream sauce, poultry, and added vegetables, restaurant
+2708919	Pasta, whole grain, with cream sauce, poultry, and added vegetables, home recipe
+2708920	Pasta, whole grain, with cream sauce, poultry, and added vegetables, ready-to-heat
+2708921	Pasta, whole grain, with cream sauce and seafood, restaurant
+2708922	Pasta, whole grain, with cream sauce and seafood, home recipe
+2708923	Pasta, whole grain, with cream sauce and seafood, ready-to-heat
+2708924	Pasta, whole grain, with cream sauce, seafood, and added vegetables, restaurant
+2708925	Pasta, whole grain, with cream sauce, seafood, and added vegetables, home recipe
+2708926	Pasta, whole grain, with cream sauce, seafood, and added vegetables, ready-to-heat
+2708927	Pasta with tomato-based sauce and beans or lentils
+2708928	Macaroni or noodles, creamed, with cheese
+2708929	Macaroni or noodles, creamed, with cheese and tuna
+2708930	Flavored pasta
+2708931	Yat Ga Mein with meat, fish, or poultry
+2708932	Macaroni or pasta salad, made with mayonnaise
+2708933	Macaroni or pasta salad, made with light mayonnaise
+2708934	Macaroni or pasta salad, made with mayonnaise-type salad dressing
+2708935	Macaroni or pasta salad, made with light mayonnaise-type salad dressing
+2708936	Macaroni or pasta salad, made with Italian dressing
+2708937	Macaroni or pasta salad, made with light Italian dressing
+2708938	Macaroni or pasta salad, made with creamy dressing
+2708939	Macaroni or pasta salad, made with light creamy dressing
+2708940	Macaroni or pasta salad, made with any type of fat free dressing
+2708941	Macaroni or pasta salad with egg
+2708942	Macaroni or pasta salad with tuna
+2708943	Macaroni or pasta salad with crab meat
+2708944	Macaroni or pasta salad with shrimp
+2708945	Macaroni or pasta salad with tuna and egg
+2708946	Macaroni or pasta salad with chicken
+2708947	Macaroni or pasta salad with cheese
+2708948	Macaroni or pasta salad with meat
+2708949	Noodle pudding
+2708950	Bibimbap, Korean
+2708951	Rice, fried, meatless
+2708952	Rice, fried, NFS
+2708953	Rice, fried, with chicken
+2708954	Rice, fried, with pork
+2708955	Rice, fried, with beef
+2708956	Rice, fried, with shrimp
+2708957	Dukboki or Tteokbokki, Korean
+2708958	Adobo, with rice
+2708959	Sushi, NFS
+2708960	Sushi roll, avocado
+2708961	Sushi roll, California
+2708962	Sushi roll, eel
+2708963	Sushi roll, salmon
+2708964	Sushi roll, shrimp
+2708965	Sushi roll tuna
+2708966	Sushi roll, vegetable
+2708967	Sushi, topped with crab
+2708968	Sushi, topped with eel
+2708969	Sushi, topped with salmon
+2708970	Sushi, topped with shrimp
+2708971	Sushi, topped with tuna
+2708972	Sushi, topped with egg
+2708973	Seafood paella, Puerto Rican style
+2708974	Soupy rice with chicken, Puerto Rican style
+2708975	Soupy rice mixture with chicken and potatoes, Puerto Rican style
+2708976	Stewed rice, Puerto Rican style
+2708977	Rice with squid, Puerto Rican style
+2708978	Rice with vienna sausage, Puerto Rican style
+2708979	Rice with Spanish sausage, Puerto Rican style
+2708980	Rice with stewed beans, Puerto Rican style
+2708981	Congee, with meat, poultry, and/or seafood
+2708982	Congee, with meat, poultry, and/or seafood, and vegetables
+2708983	Congee, with vegetables
+2708984	Congee, with egg
+2708985	Biryani with vegetables
+2708986	Beans and rice, from fast food / restaurant
+2708987	Kidney beans and rice, from fast food / restaurant
+2708988	Black beans and rice, from fast food / restaurant
+2708989	Pinto beans and rice, from fast food / restaurant
+2708990	Beans and white rice
+2708991	Beans and rice, with tomatoes
+2708992	Beans and rice, with meat
+2708993	Kidney beans and white rice
+2708994	Black beans and white rice
+2708995	Pinto beans and white rice
+2708996	Rice, white, with corn, NS as to fat
+2708997	Rice, white, with corn, no added fat
+2708998	Rice, white, with corn, fat added
+2708999	Rice, white, with peas, NS as to fat
+2709000	Rice, white, with peas, no added fat
+2709001	Rice, white, with peas, fat added
+2709002	Rice, white, with carrots, NS as to fat
+2709003	Rice, white, with carrots, no added fat
+2709004	Rice, white, with carrots, fat added
+2709005	Rice, white, with peas and carrots, NS as to fat
+2709006	Rice, white, with peas and carrots, no added fat
+2709007	Rice, white, with peas and carrots, fat added
+2709008	Rice, white, with tomatoes and/or tomato-based sauce, NS as to fat
+2709009	Rice, white, with tomatoes and/or tomato-based sauce, no added fat
+2709010	Rice, white, with tomatoes and/or tomato-based sauce, fat added
+2709011	Rice, white, with dark green vegetables, NS as to fat
+2709012	Rice, white, with dark green vegetables, no added fat
+2709013	Rice, white, with dark green vegetables, fat added
+2709014	Rice, white, with carrots and tomatoes and/or tomato-based sauce, NS as to fat
+2709015	Rice, white, with carrots and tomatoes and/or tomato-based sauce, no added fat
+2709016	Rice, white, with carrots and tomatoes and/or tomato-based sauce, fat added
+2709017	Rice, white, with dark green vegetables and tomatoes and/or tomato-based sauce, NS as to fat
+2709018	Rice, white, with dark green vegetables and tomatoes and/or tomato-based sauce, no added fat
+2709019	Rice, white, with dark green vegetables and tomatoes and/or tomato-based sauce, fat added
+2709020	Rice, white, with carrots and dark green vegetables, NS as to fat
+2709021	Rice, white, with carrots and dark green vegetables, no added fat
+2709022	Rice, white, with carrots and dark green vegetables, fat added
+2709023	Rice, white, with carrots, dark green vegetables, and tomatoes and/or tomato-based sauce, NS as to fat
+2709024	Rice, white, with carrots, dark green vegetables, and tomatoes and/or tomato-based sauce, no added fat
+2709025	Rice, white, with carrots, dark green vegetables, and tomatoes and/or tomato-based sauce, fat added
+2709026	Rice, white, with other vegetables, NS as to fat
+2709027	Rice, white, with other vegetables, no added fat
+2709028	Rice, white, with other vegetables, fat added
+2709029	Rice, white, with lentils, NS as to fat
+2709030	Rice, white, with lentils, fat added
+2709031	Rice, white, with lentils, no added fat
+2709032	Rice, cooked with coconut milk
+2709033	Beans and brown rice
+2709034	Kidney beans and brown rice
+2709035	Black beans and brown rice
+2709036	Pinto beans and brown rice
+2709037	Rice, brown, with corn, NS as to fat
+2709038	Rice, brown, with corn, no added fat
+2709039	Rice, brown, with corn, fat added
+2709040	Rice, brown, with peas, NS as to fat
+2709041	Rice, brown, with peas, no added fat
+2709042	Rice, brown, with peas, fat added
+2709043	Rice, brown, with carrots, NS as to fat
+2709044	Rice, brown, with carrots, no added fat
+2709045	Rice, brown, with carrots, fat added
+2709046	Rice, brown, with peas and carrots, NS as to fat
+2709047	Rice, brown, with peas and carrots, no added fat
+2709048	Rice, brown, with peas and carrots, fat added
+2709049	Rice, brown, with tomatoes and/or tomato based sauce, NS as to fat
+2709050	Rice, brown, with tomatoes and/or tomato based sauce, no added fat
+2709051	Rice, brown, with tomatoes and/or tomato based sauce, fat added
+2709052	Rice, brown, with dark green vegetables, NS as to fat
+2709053	Rice, brown, with dark green vegetables, no added fat
+2709054	Rice, brown, with dark green vegetables, fat added
+2709055	Rice, brown, with carrots and tomatoes and/or tomato-based sauce, NS as to fat
+2709056	Rice, brown, with carrots and tomatoes and/or tomato-based sauce, no added fat
+2709057	Rice, brown, with carrots and tomatoes and/or tomato-based sauce, fat added
+2709058	Rice, brown, with dark green vegetables and tomatoes and/or tomato-based sauce, NS as to fat
+2709059	Rice, brown, with dark green vegetables and tomatoes and/or tomato-based sauce, no added fat
+2709060	Rice, brown, with dark green vegetables and tomatoes and/or tomato-based sauce, fat added
+2709061	Rice, brown, with carrots and dark green vegetables, NS as to fat
+2709062	Rice, brown, with carrots and dark green vegetables, no added fat
+2709063	Rice, brown, with carrots and dark green vegetables, fat added
+2709064	Grape leaves stuffed with rice
+2709065	Rice, brown, with carrots, dark green vegetables, and tomatoes and/or tomato-based sauce, NS as to fat
+2709066	Rice, brown, with carrots, dark green vegetables, and tomatoes and/or tomato-based sauce, no added fat
+2709067	Rice, brown, with carrots, dark green vegetables, and tomatoes and/or tomato-based sauce, fat added
+2709068	Rice, brown, with other vegetables, NS as to fat
+2709069	Rice, brown, with other vegetables, no added fat
+2709070	Rice, brown, with other vegetables, fat added
+2709071	Rice croquette
+2709072	Stuffed pepper, with meat
+2709073	Stuffed pepper, with rice and meat
+2709074	Stuffed pepper, with rice, meatless
+2709075	Stuffed tomato, with rice and meat
+2709076	Stuffed tomato, with rice, meatless
+2709077	Rice pilaf
+2709078	Dirty rice
+2709079	Flavored rice mixture
+2709080	Flavored rice mixture with cheese
+2709081	Flavored rice, brown and wild
+2709082	Flavored rice and pasta mixture
+2709083	Flavored rice and pasta mixture, reduced sodium
+2709084	Spanish rice, from restaurant
+2709085	Spanish rice, fat added
+2709086	Spanish rice, no added fat
+2709087	Spanish rice, NS as to fat
+2709088	Spanish rice with ground beef
+2709089	Rice dressing
+2709090	Rice with raisins
+2709091	Rice dessert or salad with fruit
+2709092	Rice, white, with cheese and/or cream based sauce, NS as to fat
+2709093	Rice, white, with cheese and/or cream based sauce, no added fat
+2709094	Rice, white, with cheese and/or cream based sauce, fat added
+2709095	Rice, white, with gravy, NS as to fat
+2709096	Rice, white, with gravy, no added fat
+2709097	Rice, white, with gravy, fat added
+2709098	Rice, white, with soy-based sauce, NS as to fat
+2709099	Rice, white, with soy-based sauce, no added fat
+2709100	Rice, white, with soy-based sauce, fat added
+2709101	Rice, brown, with cheese and/or cream based sauce, NS as to fat
+2709102	Rice, brown, with cheese and/or cream based sauce, no added fat
+2709103	Rice, brown, with cheese and/or cream based sauce, fat added
+2709104	Rice, brown, with gravy, NS as to fat
+2709105	Rice, brown, with gravy, no added fat
+2709106	Rice, brown, with gravy, fat added
+2709107	Rice, brown, with soy-based sauce, NS as to fat
+2709108	Rice, brown, with soy-based sauce, no added fat
+2709109	Rice, brown, with soy-based sauce, fat added
+2709110	Rice, white, with vegetables, cheese and/or cream based sauce, NS as to fat
+2709111	Rice, white, with vegetables, cheese and/or cream based sauce, no added fat
+2709112	Rice, white, with vegetables, cheese and/or cream based sauce, fat added
+2709113	Rice, white, with vegetables and gravy, NS as to fat
+2709114	Rice, white, with vegetables and gravy, no added fat
+2709115	Rice, white, with vegetables and gravy, fat added
+2709116	Rice, white, with vegetables, soy-based sauce, NS as to fat
+2709117	Rice, white, with vegetables, soy-based sauce, no added fat
+2709118	Rice, white, with vegetables, soy-based sauce, fat added
+2709119	Rice, brown, with vegetables, cheese and/or cream based sauce, NS as to fat
+2709120	Rice, brown, with vegetables, cheese and/or cream based sauce, no added fat
+2709121	Rice, brown, with vegetables, cheese and/or cream based sauce, fat added
+2709122	Rice, brown, with vegetables and gravy, NS as to fat
+2709123	Rice, brown, with vegetables and gravy, no added fat
+2709124	Rice, brown, with vegetables and gravy, fat added
+2709125	Rice, brown, with vegetables, soy-based sauce, NS as to fat
+2709126	Rice, brown, with vegetables, soy-based sauce, no added fat
+2709127	Rice, brown, with vegetables, soy-based sauce, fat added
+2709128	Upma
+2709129	Dosa, with filling
+2709130	Vada
+2709131	Tabbouleh
+2709132	Vegetable sandwich on white
+2709133	Vegetable sandwich on white, with cheese
+2709134	Vegetable sandwich on wheat
+2709135	Vegetable sandwich on wheat, with cheese
+2709136	Vegetable sandwich wrap
+2709137	Jelly sandwich, NFS
+2709138	Jelly sandwich, on white bread
+2709139	Jelly sandwich, on wheat bread
+2709140	Noodles with vegetables in tomato-based sauce, diet frozen meal
+2709141	Spaghetti and meatballs dinner, NFS, frozen meal
+2709142	Spaghetti with meat sauce, diet frozen meal
+2709143	Pancakes and sausage, frozen meal
+2709144	Soup, NFS
+2709145	Soup, noodle, NFS
+2709146	Soup, rice
+2709147	Soup, barley
+2709148	Soup, chicken noodle, canned
+2709149	Soup, chicken noodle
+2709150	Soup, chicken, canned, reduced sodium
+2709151	Soup, Matzo ball
+2709152	Soup, ramen noodles, water added
+2709153	Ramen bowl, NFS
+2709154	Ramen bowl with beef
+2709155	Ramen bowl with chicken
+2709156	Ramen bowl with fish
+2709157	Ramen bowl, vegetarian
+2709158	Ramen bowl with meat and egg
+2709159	Ramen bowl, vegetarian with egg
+2709160	Soup, wonton
+2709161	Soup, sopa de fideo aguada
+2709162	Soup, tortilla
+2709163	Meat substitute, cereal- and vegetable protein-based, fried
+2709164	Clementine, raw
+2709165	Grapefruit, raw
+2709166	Grapefruit, canned
+2709167	Kumquat, raw
+2709168	Lemon, raw
+2709169	Lemon pie filling
+2709170	Lime, raw
+2709171	Orange, raw
+2709172	Orange, canned, NFS
+2709173	Orange, canned, juice pack
+2709174	Orange, canned, in syrup
+2709175	Tangerine, raw
+2709176	Grapefruit juice, 100%, freshly squeezed
+2709177	Grapefruit juice, 100%, NS as to form
+2709178	Grapefruit juice, 100%, canned, bottled or in a carton
+2709179	Grapefruit juice, 100%, with calcium added
+2709180	Lemon juice, 100%, NS as to form
+2709181	Lemon juice, 100%, freshly squeezed
+2709182	Lemon juice, 100%, canned or bottled
+2709183	Lime juice, 100%, NS as to form
+2709184	Lime juice, 100%, freshly squeezed
+2709185	Lime juice, 100%, canned or bottled
+2709186	Orange juice, 100%, NFS
+2709187	Orange juice, 100%,  freshly squeezed
+2709188	Orange juice, 100%, canned, bottled or in a carton
+2709189	Orange juice, 100%, with calcium added, canned, bottled or in a carton
+2709190	Orange juice, 100%, frozen, reconstituted
+2709191	Orange juice, 100%, frozen, not reconstituted
+2709192	Orange juice, 100%, with calcium added, frozen, reconstituted
+2709193	Tangerine juice, 100%
+2709194	Fruit juice blend, citrus, 100% juice
+2709195	Dried, fruit, NFS
+2709196	Apple, dried
+2709197	Apricot, dried
+2709198	Blueberries, dried
+2709199	Cherries, dried
+2709200	Banana chips
+2709201	Currants, dried
+2709202	Cranberries, dried
+2709203	Date
+2709204	Fig, dried
+2709205	Mango, dried
+2709206	Papaya, dried
+2709207	Peach, dried
+2709208	Pear, dried
+2709209	Persimmon, dried
+2709210	Pineapple, dried
+2709211	Prune, dried
+2709212	Raisins
+2709213	Fruit, NFS
+2709214	Fruit, pickled
+2709215	Apple, raw
+2709216	Applesauce, regular
+2709217	Applesauce, unsweetened
+2709218	Applesauce, flavored
+2709219	Apple pie filling
+2709220	Apple, baked
+2709221	Apricot, raw
+2709222	Apricot, canned
+2709223	Avocado, raw
+2709224	Banana, raw
+2709225	Banana, baked
+2709226	Cantaloupe, raw
+2709227	Melon, frozen
+2709228	Starfruit, raw
+2709229	Cherries, maraschino
+2709230	Cherry pie filling
+2709231	Cherries, raw
+2709232	Cherries, canned
+2709233	Cherries, frozen
+2709234	Dragon fruit

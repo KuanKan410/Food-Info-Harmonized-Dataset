@@ -1,0 +1,500 @@
+2707235	Egg omelet or scrambled egg, with tomatoes and dark-green vegetables, fat added
+2707236	Egg omelet or scrambled egg, with tomatoes and dark-green vegetables, no fat added
+2707237	Egg omelet or scrambled egg, with tomatoes and dark-green vegetables, NS as to fat
+2707238	Egg omelet or scrambled egg, with vegetables other than dark green and/or tomatoes, fat added
+2707239	Egg omelet or scrambled egg, with vegetables other than dark green and/or tomatoes, no added fat
+2707240	Egg omelet or scrambled egg, with vegetables other than dark green and/or tomatoes, NS as to fat
+2707241	Egg omelet or scrambled egg, with cheese and tomatoes, fat added
+2707242	Egg omelet or scrambled egg, with cheese and tomatoes, no added fat
+2707243	Egg omelet or scrambled egg, with cheese and tomatoes, NS as to fat
+2707244	Egg omelet or scrambled egg, with cheese and dark-green vegetables, fat added
+2707245	Egg omelet or scrambled egg, with cheese and dark-green vegetables, no added fat
+2707246	Egg omelet or scrambled egg, with cheese and dark-green vegetables, NS as to fat
+2707247	Egg omelet or scrambled egg, with cheese, tomatoes, and dark-green vegetables, fat added
+2707248	Egg omelet or scrambled egg, with cheese, tomatoes, and dark-green vegetables, no added fat
+2707249	Egg omelet or scrambled egg, with cheese, tomatoes, and dark-green vegetables, NS as to fat
+2707250	Egg omelet or scrambled egg, with cheese and vegetables other than dark green and/or tomatoes, fat added
+2707251	Egg omelet or scrambled egg, with cheese and vegetables other than dark green and/or tomatoes, no added fat
+2707252	Egg omelet or scrambled egg, with cheese and vegetables other than dark green and/or tomatoes, NS as to fat
+2707253	Egg omelet or scrambled egg, with meat and tomatoes, fat added
+2707254	Egg omelet or scrambled egg, with meat and tomatoes, no added fat
+2707255	Egg omelet or scrambled egg, with meat and tomatoes, NS as to fat
+2707256	Egg omelet or scrambled egg, with meat and dark-green vegetables, fat added
+2707257	Egg omelet or scrambled egg, with meat and dark-green vegetables, no added fat
+2707258	Egg omelet or scrambled egg, with meat and dark-green vegetables, NS as to fat
+2707259	Egg omelet or scrambled egg, with meat, tomatoes, and dark-green vegetables, fat added
+2707260	Egg omelet or scrambled egg, with meat, tomatoes, and dark-green vegetables, no added fat
+2707261	Egg omelet or scrambled egg, with meat, tomatoes, and dark-green vegetables, NS as to fat
+2707262	Egg omelet or scrambled egg, with meat and vegetables other than dark-green and/or tomatoes, fat added
+2707263	Egg omelet or scrambled egg, with meat and vegetables other than dark-green and/or tomatoes, no added fat
+2707264	Egg omelet or scrambled egg, with meat and vegetables other than dark-green and/or tomatoes, NS as to fat
+2707265	Egg omelet or scrambled egg, with cheese, meat, and tomatoes, fat added
+2707266	Egg omelet or scrambled egg, with cheese, meat, and tomatoes, no added fat
+2707267	Egg omelet or scrambled egg, with cheese, meat, and tomatoes, NS as to fat
+2707268	Egg omelet or scrambled egg, with cheese, meat, and dark-green vegetables, fat added
+2707269	Egg omelet or scrambled egg, with cheese, meat, and dark-green vegetables, no added fat
+2707270	Egg omelet or scrambled egg, with cheese, meat, and dark-green vegetables, NS as to fat
+2707271	Egg omelet or scrambled egg, with cheese, meat, tomatoes, and dark-green vegetables, fat added
+2707272	Egg omelet or scrambled egg, with cheese, meat, tomatoes, and dark-green vegetables, no added fat
+2707273	Egg omelet or scrambled egg, with cheese, meat, tomatoes, and dark-green vegetables, NS as to fat
+2707274	Egg omelet or scrambled egg, with cheese, meat, and vegetables other than dark-green and/or tomatoes, fat added
+2707275	Egg omelet or scrambled egg, with cheese, meat, and vegetables other than dark-green and/or tomatoes, no added fat
+2707276	Egg omelet or scrambled egg, with cheese, meat, and vegetables other than dark-green and/or tomatoes, NS as to fat
+2707277	Egg omelet or scrambled egg, with potatoes and/or onions, fat added
+2707278	Egg omelet or scrambled egg, with potatoes and/or onions, no added fat
+2707279	Egg omelet or scrambled egg, with potatoes and/or onions, NS as to fat
+2707280	Egg salad sandwich on white
+2707281	Egg salad sandwich on wheat
+2707282	Soup, egg drop
+2707283	Egg white omelet, scrambled, or fried, NS as to fat
+2707284	Egg white omelet, scrambled, or fried, made with margarine
+2707285	Egg white omelet, scrambled, or fried, made with oil
+2707286	Egg white omelet, scrambled, or fried, made with butter
+2707287	Egg white omelet, scrambled, or fried, made with cooking spray
+2707288	Egg white omelet, scrambled, or fried, NS as to fat type
+2707289	Egg white omelet, scrambled, or fried, no added fat
+2707290	Egg white, omelet, scrambled, or fried, with cheese
+2707291	Egg white, omelet, scrambled, or fried, with meat
+2707292	Egg white, omelet, scrambled, or fried, with vegetables
+2707293	Egg white, omelet, scrambled, or fried, with cheese and meat
+2707294	Egg white, omelet, scrambled, or fried, with cheese and vegetables
+2707295	Egg white, omelet, scrambled, or fried, with meat and vegetables
+2707296	Egg white, omelet, scrambled, or fried, with cheese, meat, and vegetables
+2707297	Meringues
+2707298	Egg substitute, omelet, scrambled, or fried, fat added
+2707299	Egg substitute, omelet, scrambled, or fried, no added fat
+2707300	Egg substitute, omelet, scrambled, or fried, with cheese
+2707301	Egg substitute, omelet, scrambled, or fried, with meat
+2707302	Egg substitute, omelet, scrambled, or fried, with vegetables
+2707303	Egg substitute, omelet, scrambled, or fried, with cheese and meat
+2707304	Egg substitute, omelet, scrambled, or fried, with cheese and vegetables
+2707305	Egg substitute, omelet, scrambled, or fried, with meat and vegetables
+2707306	Egg substitute, omelet, scrambled, or fried, with cheese, meat, and vegetables
+2707307	Egg sandwich on white bread
+2707308	Egg sandwich on white bread, with cheese
+2707309	Egg sandwich on white bread, with meat
+2707310	Egg sandwich on white bread, with meat and cheese
+2707311	Egg sandwich on wheat bread
+2707312	Egg sandwich on wheat bread, with cheese
+2707313	Egg sandwich on wheat bread, with meat
+2707314	Egg sandwich on wheat bread, with meat and cheese
+2707315	Egg sandwich on English muffin
+2707316	Egg sandwich on English muffin, with sausage
+2707317	Egg sandwich on English muffin, with bacon
+2707318	Egg sandwich on English muffin, with ham
+2707319	Egg sandwich on croissant
+2707320	Egg sandwich on croissant, with sausage
+2707321	Egg sandwich on croissant, with bacon
+2707322	Egg sandwich on croissant, with ham
+2707323	Egg sandwich on biscuit
+2707324	Egg sandwich on biscuit, with sausage
+2707325	Egg sandwich on biscuit, with sausage and cheese
+2707326	Egg sandwich on biscuit, with bacon
+2707327	Egg sandwich on biscuit, with bacon and cheese
+2707328	Egg sandwich on bagel
+2707329	Egg sandwich on bagel, with sausage
+2707330	Egg sandwich on bagel, with bacon
+2707331	Egg sandwich on bagel, with ham
+2707332	Egg sandwich on griddle/pancake
+2707333	Egg sandwich on griddle/pancake, with meat
+2707334	Egg white sandwich
+2707335	Egg white sandwich, with cheese
+2707336	Egg white sandwich, with meat
+2707337	Bacon biscuit sandwich
+2707338	Ham biscuit sandwich
+2707339	Sausage biscuit sandwich
+2707340	Sausage biscuit sandwich, with cheese
+2707341	Sausage English muffin sandwich
+2707342	Sausage griddle/pancake sandwich
+2707343	Egg burrito
+2707344	Egg burrito, with sausage
+2707345	Egg burrito, with bacon
+2707346	Egg burrito, with ham
+2707347	Beans, NFS
+2707348	Beans, from dried, NS as to type, fat added
+2707349	Beans, from dried, NS as to type, no added fat
+2707350	Beans, from canned, NS as to type, fat added
+2707351	Beans, from canned, NS as to type, no added fat
+2707352	Beans, from fast food / restaurant, NS as to type
+2707353	White beans, NFS
+2707354	White beans, from dried, fat added
+2707355	White beans, from dried, no added fat
+2707356	White beans, from canned, fat added
+2707357	White beans, from canned, no added fat
+2707358	White beans, from canned, reduced sodium
+2707359	Black beans, NFS
+2707360	Black beans, from dried, fat added
+2707361	Black beans, from dried, no added fat
+2707362	Black beans, from canned, fat added
+2707363	Black beans, from canned, no added fat
+2707364	Black beans, from canned, reduced sodium
+2707365	Black beans, from fast food / restaurant
+2707366	Black beans with meat
+2707367	Fava beans, cooked
+2707368	Lima beans, NFS
+2707369	Lima beans, from dried
+2707370	Pink beans, cooked
+2707371	Pinto beans, NFS
+2707372	Pinto beans, from dried, fat added
+2707373	Pinto beans, from dried, no added fat
+2707374	Pinto beans, from canned, fat added
+2707375	Pinto beans, from canned, no added fat
+2707376	Pinto beans, from canned, reduced sodium
+2707377	Pinto beans, from fast food / restaurant
+2707378	Pinto beans with meat
+2707379	Kidney beans, NFS
+2707380	Kidney beans, from dried, fat added
+2707381	Kidney beans, from dried, no added fat
+2707382	Kidney beans, from canned, fat added
+2707383	Kidney beans, from canned, no added fat
+2707384	Kidney beans, from canned, reduced sodium
+2707385	Kidney beans, from fast food / restaurant
+2707386	Kidney beans with meat
+2707387	Peruvian beans, from dried
+2707388	Soybeans, cooked
+2707389	Mung beans, cooked
+2707390	Baked beans
+2707391	Baked beans, vegetarian
+2707392	Baked beans from fast food / restaurant
+2707393	Beans and tomatoes, no added fat
+2707394	Beans and tomatoes, fat added
+2707395	Black bean salad
+2707396	Refried beans
+2707397	Refried beans, from fast food / restaurant
+2707398	Refried beans with meat
+2707399	Refried beans, from canned, reduced sodium
+2707400	Bean dip, made with refried beans
+2707401	Layer dip
+2707402	Hummus, plain
+2707403	Hummus, flavored
+2707404	Black bean sauce
+2707405	Beans and franks
+2707406	Pork and beans
+2707407	Beans with meat, NS as to type
+2707408	Falafel
+2707409	Bean cake
+2707410	Baked beans, reduced sodium
+2707411	Chili, vegetarian
+2707412	Blackeyed peas, NFS
+2707413	Blackeyed peas, from dried
+2707414	Chickpeas, NFS
+2707415	Chickpeas, from dried, fat added
+2707416	Chickpeas, from dried, no added fat
+2707417	Chickpeas, from canned, fat added
+2707418	Chickpeas, from canned, no added fat
+2707419	Chickpeas, from canned, reduced sodium
+2707420	Split peas, from dried, no added fat
+2707421	Split peas, from dried, fat added
+2707422	Wasabi peas
+2707423	Lentils, NFS
+2707424	Lentils, from dried, fat added
+2707425	Lentils, from dried, no added fat
+2707426	Lentils, from canned
+2707427	Dal
+2707428	Bean chips
+2707429	Papad, grilled or broiled
+2707430	Sambar, vegetable stew
+2707431	Lentil curry
+2707432	Lentil curry with rice
+2707433	Soy nuts
+2707434	Soy chips
+2707435	Soybean curd
+2707436	Edamame, cooked
+2707437	Soybean curd cheese
+2707438	Miso sauce
+2707439	Miso
+2707440	Natto
+2707441	Hoisin sauce
+2707442	Soy sauce
+2707443	Soy sauce, reduced sodium
+2707444	Yogurt, soy
+2707445	Teriyaki sauce
+2707446	Teriyaki sauce, reduced sodium
+2707447	Worcestershire sauce
+2707448	Soybean curd, deep fried
+2707449	Soybean curd, breaded, fried
+2707450	Vermicelli, made from soybeans
+2707451	Textured vegetable protein, dry
+2707452	Frozen dessert, non-dairy
+2707453	Soup, bean
+2707454	Soup, bean, canned
+2707455	Soup, miso or tofu
+2707456	Soup, bean, canned, reduced sodium
+2707457	Soup, bean, with meat
+2707458	Soup, split pea, with meat
+2707459	Soup, split pea
+2707460	Soup, lentil, canned
+2707461	Soup, lentil, canned, reduced sodium
+2707462	Soup, lentil
+2707463	Soup, lentil, with meat
+2707464	Soup, mulligatawany
+2707465	Bacon strip, meatless
+2707466	Bacon bits
+2707467	Breakfast link, pattie, or slice, meatless
+2707468	Chicken, meatless, NFS
+2707469	Chicken, meatless, breaded, fried
+2707470	Hot dog, vegetarian
+2707471	Luncheon slice, meatless-beef, chicken, salami or turkey
+2707472	Meatball, meatless
+2707473	Veggie burger patty, no bun
+2707474	Swiss steak, with gravy, meatless
+2707475	Pot pie, no meat
+2707476	Tofu and vegetables including carrots, broccoli, and/or dark-green leafy; no potatoes, with soy-based sauce
+2707477	Tofu and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, with soy-based sauce
+2707478	Vegetarian, fillet
+2707479	Vegetarian stew
+2707480	Vegetarian stroganoff
+2707481	Veggie burger, on bun
+2707482	Veggie burger, on bun, with cheese
+2707483	Falafel sandwich
+2707484	Nuts, NFS
+2707485	Almonds, NFS
+2707486	Almonds, unroasted
+2707487	Almonds, salted
+2707488	Almonds, lightly salted
+2707489	Almonds, unsalted
+2707490	Almonds, flavored
+2707491	Almonds, honey roasted
+2707492	Brazil nuts
+2707493	Cashews, NFS
+2707494	Cashews, unroasted
+2707495	Cashews, salted
+2707496	Cashews, lightly salted
+2707497	Cashews, unsalted
+2707498	Cashews, honey roasted
+2707499	Chestnuts
+2707500	Coconut, fresh
+2707501	Coconut, packaged
+2707502	Hazelnuts
+2707503	Macadamia nuts
+2707504	Mixed nuts, NFS
+2707505	Mixed nuts, unroasted
+2707506	Mixed nuts, with peanuts, salted
+2707507	Mixed nuts, with peanuts, lightly salted
+2707508	Mixed nuts, with peanuts, unsalted
+2707509	Mixed nuts, without peanuts, salted
+2707510	Mixed nuts, without peanuts, unsalted
+2707511	Mixed nuts, honey roasted
+2707512	Peanuts, NFS
+2707513	Peanuts, boiled
+2707514	Peanuts, unroasted
+2707515	Peanuts, roasted, salted
+2707516	Peanuts, roasted, unsalted
+2707517	Peanuts, dry roasted, salted
+2707518	Peanuts, dry roasted, lightly salted
+2707519	Peanuts, dry roasted, unsalted
+2707520	Peanuts, honey roasted
+2707521	Pecans, NFS
+2707522	Pecans, unroasted
+2707523	Pecans, salted
+2707524	Pecans, unsalted
+2707525	Pecans, honey roasted
+2707526	Pine nuts
+2707527	Pistachio nuts, NFS
+2707528	Pistachio nuts, salted
+2707529	Pistachio nuts, lightly salted
+2707530	Pistachio nuts, unsalted
+2707531	Walnuts, excluding honey roasted
+2707532	Walnuts, honey roasted
+2707533	Almond butter
+2707534	Almond butter, lower sodium
+2707535	Almond paste
+2707536	Cashew butter
+2707537	Peanut butter
+2707538	Peanut butter, lower sodium
+2707539	Peanut butter, lower sodium and lower sugar
+2707540	Peanut butter, lower sugar
+2707541	Peanut butter, reduced fat
+2707542	Peanut butter, vitamin and mineral fortified
+2707543	Peanut butter and jelly
+2707544	Peanut butter and chocolate spread
+2707545	Soy nut butter
+2707546	Peanut sauce
+2707547	Soup, peanut
+2707548	Gravy, vegetarian
+2707549	Peanut butter sandwich, NFS
+2707550	Peanut butter sandwich, with regular peanut butter, on white bread
+2707551	Peanut butter sandwich, with regular peanut butter, on wheat bread
+2707552	Peanut butter sandwich, with reduced fat peanut butter, on white bread
+2707553	Peanut butter sandwich, with reduced fat peanut butter, on wheat bread
+2707554	Peanut butter and jelly sandwich, NFS
+2707555	Peanut butter and jelly sandwich, with regular peanut butter, regular jelly, on white bread
+2707556	Peanut butter and jelly sandwich, with regular peanut butter, regular jelly, on wheat bread
+2707557	Peanut butter and jelly sandwich, with reduced fat peanut butter, on white bread
+2707558	Peanut butter and jelly sandwich, with reduced fat peanut butter, on wheat bread
+2707559	Peanut butter and jelly sandwich, with regular peanut butter, reduced sugar jelly, on white bread
+2707560	Peanut butter and jelly sandwich, with regular peanut butter, reduced sugar jelly, on wheat bread
+2707561	Peanut butter and jelly sandwich, frozen commercial product without crusts
+2707562	Almond butter sandwich, on white bread
+2707563	Almond butter sandwich, on wheat bread
+2707564	Almond butter and jelly sandwich, on white bread
+2707565	Almond butter and jelly sandwich, on wheat bread
+2707566	Nutella sandwich on white bread
+2707567	Nutella sandwich on wheat bread
+2707568	Coconut milk, used in cooking
+2707569	Yogurt, coconut milk
+2707570	Yogurt, almond milk
+2707571	Coconut cream, canned, sweetened
+2707572	Coconut water, unsweetened
+2707573	Coconut water, sweetened
+2707574	Trail mix, NFS
+2707575	Trail mix with nuts
+2707576	Trail mix with nuts and fruit
+2707577	Trail mix with chocolate
+2707578	Trail mix with pretzels, cereal, or granola
+2707579	Pumpkin seeds, NFS
+2707580	Pumpkin seeds, salted
+2707581	Pumpkin seeds, unsalted
+2707582	Sunflower seeds, plain, unsalted
+2707583	Sunflower seeds, plain, salted
+2707584	Sunflower seeds, flavored
+2707585	Sunflower seeds, NFS
+2707586	Sesame seeds
+2707587	Tahini
+2707588	Flax seeds
+2707589	Mixed seeds
+2707590	Chia seeds
+2707591	Bread, NS as to major flour
+2707592	Bread, NS as to major flour, toasted
+2707593	Bread, made from home recipe or purchased at a bakery, NS as to major flour
+2707594	Bread, made from home recipe or purchased at a bakery, toasted, NS as to major flour
+2707595	Roll, NS as to major flour
+2707596	Roll, hard, NS as to major flour
+2707597	Roll, bran, NS as to type of bran
+2707598	Bread, white
+2707599	Bread, white, toasted
+2707600	Bread, white, made from home recipe or purchased at a bakery
+2707601	Bread, white, made from home recipe or purchased at a bakery, toasted
+2707602	Bread, white with whole wheat swirl
+2707603	Bread, white with whole wheat swirl, toasted
+2707604	Bread, Cuban
+2707605	Bread, Cuban, toasted
+2707606	Bread, native, water, Puerto Rican style
+2707607	Bread, native, water, toasted, Puerto Rican style
+2707608	Bread, lard, Puerto Rican style
+2707609	Bread, lard, toasted, Puerto Rican style
+2707610	Bread, French or Vienna
+2707611	Bread, French or Vienna, toasted
+2707612	Focaccia, Italian, plain
+2707613	Bread, naan
+2707614	Bread, Italian, Grecian, Armenian
+2707615	Bread, Italian, Grecian, Armenian, toasted
+2707616	Bread, pita
+2707617	Bread, pita with fruit
+2707618	Bread, cheese
+2707619	Bread, cheese, toasted
+2707620	Bread, cinnamon
+2707621	Bread, cinnamon, toasted
+2707622	Bread, cornmeal and molasses
+2707623	Bread, cornmeal and molasses, toasted
+2707624	Bread, egg, Challah
+2707625	Bread, egg, Challah, toasted
+2707626	Garlic bread, NFS
+2707627	Garlic bread, from fast food / restaurant
+2707628	Garlic bread, from frozen
+2707629	Garlic bread, with parmesan cheese, from fast food / restaurant
+2707630	Garlic bread, with parmesan cheese, from frozen
+2707631	Garlic bread, with melted cheese, from fast food / restaurant
+2707632	Garlic bread, with melted cheese, from frozen
+2707633	Bread, onion
+2707634	Bread, onion, toasted
+2707635	Bread, reduced calorie and/or high fiber, white or NFS
+2707636	Bread, reduced calorie and/or high fiber, white or NFS, toasted
+2707637	Bread, reduced calorie and/or high fiber, white or NFS, with fruit and/or nuts
+2707638	Bread, reduced calorie and/or high fiber, white or NFS, with fruit and/or nuts, toasted
+2707639	Bread, white, special formula, added fiber
+2707640	Bread, white, special formula, added fiber, toasted
+2707641	Bread, high protein, toasted
+2707642	Bread, potato
+2707643	Bread, potato, toasted
+2707644	Bread, raisin
+2707645	Bread, raisin, toasted
+2707646	Bread, sour dough
+2707647	Bread, sour dough, toasted
+2707648	Bread, sweet potato
+2707649	Bread, sweet potato, toasted
+2707650	Bread, vegetable
+2707651	Bread, vegetable, toasted
+2707652	Bruschetta
+2707653	Bread, dough, fried
+2707654	Roll, white, soft
+2707655	Roll, white, hard
+2707656	Roll, white, hot dog bun
+2707657	Roll, white, hamburger bun
+2707658	Roll, diet
+2707659	Roll, egg bread
+2707660	Roll, cheese
+2707661	Roll, French or Vienna
+2707662	Roll, garlic
+2707663	Roll, white, hoagie, submarine
+2707664	Roll, Mexican, bolillo
+2707665	Roll, sour dough
+2707666	Roll, sweet, no frosting
+2707667	Roll, sweet, cinnamon bun, no frosting
+2707668	Roll, sweet, cinnamon bun, frosted
+2707669	Pan dulce, NFS
+2707670	Pan Dulce, with fruit, no frosting
+2707671	Roll, sweet, with fruit, frosted
+2707672	Roll, sweet, with fruit, frosted, diet
+2707673	Roll, sweet, frosted
+2707674	Pan Dulce, no topping
+2707675	Pan Dulce, with sugar topping
+2707676	Pan Dulce, with raisins and icing
+2707677	Coffee cake, yeast type
+2707678	Croissant
+2707679	Croissant, cheese
+2707680	Croissant, chocolate
+2707681	Croissant, fruit
+2707682	Brioche
+2707683	Bread, Spanish coffee
+2707684	Bagel
+2707685	Bagel, with raisins
+2707686	Bagel, with fruit other than raisins
+2707687	Bread stuffing
+2707688	Bread stuffing made with egg
+2707689	Breadsticks, NFS
+2707690	Breadsticks, hard, NFS
+2707691	Breadsticks, hard, reduced sodium
+2707692	Breadsticks, soft, NFS
+2707693	Breadsticks, soft, fast food / restaurant
+2707694	Breadsticks, soft, frozen
+2707695	Breadsticks, soft, with parmesan cheese, fast food / restaurant
+2707696	Breadsticks, soft, stuffed or topped with melted cheese
+2707697	Croutons
+2707698	Muffin, English
+2707699	Muffin, English, with raisins
+2707700	Muffin, English, cheese
+2707701	Muffin, English, with fruit other than raisins
+2707702	Melba toast
+2707703	Anisette toast
+2707704	Pannetone
+2707705	Zwieback toast
+2707706	Bread, whole grain white
+2707707	Bread, whole grain white, toasted
+2707708	Bagel, whole grain white
+2707709	Bread, whole wheat
+2707710	Bread, whole wheat, toasted
+2707711	Bread, whole wheat, made from home recipe or purchased at bakery
+2707712	Bread, whole wheat, made from home recipe or purchased at bakery, toasted
+2707713	Bread, chappatti or roti
+2707714	Bread, puri
+2707715	Bread, paratha
+2707716	Bread, whole wheat, with raisins
+2707717	Bread, whole wheat, with raisins, toasted
+2707718	Bread, sprouted wheat
+2707719	Bread, sprouted wheat, toasted
+2707720	Bread, wheat or cracked wheat
+2707721	Bread, wheat or cracked wheat, toasted
+2707722	Bread, wheat or cracked wheat, made from home recipe or purchased at bakery
+2707723	Bread, wheat or cracked wheat, made from home recipe or purchased at bakery, toasted
+2707724	Bread, wheat or cracked wheat, with raisins
+2707725	Bread, wheat or cracked wheat, with raisins, toasted
+2707726	Bread, wheat or cracked wheat, reduced calorie and/or high fiber
+2707727	Bread, wheat or cracked wheat, reduced calorie and/or high fiber, toasted
+2707728	Bread, French or Vienna, whole wheat
+2707729	Bread, French or Vienna, whole wheat, toasted
+2707730	Bread, pita, whole wheat
+2707731	Bread, pita, wheat or cracked wheat
+2707732	Bagel, wheat
+2707733	Bagel, whole wheat
+2707734	Bagel, wheat, with raisins

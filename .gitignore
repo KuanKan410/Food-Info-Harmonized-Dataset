@@ -1,0 +1,16 @@
+# 缓存与临时文件
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+.tmp_*/
+*.tmp
+
+# 操作系统
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/

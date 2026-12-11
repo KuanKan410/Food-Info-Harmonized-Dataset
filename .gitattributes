@@ -1,0 +1,6 @@
+# 数据文件按二进制处理，禁止 Git 做换行转换，
+# 以保证 CSV/TSV 与源数据逐字节一致（数值与日期列的可复现性依赖于此）。
+*.csv  -text
+*.tsv  -text
+*.zip  binary
+*.pdf  binary

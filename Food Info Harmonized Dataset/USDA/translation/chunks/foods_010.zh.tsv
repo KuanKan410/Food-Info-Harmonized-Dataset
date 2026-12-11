@@ -1,0 +1,501 @@
+food_id	food_name_zh	quality_grade	note
+172013	博洛尼亚香肠，牛肉和猪肉	Q1	bologna
+172014	意面，熟的，未强化，添加盐	Q1	
+172015	玉米面，去胚，未强化，白	Q1	
+172016	小麦粉，白（工业用），9%蛋白质，漂白，强化	Q1	
+172017	小麦粉，白（工业用），9%蛋白质，漂白，未强化	Q1	
+172018	小麦粉，白（工业用），10%蛋白质，漂白，强化	Q1	
+172019	小麦粉，白（工业用），10%蛋白质，漂白，未强化	Q1	
+172020	小麦粉，白（工业用），13%蛋白质，漂白，未强化	Q1	
+172021	小麦粉，白（工业用），15%蛋白质，漂白，强化	Q1	
+172022	小麦粉，白（工业用），15%蛋白质，漂白，未强化	Q1	
+172023	小米粉	Q1	millet flour
+172024	意面，全谷物，51%全麦，其余强化粗粒小麦粉，熟的（含美国农业部食品分发计划食品）	Q1	semolina
+172025	意面，全谷物，51%全麦，其余强化粗粒小麦粉，干（含美国农业部食品分发计划食品）	Q1	semolina
+172026	意面，无麸质，糙米粉，熟的，TINKYADA	Q1	TINKYADA
+172027	意面，无麸质，玉米粉和藜麦粉，熟的，ANCIENT HARVEST	Q1	ANCIENT HARVEST
+172028	快餐，比司吉，含鸡蛋和香肠	Q1	biscuit
+172029	快餐，比司吉，含鸡蛋、奶酪和培根	Q1	biscuit
+172030	快餐，比司吉，含火腿	Q1	biscuit
+172031	快餐，比司吉，含香肠	Q1	biscuit
+172032	快餐，英式玛芬，含奶酪和香肠	Q1	english muffin
+172033	快餐，英式玛芬，含鸡蛋、奶酪和加拿大培根	Q1	english muffin
+172034	快餐，英式玛芬，含鸡蛋、奶酪和香肠	Q1	english muffin
+172035	快餐，法式吐司条	Q1	french toast sticks
+172036	快餐，圣代，草莓	Q1	sundae
+172037	快餐，虾，裹面包屑和炸的	Q1	
+172038	快餐，卷饼，含豆类	Q1	burrito
+172039	快餐，卷饼，含豆类和奶酪	Q1	burrito
+172040	PIZZA HUT 12英寸奶酪披萨，Hand-Tossed 饼底	Q1	PIZZA HUT
+172041	PIZZA HUT 12英寸奶酪披萨，Pan 饼底	Q1	PIZZA HUT
+172042	PIZZA HUT 12英寸奶酪披萨，THIN 'N CRISPY 饼底	Q1	PIZZA HUT
+172043	DOMINO'S 14英寸奶酪披萨，Crunchy Thin 饼底	Q1	DOMINO'S
+172044	DOMINO'S 14英寸意式辣香肠披萨，Classic Hand-Tossed 饼底	Q1	DOMINO'S
+172045	DOMINO'S 14英寸意式辣香肠披萨，Ultimate Deep Dish 饼底	Q1	DOMINO'S
+172046	DOMINO'S 14英寸 EXTRAVAGANZZA FEAST 披萨，Classic Hand-Tossed 饼底	Q1	DOMINO'S, EXTRAVAGANZZA FEAST
+172047	LITTLE CAESARS 14英寸 Original Round 奶酪披萨，常规饼底	Q1	LITTLE CAESARS
+172048	LITTLE CAESARS 14英寸 Original Round 意式辣香肠披萨，常规饼底	Q1	LITTLE CAESARS
+172049	LITTLE CAESARS 14英寸 Original Round 肉和蔬菜披萨，常规饼底	Q1	LITTLE CAESARS
+172050	LITTLE CAESARS 14英寸奶酪披萨，Large Deep Dish 饼底	Q1	LITTLE CAESARS
+172051	PIZZA HUT 14英寸奶酪披萨，THIN 'N CRISPY 饼底	Q1	PIZZA HUT
+172052	PIZZA HUT 14英寸意式辣香肠披萨，Hand-Tossed 饼底	Q1	PIZZA HUT
+172053	PIZZA HUT 14英寸意式辣香肠披萨，Pan 饼底	Q1	PIZZA HUT
+172054	PIZZA HUT 14英寸 Super Supreme 披萨，Hand-Tossed 饼底	Q1	PIZZA HUT, Super Supreme
+172055	快餐，披萨连锁，14英寸披萨，肉和蔬菜浇头，常规饼底	Q1	
+172056	快餐，烤饼三明治，含鸡蛋、奶酪和香肠	Q1	griddle cake
+172057	快餐，烤饼三明治，含香肠	Q1	griddle cake
+172058	快餐，烤饼三明治，含鸡蛋、奶酪和培根	Q1	griddle cake
+172059	McDONALD'S，香肠 McGRIDDLES	Q1	McDONALD'S, McGRIDDLES
+172060	McDONALD'S，香肠、鸡蛋和奶酪 McGRIDDLES	Q1	McDONALD'S, McGRIDDLES
+172061	McDONALD'S，香草低脂冰淇淋甜筒	Q1	McDONALD'S, light
+172062	McDONALD'S，草莓圣代	Q1	McDONALD'S
+172063	McDONALD'S，香肠卷饼	Q1	McDONALD'S, burrito
+172064	McDONALD'S，BIG BREAKFAST	Q1	McDONALD'S, BIG BREAKFAST
+172065	McDONALD'S，双层芝士汉堡	Q1	McDONALD'S
+172066	McDONALD'S，DOUBLE QUARTER POUNDER 含奶酪	Q1	McDONALD'S, DOUBLE QUARTER POUNDER
+172067	McDONALD'S，BIG MAC（不含巨无霸酱）	Q1	McDONALD'S, BIG MAC
+172068	McDONALD'S，香肠 McMUFFIN 含鸡蛋	Q1	McDONALD'S, McMUFFIN
+172069	McDONALD'S，培根鸡蛋奶酪比司吉	Q1	McDONALD'S, biscuit
+172070	McDONALD'S，香肠比司吉	Q1	McDONALD'S, biscuit
+172071	McDONALD'S，香肠比司吉含鸡蛋	Q1	McDONALD'S, biscuit
+172072	McDONALD'S 培根牧场沙拉含酥脆鸡肉	Q1	McDONALD'S, ranch
+172073	McDONALD'S，培根牧场沙拉不含鸡肉	Q1	McDONALD'S, ranch
+172074	McDONALD'S，配菜沙拉	Q1	McDONALD'S
+172075	McDONALD'S，水果酸奶芭菲	Q1	McDONALD'S, parfait
+172076	BURGER KING，CROISSAN'WICH 含鸡蛋和奶酪	Q1	BURGER KING, CROISSAN'WICH
+172077	BURGER KING，法式吐司条	Q1	BURGER KING
+172078	BURGER KING，Hash Brown Rounds	Q1	BURGER KING, Hash Brown Rounds
+172079	快餐，迷你肉桂卷	Q1	cinnamon rolls
+172080	快餐，汉堡；双层，大肉饼；含调味品、蔬菜和蛋黄酱	Q1	condiments
+172081	快餐，芝士汉堡；单层，大肉饼；含调味品、蔬菜和蛋黄酱	Q1	condiments
+172082	快餐，芝士汉堡；单层，大肉饼；含调味品	Q1	condiments
+172083	快餐，芝士汉堡；双层，大肉饼；含调味品、蔬菜和蛋黄酱	Q1	condiments
+172084	快餐，芝士汉堡；双层，常规肉饼；双层小圆面包含调味品和特制酱	Q1	double decker
+172085	清淡冰淇淋，软质冰淇淋，混合饼干碎	Q1	light, soft serve
+172086	POPEYES，比司吉	Q1	POPEYES, biscuit
+172087	POPEYES，卷心菜沙拉	Q1	POPEYES
+172088	POPEYES，Mild 鸡柳，2006年分析	Q1	POPEYES, Mild
+172089	意大利面配肉酱，冷冻主菜	Q1	entree
+172090	牛肉通心粉配番茄酱，冷冻主菜，低脂	Q1	entree
+172091	意面配切片法兰克福香肠和番茄酱，罐装主菜	Q1	franks, entree
+172092	火鸡肉馅饼，冷冻主菜	Q1	pot pie
+172093	牛肉馅饼，冷冻主菜，制备的	Q1	pot pie
+172094	意式小饺，奶酪馅，新鲜冷藏，按购买状态	Q1	tortellini
+172095	披萨，肉浇头，厚饼底，冷冻，熟的	Q1	
+172096	披萨，意式辣香肠浇头，常规饼底，冷冻，熟的	Q1	pepperoni
+172097	辣豆酱配豆类，罐装主菜	Q1	chili con carne
+172098	辣豆酱，无豆类，罐装主菜	Q1	chili
+172099	意大利面，配肉丸番茄酱，罐装	Q1	meatballs
+172100	意面配番茄酱，无肉，罐装	Q1	
+172101	千层面配肉和酱汁，低脂，冷冻主菜	Q1	lasagna
+172102	卷饼，牛肉和豆类，微波的	Q1	burrito
+172103	春卷，猪肉，冷藏，加热的	Q1	egg rolls
+172104	春卷，鸡肉，冷藏，加热的	Q1	egg rolls
+172105	春卷，蔬菜，冷冻，制备的	Q1	egg rolls
+172106	千层面，蔬菜，冷冻，烘焙的	Q1	lasagna
+172107	HOT POCKETS，肉丸和马苏里拉奶酪夹心三明治，冷冻	Q1	HOT POCKETS
+172108	LEAN POCKETS，火腿和切达	Q1	LEAN POCKETS, cheddar
+172109	Lean Pockets，肉丸和马苏里拉奶酪	Q1	Lean Pockets
+172110	辣豆酱配豆类，可微波碗装	Q1	chili
+172111	鸡肉，鸡块，深色和白肉，预煮，冷冻，未再加热	Q1	nuggets
+172112	鸡肉，鸡块，白肉，预煮，冷冻，未再加热	Q1	nuggets
+172113	意式小饺，奶酪配番茄酱，冷冻，未制备，含常规和清淡主菜	Q1	ravioli
+172114	千层面配肉酱，冷冻，制备的	Q1	lasagna
+172115	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，熟的，烧烤的	Q1	porterhouse
+172116	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，生的	Q1	porterhouse
+172117	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，熟的，烧烤的	Q1	porterhouse
+172118	牛肉，短腰，T骨牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，生的	Q1	
+172119	牛肉，腿部，膝圆肉，尖侧，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	knuckle, tip side
+172120	牛肉，腿部，膝圆肉，尖侧，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，生的	Q2	knuckle, tip side
+172121	牛肉，腿部，膝圆肉，尖侧，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	knuckle, tip side
+172122	牛肉，肩肉，肩肉块，肩嫩肉，奖牌状，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，生的	Q2	shoulder clod, medallion
+172123	牛肉，肩肉，肩肉块，肩上部和中部牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，生的	Q2	shoulder clod
+172124	牛肉，肩肉，肩肉块，肩上部和中部牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	shoulder clod
+172125	牛肉，肩肉，肩肉块，上肩胛牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，生的	Q2	shoulder clod, top blade
+172126	牛肉，肩肉，肩肉块，上肩胛牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	shoulder clod, top blade
+172127	牛肉，腿部，膝圆肉，尖中心，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	knuckle, tip center
+172128	牛肉，腿部，外圆，下圆肉，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，生的	Q2	outside round
+172129	牛肉，腿部，外圆，下圆肉，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	outside round
+172130	牛肉，腿部，外圆，下圆肉，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，生的	Q2	outside round
+172131	牛肉，腿部，膝圆肉，尖侧，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，烧烤的	Q2	knuckle, tip side
+172132	牛肉，肩肉，肩肉块，肩上部和中部牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，生的	Q2	shoulder clod
+172133	牛肉，肩肉，肩肉块，肩上部和中部牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，烧烤的	Q2	shoulder clod
+172134	牛肉，肩肉，肩肉块，上肩胛牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，生的	Q2	shoulder clod, top blade
+172135	牛肉，腿部，外圆，下圆肉，牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，烧烤的	Q2	outside round
+172136	牛肉，肩肉，肩肉块，肩嫩肉，奖牌状，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	shoulder clod, medallion
+172137	牛肉，牛板肉牛排，去骨，内侧裙肉，可分离纯瘦肉，修整至0英寸脂肪，精选级，生的	Q2	inside skirt
+172138	牛肉，牛板肉牛排，去骨，内侧裙肉，可分离纯瘦肉，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	inside skirt
+172139	牛肉，牛板肉牛排，去骨，内侧裙肉，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	Q2	inside skirt
+172140	牛肉，牛板肉牛排，去骨，外侧裙肉，可分离纯瘦肉，修整至0英寸脂肪，所有等级，熟的，烧烤的	Q2	outside skirt
+172141	牛肉，牛板肉牛排，去骨，外侧裙肉，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	Q2	outside skirt
+172142	牛肉，肋眼牛排，去骨，去脂边，可分离纯瘦肉，修整至0英寸脂肪，所有等级，熟的，烧烤的	Q2	lip off
+172143	牛肉，肋眼牛排，去骨，去脂边，可分离纯瘦肉，修整至0英寸脂肪，所有等级，生的	Q2	lip off
+172144	牛肉，肋眼牛排，去骨，去脂边，可分离纯瘦肉，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	lip off
+172145	牛肉，肋排，背肋，带骨，可分离纯瘦肉，修整至0英寸脂肪，所有等级，生的	Q1	back ribs
+172146	牛肉，肋排，背肋，带骨，可分离纯瘦肉，修整至0英寸脂肪，精选级，熟的，焖的	Q1	back ribs
+172147	牛肉，肋排，背肋，带骨，可分离纯瘦肉，修整至0英寸脂肪，精选级，生的	Q1	back ribs
+172148	牛肉，肋排，背肋，带骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，熟的，焖的	Q1	back ribs
+172149	牛肉，肋眼肉烤肉，带骨，带脂边，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，熟的，烤的	Q2	lip-on
+172150	牛肉，肋眼肉烤肉，带骨，带脂边，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，熟的，烤的	Q2	lip-on
+172151	牛肉，肋眼肉牛排/烤肉，带骨，带脂边，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，生的	Q2	lip-on
+172152	牛肉，肋眼肉牛排/烤肉，带骨，带脂边，可分离瘦肉与脂肪，修整至1/8英寸脂肪，精选级，生的	Q2	lip-on
+172153	牛肉，肋眼肉烤肉，去骨，带脂边，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，熟的，烤的	Q2	lip-on
+172154	牛肉，肋眼肉烤肉，去骨，带脂边，可分离瘦肉与脂肪，修整至1/8英寸脂肪，精选级，熟的，烤的	Q2	lip-on
+172155	牛肉，肋眼肉烤肉，去骨，带脂边，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，熟的，烤的	Q2	lip-on
+172156	牛肉，肋眼肉牛排/烤肉，去骨，带脂边，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，生的	Q2	lip-on
+172157	牛肉，牛板肉牛排，去骨，内侧裙肉，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	inside skirt
+172158	牛肉，牛板肉牛排，去骨，内侧裙肉，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，生的	Q2	inside skirt
+172159	牛肉，牛板肉牛排，去骨，内侧裙肉，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，生的	Q2	inside skirt
+172160	牛肉，牛板肉牛排，去骨，内侧裙肉，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，生的	Q2	inside skirt
+172161	牛肉，绞碎，脂肪含量未指定，熟的	Q1	unspecified fat
+172162	牛肉，牛板肉牛排，去骨，外侧裙肉，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，生的	Q2	outside skirt
+172163	牛肉，牛板肉牛排，去骨，外侧裙肉，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，生的	Q2	outside skirt
+172164	牛肉，肋眼牛排，去骨，去脂边，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，烧烤的	Q2	lip off
+172165	牛肉，肋眼牛排，去骨，去脂边，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	lip off
+172166	牛肉，肋排，背肋，带骨，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，焖的	Q1	back ribs
+172167	牛肉，肋排，背肋，带骨，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，熟的，焖的	Q1	back ribs
+172168	牛肉，肋排，背肋，带骨，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的，焖的	Q1	back ribs
+172169	牛肉，肋排，背肋，带骨，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，生的	Q1	back ribs
+172170	牛肉，腰部，上西冷盖肉牛排，去骨，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，熟的，烧烤的	Q2	cap steak
+172171	牛肉，腰部，上西冷盖肉牛排，去骨，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的	Q2	cap steak
+172172	牛肉，腰部，上西冷盖肉牛排，去骨，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，熟的，烧烤的	Q2	cap steak
+172173	牛肉，腰部，上西冷盖肉牛排，去骨，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，生的	Q2	cap steak
+172174	牛肉，腰部，上西冷盖肉牛排，去骨，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的	Q2	cap steak
+172175	奶酪，蓝纹	Q1	blue cheese
+172176	奶酪，brick	Q3	brick
+172177	奶酪，布里	Q1	brie
+172178	奶酪，卡芒贝尔	Q1	camembert
+172179	奶酪，茅屋奶酪，奶油状，大或小凝块	Q1	cottage cheese
+172180	奶酪，茅屋奶酪，奶油状，含水果	Q1	cottage cheese
+172181	奶酪，茅屋奶酪，无脂，无奶油，干，大或小凝块	Q1	cottage cheese
+172182	奶酪，茅屋奶酪，低脂，2%乳脂	Q1	cottage cheese
+172183	鸡蛋，蛋清，生的，新鲜	Q1	
+172184	鸡蛋，蛋黄，生的，新鲜	Q1	
+172185	鸡蛋，全蛋，熟的，煎蛋卷	Q1	omelet
+172186	鸡蛋，全蛋，熟的，水煮	Q1	poached
+172187	鸡蛋，全蛋，熟的，炒蛋	Q1	scrambled
+172188	鸡蛋，全蛋，干	Q1	dried
+172189	鸡蛋，鸭蛋，全蛋，新鲜，生的	Q1	duck
+172190	鸡蛋，鹅蛋，全蛋，新鲜，生的	Q1	goose
+172191	鸡蛋，鹌鹑蛋，全蛋，新鲜，生的	Q1	quail
+172192	鸡蛋，火鸡蛋，全蛋，新鲜，生的	Q1	turkey
+172193	牛奶，减脂，液态，2%乳脂，添加脱脂乳固体，未添加维生素A	Q1	
+172194	牛奶，罐装，淡奶，添加维生素A	Q1	evaporated
+172195	牛奶，干，脱脂，常规，添加维生素A和维生素D	Q1	
+172196	牛奶，干，脱脂，速食，未添加维生素A和维生素D	Q1	instant
+172197	奶酪，山羊，硬质	Q1	goat
+172198	奶酪替代品，马苏里拉	Q1	cheese substitute
+172199	酸奶，希腊，2%脂肪，芒果，CHOBANI	Q1	CHOBANI
+172200	奶酪酱，按食谱制备	Q1	cheese sauce
+172201	奶酪，墨西哥，queso anejo	Q2	queso anejo
+172202	鸡蛋，全蛋，生的，冷冻，巴氏杀菌（含美国农业部食品分发计划食品）	Q1	pasteurized
+172203	鸡蛋，蛋清，生的，冷冻，巴氏杀菌	Q1	pasteurized
+172204	鸡蛋，蛋清，干	Q1	dried
+172205	牛奶，减脂，液态，2%乳脂，未添加维生素A和维生素D	Q1	
+172206	帕玛森奶酪浇头，无脂	Q1	parmesan
+172207	奶酪，奶油，无脂	Q1	cream cheese
+172208	酸奶，巧克力，脱脂牛奶	Q1	
+172209	KRAFT CHEEZ WHIZ 巴氏杀菌再制奶酪酱	Q1	KRAFT CHEEZ WHIZ
+172210	KRAFT BREAKSTONE'S 低脂酸奶油	Q1	KRAFT BREAKSTONE'S
+172211	KRAFT BREAKSTONE'S FREE 无脂酸奶油	Q1	KRAFT BREAKSTONE'S FREE
+172212	奶油，半奶油半牛奶，无脂	Q1	half and half
+172213	Reddi Wip 无脂打发浇头	Q1	Reddi Wip
+172214	奶油替代品，调味，粉状	Q1	cream substitute
+172215	奶酪，普罗沃洛内，低脂	Q1	provolone
+172216	奶酪，墨西哥混合，低脂	Q1	mexican blend
+172217	牛奶，全脂，3.25%乳脂，未添加维生素A和维生素D	Q1	
+172218	酸奶，水果，低脂，含低热量甜味剂，维生素D强化	Q1	low calorie sweetener
+172219	酸奶，香草，低脂，维生素D强化	Q1	
+172220	酸奶，香草或柠檬味，脱脂牛奶，低热量甜味剂加糖，维生素D强化	Q1	low calorie sweetener
+172221	酸奶，巧克力，脱脂牛奶，维生素D强化	Q1	
+172222	奶酪，干白，queso seco	Q2	queso seco
+172223	奶酪，新鲜，queso fresco	Q2	queso fresco
+172224	奶酪，白，queso blanco	Q2	queso blanco
+172225	牛奶，酪乳，液态，全脂	Q1	buttermilk
+172226	冰淇淋三明治	Q1	ice cream sandwich
+172227	冰淇淋饼干三明治	Q1	ice cream cookie sandwich
+172228	冰淇淋甜筒，巧克力涂层，含坚果，非巧克力口味	Q1	ice cream cone
+172229	冰淇淋三明治，由清淡冰淇淋制成，香草	Q1	light
+172230	冰淇淋三明治，香草，清淡，未添加糖	Q1	light
+172231	香料，姜黄，磨碎	Q1	turmeric
+172232	罗勒，新鲜	Q1	basil
+172233	莳萝草，新鲜	Q1	dill weed
+172234	芥末，制备的，黄	Q1	mustard
+172235	香草精，仿制，含酒精	Q1	vanilla extract
+172236	香草精，仿制，不含酒精	Q1	vanilla extract
+172237	醋，蒸馏	Q1	distilled
+172238	刺山柑，罐装	Q1	capers
+172239	留兰香，干	Q1	spearmint
+172240	醋，红酒	Q1	red wine
+172241	醋，香脂	Q1	balsamic
+172242	调味料混合物，干，sazon，芫荽和胭脂树	Q2	sazon, annatto
+172243	调味料混合物，干，塔可，原味	Q1	taco
+172244	婴儿食品，肉，牛肉，Junior	Q1	junior
+172245	婴儿食品，肉，小牛肉，过滤的	Q1	veal
+172246	婴儿食品，肉，猪肉，过滤的	Q1	pork
+172247	婴儿食品，肉，火腿，过滤的	Q1	ham
+172248	婴儿食品，肉，鸡肉，Junior	Q1	junior
+172249	婴儿食品，肉，鸡肉条，Junior	Q1	junior
+172250	婴儿食品，肉，火鸡肉，过滤的	Q1	turkey
+172251	婴儿食品，肉，火鸡肉，Junior	Q1	turkey, junior
+172252	婴儿食品，手指零食，GERBER，GRADUATES，PUFFS，苹果和肉桂	Q1	GERBER, GRADUATES, PUFFS
+172253	婴儿食品，水，瓶装，GERBER，未添加氟	Q1	GERBER
+172254	婴儿食品，GERBER，3rd Foods，苹果、芒果和猕猴桃	Q1	GERBER, 3rd Foods
+172255	婴儿食品，热带水果什锦	Q1	tropical fruit medley
+172256	婴儿食品，晚餐，蔬菜和饺子及牛肉，过滤的	Q1	dumplings
+172257	婴儿食品，意式小饺，奶酪馅，配番茄酱	Q1	ravioli
+172258	婴儿食品，晚餐，牛肉面，过滤的	Q1	beef noodle
+172259	婴儿食品，通心粉奶酪，幼儿	Q1	macaroni and cheese
+172260	婴儿食品，晚餐，牛肉和米饭，幼儿	Q1	
+172261	婴儿食品，晚餐，牛肉配蔬菜	Q1	
+172262	婴儿食品，晚餐，蔬菜和羊肉，Junior	Q1	lamb, junior
+172263	婴儿食品，晚餐，鸡肉面，过滤的	Q1	chicken noodle
+172264	婴儿食品，晚餐，鸡肉面，Junior	Q1	chicken noodle, junior
+172265	婴儿食品，晚餐，蔬菜、面条和鸡肉，Junior	Q1	junior
+172266	婴儿食品，晚餐，意面配蔬菜	Q1	pasta
+172267	婴儿食品，晚餐，蔬菜和面条及火鸡肉，过滤的	Q1	turkey
+172268	婴儿食品，晚餐，蔬菜和面条及火鸡肉，Junior	Q1	turkey, junior
+172269	婴儿食品，晚餐，火鸡肉和米饭，过滤的	Q1	turkey
+172270	婴儿食品，晚餐，通心粉奶酪，Junior	Q1	junior
+172271	婴儿食品，蔬菜，青豆，过滤的	Q1	green beans
+172272	婴儿食品，蔬菜，青豆，Junior	Q1	green beans, junior
+172273	婴儿食品，青豆，丁，幼儿	Q1	dices
+172274	婴儿食品，蔬菜，南瓜，过滤的	Q1	squash
+172275	婴儿食品，蔬菜，南瓜，Junior	Q1	squash, junior
+172276	婴儿食品，蔬菜，红薯，过滤的	Q1	sweet potatoes
+172277	婴儿食品，蔬菜，红薯，Junior	Q1	sweet potatoes, junior
+172278	婴儿食品，水果，苹果酱，Junior	Q1	applesauce, junior
+172279	婴儿食品，水果，杏配木薯粉，过滤的	Q1	tapioca
+172280	婴儿食品，蔬菜，玉米，奶油状，过滤的	Q1	creamed
+172281	婴儿食品，晚餐，混合蔬菜，Junior	Q1	junior
+172282	婴儿食品，水果，香蕉配木薯粉，Junior	Q1	tapioca, junior
+172283	婴儿食品，蔬菜，什锦蔬菜 Junior	Q1	junior
+172284	婴儿食品，蔬菜，田园蔬菜，过滤的	Q1	garden vegetable
+172285	婴儿食品，李子、香蕉和米饭，过滤的	Q1	plums
+172286	婴儿食品，晚餐，火鸡肉、米饭和蔬菜，幼儿	Q1	turkey
+172287	婴儿食品，晚餐，苹果和鸡肉，过滤的	Q1	apples
+172288	婴儿食品，晚餐，西兰花和鸡肉，Junior	Q1	broccoli, junior
+172289	婴儿配方食品，MEAD JOHNSON，Enfamil Premature High Protein 24卡路里，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ARA, DHA
+172290	婴儿配方食品，MEAD JOHNSON，Enfamil Premature 30卡路里，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ARA, DHA
+172291	婴儿配方食品，MEAD JOHNSON，Enfamil for Supplementing，粉状，含ARA和DHA，未复原	Q1	MEAD JOHNSON, ARA, DHA
+172292	婴儿配方食品，MEAD JOHNSON，Enfamil Reguline 粉状，含ARA和DHA，未复原	Q1	MEAD JOHNSON, Reguline, ARA, DHA
+172293	婴儿配方食品，MEAD JOHNSON，Pregestimil 24卡路里，即饮，含ARA和DHA	Q1	MEAD JOHNSON, Pregestimil, ARA, DHA
+172294	幼儿饮品，MEAD JOHNSON，PurAmino 幼儿粉状，含ARA和DHA，未复原	Q1	MEAD JOHNSON, PurAmino, ARA, DHA
+172295	婴儿配方食品，MEAD JOHNSON，Enfamil for Supplementing，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ARA, DHA
+172296	婴儿食品，谷物，大麦，用全脂牛奶制备	Q1	barley
+172297	婴儿食品，谷物，燕麦粥，含香蕉，用全脂牛奶制备	Q1	oatmeal
+172298	婴儿食品，谷物，燕麦粥，含蜂蜜，用全脂牛奶制备	Q1	oatmeal
+172299	婴儿食品，谷物，大米，用全脂牛奶制备	Q1	rice
+172300	婴儿食品，谷物，大米，含蜂蜜，用全脂牛奶制备	Q1	rice
+172301	婴儿配方食品，MEAD JOHNSON，ENFAMIL，含铁，粉状	Q1	MEAD JOHNSON, ENFAMIL
+172302	婴儿配方食品，MEAD JOHNSON，ENFAMIL，婴儿，含铁，粉状，含ARA和DHA	Q1	MEAD JOHNSON, ENFAMIL, ARA, DHA
+172303	婴儿配方食品，MEAD JOHNSON，ENFAMIL，婴儿，含铁，液体浓缩，含ARA和DHA，复原	Q1	MEAD JOHNSON, ENFAMIL, ARA, DHA
+172304	婴儿配方食品，MEAD JOHNSON，ENFAMIL LIPIL，含铁，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ENFAMIL LIPIL, ARA, DHA
+172305	婴儿配方食品，MEAD JOHNSON，ENFAMIL，LIPIL，低铁，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ENFAMIL, LIPIL, ARA, DHA
+172306	婴儿配方食品，MEAD JOHNSON，ENFAMIL，婴儿，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ENFAMIL, ARA, DHA
+172307	婴儿配方食品，ABBOTT NUTRITION，SIMILAC，PM 60/40，粉状未复原	Q1	ABBOTT NUTRITION, SIMILAC, PM 60/40
+172308	婴儿配方食品，MEAD JOHNSON，ENFAMIL，NUTRAMIGEN WITH LGG，含铁，粉状，未复原，含ARA和DHA	Q1	MEAD JOHNSON, NUTRAMIGEN, LGG, ARA, DHA
+172309	婴儿配方食品，MEAD JOHNSON，ENFAMIL，NUTRAMIGEN，含铁，即饮，含ARA和DHA	Q1	MEAD JOHNSON, NUTRAMIGEN, ARA, DHA
+172310	婴儿配方食品，ABBOTT NUTRITION，SIMILAC，ALIMENTUM，含铁，即饮	Q1	ABBOTT NUTRITION, SIMILAC, ALIMENTUM
+172311	婴儿配方食品，MEAD JOHNSON，ENFAMIL，ENFACARE，含铁，粉状，含ARA和DHA	Q1	MEAD JOHNSON, ENFACARE, ARA, DHA
+172312	婴儿配方食品，ABBOTT NUTRITION，SIMILAC，含铁，液体浓缩，未复原	Q1	ABBOTT NUTRITION, SIMILAC
+172313	儿童配方食品，ABBOTT NUTRITION，PEDIASURE，即饮	Q1	ABBOTT NUTRITION, PEDIASURE
+172314	婴儿配方食品，MEAD JOHNSON，NEXT STEP，PROSOBEE LIPIL，粉状，含ARA和DHA	Q1	MEAD JOHNSON, NEXT STEP, PROSOBEE LIPIL, ARA, DHA
+172315	婴儿配方食品，MEAD JOHNSON，NEXT STEP，PROSOBEE，LIPIL，即饮，含ARA和DHA	Q1	MEAD JOHNSON, NEXT STEP, PROSOBEE, LIPIL, ARA, DHA
+172316	婴儿配方食品，NESTLE，GOOD START SOY，含ARA和DHA，粉状	Q1	NESTLE, GOOD START SOY, ARA, DHA
+172317	婴儿食品，玉米和红薯，过滤的	Q1	corn, sweet potatoes
+172318	婴儿配方食品，ABBOTT NUTRITION，SIMILAC，ALIMENTUM，ADVANCE，即饮，含ARA和DHA	Q1	ABBOTT NUTRITION, SIMILAC, ALIMENTUM, ADVANCE, ARA, DHA
+172319	婴儿配方食品，PBM PRODUCTS，商店品牌，即饮	Q1	PBM PRODUCTS
+172320	婴儿配方食品，PBM PRODUCTS，商店品牌，液体浓缩，未复原	Q1	PBM PRODUCTS
+172321	婴儿配方食品，MEAD JOHNSON，ENFAMIL，AR，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ENFAMIL, AR, ARA, DHA
+172322	婴儿配方食品，MEAD JOHNSON，ENFAMIL，AR，粉状，含ARA和DHA	Q1	MEAD JOHNSON, ENFAMIL, AR, ARA, DHA
+172323	婴儿配方食品，ABBOTT NUTRITION，SIMILAC NEOSURE，即饮，含ARA和DHA	Q1	ABBOTT NUTRITION, SIMILAC NEOSURE, ARA, DHA
+172324	婴儿配方食品，ABBOTT NUTRITION，SIMILAC，NEOSURE，粉状，含ARA和DHA	Q1	ABBOTT NUTRITION, NEOSURE, ARA, DHA
+172325	婴儿配方食品，ABBOTT NUTRITION，SIMILAC，SENSITIVE（无乳糖）即饮，含ARA和DHA	Q1	ABBOTT NUTRITION, SIMILAC, SENSITIVE, ARA, DHA
+172326	婴儿配方食品，ABBOTT NUTRITION，SIMILAC，ADVANCE，含铁，液体浓缩，未复原	Q1	ABBOTT NUTRITION, SIMILAC, ADVANCE
+172327	起酥油，家用，猪油和植物油	Q1	lard
+172328	油，葵花，亚油酸型（部分氢化）	Q1	linoleic, hydrogenated
+172329	起酥油面包用，大豆（氢化）和棉籽	Q1	hydrogenated
+172330	起酥油蛋糕粉用，大豆（氢化）和棉籽（氢化）	Q1	hydrogenated
+172331	起酥油煎炸用（重负荷），棕榈（氢化）	Q1	hydrogenated
+172332	起酥油家用大豆（氢化）和棕榈	Q1	hydrogenated
+172333	起酥油煎炸用（重负荷），大豆（氢化），亚油酸型（低于1%）	Q1	hydrogenated, linoleic
+172334	起酥油，糖果用，分馏棕榈	Q2	fractionated palm
+172335	油，肉豆蔻脂	Q2	nutmeg butter
+172336	油，菜籽	Q1	canola
+172337	油，芥末	Q1	mustard
+172338	油，葵花，高油酸（70%及以上）	Q1	high oleic
+172339	类人造黄油，人造黄油-黄油混合物，大豆油和黄油	Q1	
+172340	鱼油，鲱鱼	Q1	herring
+172341	鱼油，鲱鱼（menhaden）	Q2	menhaden
+172342	鱼油，menhaden，完全氢化	Q2	menhaden, hydrogenated
+172343	鱼油，三文鱼	Q1	salmon
+172344	黄油，清淡，棒状，无盐	Q1	light
+172345	动物脂肪，培根油脂	Q1	bacon grease
+172346	人造黄油，常规，80%脂肪，混合，棒状，加盐	Q1	
+172347	人造黄油，常规，80%脂肪，混合，盒装，加盐	Q1	
+172348	类人造黄油，植物油涂抹酱，60%脂肪，棒状，加盐	Q1	
+172349	人造黄油，常规，80%脂肪，混合，盒装，无盐	Q1	
+172350	类人造黄油，植物油涂抹酱，60%脂肪，棒状/盒装/瓶装，无盐	Q1	
+172351	类人造黄油，植物油涂抹酱，无脂，液体，加盐	Q1	
+172352	类人造黄油涂抹酱含酸奶，70%脂肪，棒状，加盐	Q1	yogurt
+172353	类人造黄油，植物油涂抹酱，无脂，盒装	Q1	
+172354	类人造黄油，植物油涂抹酱，20%脂肪，加盐	Q1	
+172355	类人造黄油，植物油涂抹酱，20%脂肪，无盐	Q1	
+172356	沙拉酱，千岛酱，无脂	Q1	thousand island
+172357	油，工业用，中油酸，葵花	Q1	mid-oleic
+172358	油，工业用，菜籽含消泡剂，主要用于沙拉、炒锅和轻炸	Q1	antifoaming agent
+172359	油，工业用，菜籽用于沙拉、炒锅和轻炸	Q1	canola
+172360	油，工业用，菜籽（部分氢化）用于深度油炸	Q1	hydrogenated
+172361	油，工业用，大豆（部分氢化），多用途用于非乳制黄油风味	Q1	hydrogenated
+172362	油，工业用，大豆（部分氢化），通用	Q1	hydrogenated
+172363	油，工业用，大豆（部分氢化）和大豆（冬化），可倾倒清炸油	Q2	winterized
+172364	油，工业用，大豆（部分氢化）和棉籽，主要用作玉米薄饼起酥油	Q1	hydrogenated
+172365	油，工业用，椰子，糖果脂肪，冰淇淋涂层的典型基料	Q1	confection fat
+172366	油，工业用，棕榈仁（氢化），用于打发浇头，非乳制	Q1	hydrogenated
+172367	油，工业用，椰子（氢化），用于打发浇头和咖啡增白剂	Q1	hydrogenated
+172368	油，工业用，棕榈和棕榈仁，馅料脂肪（非氢化）	Q1	hydrogenated
+172369	人造黄油，工业用，大豆和部分氢化大豆油，用于烘焙、酱汁和糖果	Q1	hydrogenated
+172370	油，植物油，大豆，精炼	Q1	refined
+172371	类人造黄油涂抹酱，SMART BALANCE 常规黄油味涂抹酱含亚麻油	Q1	SMART BALANCE
+172372	类人造黄油涂抹酱，SMART BALANCE 清淡黄油味涂抹酱	Q1	SMART BALANCE, light
+172373	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，生的	Q1	drumstick
+172374	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，炸的，面糊	Q1	drumstick, batter
+172375	鸡肉，肉鸡或炸鸡，琵琶腿，仅肉，熟的，炸的	Q1	drumstick
+172376	鸡肉，肉鸡或炸鸡，深色肉，琵琶腿，仅肉，熟的，烤的	Q1	drumstick, dark meat
+172377	鸡肉，肉鸡或炸鸡，琵琶腿，仅肉，熟的，炖的	Q1	drumstick
+172378	鸡肉，肉鸡或炸鸡，腿，肉和皮，生的	Q1	leg
+172379	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，炸的	Q1	leg
+172380	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，烤的	Q1	leg
+172381	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，炖的	Q1	leg
+172382	鸡肉，肉鸡或炸鸡，脖子，肉和皮，生的	Q1	neck
+172383	鸡肉，肉鸡或炸鸡，脖子，仅肉，熟的，炸的	Q1	neck
+172384	鸡肉，肉鸡或炸鸡，脖子，仅肉，熟的，炖的	Q1	neck
+172385	鸡肉，肉鸡或炸鸡，大腿，肉和皮，生的	Q1	thigh
+172386	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，炸的，面糊	Q1	thigh, batter
+172387	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，炸的	Q1	thigh
+172388	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，烤的	Q1	thigh
+172389	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，炖的	Q1	thigh
+172390	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，生的	Q1	wing
+172391	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，炸的	Q1	wing
+172392	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，烤的	Q1	wing
+172393	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，炖的	Q1	wing
+172394	鸡肉，烤鸡，肉和皮及内脏和脖子，生的	Q1	roasting, giblets
+172395	鸡肉，烤鸡，仅肉，熟的，烤的	Q1	roasting
+172396	鸡肉，烤鸡，内脏，生的	Q1	roasting, giblets
+172397	鸡肉，烤鸡，内脏，熟的，炖的	Q1	roasting, giblets
+172398	鸡肉，烤鸡，白肉，仅肉，生的	Q1	roasting, light meat
+172399	鸡肉，炖鸡，肉和皮，及内脏和脖子，熟的，炖的	Q1	stewing, giblets
+172400	鸡肉，炖鸡，肉和皮，生的	Q1	stewing
+172401	鸡肉，炖鸡，肉和皮，熟的，炖的	Q1	stewing
+172402	鸡肉，炖鸡，仅肉，生的	Q1	stewing
+172403	鸡肉，炖鸡，仅肉，熟的，炖的	Q1	stewing
+172404	鸡肉，炖鸡，深色肉，仅肉，生的	Q1	stewing, dark meat
+172405	鸡肉，炖鸡，深色肉，仅肉，熟的，炖的	Q1	stewing, dark meat
+172406	鸡肉，阉鸡，肉和皮及内脏和脖子，生的	Q2	capons, giblets
+172407	鸡肉，阉鸡，肉和皮及内脏和脖子，熟的，烤的	Q2	capons, giblets
+172408	鸭，家养，肉和皮，生的	Q1	duck
+172409	鸭，家养，肉和皮，熟的，烤的	Q1	duck
+172410	鸭，家养，仅肉，生的	Q1	duck
+172411	鸭，家养，仅肉，熟的，烤的	Q1	duck
+172412	鹅，家养，肉和皮，熟的，烤的	Q1	goose
+172413	鹅，家养，仅肉，生的	Q1	goose
+172414	鹅，家养，仅肉，熟的，烤的	Q1	goose
+172415	鹅，肝脏，生的	Q1	goose
+172416	珍珠鸡，肉和皮，生的	Q2	guinea hen
+172417	野鸡，腿，仅肉，生的	Q1	pheasant
+172418	鹌鹑，肉和皮，生的	Q1	quail
+172419	鹌鹑，仅肉，生的	Q1	quail
+172420	扁豆，生的	Q1	lentils
+172421	扁豆，成熟种子，熟的，煮的，无盐	Q1	lentils
+172422	利马豆，薄籽（baby），成熟种子，熟的，煮的，无盐	Q1	baby lima
+172423	羽扇豆，成熟种子，生的	Q2	lupins
+172424	羽扇豆，成熟种子，熟的，煮的，无盐	Q2	lupins
+172425	蛾豆，成熟种子，生的	Q2	mothbeans
+172426	蛾豆，成熟种子，熟的，煮的，无盐	Q2	mothbeans
+172427	黑绿豆，成熟种子，熟的，煮的，无盐	Q2	mungo beans
+172428	豌豆，青，干豌豆，成熟种子，生的	Q1	split peas
+172429	豌豆，干豌豆，成熟种子，熟的，煮的，无盐	Q1	split peas
+172430	花生，所有类型，生的	Q1	peanuts
+172431	花生，西班牙型，油烤，加盐	Q1	spanish
+172432	花生，瓦伦西亚型，生的	Q1	valencia
+172433	花生，瓦伦西亚型，油烤，加盐	Q1	valencia
+172434	花生，弗吉尼亚型，生的	Q1	virginia
+172435	花生粉，低脂	Q1	peanut flour
+172436	木豆（red gram），成熟种子，生的	Q1	pigeon peas
+172437	木豆（red gram），成熟种子，熟的，煮的，无盐	Q1	pigeon peas
+172438	炒豆泥，罐装，传统风味	Q1	refried beans
+172439	培根，无肉	Q1	bacon
+172440	大豆，成熟种子，烤的，加盐	Q1	soybeans
+172441	大豆，成熟种子，干烤	Q1	soybeans
+172442	味噌	Q1	miso
+172443	纳豆	Q1	natto
+172444	大豆粉，低脂	Q1	soy flour
+172445	大豆粕，脱脂，生的	Q1	soy meal
+172446	豆浆，原味和香草，未强化	Q1	soymilk
+172447	大豆蛋白浓缩物，醇法提取	Q2	alcohol extraction
+172448	豆腐，硬，用硫酸镁和氯化镁（卤水）制备	Q1	nigari
+172449	豆腐，软，用硫酸镁和氯化镁（卤水）制备	Q1	nigari
+172450	豆腐，冻干（koyadofu）	Q2	koyadofu
+172451	豆腐，炸	Q1	tofu
+172452	豆渣	Q2	okara
+172453	四棱豆，成熟种子，熟的，煮的，无盐	Q2	winged beans
+172454	鹰嘴豆泥，家庭自制	Q1	hummus
+172455	法拉费，家庭自制	Q2	falafel
+172456	豆浆，原味和香草，添加钙、维生素A和D	Q1	soymilk
+172457	花生涂抹酱，减糖	Q1	peanut spread
+172458	花生酱，顺滑，低脂	Q1	peanut butter
+172459	花生酱，顺滑，维生素和矿物质强化	Q1	peanut butter
+172460	花生酱，颗粒，维生素和矿物质强化	Q1	peanut butter
+172461	MORI-NU，豆腐，嫩豆腐，硬	Q1	MORI-NU, silken tofu
+172462	MORI-NU，豆腐，嫩豆腐，特硬	Q1	MORI-NU, silken tofu
+172463	MORI-NU，豆腐，嫩豆腐，清淡硬	Q1	MORI-NU, silken tofu, lite
+172464	MORI-NU，豆腐，嫩豆腐，清淡特硬	Q1	MORI-NU, silken tofu, lite
+172465	炒豆泥，罐装，无脂	Q1	refried beans
+172466	Frijoles rojos volteados（炒豆泥，红，罐装）	Q2	Spanish
+172467	天贝，熟的	Q1	tempeh
+172468	Vitasoy USA，Nasoya Lite 硬豆腐	Q1	Vitasoy USA, Nasoya
+172469	花生酱，颗粒型，无盐	Q1	peanut butter
+172470	花生酱，顺滑型，无盐	Q1	peanut butter
+172471	花生酱含omega-3，奶油状	Q1	omega-3
+172472	木豆（red gram），成熟种子，熟的，煮的，加盐	Q1	pigeon peas
+172473	酱油，由大豆和小麦制成（shoyu），低钠	Q2	shoyu
+172474	酱油，减钠，由水解植物蛋白制成	Q1	soy sauce
+172475	豆腐，生的，硬，用硫酸钙制备	Q1	tofu
+172476	豆腐，生的，常规，用硫酸钙制备	Q1	tofu
+172477	四棱豆，成熟种子，熟的，煮的，加盐	Q2	winged beans
+172478	小牛肉，澳大利亚，肋部，肋烤肉，可分离纯瘦肉，生的	Q2	veal
+172479	羊肉，修整零售肉块的混合物，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，生的	Q1	
+172480	羊肉，修整零售肉块的混合物，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，熟的	Q1	
+172481	羊肉，前小腿，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，生的	Q1	foreshank
+172482	羊肉，前小腿，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，熟的，焖的	Q1	foreshank
+172483	羊肉，前小腿，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，生的	Q1	foreshank
+172484	羊肉，前小腿，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，焖的	Q1	foreshank
+172485	羊肉，腿，小腿半只，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，熟的，烤的	Q1	shank half
+172486	羊肉，腿，小腿半只，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，生的	Q1	shank half
+172487	羊肉，腿，小腿半只，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，烤的	Q1	shank half
+172488	羊肉，腿，西冷半只，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，生的	Q1	sirloin half
+172489	羊肉，腰肉，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，熟的，炙烤的	Q1	loin
+172490	羊肉，腰肉，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，熟的，烤的	Q1	loin
+172491	羊肉，腰肉，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，生的	Q1	loin
+172492	羊肉，腰肉，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，炙烤的	Q1	loin
+172493	羊肉，肋排，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，生的	Q1	rib
+172494	羊肉，肋排，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，炙烤的	Q1	rib
+172495	羊肉，肋排，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，烤的	Q1	rib
+172496	羊肉，肩肉，整只（臂肉和肩胛肉），可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，生的	Q1	arm and blade
+172497	羊肉，肩肉，整只（臂肉和肩胛肉），可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，熟的，焖的	Q1	arm and blade
+172498	羊肉，肩肉，整只（臂肉和肩胛肉），可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，炙烤的	Q1	arm and blade
+172499	羊肉，肩肉，整只（臂肉和肩胛肉），可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，烤的	Q1	arm and blade
+172500	羊肉，肩肉，臂肉，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，生的	Q1	arm
+172501	羊肉，肩肉，臂肉，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，熟的，焖的	Q1	arm
+172502	羊肉，肩肉，臂肉，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，炙烤的	Q1	arm
+172503	羊肉，肩肉，臂肉，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，烤的	Q1	arm
+172504	羊肉，肩肉，肩胛肉，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，生的	Q1	blade
+172505	羊肉，肩肉，肩胛肉，可分离瘦肉与脂肪，修整至1/4英寸脂肪，精选级，熟的，焖的	Q1	blade
+172506	羊肉，肩肉，肩胛肉，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，炙烤的	Q1	blade
+172507	羊肉，肩肉，肩胛肉，可分离纯瘦肉，修整至1/4英寸脂肪，精选级，熟的，烤的	Q1	blade
+172508	羊肉，炖菜或烤肉用丁块（腿和肩肉），可分离纯瘦肉，修整至1/4英寸脂肪，生的	Q1	kabob
+172509	羊肉，炖菜或烤肉用丁块（腿和肩肉），可分离纯瘦肉，修整至1/4英寸脂肪，熟的，焖的	Q1	kabob
+172510	羊肉，炖菜或烤肉用丁块（腿和肩肉），可分离纯瘦肉，修整至1/4英寸脂肪，熟的，炙烤的	Q1	kabob
+172511	羊肉，新西兰，进口，冷冻，修整零售肉块的混合物，可分离脂肪，生的	Q1	new zealand
+172512	羊肉，新西兰，进口，冷冻，修整零售肉块的混合物，可分离脂肪，熟的	Q1	new zealand
