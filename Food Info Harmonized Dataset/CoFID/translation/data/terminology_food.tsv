@@ -1,4 +1,5 @@
 en	zh	category	match_type	source
+Artichoke, Jerusalem	菊芋	食品	组合	_terms_extra3.tsv
 Bacon rashers, back	背部培根片	食品	组合	_terms_phrase.tsv
 Bacon rashers, streaky	腹肉培根片	食品	组合	_terms_phrase.tsv
 Barley, pearl	珍珠大麦	食品	组合	_terms_extra2.tsv
@@ -12,16 +13,19 @@ Beans, broad, whole	蚕豆，整粒	食品	组合	_terms_extra1.tsv
 Beans, butter	奶油豆（利马豆）	食品	组合	_terms_extra1.tsv
 Beans, chick peas	鹰嘴豆	食品	组合	_terms_phrase.tsv
 Beans, chick peas, Kabuli, whole	鹰嘴豆，卡布里型，整粒	食品	组合	_terms_extra1.tsv
+Beans, cluster	簇豆	食品	组合	_terms_extra3.tsv
 Beans, green	四季豆	食品	组合	_terms_phrase.tsv
 Beans, haricot	白芸豆	食品	组合	_terms_phrase.tsv
 Beans, haricot, whole	白芸豆，整粒	食品	组合	_terms_extra1.tsv
 Beans, mung	绿豆	食品	组合	_terms_phrase.tsv
 Beans, mung, whole	绿豆，整粒	食品	组合	_terms_extra1.tsv
+Beans, papri	帕普里豆（papri）	食品	组合	_terms_extra3.tsv
 Beans, pigeon peas	木豆	食品	组合	_terms_phrase.tsv
 Beans, pigeon peas, whole	木豆，整粒	食品	组合	_terms_extra1.tsv
 Beans, pinto, re-fried beans	斑豆，复炸豆	食品	组合	_terms_extra1.tsv
 Beans, red kidney	红芸豆	食品	组合	_terms_phrase.tsv
 Beans, soya	大豆	食品	组合	_terms_extra1.tsv
+Beans, sword	刀豆	食品	组合	_terms_extra3.tsv
 Beansprouts, mung	绿豆芽	食品	组合	_terms_phrase.tsv
 Beer, bitter	苦啤	食品	组合	_terms_phrase.tsv
 Bhaji, green bean	菜豆巴吉	食品	组合	_terms_phrase.tsv
@@ -174,6 +178,9 @@ Fromage frais, virtually fat free, natural	几乎无脂原味法式鲜奶酪	食
 Ghee, butter	黄油酥油（ghee）	食品	组合	_terms_extra1.tsv
 Giblets, chicken	鸡杂	部位	组合	_terms_phrase.tsv
 Giblets, turkey	火鸡杂	部位	组合	_terms_phrase.tsv
+Gourd, kantola	康托拉瓜（kantola）	食品	组合	_terms_extra3.tsv
+Gourd, ridge	棱角丝瓜	食品	组合	_terms_extra3.tsv
+Gourd, tinda	印度圆瓜（tinda）	食品	组合	_terms_extra3.tsv
 Haddock, in batter	裹面糊黑线鳕	食品	组合	_terms_phrase.tsv
 Ham, gammon joint	腌猪腿整块火腿	食品	组合	_terms_phrase.tsv
 Heart, lamb	羊心	部位	组合	_terms_phrase.tsv
@@ -281,6 +288,8 @@ Pate, meat	肉酱	食品	组合	_terms_phrase.tsv
 Pate, tuna	金枪鱼肉酱	食品	组合	_terms_phrase.tsv
 Peanut butter, smooth	细滑花生酱	食品	组合	_terms_phrase.tsv
 Peas, dried	干豌豆	食品	组合	_terms_phrase.tsv
+Peas, marrowfat	髓粒豌豆（marrowfat）	食品	组合	_terms_extra3.tsv
+Peas, mushy	糊状豌豆	食品	组合	_terms_extra3.tsv
 Peas, split	分瓣豌豆	食品	组合	_terms_phrase.tsv
 Pepper, black	黑胡椒	食品	组合	_terms_phrase.tsv
 Pepper, capsicum	甜椒	食品	组合	_terms_phrase.tsv
@@ -311,6 +320,7 @@ Pork, crackling	猪皮脆	部位	组合	_terms_phrase.tsv
 Pork, hand	猪前腿（手部）	部位	组合	_terms_phrase.tsv
 Pork, trotters and tails	猪蹄和猪尾	部位	组合	_terms_phrase.tsv
 Port Salut, St Paulin type	波特萨吕（St Paulin 型）	食品	组合	_terms_extra1.tsv
+Potato chips, microwave	微波薯条	食品	组合	_terms_extra3.tsv
 Potato crisps, low fat	低脂薯片	食品	组合	_terms_phrase.tsv
 Potatoes, new	新马铃薯	食品	组合	_terms_phrase.tsv
 Potatoes, old	老马铃薯	食品	组合	_terms_phrase.tsv
@@ -320,6 +330,7 @@ Quiche, cheese and egg	奶酪蛋乳蛋饼	食品	组合	_terms_phrase.tsv
 Quiche, Lorraine	洛林乳蛋饼	食品	组合	_terms_phrase.tsv
 Quiche, vegetable	蔬菜乳蛋饼	食品	组合	_terms_phrase.tsv
 Quorn, pieces	阔恩块	食品	组合	_terms_phrase.tsv
+Radish, white/mooli	白萝卜	食品	组合	_terms_extra3.tsv
 Relish, corn/cucumber/onion	玉米/黄瓜/洋葱佐餐酱	食品	组合	_terms_phrase.tsv
 Relish, tomato based	番茄基佐餐酱	食品	组合	_terms_phrase.tsv
 Rice, brown	糙米	食品	组合	_terms_phrase.tsv
@@ -388,6 +399,7 @@ Sugar, icing	糖粉	食品	组合	_terms_phrase.tsv
 Sugar, white	白糖	食品	组合	_terms_phrase.tsv
 Sweetbread, lamb	羊胸腺	部位	组合	_terms_phrase.tsv
 Sweetcorn, baby	嫩玉米	食品	组合	_terms_phrase.tsv
+Sweetcorn, kernels	甜玉米粒	食品	组合	_terms_extra3.tsv
 Sweets, boiled	硬糖	食品	组合	_terms_phrase.tsv
 Sweets, chew sweets	软糖	食品	组合	_terms_phrase.tsv
 Sweets, sherbert	果味粉糖	食品	组合	_terms_phrase.tsv
@@ -424,13 +436,17 @@ Yogurt, soya	大豆酸奶	食品	组合	_terms_extra2.tsv
 Yogurt, whole milk	全脂酸奶	食品	组合	_terms_phrase.tsv
 '30% less fat'	脂肪减少 30%	营养	短语	_terms_extra1.tsv
 'barbecue style'	烧烤风味	风味	短语	_terms_extra1.tsv
+'on-the-cob'	带芯	部位	短语	_terms_extra3.tsv
 'with added fibre'	添加膳食纤维	营养	短语	_terms_mod.tsv
 1% fat	1% 脂肪	营养	短语	_terms_extra1.tsv
 98-99% beef	98-99% 牛肉	描述	短语	_terms_mod.tsv
+`roast' in corn oil	用玉米油“烤”	加工	短语	_terms_extra3.tsv
 alcohol-free	无酒精	描述	短语	_terms_mod.tsv
+Alfalfa sprouts	苜蓿芽	食品	短语	_terms_extra3.tsv
 Almonds	杏仁	食品	短语	USDA
 Amaranth leaves	苋菜叶	食品	短语	_terms_food.tsv
 American style	美式	菜式	短语	_terms_mod.tsv
+Anise seeds	茴香籽	香料	短语	_terms_extra3.tsv
 Apple juice	苹果汁	食品	短语	USDA
 Apples	苹果	食品	短语	USDA
 Apricots	杏	食品	短语	USDA
@@ -440,6 +456,7 @@ assorted flavours	多种口味	风味	短语	_terms_mod.tsv
 average	平均	加工	短语	USDA
 Bacon rashers	培根片	食品	短语	_terms_food.tsv
 Baked beans	茄汁焗豆	食品	短语	AUSNUT
+baked in rapeseed oil	用菜籽油烘烤	加工	短语	_terms_extra3.tsv
 baked with sugar	加糖烘烤	加工	短语	_terms_mod.tsv
 baked without sugar	无糖烘烤	加工	短语	_terms_mod.tsv
 baked/grilled	烤制/烧烤	加工	短语	_terms_mod.tsv
@@ -448,10 +465,13 @@ Bananas	香蕉	食品	短语	USDA
 Barbecue sauce	烧烤酱	食品	短语	_terms_food.tsv
 Barcelona nuts	巴塞罗那坚果	食品	短语	_terms_food.tsv
 Barley water	大麦水	食品	短语	_terms_food.tsv
+base of leaves and heart	叶基与心	部位	短语	_terms_extra3.tsv
 Bass	鲈鱼	食品	短语	USDA
+Bay leaf	月桂叶	香料	短语	_terms_extra3.tsv
 Beans	豆类	食品	短语	USDA
 belly joint/slices	腹肉整块/切片	部位	短语	_terms_mod.tsv
 best end neck cutlets	颈背肉排	部位	短语	_terms_mod.tsv
+Betel leaves	蒌叶	香料	短语	_terms_extra3.tsv
 Biscuits	饼干	食品	短语	override_uk
 bitter	苦	风味	短语	USDA
 Black gram	黑绿豆	食品	短语	_terms_food.tsv
@@ -482,10 +502,13 @@ brown rice	糙米	食品	短语	USDA
 Brussels sprouts	抱子甘蓝	食品	短语	_terms_food.tsv
 Bubble and squeak	泡泡吱吱	食品	短语	_terms_food.tsv
 Buckwheat	荞麦	食品	短语	USDA
+bulbs and tops	鳞茎与叶	部位	短语	_terms_extra3.tsv
+bulbs only	仅鳞茎	部位	短语	_terms_extra3.tsv
 butter and salt added	加黄油和盐	加工	短语	_terms_mod.tsv
 cabbage and pea	卷心菜豌豆	食品	短语	_terms_mod.tsv
 cabbage and potato	卷心菜马铃薯	食品	短语	_terms_mod.tsv
 Cake bars	蛋糕棒	食品	短语	_terms_extra1.tsv
+canned in barbecue sauce	烧烤酱罐装	加工	短语	_terms_extra3.tsv
 canned in brine	盐水罐装	加工	短语	_terms_mod.tsv
 canned in juice	果汁罐装	加工	短语	_terms_mod.tsv
 canned in olive oil	橄榄油罐装	加工	短语	_terms_mod.tsv
@@ -496,15 +519,19 @@ canned in water	水罐装	加工	短语	_terms_mod.tsv
 canned spray	罐装喷雾	包装	短语	_terms_mod.tsv
 Canteloupe-type	罗马甜瓜型	食品	短语	_terms_food.tsv
 cappuccino	卡布奇诺	食品	短语	USDA
+Caraway seeds	葛缕子籽	香料	短语	_terms_extra3.tsv
 Carp	鲤鱼	食品	短语	USDA
 carrot and coriander	胡萝卜芫荽	食品	短语	_terms_extra1.tsv
+Carrot juice	胡萝卜汁	食品	短语	_terms_extra3.tsv
 Carrots	胡萝卜	食品	短语	USDA
+Cashew fruit	腰果梨	食品	短语	_terms_extra3.tsv
 Cashew nuts	腰果	食品	短语	_terms_food.tsv
 casserole mix	砂锅菜预拌料	食品	短语	_terms_extra1.tsv
 Catfish	鲶鱼	食品	短语	USDA
 cauliflower and potato	花椰菜马铃薯	食品	短语	_terms_mod.tsv
 Cauliflower cheese	奶酪花椰菜	食品	短语	_terms_mod.tsv
 Cauliflower in white sauce	白酱花椰菜	食品	短语	_terms_mod.tsv
+Celery seeds	芹菜籽	香料	短语	_terms_extra3.tsv
 Cereal bars	谷物棒	食品	短语	_terms_food.tsv
 Channel islands	海峡群岛	产地	短语	_terms_mod.tsv
 Cheddar type	切达型	食品	短语	_terms_food.tsv
@@ -527,7 +554,9 @@ chicken vindaloo	葡式辣鸡	食品	短语	_terms_food.tsv
 Chicken wings	鸡翅	部位	短语	_terms_mod.tsv
 chilki urad dahl	奇尔基乌拉德达尔	食品	短语	_terms_food.tsv
 Chilli con carne	墨西哥辣牛肉	食品	短语	_terms_food.tsv
+Chilli powder	辣椒粉	香料	短语	_terms_extra3.tsv
 Chinese	中式	风味	短语	USDA
+Chinese 5 spice	五香粉	香料	短语	_terms_extra3.tsv
 Chinese cook in	中式焖煮	菜式	短语	_terms_extra1.tsv
 Chinese stir fry	中式炒菜	菜式	短语	_terms_extra1.tsv
 Cho cho	佛手瓜	食品	短语	_terms_food.tsv
@@ -546,9 +575,14 @@ Cocoa butter	可可脂	食品	短语	AUSNUT
 Cocoa powder	可可粉	食品	短语	USDA
 Coconut ice	椰丝软糖（coconut ice）	食品	短语	AUSNUT
 Coconut milk	椰奶	食品	短语	AUSNUT
+Cole leaves	甘蓝叶	食品	短语	_terms_extra3.tsv
 Complan powder	Complan 营养粉	食品	短语	_terms_food.tsv
+cooked in rapeseed oil	用菜籽油烹制	加工	短语	_terms_extra3.tsv
+cooked in sunflower oil	用葵花籽油烹制	加工	短语	_terms_extra3.tsv
+cooked in unsalted water	无盐水烹制	加工	短语	_terms_extra3.tsv
 Coq au vin	红酒炖鸡	食品	短语	_terms_food.tsv
 Coriander leaves	芫荽叶	食品	短语	_terms_extra1.tsv
+Coriander seeds	芫荽籽	香料	短语	_terms_extra3.tsv
 corn-fed	玉米饲养	加工	短语	_terms_extra1.tsv
 Cornish pasty	康沃尔馅饼	食品	短语	_terms_food.tsv
 Cornmeal	玉米面	食品	短语	USDA
@@ -560,9 +594,12 @@ cream of	奶油	风味	短语	_terms_mod.tsv
 Cream substitute	奶油替代品	食品	短语	_terms_food.tsv
 Creme fraiche	法式酸奶油	食品	短语	_terms_food.tsv
 crinkle cut	波纹切	加工	短语	_terms_mod.tsv
+Cumin seeds	孜然籽	香料	短语	_terms_extra3.tsv
 Curly kale	皱叶羽衣甘蓝	食品	短语	_terms_food.tsv
 Currant buns	醋栗面包	食品	短语	_terms_extra1.tsv
+Curry leaves	咖喱叶	香料	短语	_terms_extra3.tsv
 Curry powder	咖喱粉	食品	短语	_terms_extra1.tsv
+Custard apple/Bullock's heart	牛心果	食品	短语	_terms_extra3.tsv
 Custard powder	蛋奶糊粉	食品	短语	_terms_food.tsv
 Danish	丹麦酥	食品	短语	USDA
 Danish style	丹麦式	菜式	短语	_terms_extra1.tsv
@@ -570,7 +607,9 @@ dark meat	深色肉	部位	短语	_terms_mod.tsv
 dark meat only	仅深色肉	部位	短语	_terms_mod.tsv
 Dates	椰枣	食品	短语	USDA
 deep fried	深油炸	加工	短语	override_uk
+Dill seeds	莳萝籽	香料	短语	_terms_extra3.tsv
 double crust	双层酥皮	食品	短语	_terms_mod.tsv
+Dried mixed fruit	混合果干	食品	短语	_terms_extra3.tsv
 Drinking chocolate	热巧克力	食品	短语	_terms_food.tsv
 Drinking chocolate powder	热巧克力粉	食品	短语	_terms_food.tsv
 Drumstick leaves	辣木叶	食品	短语	_terms_food.tsv
@@ -592,6 +631,9 @@ fat free	无脂	加工	短语	USDA
 fat only	仅脂肪	部位	短语	_terms_mod.tsv
 Fat spread	脂肪涂抹酱	食品	短语	_terms_food.tsv
 fat trimmed	修去脂肪	部位	短语	_terms_mod.tsv
+Fennel seeds	小茴香籽	香料	短语	_terms_extra3.tsv
+Fenugreek leaves	葫芦巴叶	食品	短语	_terms_extra3.tsv
+Fenugreek seeds	葫芦巴籽	香料	短语	_terms_extra3.tsv
 Figs	无花果	食品	短语	USDA
 fillet medallions	里脊圆排	部位	短语	_terms_mod.tsv
 fillet steak	里脊牛排	部位	短语	_terms_mod.tsv
@@ -604,6 +646,7 @@ Flan case	蛋奶派皮	食品	短语	_terms_food.tsv
 flank	腹肉	部位	短语	USDA
 flesh and pips	果肉与籽	部位	短语	_terms_mod.tsv
 flesh and seeds	果肉与籽	部位	短语	_terms_mod.tsv
+flesh and seeds only	仅果肉与籽	部位	短语	_terms_extra3.tsv
 flesh and skin	肉与皮	部位	短语	_terms_mod.tsv
 flesh only	仅肉	部位	短语	_terms_mod.tsv
 Flounder	鲽鱼	食品	短语	USDA
@@ -616,10 +659,14 @@ freshly squeezed	鲜榨	加工	短语	_terms_mod.tsv
 fried in beef dripping	用牛板油煎炸	加工	短语	_terms_extra1.tsv
 fried in blended oil	用调和油煎炸	加工	短语	_terms_mod.tsv
 fried in butter	用黄油煎炸	加工	短语	_terms_mod.tsv
+fried in commercial oil	用商业用油煎炸	加工	短语	_terms_extra3.tsv
 fried in corn oil	用玉米油煎炸	加工	短语	_terms_mod.tsv
 fried in dripping	用动物油脂煎炸	加工	短语	_terms_mod.tsv
+fried in lard	用猪油煎炸	加工	短语	_terms_extra3.tsv
+fried in palm oil	用棕榈油煎炸	加工	短语	_terms_extra3.tsv
 fried in rapeseed oil	用菜籽油煎炸	加工	短语	_terms_mod.tsv
 fried in retail blend oil	用零售调和油煎炸	加工	短语	_terms_mod.tsv
+fried in salted butter	用加盐黄油煎炸	加工	短语	_terms_extra3.tsv
 fried in sunflower oil	用葵花籽油煎炸	加工	短语	_terms_mod.tsv
 fried in vegetable oil	用植物油煎炸	加工	短语	_terms_mod.tsv
 from fast food outlets	来自快餐店	加工	短语	_terms_mod.tsv
@@ -630,11 +677,14 @@ Fruit cocktail	什锦水果	食品	短语	USDA
 Fruit juice	果汁	食品	短语	USDA
 Fruit juice drink	果汁饮料	食品	短语	_terms_food.tsv
 Fruit juice drink/squash	果汁饮料/浓缩果汁	食品	短语	_terms_food.tsv
+fruit only	仅果肉	部位	短语	_terms_extra3.tsv
 Fruit salad	水果沙拉	食品	短语	AUSNUT
 full fat	全脂	营养	短语	_terms_mod.tsv
 fully coated with chocolate	全裹巧克力	加工	短语	_terms_mod.tsv
 gammon joint	腌猪腿整块	部位	短语	_terms_mod.tsv
 gammon rashers	腌猪腿片	部位	短语	_terms_mod.tsv
+Garam masala	印度综合香料（garam masala）	香料	短语	_terms_extra3.tsv
+Garlic powder	蒜粉	香料	短语	_terms_extra3.tsv
 Gingerbread	姜饼	食品	短语	USDA
 goats milk	山羊奶	食品	短语	_terms_extra1.tsv
 Grape juice	葡萄汁	食品	短语	USDA
@@ -678,6 +728,7 @@ infant	婴儿	描述	短语	USDA
 Instant dessert powder	即食甜点粉	食品	短语	_terms_food.tsv
 Instant drinks powder	速溶饮品粉	食品	短语	_terms_food.tsv
 instant hot oat	即食热燕麦	食品	短语	_terms_extra1.tsv
+Jambu fruit	莲雾	食品	短语	_terms_extra3.tsv
 Jew's ear	木耳	食品	短语	_terms_food.tsv
 John Dory	海鲂	食品	短语	AUSNUT
 kernel only	仅果仁	部位	短语	_terms_mod.tsv
@@ -708,12 +759,14 @@ light meat	白肉	部位	短语	_terms_mod.tsv
 light meat only	仅白肉	部位	短语	_terms_mod.tsv
 Lime juice cordial	青柠汁浓缩饮料	食品	短语	_terms_food.tsv
 Limes	青柠	食品	短语	USDA
+Liquorice powder	甘草粉	香料	短语	_terms_extra3.tsv
 Lobster	龙虾	食品	短语	USDA
 loin chops	腰排	部位	短语	_terms_mod.tsv
 loin joint	腰肉整块	部位	短语	_terms_mod.tsv
 loin medallions	腰肉圆排	部位	短语	_terms_mod.tsv
 loin steaks	腰肉排	部位	短语	_terms_mod.tsv
 long grain	长粒	食品	短语	_terms_food.tsv
+Lotus tubers	莲藕	食品	短语	_terms_extra3.tsv
 low alcohol	低酒精度	描述	短语	_terms_mod.tsv
 low calorie	低热量	加工	短语	USDA
 low fat	低脂	加工	短语	USDA
@@ -731,8 +784,12 @@ made with skimmed milk	用脱脂牛奶制作	加工	短语	_terms_mod.tsv
 made with water	用水冲调	加工	短语	AUSNUT
 made with whole milk	用全脂牛奶制作	加工	短语	_terms_mod.tsv
 malted wheat	麦芽小麦	食品	短语	_terms_mod.tsv
+Mammie apple	曼密苹果（mammea）	食品	短语	_terms_extra3.tsv
+Mandarin oranges	蜜橘	食品	短语	_terms_extra3.tsv
 mange-tout	荷兰豆	食品	短语	_terms_food.tsv
 Mangoes	芒果	食品	短语	USDA
+mashed with butter	加黄油捣碎	加工	短语	_terms_extra3.tsv
+mashed with reduced fat spread	加减脂涂抹脂捣碎	加工	短语	_terms_extra3.tsv
 meat and sauce only	仅肉与酱	部位	短语	_terms_mod.tsv
 meat and skin	肉与皮	部位	短语	USDA
 meat only	仅肉	部位	短语	USDA
@@ -741,6 +798,9 @@ medium fat	中脂	营养	短语	_terms_extra1.tsv
 Milk shake	奶昔	食品	短语	USDA
 Mince pies	百果馅饼	食品	短语	_terms_extra1.tsv
 Mint sauce	薄荷酱	食品	短语	_terms_food.tsv
+Mixed curry spices	混合咖喱香料	香料	短语	_terms_extra3.tsv
+mixed flavours	混合口味	描述	短语	_terms_extra3.tsv
+Mixed herbs	混合香草	香料	短语	_terms_extra3.tsv
 mixed nuts	混合坚果	食品	短语	AUSNUT
 mixed nuts with egg	混合坚果加蛋	食品	短语	_terms_mod.tsv
 Molasses	糖蜜	食品	短语	USDA
@@ -751,13 +811,16 @@ mushroom and vegetable varieties	蘑菇蔬菜多种口味	食品	短语	_terms_m
 Mushrooms	蘑菇	食品	短语	USDA
 Mussels	贻贝	食品	短语	USDA
 Mustard	芥末	食品	短语	USDA
+Mustard and cress	芥菜与水芹苗	食品	短语	_terms_extra3.tsv
 Mustard leaves	芥菜叶	食品	短语	_terms_food.tsv
+Mustard seeds	芥末籽	香料	短语	_terms_extra3.tsv
 neck fillet	颈肉里脊	部位	短语	_terms_mod.tsv
 Nectarines	油桃	食品	短语	USDA
 new and salad	新马铃薯与沙拉马铃薯	描述	短语	_terms_mod.tsv
 New Zealand	新西兰	产地	短语	USDA
 no added sugar	未添加糖	营养	短语	AUSNUT
 no added sugar or salt	未添加糖或盐	营养	短语	AUSNUT
+no batter	无面糊	加工	短语	_terms_extra3.tsv
 no chocolate	不含巧克力	配餐	短语	_terms_extra1.tsv
 no sugar added	未添加糖	加工	短语	USDA
 non-dairy	非乳制	营养	短语	AUSNUT
@@ -787,11 +850,13 @@ Ovaltine powder	阿华田粉	食品	短语	_terms_food.tsv
 oven ready	烤箱即食	加工	短语	_terms_mod.tsv
 Oysters	牡蛎	食品	短语	USDA
 packet mix	袋装预拌粉	包装	短语	_terms_mod.tsv
+Pak choi	小白菜	食品	短语	_terms_extra3.tsv
 Pakora/bhajia	帕科拉	食品	短语	_terms_food.tsv
 pale variety	浅色品种	描述	短语	_terms_extra1.tsv
 Passion fruit	百香果	食品	短语	_terms_food.tsv
 Pasta shapes	造型意面	食品	短语	_terms_extra1.tsv
 pastry top and bottom	上下酥皮	食品	短语	_terms_mod.tsv
+Patra leaves	帕特拉叶	食品	短语	_terms_extra3.tsv
 Peaches	桃子	食品	短语	USDA
 Peanut butter	花生酱	食品	短语	_terms_food.tsv
 Peanuts	花生	食品	短语	USDA
@@ -804,6 +869,7 @@ Pine nuts	松子	食品	短语	USDA
 Pistachio nuts	开心果	食品	短语	_terms_food.tsv
 Plums	李子	食品	短语	USDA
 poached in milk	牛奶水波煮	加工	短语	_terms_mod.tsv
+Poppy seeds	罂粟籽	香料	短语	_terms_extra3.tsv
 Pork chops in mustard and cream	芥末奶油猪排	食品	短语	_terms_food.tsv
 Porridge oats	燕麦粥用燕麦片	食品	短语	_terms_mod.tsv
 Pot savouries	咸味小食	食品	短语	_terms_food.tsv
@@ -812,6 +878,9 @@ potato and pea	马铃薯豌豆	食品	短语	_terms_mod.tsv
 Potato chips	薯条	食品	短语	override_uk
 Potato crisps	薯片	食品	短语	_terms_food.tsv
 Potato powder	马铃薯粉	食品	短语	_terms_extra1.tsv
+Potato products	马铃薯制品	食品	短语	_terms_extra3.tsv
+Potato wedges	马铃薯角	食品	短语	_terms_extra3.tsv
+potato wedges	马铃薯角	食品	短语	_terms_extra3.tsv
 premium	优质	描述	短语	USDA
 pressure cooked	高压烹煮	加工	短语	_terms_mod.tsv
 Prunes	西梅	食品	短语	USDA
@@ -821,7 +890,9 @@ Pumpkin seeds	南瓜籽	食品	短语	USDA
 purchased cooked	购买时已熟	加工	短语	AUSNUT
 purple sprouting	紫花	描述	短语	_terms_extra1.tsv
 rack of	整排	部位	短语	_terms_mod.tsv
+Radish leaves	萝卜叶	食品	短语	_terms_extra3.tsv
 Raisins	葡萄干	食品	短语	USDA
+Rape leaves	油菜叶	食品	短语	_terms_extra3.tsv
 Raspberries	树莓	食品	短语	USDA
 re-fried beans	复炸豆	食品	短语	_terms_extra1.tsv
 ready meal	即食餐	食品	短语	AUSNUT
@@ -848,7 +919,10 @@ Rice and split peas	米饭分瓣豌豆	食品	短语	_terms_mod.tsv
 rind only	仅外皮	部位	短语	_terms_extra1.tsv
 rind removed	去外皮	部位	短语	_terms_extra1.tsv
 roasted and salted	烘烤加盐	加工	短语	_terms_mod.tsv
+roasted in corn oil	用玉米油烤	加工	短语	_terms_extra3.tsv
+roasted in lard	用猪油烤	加工	短语	_terms_extra3.tsv
 roasted in rapeseed oil	用菜籽油烤	加工	短语	_terms_mod.tsv
+roasted in sunflower oil	用葵花籽油烤	加工	短语	_terms_extra3.tsv
 roasted medium-rare	烤至五分熟	加工	短语	_terms_mod.tsv
 roasted well done	烤至全熟	加工	短语	_terms_mod.tsv
 roasted well-done	烤至全熟	加工	短语	_terms_mod.tsv
@@ -875,6 +949,7 @@ sirloin steak	西冷牛排	部位	短语	_terms_mod.tsv
 skin and bone	皮与骨	部位	短语	_terms_mod.tsv
 slow cooked	慢炖	加工	短语	_terms_mod.tsv
 smoked (cold-smoked)	冷熏	加工	短语	_terms_mod.tsv
+soaked and drained	浸泡并沥干	加工	短语	_terms_extra3.tsv
 soft scoop	软质勺取	描述	短语	_terms_mod.tsv
 soft/easy peelers	易剥皮柑橘	食品	短语	_terms_mod.tsv
 sour-cream based	酸奶油基	加工	短语	_terms_mod.tsv
@@ -889,8 +964,11 @@ Spring greens	春季绿叶菜	食品	短语	_terms_food.tsv
 Spring onions	小葱	食品	短语	_terms_food.tsv
 Spring rolls	春卷	食品	短语	_terms_food.tsv
 Squid	鱿鱼	食品	短语	USDA
+Star fruit	杨桃	食品	短语	_terms_extra3.tsv
 steak and kidney	牛排腰子	食品	短语	_terms_food.tsv
+stem only	仅茎	部位	短语	_terms_extra3.tsv
 stems only	仅茎	部位	短语	_terms_mod.tsv
+stewed in unsalted water	无盐水炖煮	加工	短语	_terms_extra3.tsv
 stewed with onions	加洋葱炖	加工	短语	_terms_mod.tsv
 stewed with sugar	加糖炖煮	加工	短语	_terms_mod.tsv
 stewed without sugar	无糖炖煮	加工	短语	_terms_mod.tsv
@@ -898,12 +976,14 @@ stewing steak	炖煮用牛排	部位	短语	_terms_mod.tsv
 stir-fried in corn oil	用玉米油炒	加工	短语	_terms_mod.tsv
 stir-fried in rapeseed oil	用菜籽油炒	加工	短语	_terms_mod.tsv
 stir-fried with vegetables	与蔬菜同炒	加工	短语	_terms_mod.tsv
+stir-fry type	炒制型	描述	短语	_terms_extra3.tsv
 Stock cubes	高汤块	食品	短语	_terms_food.tsv
 straight cut	直切	加工	短语	_terms_mod.tsv
 Strawberries	草莓	食品	短语	USDA
 stuffed with rice	米饭馅	加工	短语	_terms_mod.tsv
 stuffed with vegetables	蔬菜馅	加工	短语	_terms_mod.tsv
 Stuffing mix	填料预拌料	食品	短语	_terms_food.tsv
+Sugar apple	番荔枝	食品	短语	_terms_extra3.tsv
 sugar free	无糖	加工	短语	USDA
 sugar-snap	甜脆豌豆	食品	短语	_terms_food.tsv
 summer and autumn	夏秋季	描述	短语	_terms_mod.tsv
@@ -913,8 +993,11 @@ Sweet and sour pork	糖醋猪肉	食品	短语	_terms_food.tsv
 Sweet potato	红薯	食品	短语	AUSNUT
 sweet potato	红薯	食品	短语	AUSNUT
 Sweetbread	胸腺	部位	短语	USDA
+Sweetcorn kernels	甜玉米粒	食品	短语	_terms_extra3.tsv
 Swiss style	瑞士式	菜式	短语	_terms_mod.tsv
 takeaway and restaurant	外卖与餐厅	加工	短语	_terms_mod.tsv
+Tamarind leaves	罗望子叶	香料	短语	_terms_extra3.tsv
+Tamarind pulp	罗望子果肉	香料	短语	_terms_extra3.tsv
 Taro leaves	芋叶	食品	短语	_terms_food.tsv
 Thai fragrant	泰国香米	食品	短语	_terms_food.tsv
 thick cut	粗切	加工	短语	_terms_mod.tsv
@@ -924,11 +1007,13 @@ Tofu	豆腐	食品	短语	USDA
 tomato and onion	番茄洋葱	食品	短语	_terms_mod.tsv
 tomato based	番茄基	加工	短语	_terms_mod.tsv
 Tomato juice	番茄汁	食品	短语	USDA
+Tomato puree	番茄泥	食品	短语	_terms_extra3.tsv
 Tomato sauce	番茄酱	食品	短语	USDA
 Tomatoes	番茄	食品	短语	USDA
 traditional cook in	传统焖煮	菜式	短语	_terms_food.tsv
 Trail mix	什锦果仁（trail mix）	食品	短语	AUSNUT
 Turkish delight	土耳其软糖	食品	短语	AUSNUT
+Turnip tops	芜菁叶	食品	短语	_terms_extra3.tsv
 twin pot	双杯装	包装	短语	_terms_mod.tsv
 UK type	英式	菜式	短语	_terms_food.tsv
 urad gram	乌拉德豆	食品	短语	_terms_food.tsv
@@ -938,8 +1023,10 @@ Vinegar	醋	食品	短语	USDA
 virtually fat free	几乎无脂	营养	短语	_terms_mod.tsv
 virtually fat free/diet	几乎无脂/减肥型	营养	短语	_terms_mod.tsv
 Walnuts	核桃	食品	短语	USDA
+Water chestnuts	荸荠	食品	短语	_terms_extra3.tsv
 watermelon	西瓜	食品	短语	USDA
 Weetabix type	维他麦（Weetabix）型	食品	短语	_terms_mod.tsv
+weighed as served	按食用状态称重	称重	短语	_terms_extra3.tsv
 weighed as whole fruit	按整果称重	计量	短语	_terms_mod.tsv
 weighed whole	整只称重	计量	短语	_terms_mod.tsv
 weighed with bone	连骨称重	计量	短语	_terms_mod.tsv
@@ -973,11 +1060,13 @@ white sauce based	白酱基	加工	短语	_terms_extra1.tsv
 whole and tomato	整粒加番茄	食品	短语	_terms_mod.tsv
 whole contents	全部内容物	计量	短语	_terms_mod.tsv
 whole fruit	整果	部位	短语	_terms_mod.tsv
+whole green fruit	整青果	部位	短语	_terms_extra3.tsv
 whole milk	全脂牛奶	食品	短语	USDA
 whole/masoor	整粒/红扁豆	食品	短语	_terms_mod.tsv
 wing quarter	翅腿四分之一	部位	短语	_terms_mod.tsv
 winter and spring	冬春季	描述	短语	_terms_mod.tsv
 with added fibre	添加膳食纤维	营养	短语	_terms_mod.tsv
+with batter	裹面糊	加工	短语	_terms_extra3.tsv
 with bun	带面包	配餐	短语	_terms_mod.tsv
 with butter	加黄油	配餐	短语	_terms_mod.tsv
 with butter ghee	加酥油（ghee）	配餐	短语	_terms_mod.tsv
@@ -990,6 +1079,7 @@ with mayonnaise	加蛋黄酱	配餐	短语	_terms_mod.tsv
 with nuts	配坚果	配餐	短语	AUSNUT
 with olive oil	加橄榄油	配餐	短语	_terms_mod.tsv
 with pie filling	含派馅	配餐	短语	_terms_mod.tsv
+with pork sausages	配猪肉香肠	配餐	短语	_terms_extra3.tsv
 with rapeseed oil	加菜籽油	配餐	短语	_terms_mod.tsv
 with rice	配米饭	配餐	短语	_terms_mod.tsv
 with semi-skimmed milk	加半脱脂牛奶	配餐	短语	_terms_mod.tsv
@@ -1004,17 +1094,21 @@ without nuts	不含坚果	配餐	短语	_terms_mod.tsv
 Yogurt	酸奶	食品	短语	USDA
 yogurt	酸奶	食品	短语	USDA
 Yorkshire pudding	约克郡布丁	食品	短语	_terms_food.tsv
+Ackee	阿开木果	食品	单词	_terms_extra3.tsv
 acorn	橡果	食品	单词	_terms_extra1.tsv
 aduki	赤豆	食品	单词	_terms_food.tsv
 Agar	琼脂	食品	单词	_terms_food.tsv
 Alaskan	阿拉斯加	产地	单词	_terms_mod.tsv
+Allspice	多香果	香料	单词	_terms_extra3.tsv
 almond	杏仁	食品	单词	AUSNUT
 ambient	常温	包装	单词	_terms_mod.tsv
 American	美式	菜式	单词	_terms_mod.tsv
+Amla	余甘子	食品	单词	_terms_extra3.tsv
 apple	苹果	食品	单词	AUSNUT
 Arrowhead	慈姑	食品	单词	_terms_food.tsv
 Arrowroot	竹芋粉	食品	单词	_terms_food.tsv
 Artichoke	洋蓟	食品	单词	AUSNUT
+Asafoetida	阿魏	香料	单词	_terms_extra3.tsv
 ash	灰分	成分	单词	USDA
 Asian	亚洲	菜式	单词	_terms_extra1.tsv
 Asparagus	芦笋	食品	单词	AUSNUT
@@ -1078,9 +1172,11 @@ calf	小牛	部位	单词	_terms_mod.tsv
 Camembert	卡芒贝尔（camembert）	食品	单词	AUSNUT
 candied	糖渍	加工	单词	_terms_mod.tsv
 canned	罐装	加工	单词	AUSNUT
+cannellini	白腰豆	食品	单词	_terms_extra3.tsv
 Cannelloni	意式管面	食品	单词	AUSNUT
 capsicum	甜椒	食品	单词	AUSNUT
 carbonated	碳酸	加工	单词	_terms_mod.tsv
+Cardamom	小豆蔻	香料	单词	_terms_extra3.tsv
 carrot	胡萝卜	食品	单词	AUSNUT
 carton	纸盒	描述	单词	USDA
 Cassava	木薯	食品	单词	AUSNUT
@@ -1097,6 +1193,7 @@ Cheese	奶酪	食品	单词	AUSNUT
 cheese	奶酪	食品	单词	AUSNUT
 Cheesecake	奶酪蛋糕	食品	单词	override_uk
 cherry	樱桃	食品	单词	AUSNUT
+Chervil	细叶芹	香料	单词	_terms_extra3.tsv
 Chestnuts	栗子	食品	单词	_terms_food.tsv
 Chicken	鸡肉	食品	单词	AUSNUT
 chicken	鸡肉	食品	单词	AUSNUT
@@ -1104,6 +1201,7 @@ Chicory	菊苣	食品	单词	AUSNUT
 chilled	冷藏	加工	单词	override_uk
 Chilli	辣椒	食品	单词	_terms_food.tsv
 chilli	辣椒	食品	单词	_terms_food.tsv
+Chives	细香葱	香料	单词	_terms_extra3.tsv
 chocolate	巧克力	食品	单词	AUSNUT
 Chocolate	巧克力	食品	单词	AUSNUT
 Chorizo	西班牙辣香肠	食品	单词	AUSNUT
@@ -1111,6 +1209,8 @@ choux	泡芙酥皮	食品	单词	_terms_mod.tsv
 Christmas	圣诞	描述	单词	_terms_mod.tsv
 Chutney	酸辣酱（chutney）	食品	单词	_terms_food.tsv
 Cider	苹果酒	食品	单词	AUSNUT
+Cinnamon	肉桂	香料	单词	_terms_extra3.tsv
+Cloves	丁香	香料	单词	_terms_extra3.tsv
 coated	裹层	加工	单词	AUSNUT
 Coconut	椰子	食品	单词	AUSNUT
 coconut	椰子	食品	单词	AUSNUT
@@ -1142,6 +1242,7 @@ Crispbread	脆面包片	食品	单词	AUSNUT
 Crumble	酥粒烤盘（crumble）	食品	单词	_terms_food.tsv
 crusty	脆皮	描述	单词	_terms_mod.tsv
 Cucumber	黄瓜	食品	单词	AUSNUT
+Currants	醋栗	食品	单词	_terms_extra3.tsv
 Curry	咖喱	食品	单词	AUSNUT
 curry	咖喱	食品	单词	AUSNUT
 Custard	蛋奶糊	食品	单词	AUSNUT
@@ -1172,11 +1273,13 @@ dry	干	风味	单词	_terms_mod.tsv
 dry-fried	干煎	加工	单词	_terms_mod.tsv
 Duck	鸭肉	食品	单词	AUSNUT
 duck	鸭肉	食品	单词	AUSNUT
+Durian	榴莲	食品	单词	_terms_extra3.tsv
 eating	食用	描述	单词	_terms_extra1.tsv
 Edam	埃丹（edam）	食品	单词	AUSNUT
 edamame	毛豆	食品	单词	AUSNUT
 Eel	鳗鱼	食品	单词	_terms_food.tsv
 egg	蛋	食品	单词	AUSNUT
+Elderberries	接骨木莓	食品	单词	_terms_extra3.tsv
 Endive	苦苣	食品	单词	AUSNUT
 English	英格兰	产地	单词	_terms_extra1.tsv
 escalope	薄肉片（escalope）	部位	单词	_terms_mod.tsv
@@ -1229,6 +1332,7 @@ grapeseed	葡萄籽油	食品	单词	AUSNUT
 Greek	希腊式	菜式	单词	_terms_food.tsv
 green	绿	风味	单词	AUSNUT
 Greengages	绿李	食品	单词	_terms_food.tsv
+Grenadillas	西番莲果	食品	单词	_terms_extra3.tsv
 Grey	灰	描述	单词	_terms_extra1.tsv
 grilled	烧烤	加工	单词	AUSNUT
 groats	碎粒	加工	单词	_terms_extra1.tsv
@@ -1256,6 +1360,8 @@ homemade	家庭自制	加工	单词	AUSNUT
 HOMEMADE	家庭自制	加工	单词	AUSNUT
 Honey	蜂蜜	食品	单词	_terms_food.tsv
 Honeydew	蜜瓜	食品	单词	_terms_food.tsv
+Horseradish	辣根	食品	单词	_terms_extra3.tsv
+Houmous	鹰嘴豆泥	食品	单词	_terms_extra3.tsv
 human	人	描述	单词	_terms_mod.tsv
 iced	抹糖霜	加工	单词	AUSNUT
 icing	糖霜	食品	单词	_terms_mod.tsv
@@ -1265,9 +1371,11 @@ infusion	冲泡	加工	单词	_terms_mod.tsv
 instant	速溶	加工	单词	AUSNUT
 Irish	爱尔兰式	菜式	单词	_terms_mod.tsv
 Islami	伊斯兰式	菜式	单词	_terms_food.tsv
+Jackfruit	菠萝蜜	食品	单词	_terms_extra3.tsv
 Jam	果酱	食品	单词	AUSNUT
 jam	果酱	食品	单词	AUSNUT
 Jelly	果冻	食品	单词	AUSNUT
+Jujube	枣	食品	单词	_terms_extra3.tsv
 Kabuli	卡布里型	食品	单词	_terms_food.tsv
 karela	苦瓜	食品	单词	_terms_food.tsv
 kebabs	烤肉串	食品	单词	_terms_extra1.tsv
@@ -1278,6 +1386,7 @@ Kidney	肾脏	部位	单词	AUSNUT
 king	大号	描述	单词	_terms_mod.tsv
 Kippers	熏鲱鱼（kipper）	食品	单词	_terms_food.tsv
 Kofta	科夫塔肉丸	食品	单词	_terms_food.tsv
+Kumquats	金橘	食品	单词	_terms_extra3.tsv
 Lager	拉格啤酒	食品	单词	_terms_food.tsv
 Lamb	羊肉	食品	单词	AUSNUT
 lamb	羊肉	食品	单词	AUSNUT
@@ -1295,24 +1404,30 @@ loaf	长条（loaf）	食品	单词	override_uk
 Loganberries	罗甘莓	食品	单词	_terms_food.tsv
 Lollies	冰棒	食品	单词	_terms_food.tsv
 Longans	龙眼	食品	单词	_terms_food.tsv
+Loquats	枇杷	食品	单词	_terms_extra3.tsv
 Lorraine	洛林式	菜式	单词	_terms_food.tsv
 luxury	高档	描述	单词	_terms_mod.tsv
 Lychees	荔枝	食品	单词	_terms_food.tsv
+Mace	肉豆蔻衣	香料	单词	_terms_extra3.tsv
 Mackerel	鲭鱼	食品	单词	AUSNUT
 made up	冲调	加工	单词	_terms_mod.tsv
 Mango	芒果	食品	单词	AUSNUT
 mango	芒果	食品	单词	AUSNUT
 Mangosteen	山竹	食品	单词	AUSNUT
 marinated	腌制	加工	单词	AUSNUT
+Marjoram	马郁兰	香料	单词	_terms_extra3.tsv
 Marmalade	柑橘果酱	食品	单词	_terms_food.tsv
 Marrow	菜瓜	食品	单词	override_uk
+marrowfat	髓粒豌豆（marrowfat）	食品	单词	_terms_extra3.tsv
 Marzipan	杏仁糖膏	食品	单词	_terms_food.tsv
 masala	玛莎拉	食品	单词	_terms_food.tsv
 Matoki	马托基芭蕉	食品	单词	_terms_food.tsv
 Mayonnaise	蛋黄酱	食品	单词	AUSNUT
 meat	肉	部位	单词	_terms_mod.tsv
+Medlars	欧楂	食品	单词	_terms_extra3.tsv
 Melon	甜瓜	食品	单词	AUSNUT
 Meringue	蛋白霜	食品	单词	AUSNUT
+microwave	微波	加工	单词	_terms_extra3.tsv
 microwaved	微波加热	加工	单词	AUSNUT
 middle	中段	部位	单词	_terms_mod.tsv
 Milk	牛奶	食品	单词	AUSNUT
@@ -1338,12 +1453,14 @@ Mullet	鲻鱼	食品	单词	AUSNUT
 mung	绿豆	食品	单词	_terms_food.tsv
 mushroom	蘑菇	食品	单词	AUSNUT
 Mushroom	蘑菇	食品	单词	AUSNUT
+mushy	糊状	描述	单词	_terms_extra3.tsv
 naan	馕	食品	单词	AUSNUT
 Nashi	纳西梨	食品	单词	_terms_food.tsv
 natural	天然	加工	单词	AUSNUT
 new	新	描述	单词	USDA
 Nougat	牛轧糖	食品	单词	AUSNUT
 Nut	坚果	食品	单词	AUSNUT
+Nutmeg	肉豆蔻	香料	单词	_terms_extra3.tsv
 Oat	燕麦	食品	单词	_terms_extra1.tsv
 Oatcakes	燕麦饼	食品	单词	_terms_food.tsv
 Octopus	章鱼	食品	单词	AUSNUT
@@ -1356,12 +1473,14 @@ Olives	橄榄	食品	单词	_terms_food.tsv
 Omelette	煎蛋卷	食品	单词	AUSNUT
 onion	洋葱	食品	单词	AUSNUT
 Oregano	牛至	食品	单词	AUSNUT
+Ortaniques	奥坦尼克柑橘（ortanique）	食品	单词	_terms_extra3.tsv
 ox	牛	部位	单词	_terms_mod.tsv
 Oxtail	牛尾	食品	单词	_terms_food.tsv
 oyster	牡蛎	食品	单词	AUSNUT
 Pancakes	薄煎饼	食品	单词	_terms_food.tsv
 Pangasius	巴丁鱼（pangasius）	食品	单词	_terms_extra1.tsv
 Papaya	番木瓜	食品	单词	_terms_food.tsv
+Paprika	红甜椒粉	香料	单词	_terms_extra3.tsv
 Paratha	印度千层饼	食品	单词	AUSNUT
 Parmesan	帕玛森奶酪	食品	单词	AUSNUT
 Parsley	欧芹	食品	单词	_terms_extra1.tsv
@@ -1383,6 +1502,7 @@ Pepper	胡椒	食品	单词	AUSNUT
 Peppers	甜椒	食品	单词	override_uk
 Pesto	青酱	食品	单词	_terms_food.tsv
 Pheasant	雉鸡	食品	单词	_terms_food.tsv
+Physalis	灯笼果（酸浆）	食品	单词	_terms_extra3.tsv
 Pickle	腌菜（pickle）	食品	单词	_terms_food.tsv
 pickled	腌渍	加工	单词	AUSNUT
 Pie	派	食品	单词	AUSNUT
@@ -1429,6 +1549,7 @@ Quinoa	藜麦	食品	单词	AUSNUT
 Quorn	阔恩（Quorn）	食品	单词	_terms_food.tsv
 Rabbit	兔肉	食品	单词	AUSNUT
 rabbit	兔肉	食品	单词	AUSNUT
+Raddiccio	红菊苣	食品	单词	_terms_extra3.tsv
 Radish	萝卜	食品	单词	_terms_food.tsv
 rainbow	虹鳟	食品	单词	_terms_extra1.tsv
 Raita	莱塔酸奶酱	食品	单词	_terms_food.tsv
@@ -1439,6 +1560,7 @@ Red	红	风味	单词	AUSNUT
 Redcurrants	红醋栗	食品	单词	_terms_food.tsv
 reheated	重新加热	加工	单词	_terms_mod.tsv
 Relish	佐餐调味酱	食品	单词	_terms_food.tsv
+removed	去除	加工	单词	_terms_extra3.tsv
 Rhubarb	大黄	食品	单词	AUSNUT
 Rice	米	食品	单词	override_uk
 rice	米	食品	单词	AUSNUT
@@ -1457,6 +1579,7 @@ Royal	皇家糖霜	食品	单词	_terms_mod.tsv
 runner	蔓生菜豆	食品	单词	_terms_food.tsv
 rye	黑麦	食品	单词	AUSNUT
 safflower	红花籽油	食品	单词	AUSNUT
+Saffron	藏红花	香料	单词	_terms_extra3.tsv
 Sage	鼠尾草	食品	单词	AUSNUT
 Sago	西米	食品	单词	AUSNUT
 Salad	沙拉	食品	单词	AUSNUT
@@ -1471,6 +1594,7 @@ Sandwich	三明治	食品	单词	AUSNUT
 sandwich	三明治	食品	单词	AUSNUT
 Sardines	沙丁鱼	食品	单词	_terms_food.tsv
 Sauce	酱汁	食品	单词	AUSNUT
+Sauerkraut	酸菜（德式酸菜）	食品	单词	_terms_extra3.tsv
 sausage	香肠	食品	单词	AUSNUT
 Sausages	香肠	食品	单词	_terms_food.tsv
 Saveloy	萨韦洛伊香肠	食品	单词	AUSNUT
@@ -1479,12 +1603,15 @@ Scampi	斯坎皮虾	食品	单词	_terms_food.tsv
 Scones	司康	食品	单词	_terms_food.tsv
 scrambled	炒蛋	加工	单词	override_uk
 sea	海	描述	单词	_terms_mod.tsv
+Seakale	海甘蓝	食品	单词	_terms_extra3.tsv
 Seaweed	海藻	食品	单词	AUSNUT
 self-basting	自淋汁	加工	单词	_terms_mod.tsv
 semi-skimmed	半脱脂	营养	单词	_terms_mod.tsv
 Semolina	粗面粉	食品	单词	AUSNUT
 semolina	粗面粉	食品	单词	AUSNUT
+Shallots	红葱头	食品	单词	_terms_extra3.tsv
 Shandy	香蒂啤酒	食品	单词	_terms_food.tsv
+shaped	成型	加工	单词	_terms_extra3.tsv
 sheep	绵羊	食品	单词	AUSNUT
 sheeps	绵羊	描述	单词	_terms_extra1.tsv
 sherbert	果味粉糖	食品	单词	_terms_mod.tsv
@@ -1527,6 +1654,7 @@ stewing	炖煮用	部位	单词	_terms_mod.tsv
 Stilton	斯蒂尔顿奶酪	食品	单词	_terms_food.tsv
 stir-fried	炒制	加工	单词	AUSNUT
 Stock	高汤	食品	单词	AUSNUT
+stones	果核	部位	单词	_terms_extra3.tsv
 strawberry	草莓	食品	单词	AUSNUT
 streaky	腹肉	部位	单词	_terms_mod.tsv
 strips	条	描述	单词	USDA
@@ -1548,6 +1676,7 @@ Syrup	糖浆	食品	单词	AUSNUT
 take-away	外卖	加工	单词	_terms_extra1.tsv
 takeaway	外卖	加工	单词	AUSNUT
 Tamarind	罗望子	食品	单词	AUSNUT
+Tannia	箭叶黄体芋（tannia）	食品	单词	_terms_extra3.tsv
 Tapioca	木薯淀粉	食品	单词	AUSNUT
 Taro	芋头	食品	单词	AUSNUT
 Tarragon	龙蒿	食品	单词	_terms_extra1.tsv
@@ -1577,6 +1706,7 @@ tuna	金枪鱼	食品	单词	AUSNUT
 Turbot	多宝鱼	食品	单词	_terms_food.tsv
 Turkey	火鸡肉	食品	单词	AUSNUT
 turkey	火鸡肉	食品	单词	AUSNUT
+Turmeric	姜黄	香料	单词	_terms_extra3.tsv
 Turnip	芜菁	食品	单词	AUSNUT
 turnip	芜菁	食品	单词	AUSNUT
 twists	螺旋	描述	单词	_terms_mod.tsv
