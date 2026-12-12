@@ -61,7 +61,7 @@ food_id	food_name_zh	quality_grade	note
 170072	山药，熟的，煮的、沥干的或烘焙的，无盐	Q1	yam
 170073	豆薯（jicama），生的	Q2	jicama
 170074	豆薯（jicama），熟的，煮的，沥干的，无盐	Q2	jicama
-170075	香葱，冻干	Q1	chives
+170075	细香葱，冻干	Q1	chives
 170076	酸模，生的	Q2	dock
 170077	酸模，熟的，煮的，沥干的，无盐	Q2	dock
 170078	埃帕乌山药（Eppaw），生的	Q2	Eppaw 斯里兰卡山药品种
@@ -394,7 +394,7 @@ food_id	food_name_zh	quality_grade	note
 170405	茼蒿，熟的，煮的，沥干的，无盐	Q2	garland
 170406	芥蓝，生的	Q2	collards
 170407	芥蓝，熟的，煮的，沥干的，无盐	Q2	collards
-170408	羽衣甘蓝，冷冻，切碎，未制备	Q2	collards
+170408	芥蓝，冷冻，切碎，未制备	Q2	collards
 170409	玉米，甜，黄，罐装，盐水装，常规装，固体和液体	Q1	brine pack
 170410	洋葱，冷冻，切碎，未制备	Q1	
 170411	洋葱，冷冻，切碎，熟的，煮的，沥干的，无盐	Q1	
@@ -403,7 +403,7 @@ food_id	food_name_zh	quality_grade	note
 170414	洋葱圈，裹面包屑，半炸，冷冻，未制备	Q1	par fried
 170415	洋葱圈，裹面包屑，半炸，冷冻，制备的，烤箱加热	Q1	par fried
 170416	欧芹，新鲜	Q1	parsley
-170417	防风草，生的	Q1	parsnips
+170417	欧防风，生的	Q1	parsnips
 170418	豌豆，可食荚，冷冻，熟的，煮的，沥干的，无盐	Q1	edible-podded
 170419	豌豆，青，生的	Q1	
 170420	豌豆，青，熟的，煮的，沥干的，无盐	Q1	
@@ -413,7 +413,7 @@ food_id	food_name_zh	quality_grade	note
 170424	豌豆和胡萝卜，罐装，常规装，固体和液体	Q1	
 170425	豌豆和胡萝卜，冷冻，未制备	Q1	
 170426	辣椒，青热辣，罐装，荚，去籽，固体和液体	Q1	
-170427	甜椒，绿，生的	Q1	
+170427	甜椒，绿色，生的	Q1	
 170428	甜椒，绿，熟的，煮的，沥干的，无盐	Q1	
 170429	甜椒，绿，罐装，固体和液体	Q1	
 170430	木豆，未成熟种子，熟的，煮的，沥干的，无盐	Q1	pigeonpeas

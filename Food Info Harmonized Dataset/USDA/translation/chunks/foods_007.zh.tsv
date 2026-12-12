@@ -329,12 +329,12 @@ food_id	food_name_zh	quality_grade	note
 170840	牛肉，肋眼肉牛排/烤肉，去骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的	Q2	lip-on
 170841	牛肉，肋眼肉牛排/烤肉，去骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，生的	Q2	lip-on
 170842	牛肉，肋眼肉烤肉，去骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烤的	Q2	lip-on
-170843	奶酪，丰坦纳	Q2	fontina
+170843	奶酪，丰蒂娜	Q2	fontina
 170844	奶酪，蒙特雷	Q2	monterey
 170845	奶酪，马苏里拉，全脂牛奶	Q1	
 170846	奶酪，马苏里拉，全脂牛奶，低水分	Q1	low moisture
 170847	奶酪，马苏里拉，部分脱脂牛奶	Q1	part skim
-170848	奶酪，帕玛森，硬	Q1	parmesan
+170848	奶酪，帕玛森，硬质	Q1	parmesan
 170849	奶酪，波尔萨吕（Port de Salut）	Q2	Port de Salut 法国奶酪
 170850	奶酪，普罗沃洛内	Q2	provolone
 170851	奶酪，里科塔，全脂牛奶	Q2	ricotta
@@ -349,7 +349,7 @@ food_id	food_name_zh	quality_grade	note
 170860	奶油，打发，奶油浇头，加压	Q1	pressurized
 170861	牛奶，填充，液态，含氢化植物油混合物	Q1	hydrogenated
 170862	牛奶，填充，液态，含月桂酸油	Q2	lauric acid
-170863	奶酪，美式，无脂	Q1	American
+170863	奶酪，美式，脱脂或无脂	Q1	American
 170864	酸奶，希腊，2%脂肪，杏，CHOBANI	Q1	CHOBANI
 170865	甜点浇头，粉状	Q1	dessert topping
 170866	甜点浇头，粉状，1.5盎司用1/2杯牛奶制备	Q1	dessert topping
@@ -383,7 +383,7 @@ food_id	food_name_zh	quality_grade	note
 170894	酸奶，希腊，原味，无脂（含美国农业部食品分发计划食品）	Q1	
 170895	蛋清，干的，稳定化，葡萄糖减少	Q2	stabilized
 170896	奶酪涂抹酱，美式或切达奶酪基，低脂	Q2	American
-170897	奶酪，瑞士，无脂	Q1	
+170897	奶酪，瑞士，脱脂或无脂	Q1	
 170898	奶酪，墨西哥，queso cotija	Q2	queso cotija
 170899	奶酪，切达，浓味，切片	Q2	sharp cheddar
 170900	奶酪，马苏里拉，低水分，部分脱脂，切丝	Q1	low moisture, part-skim

@@ -163,15 +163,15 @@ food_id	food_name_zh	quality_grade	note
 172674	面包，鸡蛋，烤的	Q1	egg bread
 172675	面包，法式或维也纳（含酸面团）	Q1	french/vienna, sourdough
 172676	面包，燕麦麸	Q1	oat bran
-172677	面包，燕麦麸，烤的	Q1	oat bran
-172678	面包，燕麦粥	Q1	oatmeal bread
-172679	面包，燕麦粥，烤的	Q1	oatmeal bread
+172677	面包，燕麦麸，烘烤的	Q1	oat bran
+172678	面包，燕麦	Q1	oatmeal bread
+172679	面包，燕麦，烘烤的	Q1	oatmeal bread
 172680	面包，葡萄干，强化	Q1	raisin bread
 172681	面包，葡萄干，强化，烤的	Q1	raisin bread
 172682	面包，减热量，燕麦麸	Q1	reduced-calorie
 172683	面包，减热量，燕麦麸，烤的	Q1	reduced-calorie
 172684	面包，黑麦	Q1	rye bread
-172685	面包，黑麦，烤的	Q1	rye bread
+172685	面包，黑麦，烘烤的	Q1	rye bread
 172686	面包，小麦	Q1	wheat bread
 172687	面包，小麦，烤的	Q1	wheat bread
 172688	面包，全麦，商业制备	Q1	whole-wheat

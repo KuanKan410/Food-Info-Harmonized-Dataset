@@ -1,0 +1,124 @@
+food_id	rule	reason	food_name_en	old_zh	new_zh	old_grade	new_grade	old_note	new_note
+2685574	rule 1 (sub)	Collards 误作 kale；羽衣甘蓝须留给 kale	Collards, raw	羽衣甘蓝叶，生的	芥蓝，生的	Q2	Q2	Collards	Collards
+168524	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, frozen, chopped, cooked, boiled, drained, with salt	羽衣甘蓝，冷冻，切碎，熟的，煮的，沥干的，加盐	芥蓝，冷冻，切碎，熟的，煮的，沥干的，加盐	Q2	Q2	collards	collards
+169996	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, frozen, chopped, cooked, boiled, drained, without salt	羽衣甘蓝，冷冻，切碎，熟的，煮的，沥干的，无盐	芥蓝，冷冻，切碎，熟的，煮的，沥干的，无盐	Q2	Q2	collards	collards
+170408	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, frozen, chopped, unprepared	羽衣甘蓝，冷冻，切碎，未制备	芥蓝，冷冻，切碎，未制备	Q2	Q2	collards	collards
+2709580	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, fresh, cooked, fat added, NS as to fat type	羽衣甘蓝，新鲜，熟的，添加脂肪，脂肪类型未指定	芥蓝，新鲜，熟的，添加脂肪，脂肪类型未指定	Q2	Q2	collards	collards
+2709581	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, frozen, cooked, fat added, NS as to fat type	羽衣甘蓝，冷冻，熟的，添加脂肪，脂肪类型未指定	芥蓝，冷冻，熟的，添加脂肪，脂肪类型未指定	Q2	Q2	collards	collards
+2709582	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, fresh, cooked with oil	羽衣甘蓝，新鲜，用油烹调	芥蓝，新鲜，用油烹调	Q2	Q2	collards	collards
+2709583	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, fresh, cooked with butter or margarine	羽衣甘蓝，新鲜，用黄油或人造黄油烹调	芥蓝，新鲜，用黄油或人造黄油烹调	Q2	Q2	collards	collards
+2709584	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, frozen, cooked with oil	羽衣甘蓝，冷冻，用油烹调	芥蓝，冷冻，用油烹调	Q2	Q2	collards	collards
+2709585	rule 2 (sub)	Collards 须与 kale（羽衣甘蓝）区分（芥蓝8:羽衣甘蓝9）	Collards, frozen, cooked with butter or margarine	羽衣甘蓝，冷冻，用黄油或人造黄油烹调	芥蓝，冷冻，用黄油或人造黄油烹调	Q2	Q2	collards	collards
+168618	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的	Q1	Q1	porterhouse	porterhouse
+168637	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only,  trimmed to 1/8"" fat, all grades, cooked, grilled"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，熟的，烧烤的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，熟的，烧烤的	Q1	Q1	porterhouse	porterhouse
+168638	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 0"" fat, all grades, cooked, broiled"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至0英寸脂肪，所有等级，熟的，炙烤的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至0英寸脂肪，所有等级，熟的，炙烤的	Q1	Q1	porterhouse	porterhouse
+168639	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 0"" fat, choice, cooked, broiled"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至0英寸脂肪，精选级，熟的，炙烤的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至0英寸脂肪，精选级，熟的，炙烤的	Q1	Q1	porterhouse	porterhouse
+168640	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，生的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，生的	Q1	Q1	porterhouse	porterhouse
+168641	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, cooked, grilled"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，熟的，烧烤的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，熟的，烧烤的	Q1	Q1	porterhouse	porterhouse
+168715	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 1/8"" fat, choice, raw"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，精选级，生的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，精选级，生的	Q1	Q1	porterhouse	porterhouse
+168716	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 1/8"" fat, choice, cooked, grilled"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，精选级，熟的，烧烤的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，精选级，熟的，烧烤的	Q1	Q1	porterhouse	porterhouse
+169443	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, choice, raw"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的	Q1	Q1	porterhouse	porterhouse
+169459	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 0"" fat, all grades, cooked, broiled"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，炙烤的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，炙烤的	Q1	Q1	porterhouse	porterhouse
+169460	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 0"" fat, USDA choice, cooked, broiled"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，美国农业部精选级，熟的，炙烤的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，美国农业部精选级，熟的，炙烤的	Q1	Q1	porterhouse, USDA	porterhouse, USDA
+169461	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 0"" fat, USDA select, cooked, broiled"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，美国农业部优选级，熟的，炙烤的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至0英寸脂肪，美国农业部优选级，熟的，炙烤的	Q1	Q1	porterhouse, USDA	porterhouse, USDA
+169462	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, all grades, raw"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，生的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，生的	Q1	Q1	porterhouse	porterhouse
+169463	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 0"" fat, select, cooked, broiled"	牛肉，短腰，丁字牛排，可分离纯瘦肉，修整至0英寸脂肪，优选级，熟的，炙烤的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至0英寸脂肪，优选级，熟的，炙烤的	Q1	Q1	porterhouse	porterhouse
+172115	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 1/8"" fat, all grades, cooked, grilled"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，熟的，烧烤的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，熟的，烧烤的	Q1	Q1	porterhouse	porterhouse
+172116	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 1/8"" fat, select, raw"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，生的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，生的	Q1	Q1	porterhouse	porterhouse
+172117	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 1/8"" fat, select, cooked, grilled"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，熟的，烧烤的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，熟的，烧烤的	Q1	Q1	porterhouse	porterhouse
+173350	rule 3 (sub)	porterhouse=红屋牛排；丁字/T骨牛排留给 t-bone（22 行）	"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 1/8"" fat, all grades, raw"	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，生的	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，生的	Q1	Q1	porterhouse	porterhouse
+335061	rule 4 (sub)	short loin 语料主词为短腰（45:5）	"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled"	牛肉，前腰，T骨牛排，带骨，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的	牛肉，短腰，T骨牛排，带骨，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的	Q1	Q1		
+335109	rule 4 (sub)	short loin 语料主词为短腰（45:5）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw"	牛肉，前腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，生的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，生的	Q1	Q1		
+746762	rule 4 (sub)	short loin 语料主词为短腰（45:5）	"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw"	牛肉，前腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，生的	牛肉，短腰，红屋牛排，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，生的	Q1	Q1		
+746763	rule 4 (sub)	short loin 语料主词为短腰（45:5）	"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled"	牛肉，前腰，T骨牛排，带骨，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的	牛肉，短腰，T骨牛排，带骨，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的	Q1	Q1		
+2727572	rule 4 (sub)	short loin 语料主词为短腰（45:5）	Beef, short loin (NY strip steak), raw	牛肉，前腰（纽约客牛排），生的	牛肉，短腰（纽约客牛排），生的	Q1	Q1	NY strip steak	NY strip steak
+170075	rule 5 (id)	chives=细香葱；香葱指 scallion/green onion	Chives, freeze-dried	香葱，冻干	细香葱，冻干	Q1	Q1	chives	chives
+2705795	rule 6 (sub)	American cheese=美式奶酪	Cheese sandwich, American cheese, on white bread	奶酪三明治，美国奶酪，用白面包	奶酪三明治，美式奶酪，用白面包	Q1	Q1		
+2705796	rule 6 (sub)	American cheese=美式奶酪	Cheese sandwich, American cheese, on wheat bread	奶酪三明治，美国奶酪，用小麦面包	奶酪三明治，美式奶酪，用小麦面包	Q1	Q1		
+2705802	rule 6 (sub)	American cheese=美式奶酪	Grilled cheese sandwich, American cheese, on white bread	烤奶酪三明治，美国奶酪，用白面包	烤奶酪三明治，美式奶酪，用白面包	Q1	Q1		
+2705803	rule 6 (sub)	American cheese=美式奶酪	Grilled cheese sandwich, American cheese, on wheat bread	烤奶酪三明治，美国奶酪，用小麦面包	烤奶酪三明治，美式奶酪，用小麦面包	Q1	Q1		
+2705763	rule 7 (sub)	American cheese=美式奶酪	Cheese, American and Swiss blends	奶酪，美国与瑞士混合	奶酪，美式与瑞士混合	Q1	Q1		
+2705764	rule 7 (sub)	American cheese=美式奶酪	Cheese, American	奶酪，美国	奶酪，美式	Q1	Q1		
+2705765	rule 7 (sub)	American cheese=美式奶酪	Cheese, American, reduced fat	奶酪，美国，低脂	奶酪，美式，低脂	Q1	Q1		
+2705766	rule 7 (sub)	American cheese=美式奶酪	Cheese, American, nonfat or fat free	奶酪，美国，脱脂或无脂	奶酪，美式，脱脂或无脂	Q1	Q1		
+2705767	rule 7 (sub)	American cheese=美式奶酪	Cheese, American, reduced sodium	奶酪，美国，减钠	奶酪，美式，减钠	Q1	Q1		
+2705768	rule 8 (sub)	American cheese=美式奶酪	Cheese spread, American or Cheddar cheese base, reduced fat	奶酪涂抹酱，美国或切达奶酪基，低脂	奶酪涂抹酱，美式或切达奶酪基，低脂	Q1	Q1		
+2705773	rule 8 (sub)	American cheese=美式奶酪	Cheese spread, American or Cheddar cheese base	奶酪涂抹酱，美国或切达奶酪基	奶酪涂抹酱，美式或切达奶酪基	Q1	Q1		
+168517	rule 9 (id)	上一批遗留：pak-choi 应作小白菜，与大白菜区分	Cabbage, chinese (pak-choi), cooked, boiled, drained, with salt	大白菜（小白菜），熟的，煮的，沥干的，加盐	小白菜（pak-choi），熟的，煮的，沥干的，加盐	Q1	Q1	pak-choi	pak-choi
+2346400	rule 10 (id)	同名多译统一：Beans, snap, green, raw｜四季豆为语料主词（24:1）｜原译 豆类，菜豆，绿色，生的	Beans, snap, green, raw	豆类，菜豆，绿色，生的	四季豆，青，生的	Q1	Q1	snap	snap
+334897	rule 11 (id)	"同名多译统一：Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted｜里脊肉烤肉为语料主词（12:2）｜原译 牛肉，腰部，里脊烤肉，可分离纯瘦肉，去骨，修整至0英寸脂肪，优选级，熟的，烤的"	"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted"	牛肉，腰部，里脊烤肉，可分离纯瘦肉，去骨，修整至0英寸脂肪，优选级，熟的，烤的	牛肉，腰部，里脊肉烤肉，可分离纯瘦肉，去骨，修整至0英寸脂肪，优选级，熟的，烤的	Q1	Q1		
+746758	rule 12 (id)	"同名多译统一：Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted｜里脊肉烤肉为语料主词（12:2）｜原译 牛肉，腰部，里脊烤肉，可分离纯瘦肉，去骨，修整至0英寸脂肪，优选级，熟的，烤的"	"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted"	牛肉，腰部，里脊烤肉，可分离纯瘦肉，去骨，修整至0英寸脂肪，优选级，熟的，烤的	牛肉，腰部，里脊肉烤肉，可分离纯瘦肉，去骨，修整至0英寸脂肪，优选级，熟的，烤的	Q1	Q1		
+334849	rule 13 (id)	"同名多译统一：Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw｜上里脊67:18、带脂边47:5 为语料主词｜原译 牛肉，腰部，上腰牛排，去骨，带唇边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的"	"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw"	牛肉，腰部，上腰牛排，去骨，带唇边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的	牛肉，腰部，上里脊牛排，去骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的	Q1	Q1		
+746759	rule 14 (id)	"同名多译统一：Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw｜上里脊67:18、带脂边47:5 为语料主词｜原译 牛肉，腰部，上腰牛排，去骨，带唇边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的"	"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw"	牛肉，腰部，上腰牛排，去骨，带唇边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的	牛肉，腰部，上里脊牛排，去骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的	Q1	Q1		
+334898	rule 15 (id)	"同名多译统一：Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw｜round 主词为腿部（156:5）｜原译 牛肉，后腿，后腿眼肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的"	"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw"	牛肉，后腿，后腿眼肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	牛肉，腿部，圆眼肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	Q1	Q1		
+746760	rule 16 (id)	"同名多译统一：Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw｜round 主词为腿部（156:5）｜原译 牛肉，后腿，后腿眼肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的"	"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw"	牛肉，后腿，后腿眼肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	牛肉，腿部，圆眼肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	Q1	Q1		
+334963	rule 17 (id)	"同名多译统一：Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw｜round 主词为腿部（156:5）｜原译 牛肉，后腿，上圆肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的"	"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw"	牛肉，后腿，上圆肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	牛肉，腿部，上圆肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	Q1	Q1		
+746761	rule 18 (id)	"同名多译统一：Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw｜round 主词为腿部（156:5）｜原译 牛肉，后腿，上圆肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的"	"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw"	牛肉，后腿，上圆肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	牛肉，腿部，上圆肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	Q1	Q1		
+2685576	rule 24 (id)	同名多译统一：Beets, raw｜同名多译统一，取语料多数写法｜原译 甜菜根，生的	Beets, raw	甜菜根，生的	甜菜，生的	Q1	Q1		
+172677	rule 25 (id)	同名多译统一：Bread, oat bran, toasted｜toasted 主词为烘烤的（64:14）｜原译 面包，燕麦麸，烤的	Bread, oat bran, toasted	面包，燕麦麸，烤的	面包，燕麦麸，烘烤的	Q1	Q1	oat bran	oat bran
+172678	rule 26 (id)	同名多译统一：Bread, oatmeal｜同名多译统一，取语料多数写法｜原译 面包，燕麦粥	Bread, oatmeal	面包，燕麦粥	面包，燕麦	Q1	Q1	oatmeal bread	oatmeal bread
+172679	rule 27 (id)	同名多译统一：Bread, oatmeal, toasted｜toasted 主词为烘烤的；oatmeal bread=燕麦而非燕麦粥｜原译 面包，燕麦粥，烤的	Bread, oatmeal, toasted	面包，燕麦粥，烤的	面包，燕麦，烘烤的	Q1	Q1	oatmeal bread	oatmeal bread
+172685	rule 28 (id)	同名多译统一：Bread, rye, toasted｜toasted 主词为烘烤的（64:14）｜原译 面包，黑麦，烤的	Bread, rye, toasted	面包，黑麦，烤的	面包，黑麦，烘烤的	Q1	Q1	rye bread	rye bread
+335240	rule 29 (id)	同名多译统一：Bread, whole-wheat, commercially prepared｜同名多译统一，取语料多数写法｜原译 面包，全麦，商业制备的	Bread, whole-wheat, commercially prepared	面包，全麦，商业制备的	面包，全麦，商业制备	Q1	Q1		
+169977	rule 30 (id)	同名多译统一：Cabbage, red, raw｜同名多译统一，取语料多数写法｜原译 卷心菜，红，生的	Cabbage, red, raw	卷心菜，红，生的	卷心菜，红色，生的	Q1	Q1		
+2258587	rule 31 (id)	同名多译统一：Carrots, baby, raw｜同名多译统一，取语料多数写法｜原译 胡萝卜，迷你型，生的	Carrots, baby, raw	胡萝卜，迷你型，生的	胡萝卜，迷你，生的	Q1	Q1		
+170863	rule 33 (id)	同名多译统一：Cheese, American, nonfat or fat free｜保留 nonfat or fat free 全义（脱脂或无脂），American=美式｜原译 奶酪，美式，无脂	Cheese, American, nonfat or fat free	奶酪，美式，无脂	奶酪，美式，脱脂或无脂	Q1	Q1	American	American
+171295	rule 35 (id)	同名多译统一：Cheese, cheddar, nonfat or fat free｜保留 nonfat or fat free 全义｜原译 奶酪，切达，无脂	Cheese, cheddar, nonfat or fat free	奶酪，切达，无脂	奶酪，切达，脱脂或无脂	Q1	Q1	cheddar	cheddar
+2705748	rule 36 (id)	同名多译统一：Cheese, cottage, creamed, large or small curd｜同名多译统一，取语料多数写法｜原译 茅屋奶酪，加奶油，大凝乳或小凝乳	Cheese, cottage, creamed, large or small curd	茅屋奶酪，加奶油，大凝乳或小凝乳	奶酪，茅屋奶酪，奶油状，大或小凝块	Q1	Q1		
+328841	rule 37 (id)	同名多译统一：Cheese, cottage, lowfat, 2% milkfat｜同名多译统一，取语料多数写法｜原译 奶酪，茅屋，低脂，2%乳脂	Cheese, cottage, lowfat, 2% milkfat	奶酪，茅屋，低脂，2%乳脂	奶酪，茅屋奶酪，低脂，2%乳脂	Q1	Q1		
+2705752	rule 38 (id)	同名多译统一：Cheese, cottage, with vegetables｜同名多译统一，取语料多数写法｜原译 茅屋奶酪，含蔬菜	Cheese, cottage, with vegetables	茅屋奶酪，含蔬菜	奶酪，茅屋奶酪，含蔬菜	Q1	Q1		
+170843	rule 39 (id)	同名多译统一：Cheese, fontina｜Fontina 通译丰蒂娜｜原译 奶酪，丰坦纳	Cheese, fontina	奶酪，丰坦纳	奶酪，丰蒂娜	Q2	Q2	fontina	fontina
+171242	rule 40 (id)	同名多译统一：Cheese, gruyere｜Gruyere 通译格吕耶尔｜原译 奶酪，格鲁耶尔	Cheese, gruyere	奶酪，格鲁耶尔	奶酪，格吕耶尔	Q2	Q2	gruyere	gruyere
+2705741	rule 41 (id)	同名多译统一：Cheese, Mexican blend｜同名多译统一，取语料多数写法｜原译 奶酪，墨西哥混合奶酪	Cheese, Mexican blend	奶酪，墨西哥混合奶酪	奶酪，墨西哥混合	Q1	Q1		
+2705726	rule 42 (id)	同名多译统一：Cheese, Muenster｜同名多译统一，取语料多数写法｜原译 奶酪，明斯特	Cheese, Muenster	奶酪，明斯特	奶酪，蒙斯特	Q2	Q2	Muenster	Muenster
+170848	rule 43 (id)	同名多译统一：Cheese, parmesan, hard｜同名多译统一，取语料多数写法｜原译 奶酪，帕玛森，硬	Cheese, parmesan, hard	奶酪，帕玛森，硬	奶酪，帕玛森，硬质	Q1	Q1	parmesan	parmesan
+170897	rule 44 (id)	同名多译统一：Cheese, Swiss, nonfat or fat free｜保留 nonfat or fat free 全义｜原译 奶酪，瑞士，无脂	Cheese, Swiss, nonfat or fat free	奶酪，瑞士，无脂	奶酪，瑞士，脱脂或无脂	Q1	Q1		
+169994	rule 45 (id)	同名多译统一：Chives, raw｜chives=细香葱；香葱指 scallion｜原译 香葱，生的	Chives, raw	香葱，生的	细香葱，生的	Q1	Q1	chives	chives
+2707956	rule 47 (id)	同名多译统一：Cookie, with peanut butter filling, chocolate-coated｜同名多译统一，取语料多数写法｜原译 饼干，含花生酱馅料，巧克力涂层	Cookie, with peanut butter filling, chocolate-coated	饼干，含花生酱馅料，巧克力涂层	饼干，含花生酱馅，巧克力涂层	Q1	Q1		
+174980	rule 48 (id)	同名多译统一：Crackers, milk｜同名多译统一，取语料多数写法｜原译 饼干，牛奶饼干	Crackers, milk	饼干，牛奶饼干	饼干，牛奶	Q1	Q1		
+2708031	rule 49 (id)	同名多译统一：Cream puff, eclair, custard or cream filled, iced｜顿号改为分隔逗号，与全库分段一致｜原译 奶油泡芙、闪电泡芙，蛋奶冻或奶油馅，加糖霜	Cream puff, eclair, custard or cream filled, iced	奶油泡芙、闪电泡芙，蛋奶冻或奶油馅，加糖霜	奶油泡芙，闪电泡芙，蛋奶冻或奶油馅，加糖霜	Q1	Q1		
+2705699	rule 50 (id)	同名多译统一：Dulce de leche｜同名多译统一，取语料多数写法｜原译 牛奶焦糖酱	Dulce de leche	牛奶焦糖酱	焦糖牛奶酱	Q2	Q2	Dulce de leche	Dulce de leche
+172204	rule 51 (id)	同名多译统一：Egg, white, dried｜egg 词首取语料主词蛋（31:24）；white=蛋清避免与蛋白质混淆；dried=干的（79:10）｜原译 鸡蛋，蛋清，干	Egg, white, dried	鸡蛋，蛋清，干	蛋，蛋清，干的	Q1	Q1	dried	dried
+323793	rule 52 (id)	同名多译统一：Egg, white, dried｜egg 词首取语料主词蛋（31:24）；white=蛋清避免与蛋白质混淆；dried=干的（79:10）｜原译 蛋，蛋白，干的	Egg, white, dried	蛋，蛋白，干的	蛋，蛋清，干的	Q1	Q1		
+172203	rule 53 (id)	同名多译统一：Egg, white, raw, frozen, pasteurized｜white=蛋清，避免与蛋白质混淆｜原译 鸡蛋，蛋清，生的，冷冻，巴氏杀菌	Egg, white, raw, frozen, pasteurized	鸡蛋，蛋清，生的，冷冻，巴氏杀菌	蛋，蛋清，生的，冷冻，巴氏杀菌	Q1	Q1	pasteurized	pasteurized
+323697	rule 54 (id)	同名多译统一：Egg, white, raw, frozen, pasteurized｜white=蛋清，避免与蛋白质混淆｜原译 蛋，蛋白，生的，冷冻，巴氏杀菌	Egg, white, raw, frozen, pasteurized	蛋，蛋白，生的，冷冻，巴氏杀菌	蛋，蛋清，生的，冷冻，巴氏杀菌	Q1	Q1		
+172188	rule 55 (id)	同名多译统一：Egg, whole, dried｜词首取蛋；dried=干的｜原译 鸡蛋，全蛋，干	Egg, whole, dried	鸡蛋，全蛋，干	蛋，全蛋，干的	Q1	Q1	dried	dried
+173428	rule 56 (id)	同名多译统一：Egg, yolk, dried｜词首取蛋；dried=干的｜原译 鸡蛋，蛋黄，干	Egg, yolk, dried	鸡蛋，蛋黄，干	蛋，蛋黄，干的	Q1	Q1	dried	dried
+173421	rule 57 (id)	同名多译统一：Egg, yolk, raw, frozen, pasteurized｜词首取语料主词蛋（31:24）｜原译 鸡蛋，蛋黄，生的，冷冻，巴氏杀菌	Egg, yolk, raw, frozen, pasteurized	鸡蛋，蛋黄，生的，冷冻，巴氏杀菌	蛋，蛋黄，生的，冷冻，巴氏杀菌	Q1	Q1	pasteurized	pasteurized
+2705502	rule 58 (id)	同名多译统一：Eggnog｜同名多译统一，取语料多数写法｜原译 蛋酒	Eggnog	蛋酒	蛋奶酒	Q1	Q1		
+169892	rule 59 (id)	同名多译统一：Eggplant, pickled｜同名多译统一，取语料多数写法｜原译 茄子，腌渍	Eggplant, pickled	茄子，腌渍	茄子，腌渍的	Q1	Q1		
+173863	rule 60 (id)	同名多译统一：Ham, sliced, pre-packaged, deli meat (96%fat free, water added)｜同名多译统一，取语料多数写法｜原译 火腿，切片，预包装食品，熟食肉（96%无脂，加水）	Ham, sliced, pre-packaged, deli meat (96%fat free, water added)	火腿，切片，预包装食品，熟食肉（96%无脂，加水）	火腿，切片，预包装，熟食肉（96%无脂，添加水）	Q1	Q1	deli meat	deli meat
+2705644	rule 61 (id)	同名多译统一：Ice cream cookie sandwich｜同名多译统一，取语料多数写法｜原译 冰淇淋曲奇三明治	Ice cream cookie sandwich	冰淇淋曲奇三明治	冰淇淋饼干三明治	Q1	Q1		
+2705635	rule 62 (id)	同名多译统一：Ice cream, soft serve, chocolate｜同名多译统一，取语料多数写法｜原译 冰淇淋，软质，巧克力味	Ice cream, soft serve, chocolate	冰淇淋，软质，巧克力味	冰淇淋，软质冰淇淋，巧克力	Q1	Q1		
+327046	rule 63 (id)	同名多译统一：Kiwifruit, green, raw｜同名多译统一，取语料多数写法｜原译 猕猴桃，绿，生的	Kiwifruit, green, raw	猕猴桃，绿，生的	猕猴桃，绿色，生的	Q1	Q1		
+169247	rule 64 (id)	同名多译统一：Lettuce, cos or romaine, raw｜同名多译统一，取语料多数写法｜原译 生菜，罗马生菜，生的	Lettuce, cos or romaine, raw	生菜，罗马生菜，生的	生菜，科斯或罗马，生的	Q1	Q1	romaine	romaine
+2710816	rule 65 (id)	同名多译统一：Melons, honeydew, raw｜honeydew=蜜露瓜；蜜瓜泛指甜瓜｜原译 甜瓜，蜜瓜，生的	Melons, honeydew, raw	甜瓜，蜜瓜，生的	甜瓜，蜜露瓜，生的	Q1	Q1	honeydew	honeydew
+322228	rule 66 (id)	同名多译统一：Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D｜with added vitamin=添加维生素（33:13）｜原译 牛奶，低脂，液态，1%乳脂，含添加维生素A和维生素D	Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D	牛奶，低脂，液态，1%乳脂，含添加维生素A和维生素D	牛奶，低脂，液态，1%乳脂，添加维生素A和维生素D	Q1	Q1		
+746772	rule 67 (id)	同名多译统一：Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D｜with added vitamin=添加维生素（33:13）｜原译 牛奶，低脂，液态，1%乳脂，含添加维生素A和维生素D	Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D	牛奶，低脂，液态，1%乳脂，含添加维生素A和维生素D	牛奶，低脂，液态，1%乳脂，添加维生素A和维生素D	Q1	Q1		
+322559	rule 68 (id)	同名多译统一：Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)｜with added vitamin=添加维生素（33:13）｜原译 牛奶，脱脂，液态，含添加维生素A和维生素D（无脂或脱脂）	Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)	牛奶，脱脂，液态，含添加维生素A和维生素D（无脂或脱脂）	牛奶，脱脂，液态，添加维生素A和维生素D（无脂或脱脂）	Q1	Q1		
+746776	rule 69 (id)	同名多译统一：Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)｜with added vitamin=添加维生素（33:13）｜原译 牛奶，脱脂，液态，含添加维生素A和维生素D（无脂或脱脂）	Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)	牛奶，脱脂，液态，含添加维生素A和维生素D（无脂或脱脂）	牛奶，脱脂，液态，添加维生素A和维生素D（无脂或脱脂）	Q1	Q1		
+321359	rule 70 (id)	同名多译统一：Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D｜with added vitamin=添加维生素（33:13）｜原译 牛奶，减脂，液态，2%乳脂，含添加维生素A和维生素D	Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D	牛奶，减脂，液态，2%乳脂，含添加维生素A和维生素D	牛奶，减脂，液态，2%乳脂，添加维生素A和维生素D	Q1	Q1		
+746778	rule 71 (id)	同名多译统一：Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D｜with added vitamin=添加维生素（33:13）｜原译 牛奶，减脂，液态，2%乳脂，含添加维生素A和维生素D	Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D	牛奶，减脂，液态，2%乳脂，含添加维生素A和维生素D	牛奶，减脂，液态，2%乳脂，添加维生素A和维生素D	Q1	Q1		
+322892	rule 72 (id)	同名多译统一：Milk, whole, 3.25% milkfat, with added vitamin D｜with added vitamin=添加维生素（33:13）｜原译 牛奶，全脂，3.25%乳脂，含添加维生素D	Milk, whole, 3.25% milkfat, with added vitamin D	牛奶，全脂，3.25%乳脂，含添加维生素D	牛奶，全脂，3.25%乳脂，添加维生素D	Q1	Q1		
+746782	rule 73 (id)	同名多译统一：Milk, whole, 3.25% milkfat, with added vitamin D｜with added vitamin=添加维生素（33:13）｜原译 牛奶，全脂，3.25%乳脂，含添加维生素D	Milk, whole, 3.25% milkfat, with added vitamin D	牛奶，全脂，3.25%乳脂，含添加维生素D	牛奶，全脂，3.25%乳脂，添加维生素D	Q1	Q1		
+169256	rule 74 (id)	同名多译统一：Mustard greens, raw｜mustard greens=芥菜叶，与芥菜（mustard）区分｜原译 芥菜，生的	Mustard greens, raw	芥菜，生的	芥菜叶，生的	Q1	Q1	mustard greens	mustard greens
+326698	rule 75 (id)	同名多译统一：Mustard, prepared, yellow｜同名多译统一，取语料多数写法｜原译 芥末，制备的，黄色	Mustard, prepared, yellow	芥末，制备的，黄色	芥末，制备的，黄	Q1	Q1		
+323294	rule 76 (id)	同名多译统一：Nuts, almonds, dry roasted, with salt added｜同名多译统一，取语料多数写法｜原译 坚果，杏仁，干烤的，添加盐	Nuts, almonds, dry roasted, with salt added	坚果，杏仁，干烤的，添加盐	坚果，杏仁，干烤，加盐	Q1	Q1		
+748278	rule 77 (id)	同名多译统一：Oil, canola｜同名多译统一，取语料多数写法｜原译 油，芥花籽	Oil, canola	油，芥花籽	油，菜籽	Q1	Q1		
+324317	rule 78 (id)	同名多译统一：Onion rings, breaded, par fried, frozen, prepared, heated in oven｜同名多译统一，取语料多数写法｜原译 洋葱圈，裹面包屑，半炸的，冷冻，制备的，烤箱加热	Onion rings, breaded, par fried, frozen, prepared, heated in oven	洋葱圈，裹面包屑，半炸的，冷冻，制备的，烤箱加热	洋葱圈，裹面包屑，半炸，冷冻，制备的，烤箱加热	Q1	Q1		
+170417	rule 79 (id)	同名多译统一：Parsnips, raw｜parsnip=欧防风；防风草易与防风混淆｜原译 防风草，生的	Parsnips, raw	防风草，生的	欧防风，生的	Q1	Q1	parsnips	parsnips
+170427	rule 80 (id)	同名多译统一：Peppers, sweet, green, raw｜同名多译统一，取语料多数写法｜原译 甜椒，绿，生的	Peppers, sweet, green, raw	甜椒，绿，生的	甜椒，绿色，生的	Q1	Q1		
+2709801	rule 81 (id)	同名多译统一：Peppers, sweet, red, raw｜同名多译统一，取语料多数写法｜原译 甜椒，红色，生的	Peppers, sweet, red, raw	甜椒，红色，生的	甜椒，红，生的	Q1	Q1		
+324653	rule 82 (id)	同名多译统一：Pickles, cucumber, dill or kosher dill｜同名多译统一，取语料多数写法｜原译 腌黄瓜，黄瓜，莳萝或犹太莳萝	Pickles, cucumber, dill or kosher dill	腌黄瓜，黄瓜，莳萝或犹太莳萝	腌菜，黄瓜，莳萝或犹太莳萝	Q1	Q1		
+175020	rule 83 (id)	同名多译统一：Pie, peach｜同名多译统一，取语料多数写法｜原译 派，桃	Pie, peach	派，桃	派，桃子	Q1	Q1		
+2709281	rule 84 (id)	同名多译统一：Raspberries, raw｜同名多译统一，取语料多数写法｜原译 覆盆子，生的	Raspberries, raw	覆盆子，生的	树莓，生的	Q1	Q1		
+173329	rule 85 (id)	同名多译统一：Ravioli, meat-filled, with tomato sauce or meat sauce, canned｜同名多译统一，取语料多数写法｜原译 意式小饺，肉馅，配番茄酱或肉酱，罐装	Ravioli, meat-filled, with tomato sauce or meat sauce, canned	意式小饺，肉馅，配番茄酱或肉酱，罐装	意式小饺，肉馅，含番茄酱或肉酱，罐装	Q1	Q1	ravioli	ravioli
+168082	rule 86 (id)	同名多译统一：Restaurant, Chinese, sweet and sour pork｜同名多译统一，取语料多数写法｜原译 餐厅，中式，糖醋里脊	Restaurant, Chinese, sweet and sour pork	餐厅，中式，糖醋里脊	餐厅，中式，糖醋猪肉	Q1	Q1		
+167661	rule 87 (id)	同名多译统一：Restaurant, Latino, pupusas con frijoles (pupusas, bean)｜沿用 176a999 审查修复的写法，保留西语原名｜原译 餐厅，拉丁，pupusas con frijoles（普普萨，豆）	Restaurant, Latino, pupusas con frijoles (pupusas, bean)	餐厅，拉丁，pupusas con frijoles（普普萨，豆）	餐厅，拉丁，豆馅玉米饼（pupusas con frijoles）	Q2	Q2	pupusas con frijoles	pupusas con frijoles
+332282	rule 88 (id)	同名多译统一：Sauce, pasta, spaghetti/marinara, ready-to-serve｜同名多译统一，取语料多数写法｜原译 酱汁，意面，意大利面/玛瑞娜拉，即食	Sauce, pasta, spaghetti/marinara, ready-to-serve	酱汁，意面，意大利面/玛瑞娜拉，即食	酱汁，意面，意大利面/番茄罗勒酱，即食	Q1	Q1	marinara	marinara
+325524	rule 89 (id)	同名多译统一：Seeds, sunflower seed kernels, dry roasted, with salt added｜同名多译统一，取语料多数写法｜原译 种子，葵花籽仁，干烤的，添加盐	Seeds, sunflower seed kernels, dry roasted, with salt added	种子，葵花籽仁，干烤的，添加盐	种子，葵花籽仁，干烤，加盐	Q1	Q1		
+2685571	rule 90 (id)	同名多译统一：Squash, winter, acorn, raw｜同名多译统一，取语料多数写法｜原译 南瓜，冬南瓜，橡实南瓜，生的	Squash, winter, acorn, raw	南瓜，冬南瓜，橡实南瓜，生的	南瓜，冬，橡子，生的	Q2	Q2	acorn	acorn
+2685570	rule 91 (id)	同名多译统一：Squash, winter, butternut, raw｜同名多译统一，取语料多数写法｜原译 南瓜，冬南瓜，奶油南瓜，生的	Squash, winter, butternut, raw	南瓜，冬南瓜，奶油南瓜，生的	南瓜，冬，奶油南瓜，生的	Q2	Q2	butternut	butternut
+2685581	rule 92 (id)	同名多译统一：Tomatoes, crushed, canned｜同名多译统一，取语料多数写法｜原译 番茄，压碎，罐装	Tomatoes, crushed, canned	番茄，压碎，罐装	番茄，碎，罐装	Q1	Q1		
+2259794	rule 93 (id)	同名多译统一：Yogurt, Greek, plain, whole milk｜同名多译统一，取语料多数写法｜原译 酸奶，希腊式，原味，全脂牛奶	Yogurt, Greek, plain, whole milk	酸奶，希腊式，原味，全脂牛奶	酸奶，希腊，原味，全脂牛奶	Q1	Q1		
+330415	rule 94 (id)	同名多译统一：Yogurt, Greek, strawberry, nonfat｜同名多译统一，取语料多数写法｜原译 酸奶，希腊式，草莓，脱脂	Yogurt, Greek, strawberry, nonfat	酸奶，希腊式，草莓，脱脂	酸奶，希腊，草莓，无脂	Q1	Q1		

@@ -228,7 +228,7 @@ food_id	food_name_zh	quality_grade	note
 171239	牛肉，肋眼肉烤肉，去骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，熟的，烤的	Q2	lip-on
 171240	奶酪，棕奶酪（Gjetost）	Q2	Gjetost 挪威棕奶酪
 171241	奶酪，高达	Q1	gouda
-171242	奶酪，格鲁耶尔	Q2	gruyere
+171242	奶酪，格吕耶尔	Q2	gruyere
 171243	奶酪，林堡	Q2	limburger
 171244	奶酪，马苏里拉，低水分，部分脱脂	Q1	low moisture, part-skim
 171245	奶酪，蒙斯特	Q2	muenster
@@ -281,7 +281,7 @@ food_id	food_name_zh	quality_grade	note
 171292	奶酪，切达，低脂（含美国农业部食品分发计划食品）	Q1	cheddar
 171293	冰淇淋，清淡，软质冰淇淋，巧克力	Q1	light, soft serve
 171294	冰淇淋棒，棒状或块状，含脆皮涂层	Q1	ice cream bar
-171295	奶酪，切达，无脂	Q1	cheddar
+171295	奶酪，切达，脱脂或无脂	Q1	cheddar
 171296	酸奶，希腊，无脂，香草，CHOBANI	Q1	CHOBANI
 171297	酸奶，希腊，草莓，DANNON OIKOS	Q1	DANNON OIKOS
 171298	酸奶，希腊，无脂，香草，DANNON OIKOS	Q1	DANNON OIKOS

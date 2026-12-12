@@ -378,7 +378,7 @@ food_id	food_name_zh	quality_grade	note
 169889	萝卜，夏威夷式，腌渍	Q1	
 169890	卷心菜，日式，新鲜，腌渍	Q1	
 169891	卷心菜，芥末，盐渍	Q1	mustard
-169892	茄子，腌渍	Q1	
+169892	茄子，腌渍的	Q1	
 169893	培根碎，无肉	Q1	bacon bits
 169894	黄油替代品，无脂，粉状	Q1	
 169895	沙拉酱，酪乳，清淡	Q1	lite
@@ -463,7 +463,7 @@ food_id	food_name_zh	quality_grade	note
 169974	牛蒡根，生的	Q2	burdock
 169975	卷心菜，生的	Q1	
 169976	卷心菜，熟的，煮的，沥干的，无盐	Q1	
-169977	卷心菜，红，生的	Q1	
+169977	卷心菜，红色，生的	Q1	
 169978	卷心菜，红，熟的，煮的，沥干的，无盐	Q1	
 169979	大白菜（pe-tsai），生的	Q1	pe-tsai
 169980	大白菜（pe-tsai），熟的，煮的，沥干的，无盐	Q1	pe-tsai
@@ -480,9 +480,9 @@ food_id	food_name_zh	quality_grade	note
 169991	莙荙菜，瑞士，生的	Q2	swiss chard
 169992	菊苣叶，生的	Q2	chicory
 169993	菊苣根，生的	Q2	chicory
-169994	香葱，生的	Q1	chives
+169994	细香葱，生的	Q1	chives
 169995	茼蒿，生的	Q2	garland
-169996	羽衣甘蓝，冷冻，切碎，熟的，煮的，沥干的，无盐	Q2	collards
+169996	芥蓝，冷冻，切碎，熟的，煮的，沥干的，无盐	Q2	collards
 169997	香菜（芫荽）叶，生的	Q1	cilantro
 169998	玉米，甜，黄，生的	Q1	
 169999	玉米，甜，黄，熟的，煮的，沥干的，无盐	Q1	

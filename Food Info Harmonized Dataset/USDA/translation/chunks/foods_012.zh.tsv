@@ -315,7 +315,7 @@ food_id	food_name_zh	quality_grade	note
 173326	HOT POCKETS，CROISSANT POCKETS 鸡肉、西兰花和切达夹心三明治，冷冻	Q1	HOT POCKETS, CROISSANT POCKETS
 173327	HOT POCKETS 火腿奶酪夹心三明治，冷冻	Q1	HOT POCKETS
 173328	意式小饺，奶酪馅，罐装	Q1	ravioli
-173329	意式小饺，肉馅，配番茄酱或肉酱，罐装	Q1	ravioli
+173329	意式小饺，肉馅，含番茄酱或肉酱，罐装	Q1	ravioli
 173330	牛肉炖菜，罐装主菜	Q1	beef stew
 173331	鸡肉馅饼，冷冻主菜，制备的	Q1	pot pie
 173332	牛肉，咸牛肉哈希，含土豆，罐装	Q1	corned beef hash
@@ -336,7 +336,7 @@ food_id	food_name_zh	quality_grade	note
 173347	RICE-A-RONI，鸡肉味，未制备	Q1	RICE-A-RONI
 173348	大米和细面混合，鸡肉味，用80%人造黄油制备	Q1	vermicelli
 173349	牛肉，肩部锅烤或牛排，去骨，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，生的	Q1	pot roast
-173350	牛肉，短腰，丁字牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，生的	Q1	porterhouse
+173350	牛肉，短腰，红屋牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，生的	Q1	porterhouse
 173351	牛肉，短腰，T骨牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，所有等级，熟的，烧烤的	Q1	
 173352	牛肉，短腰，T骨牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，生的	Q1	
 173353	牛肉，短腰，T骨牛排，可分离瘦肉与脂肪，修整至1/8英寸脂肪，优选级，熟的，烧烤的	Q1	
@@ -407,14 +407,14 @@ food_id	food_name_zh	quality_grade	note
 173418	奶酪，奶油	Q1	cream cheese
 173419	奶酪，埃达姆	Q2	edam
 173420	奶酪，菲达	Q1	feta
-173421	鸡蛋，蛋黄，生的，冷冻，巴氏杀菌	Q1	pasteurized
+173421	蛋，蛋黄，生的，冷冻，巴氏杀菌	Q1	pasteurized
 173422	鸡蛋，蛋黄，生的，冷冻，加糖，巴氏杀菌	Q1	pasteurized, sugared
 173423	鸡蛋，全蛋，熟的，炸的	Q1	fried
 173424	鸡蛋，全蛋，熟的，煮熟的	Q1	hard-boiled
 173425	鸡蛋，全蛋，干，稳定化，葡萄糖减少	Q1	stabilized
 173426	鸡蛋，蛋清，干，薄片，稳定化，葡萄糖减少	Q1	stabilized
 173427	鸡蛋，蛋清，干，粉状，稳定化，葡萄糖减少	Q1	stabilized
-173428	鸡蛋，蛋黄，干	Q1	dried
+173428	蛋，蛋黄，干的	Q1	dried
 173429	鸡蛋替代品，粉状	Q1	egg substitute
 173430	黄油，无盐	Q1	
 173431	奶酪，帕玛森，切丝	Q1	parmesan

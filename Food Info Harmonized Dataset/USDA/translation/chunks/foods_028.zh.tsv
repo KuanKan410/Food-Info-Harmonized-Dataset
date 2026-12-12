@@ -80,7 +80,7 @@ food_id	food_name_zh	quality_grade	note
 2710813	酱汁，用于汉堡	Q1	
 2710814	工业用油，用于食品	Q1	industrial oil
 2710815	杏，带皮，生的	Q1	
-2710816	甜瓜，蜜瓜，生的	Q1	honeydew
+2710816	甜瓜，蜜露瓜，生的	Q1	honeydew
 2710817	大蕉，成熟，生的	Q1	plantains
 2710818	大蕉，未熟，生的	Q1	plantains
 2710819	奇亚籽，干，生的	Q1	
@@ -114,7 +114,7 @@ food_id	food_name_zh	quality_grade	note
 2727569	鸡肉，胸肉，肉与皮，生的	Q1	
 2727570	羊肉，绞碎，生的	Q1	
 2727571	野牛，绞碎，生的	Q1	bison
-2727572	牛肉，前腰（纽约客牛排），生的	Q1	NY strip steak
+2727572	牛肉，短腰（纽约客牛排），生的	Q1	NY strip steak
 2727573	牛肉，里脊牛排，生的	Q1	tenderloin steak
 2727574	牛肉，上西冷牛排，生的	Q1	top sirloin
 2727575	猪肉，排骨，中切，生的	Q1	center cut
