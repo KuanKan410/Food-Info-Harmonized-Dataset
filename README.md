@@ -40,11 +40,13 @@ FIHD/
 │   ├── USDA/                                已翻译
 │   │   ├── foods.csv, food_nutrients.csv, SOURCE.md   原始数据（未改动）
 │   │   └── translation/
-│   │       ├── data/                        术语层（食物 / 营养素 / 单位）
-│   │       │   ├── terminology_food.tsv            925 条
+│   │       ├── data/                        术语层（食物 / 营养素 / 单位）+ 修复规则表
+│   │       │   ├── terminology_food.tsv            994 条
 │   │       │   ├── terminology_nutrient.tsv        251 条
 │   │       │   ├── terminology_unit.tsv            8 条
-│   │       │   └── duplicate_names.csv             重复名明细
+│   │       │   ├── duplicate_names.csv             重复名明细
+│   │       │   ├── fix_audit.tsv / fix_dups*.tsv   审查修复规则表（+ 同名 _log.tsv）
+│   │       │   └── cross_chunk_/head_word_divergences.tsv   暂缓项明细
 │   │       ├── chunks/                      分块文件
 │   │       │   ├── MANIFEST.tsv                    块清单（行数 / ID 区间）
 │   │       │   ├── foods_001.tsv … foods_028.tsv   待译原文（id + 名称）
@@ -56,22 +58,34 @@ FIHD/
 │   │       ├── PLAN.md, DESIGN.md           设计与实施计划
 │   │       ├── chunk_foods.py               切块
 │   │       ├── merge_translations.py        合并
+│   │       ├── apply_fixes.py               规则表 → chunk 补丁（支持 --dry-run）
+│   │       ├── backport_to_chunks.py        把历史直接改动回灌到 chunk
+│   │       ├── verify_reproducible.py       门禁：交付物可由 chunk 逐字节重建
+│   │       ├── verify_fix.py                修复后 16 项校验
+│   │       ├── check_same_en.py             门禁：同名多译必须为 0
+│   │       ├── check_cross_chunk.py         跨块短语级一致性审计
+│   │       ├── check_head_words.py          合并后头部词扫描
 │   │       ├── gen_review_lists.py          复核清单生成
+│   │       ├── run_tests.py                 不变量测试运行器（pytest shim）
 │   │       └── test_merge_output.py         不变量测试（19 项）
 │   ├── AUSNUT/                              已翻译
 │   │   ├── foods.csv, food_nutrients.csv, SOURCE.md   原始数据（未改动）
 │   │   └── translation/
-│   │       ├── data/                        术语层 878 / 36 / 4 条 + 跨块分歧清单
+│   │       ├── data/                        术语层 879 / 36 / 4 条 + 跨块分歧 + 修复规则表
 │   │       ├── chunks/                      8 块（7×500 + 235）+ MANIFEST
 │   │       ├── foods_zh.csv                 合并产物：食物表（3,735 行）
 │   │       ├── food_nutrients_zh.csv        合并产物：营养表（134,460 行）
 │   │       ├── DELIVERY_REPORT.md, REVIEW_LISTS.md, PLAN.md, DESIGN.md
 │   │       ├── build_terminology.py         术语层重建
 │   │       ├── chunk_foods.py               切块
+│   │       ├── apply_fixes.py               规则表 → chunk 补丁（支持 --dry-run）
+│   │       ├── verify_reproducible.py       门禁：交付物可由 chunk 逐字节重建
 │   │       ├── check_cross_chunk.py         跨块短语级一致性审计
+│   │       ├── check_head_words.py          合并后头部词扫描
 │   │       ├── verify_chunks.py             逐块结构校验
 │   │       ├── merge_translations.py        合并
 │   │       ├── gen_review_lists.py          复核清单生成
+│   │       ├── run_tests.py                 不变量测试运行器（pytest shim）
 │   │       └── test_merge_output.py         不变量测试（19 项）
 │   ├── CoFID/ Ciqual/                       待翻译（结构同上，尚无 translation/）
 │   └── GB/                                  食品安全国家标准提取与对照（另一任务）
@@ -104,7 +118,12 @@ food_nutrients_zh.csv
 未改动字段：`food_id`、`amount_per_100g`、`publication_date`、`food_category_id`、
 `nutrient_count`、`source_database`、`countries`、`name_language`、`unit`。
 
-质量分布：Q1 11,883（87.0%）、Q2 1,749（12.8%）、Q3 26（0.19%）。
+质量分布：Q1 11,883（87.0%）、Q2 1,775（13.0%）、Q3 0（26 条已精修为 Q2）。
+
+USDA 的 28 块中有 7 块（019 / 021 / 022 / 024 / 025 / 026 / 028）不是子 agent 直接产出，
+而是由 `make_chunk_019.py`、`make_chunk_021.py`、`make_chunk_022.py`、
+`build_024.py`、`build_025.py`、`build_026.py`、`build_028.py` 依据冻结术语层规则装配；
+其余 21 块为子 agent 语义翻译。两者都写入 `chunks/*.zh.tsv`，是译文的唯一真源。
 
 ---
 
@@ -117,7 +136,7 @@ food_nutrients_zh.csv
 
 列结构与 USDA 完全一致。质量分布：Q1 3,518（94.2%）、Q2 217（5.8%）、Q3 0。
 重复译名 0 组；36 营养素与 4 单位覆盖率 100%；19 项不变量测试全绿。
-术语层 878 条中，食物层按澳洲语料独立扩充，营养素层 35/36、单位层 4/4 继承 USDA 译法。
+术语层 879 条中，食物层按澳洲语料独立扩充，营养素层 35/36、单位层 4/4 继承 USDA 译法。
 
 ---
 
@@ -129,10 +148,12 @@ food_nutrients_zh.csv
 | --- | --- | --- |
 | 逐块结构 | `verify_chunks.py` | 行数、ID 顺序、4 列、空译文、质量级、BOM/CRLF、中文名内半角逗号 |
 | 跨块短语 | `check_cross_chunk.py` | 按逗号对齐源/译段落，发现「同一英文短语在不同块译成不同中文」——逐块校验的盲区 |
-| 交付前全库 | `gen_review_lists.py` + 头部词扫描 + SHA-256 | 重复译名三类、源头部词与中文首段错配、源文件是否被改动 |
+| 交付前全库 | `gen_review_lists.py` + `check_head_words.py` + SHA-256 | 重复译名三类、源头部词与中文首段错配、源文件是否被改动 |
+| 交付后门禁 | `verify_reproducible.py` + `check_same_en.py` | 交付物能否由 chunk 逐字节重建；同名多译是否归零 |
 
-AUSNUT 跨块审计检查 9,918 对段落，剩余 83 组分歧全部为语境依赖
-（`rice` 米饭/米、`chicken` 鸡肉/鸡蛋、`sparkling` 起泡/气泡等），完整食物名层面 0 组不一致。
+AUSNUT 跨块审计检查 9,923 对段落，剩余 76 组分歧（`rice` 米饭/米、`chicken` 鸡肉/鸡蛋、
+`sparkling` 起泡/气泡等语境依赖项），完整食物名层面 0 组不一致。
+USDA 同名多译 71 组已归零，剩余 400 组跨块片段分歧与 88 组首词分歧逐条落盘待四库合并时统一。
 
 ### 跨库一致性
 
@@ -147,7 +168,7 @@ AUSNUT 跨块审计检查 9,918 对段落，剩余 83 组分歧全部为语境�
 
 | 库 | 问题 | 修正 | 行数 |
 | --- | --- | --- | --- |
-| USDA | `Cracker chips` 跨块漂移为「咸味饼干片」（与其余 140 条 cracker 译法不一致） | 已识别并建议改为「饼干片」，**尚未修改** | 1 |
+| USDA | `Cracker chips` 跨块漂移为「咸味饼干片」（与其余 140 条 cracker 译法不一致） | 改为「饼干片」 | 1 |
 | USDA | 源拼写 `Bluberries`、`Turrnip greens` | 按正确语义翻译，原拼写记入 `note`，源文件未改 | 2 |
 | AUSNUT | `scotch fillet` 误译「苏格兰菲力」（中文「菲力」指 tenderloin） | 肋眼（肉眼），并冻结澳式肉品分割术语 | 2 |
 | AUSNUT | `full strength` 块间「全强度 / 全浓度」漂移 | 统一「全浓度（酒精度…）」 | 4 |
@@ -161,6 +182,27 @@ AUSNUT 共回溯修正 19 行。另有两次由下游证据纠正主 agent 判�
 （`scotch fillet`、`rice bran`）及一次纠正派发指令（蛋类 `whole` 依磁盘既有译法作「整只」），
 处理原则一律为：**以磁盘产出与源数据为准，不以其上游的指令或推测为准**。
 
+### 交付后审查修复（2026-12-13）
+
+两库交付后做了深度审查，所有修正**一律经 `apply_fixes.py` 写入 chunk 再重新合并**，
+不直接改交付 CSV；修正后 `verify_reproducible.py` 2/2 通过。
+
+| 库 | 批次 | 规则表 | 行数 | 要点 |
+| --- | --- | --- | --- | --- |
+| USDA | 深度审查：误译与未译 | `data/fix_audit.tsv`（75 条） | 397 | 物种/菜品错译 176、未译残留 157、术语统一 53、部位错译 11 |
+| USDA | 同名多译统一 | `data/fix_dups.tsv`（93 条） | 123 | 71 组同名不同译 → 0 组；按语料主词频定写法 |
+| USDA | Egg, white 系列补齐 | `data/fix_dups2.tsv`（1 条） | 4 | 统一「蛋清」 |
+| AUSNUT | 术语纠错 | `data/fix_audit.tsv`（7 条） | 17 | Tart / Crumble / Squash / Rissole / Spirit / Currant / Pretzel |
+| AUSNUT | 短语漂移统一 | `data/fix_drift.tsv`（9 条） | 12 | 此前误判为「语境依赖」的 9 组实为漂移 |
+
+术语层同步修正（否则重新翻译会回归）：USDA `make_food_terms.py` 新增 69 条审查锁定条目并
+修正 `junior` / `egg white` / `scallop`，925 → 994 条；AUSNUT 修正 7 条并新增 1 条短语，
+878 → 879 条。
+
+门禁现状（两库均通过）：`verify_reproducible.py` 2/2、`run_tests.py` 19/19、
+USDA `verify_fix.py` 16/16、USDA `check_same_en.py` 0 组同名多译、
+`merge_translations.py` problems=0。
+
 ---
 
 ## 复现
@@ -168,16 +210,18 @@ AUSNUT 共回溯修正 19 行。另有两次由下游证据纠正主 agent 判�
 ```bash
 cd "Food Info Harmonized Dataset/USDA/translation"
 
-python merge_translations.py                # 合并 28 块 → 两份中文 CSV
-python gen_review_lists.py                  # 生成复核清单
-python -m pytest test_merge_output.py -q    # 19 项不变量校验
+python merge_translations.py            # 合并 28 块 → 两份中文 CSV
+python verify_reproducible.py           # 门禁：交付物必须能由 chunk 逐字节重建
+python verify_fix.py                    # 16 项修复后校验
+python check_same_en.py                 # 门禁：同名多译必须为 0
+python gen_review_lists.py              # 生成复核清单
+python check_cross_chunk.py             # 跨块片段分歧明细
+python check_head_words.py              # 首词分歧明细
+python run_tests.py                     # 19 项不变量校验（pytest shim）
 ```
 
-不变量测试逐行比对 1,010,670 行数值与全部元数据列，依赖 pytest：
-
-```bash
-python -m pip install pytest
-```
+不变量测试逐行比对 1,010,670 行数值与全部元数据列。若环境装有 pytest，可直接
+`python -m pytest test_merge_output.py -q`；否则用仓库自带的 `run_tests.py`（不依赖 pytest）。
 
 AUSNUT 复现（额外包含术语层重建与跨块审计）：
 
@@ -189,8 +233,10 @@ python chunk_foods.py                  # 3,735 条 → 8 块 + MANIFEST
 python verify_chunks.py                # 逐块结构校验
 python check_cross_chunk.py            # 跨块短语级一致性审计
 python merge_translations.py           # 合并为两份中文 CSV
+python verify_reproducible.py          # 门禁：交付物必须能由 chunk 逐字节重建
+python check_head_words.py             # 合并后头部词扫描
 python gen_review_lists.py             # 重复名分类
-python -m pytest test_merge_output.py -q   # 19 项不变量校验
+python run_tests.py                    # 19 项不变量校验（pytest shim）
 ```
 
 ---
@@ -209,7 +255,9 @@ AUSNUT 交付另沉淀了跨块短语审计（`check_cross_chunk.py`）与合并
 ## 后续工作
 
 1. 翻译 CoFID / Ciqual：营养素与单位术语层可原样复用，食物术语层需按新语料扩充。
-2. 若四库需要合并检索，先统一语境依赖的分歧口径（USDA 的 A 类碰撞 20 组、
-   AUSNUT 的 83 组短语分歧，分别见各库 `REVIEW_LISTS.md` 与 `data/cross_chunk_divergences.tsv`）。
-3. USDA 可选精修：26 条 Q3 条目定向精修；源拼写缺陷 2 处
-   （`Bluberries`、`Turrnip greens`）已备注标注，未改动源文件。
+2. 若四库需要合并检索，先统一语境依赖的分歧口径：USDA 的 400 组跨块片段分歧、88 组首词分歧
+   （`data/cross_chunk_divergences.tsv`、`data/head_word_divergences.tsv`）与 AUSNUT 的 76 组
+   短语分歧；`reduced fat` 的「低脂 100 / 减脂 18」与 `Egg white` / `Egg, white` 的
+   「蛋白 18 / 蛋清 12」拼写相关差异也需先定口径。
+3. 源拼写缺陷 2 处（`Bluberries`、`Turrnip greens`）已备注标注，未改动源文件；
+   USDA 1,613 行含拉丁字母的品牌/专名保留原样（其中 9 行完全无汉字），建议合并前确认检索策略。

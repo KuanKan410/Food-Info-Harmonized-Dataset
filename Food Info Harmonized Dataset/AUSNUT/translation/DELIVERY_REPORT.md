@@ -16,9 +16,11 @@
 | `translation/REVIEW_LISTS.md` | 重复译名分类 + Q3 清单（本次均为 0） | — |
 | `translation/DESIGN.md` / `PLAN.md` | 规格与实施计划（含冻结的 12 条口径判决） | — |
 | `translation/DELIVERY_REPORT.md` | 本报告 | — |
-| `translation/data/terminology_*.tsv` | 冻结术语层：食物 878 / 营养素 36 / 单位 4 | — |
+| `translation/data/terminology_*.tsv` | 冻结术语层：食物 879 / 营养素 36 / 单位 4 | — |
 | `translation/chunks/foods_001.zh.tsv` … `foods_008.zh.tsv` | 8 块逐块译文（可追溯） | 3,735 行 |
-| `translation/data/cross_chunk_divergences.tsv` | 跨块短语级分歧审计结果 | 83 组分歧 |
+| `translation/data/cross_chunk_divergences.tsv` | 跨块短语级分歧审计结果 | 76 组分歧 |
+| `translation/data/fix_audit.tsv` + `fix_audit_log.tsv` | 第十一节术语纠错的规则表与逐行日志 | 7 条规则 / 17 行 |
+| `translation/data/fix_drift.tsv` + `fix_drift_log.tsv` | 第十一节短语漂移统一的规则表与日志 | 9 条规则 / 12 行 |
 
 ### 列结构
 
@@ -72,9 +74,9 @@ Q2 集中于奶酪品种（bocconcini、quark、Jarlsberg）、品牌（Sustagen
 4 列结构、无空译文、质量级合法、无 BOM、无 CRLF、中文名内无半角逗号。
 质量分布逐块：486/14、459/41、492/8、452/48、450/50、453/47、493/7、233/2（Q1/Q2）。
 
-### 4.2 不变量测试（`python -m pytest test_merge_output.py -q`）
+### 4.2 不变量测试（`python run_tests.py`；本环境未装 pytest，用 shim 驱动）
 
-**19 项全部通过（17.96 秒）**，包括：
+**19 项全部通过**，包括：
 
 - 行数 3,735、ID 顺序逐行一致、ID 全局唯一；
 - 中文译名无空值、中文名内无半角逗号、英文原名逐行回填正确；
@@ -92,8 +94,9 @@ Q3 待精修 0 条。
 
 ### 4.4 跨块一致性审计（`python check_cross_chunk.py`）
 
-对 9,918 对源/译段落进行短语级比对，剩余 **83 组分歧**，**完整食物名层面 0 组不一致**。
-另以 `check_head_words.py` 扫描 3,735 行，检出 30 组「源头部词 → 中文首段」分歧
+对 9,923 对源/译段落进行短语级比对，剩余 **76 组分歧**（修复前 83 组，其中 9 组为真实漂移，
+已由第十一节统一），**完整食物名层面 0 组不一致**。
+另以 `check_head_words.py` 扫描 3,735 行，检出 29 组「源头部词 → 中文首段」分歧
 （如 `bean` 的 16 种品种写法），均为语境合理，详见 `data/head_word_divergences.tsv`。
 经逐组判读，剩余项均为语境依赖的合理解释，非错误，例如：
 
@@ -162,18 +165,88 @@ python chunk_foods.py             # 3,735 条 → 8 块 + MANIFEST
 python verify_chunks.py           # 逐块结构校验
 python check_cross_chunk.py       # 跨块短语级一致性审计
 python merge_translations.py      # 合并为两份中文 CSV
+python verify_reproducible.py     # 门禁：交付物必须能由 chunk 逐字节重建
 python check_head_words.py        # 交付前全库头部词扫描，输出 data/head_word_divergences.tsv
 python gen_review_lists.py        # 重复名分类 + Q3 清单
-python -m pytest test_merge_output.py -q   # 19 项不变量校验
+python run_tests.py               # 19 项不变量校验（pytest shim）
+
+# 第十一节修复批（先看影响面，再落盘）
+python apply_fixes.py data/fix_audit.tsv --dry-run
+python apply_fixes.py data/fix_drift.tsv --dry-run
+python build_terminology.py       # 术语零件改动后必须重建
 ```
 
 术语层零件：`data/_terms_head.tsv`、`_terms_mod.tsv`、`_terms_extra.tsv` …
-`_terms_extra8.tsv`；合成结果 `data/terminology_food.tsv`（878 条）。
+`_terms_extra8.tsv`；合成结果 `data/terminology_food.tsv`（879 条）。
 
 ## 十、已知限制
 
 1. 217 条 Q2 含拉丁专名或品牌，中文为音译/意译，建议专业营养师复核后再用于对外标签。
-2. 83 组语境依赖的短语分歧已在 `data/cross_chunk_divergences.tsv` 逐条列出，未强制统一；
+2. 76 组语境依赖的短语分歧已在 `data/cross_chunk_divergences.tsv` 逐条列出，未强制统一；
    若后续需要四库合并检索，应先按用途确定「白/白米」「起泡/气泡」等口径。
 3. `food_category_id`、`name_language`、`countries` 在源数据中全为空，分类信息不可用；
    本译文未补造分类。
+
+## 十一、审查修复批：29 行术语纠错与短语漂移统一（2026-12-13）
+
+交付后的深度审查发现两类问题：一是个别术语条目本身译错（错误会随术语层扩散），
+二是跨块短语漂移被误判为「语境依赖」。两批修复**全部经 `apply_fixes.py` 写入 chunk 再合并**，
+未直接改交付 CSV；质量级一律不动（Q1 3,518 / Q2 217 不变）。
+
+### 11.1 术语纠错（7 条规则 / 17 行）
+
+规则表 `data/fix_audit.tsv`，日志 `data/fix_audit_log.tsv`。
+
+| 英文 | 原译 | 修正 | 行数 |
+| --- | --- | --- | --- |
+| Tart, … | 水果挞 | 挞 | 7 |
+| Crumble | 酥皮水果烤盘 | 水果酥 | 2 |
+| Squash, button | 冬南瓜 | 西葫芦 | 2 |
+| Rissole or patty | 肉饼或肉排 | 饼或排 | 2 |
+| Spirit, all types | 烈酒（所有类型） | 烈酒，所有类型 | 2 |
+| `40009880` Currant | 无核小葡萄干 | 醋栗（加仑），新鲜 | 1 |
+| `40007456` Pretzels | 脆饼 | 椒盐卷饼，加盐 | 1 |
+
+### 11.2 短语漂移统一（9 条规则 / 12 行）
+
+规则表 `data/fix_drift.tsv`，日志 `data/fix_drift_log.tsv`。这 9 组此前被当作「语境依赖」保留，
+复核后确认是同一概念的两种写法，按语料多数写法统一：
+
+| 英文 | 原译 | 修正 | 行数 |
+| --- | --- | --- | --- |
+| recommended dilution | 推荐稀释比例 | 建议稀释倍数 | 2 |
+| muesli or snack | 什锦麦片或零食， | 什锦麦片或零食型， | 2 |
+| infant snack | 棒状， | 棒状食品， | 2 |
+| prepared with water | 用水调制 | 用水调配 | 1 |
+| high protein | 高蛋白质 | 高蛋白 | 1 |
+| instant dry mix | 速溶干粉混合物 | 速溶干粉 | 1 |
+| `40010402` snack | 零食， | 零食型， | 1 |
+| `40009222` whole | 整， | 整颗， | 1 |
+| `40010209` whole | 整， | 整只， | 1 |
+
+### 11.3 术语层同步
+
+错误若只改行、不改术语层，重新翻译时会回归。因此同步修正术语零件：
+
+| 零件 | 条目 | 原值 | 现值 |
+| --- | --- | --- | --- |
+| `_terms_head.tsv` | Tart | 水果挞 | 挞 |
+| `_terms_head.tsv` | Crumble | 酥皮水果烤盘 | 水果酥 |
+| `_terms_head.tsv` | Currant | 无核小葡萄干 | 醋栗（加仑） |
+| `_terms_head.tsv` | Silverbeet | 银甜菜 | 牛皮菜（Silverbeet） |
+| `_terms_head.tsv` | Squash | 冬南瓜 | 西葫芦 |
+| `_terms_head.tsv` | Rissole or patty | 肉饼或肉排 | 饼或排 |
+| `_terms_head.tsv` | `Currant, dried`（新增短语行） | — | 无核小葡萄干 |
+| `_terms_extra5.tsv` | pretzels | 脆饼 | 椒盐卷饼 |
+
+重建后 `terminology_food.tsv` 878 → 879 条，覆盖率门禁通过。
+
+### 11.4 验证
+
+| 门禁 | 结果 |
+| --- | --- |
+| `verify_reproducible.py` | 2/2：交付物可由 chunk 逐字节重建（foods `bc8429c8833f088a`） |
+| `run_tests.py` | 19/19 |
+| `merge_translations.py` | `problems: 0` |
+| `check_cross_chunk.py` | 完整食物名层面 0 组不一致；短语分歧 83 → 76 组 |
+| `check_head_words.py` | 30 → 29 组，均为语境合理 |
