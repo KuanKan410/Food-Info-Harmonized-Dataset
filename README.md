@@ -72,7 +72,7 @@ FIHD/
 │   ├── AUSNUT/                              已翻译
 │   │   ├── foods.csv, food_nutrients.csv, SOURCE.md   原始数据（未改动）
 │   │   └── translation/
-│   │       ├── data/                        术语层 879 / 36 / 4 条 + 跨块分歧 + 修复规则表
+│   │       ├── data/                        术语层 884 / 36 / 4 条 + 跨块分歧 + 修复规则表
 │   │       ├── chunks/                      8 块（7×500 + 235）+ MANIFEST
 │   │       ├── foods_zh.csv                 合并产物：食物表（3,735 行）
 │   │       ├── food_nutrients_zh.csv        合并产物：营养表（134,460 行）
@@ -137,7 +137,7 @@ USDA 的 28 块中有 7 块（019 / 021 / 022 / 024 / 025 / 026 / 028）不是�
 
 列结构与 USDA 完全一致。质量分布：Q1 3,518（94.2%）、Q2 217（5.8%）、Q3 0。
 重复译名 0 组；36 营养素与 4 单位覆盖率 100%；19 项不变量测试全绿。
-术语层 879 条中，食物层按澳洲语料独立扩充，营养素层 35/36、单位层 4/4 继承 USDA 译法。
+术语层 884 条中，食物层按澳洲语料独立扩充，营养素层 35/36、单位层 4/4 继承 USDA 译法。
 
 ---
 
@@ -152,7 +152,7 @@ USDA 的 28 块中有 7 块（019 / 021 / 022 / 024 / 025 / 026 / 028）不是�
 | 交付前全库 | `gen_review_lists.py` + `check_head_words.py` + SHA-256 | 重复译名三类、源头部词与中文首段错配、源文件是否被改动 |
 | 交付后门禁 | `verify_reproducible.py` + `check_same_en.py` | 交付物能否由 chunk 逐字节重建；同名多译是否归零 |
 
-AUSNUT 跨块审计检查 9,923 对段落，剩余 76 组分歧（`rice` 米饭/米、`chicken` 鸡肉/鸡蛋、
+AUSNUT 跨块审计检查 9,927 对段落，剩余 54 组分歧（`rice` 米饭/米/大米、`chicken` 鸡肉/鸡蛋、
 `sparkling` 起泡/气泡等语境依赖项），完整食物名层面 0 组不一致。
 USDA 同名多译 71 组已归零，剩余 400 组跨块片段分歧与 88 组首词分歧逐条落盘待四库合并时统一。
 
@@ -195,10 +195,13 @@ AUSNUT 共回溯修正 19 行。另有两次由下游证据纠正主 agent 判�
 | USDA | Egg, white 系列补齐 | `data/fix_dups2.tsv`（1 条） | 4 | 统一「蛋清」 |
 | AUSNUT | 术语纠错 | `data/fix_audit.tsv`（7 条） | 17 | Tart / Crumble / Squash / Rissole / Spirit / Currant / Pretzel |
 | AUSNUT | 短语漂移统一 | `data/fix_drift.tsv`（9 条） | 12 | 此前误判为「语境依赖」的 9 组实为漂移 |
+| AUSNUT | 漏译/误译复核：术语回刷 + 误译 | `data/fix_audit2.tsv`（35 条） | 35 | 漏译 0 处；`dairy` 乳制→乳制品 10 行、Silverbeet / Sugar snap pea / Watercress 回刷、未烹制米「米饭→大米」等 |
+| AUSNUT | 漏译/误译复核：短语漂移 | `data/fix_drift2.tsv`（33 条） | 33 | 26 组同概念多写法按语料多数统一（schnitzel、stir-fry strips、canned in water 等） |
 
 术语层同步修正（否则重新翻译会回归）：USDA `make_food_terms.py` 新增 69 条审查锁定条目并
 修正 `junior` / `egg white` / `scallop`，925 → 994 条；AUSNUT 修正 7 条并新增 1 条短语，
-878 → 879 条。
+878 → 879 条；第二批复核再修正 3 条（Watercress / mochi / protein increased）并新增零件
+`_terms_extra9.tsv` 5 条，879 → 884 条。
 
 门禁现状（两库均通过）：`verify_reproducible.py` 2/2、`run_tests.py` 19/19、
 USDA `verify_fix.py` 16/16、USDA `check_same_en.py` 0 组同名多译、
@@ -257,7 +260,7 @@ AUSNUT 交付另沉淀了跨块短语审计（`check_cross_chunk.py`）与合并
 
 1. 翻译 CoFID / Ciqual：营养素与单位术语层可原样复用，食物术语层需按新语料扩充。
 2. 若四库需要合并检索，先统一语境依赖的分歧口径：USDA 的 400 组跨块片段分歧、88 组首词分歧
-   （`data/cross_chunk_divergences.tsv`、`data/head_word_divergences.tsv`）与 AUSNUT 的 76 组
+   （`data/cross_chunk_divergences.tsv`、`data/head_word_divergences.tsv`）与 AUSNUT 的 54 组
    短语分歧；`reduced fat` 的「低脂 100 / 减脂 18」与 `Egg white` / `Egg, white` 的
    「蛋白 18 / 蛋清 12」拼写相关差异也需先定口径。
 3. 源拼写缺陷 2 处（`Bluberries`、`Turrnip greens`）已备注标注，未改动源文件；
