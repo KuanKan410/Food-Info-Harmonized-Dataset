@@ -1,0 +1,373 @@
+en	zh	category	match_type
+flesh only	仅肉	部位	短语
+flesh and skin	肉与皮	部位	短语
+flesh and pips	果肉与籽	部位	短语
+flesh and seeds	果肉与籽	部位	短语
+kernel only	仅果仁	部位	短语
+kernels	玉米粒	部位	单词
+whole contents	全部内容物	计量	短语
+whole fruit	整果	部位	短语
+stems only	仅茎	部位	短语
+fat only	仅脂肪	部位	短语
+dark meat only	仅深色肉	部位	短语
+light meat only	仅白肉	部位	短语
+light meat	白肉	部位	短语
+dark meat	深色肉	部位	短语
+brown meat	蟹黄	部位	短语
+white meat	蟹肉	部位	短语
+white and brown meat	蟹肉与蟹黄	部位	短语
+fat and skin	脂肪与皮	部位	短语
+skin and bone	皮与骨	部位	短语
+meat and sauce only	仅肉与酱	部位	短语
+weighed with bone	连骨称重	计量	短语
+weighed with bones	连骨称重	计量	短语
+weighed with bones and skin	连骨连皮称重	计量	短语
+weighed with skin	连皮称重	计量	短语
+weighed with stones	连核称重	计量	短语
+weighed with shells	连壳称重	计量	短语
+weighed with shell	连壳称重	计量	短语
+weighed with fat and bone	连脂肪连骨称重	计量	短语
+weighed with fat and bones	连脂肪连骨称重	计量	短语
+weighed with fat	连脂肪称重	计量	短语
+weighed with peel and pips	连皮连籽称重	计量	短语
+weighed with core	连果心称重	计量	短语
+weighed with skin and stone	连皮连核称重	计量	短语
+weighed with skin and pips	连皮连籽称重	计量	短语
+weighed with skin and core	连皮连果心称重	计量	短语
+weighed whole	整只称重	计量	短语
+weighed as whole fruit	按整果称重	计量	短语
+fillets weighed with bones and skin	鱼片连骨连皮称重	计量	短语
+boiled in unsalted water	无盐水煮	加工	短语
+boiled in salted water	盐水煮	加工	短语
+boiled 'on the cob' in unsalted water	带芯无盐水煮	加工	短语
+boil in the bag	袋内水煮	加工	短语
+stewed without sugar	无糖炖煮	加工	短语
+stewed with sugar	加糖炖煮	加工	短语
+stewed with onions	加洋葱炖	加工	短语
+fried in rapeseed oil	用菜籽油煎炸	加工	短语
+fried in sunflower oil	用葵花籽油煎炸	加工	短语
+fried in corn oil	用玉米油煎炸	加工	短语
+fried in vegetable oil	用植物油煎炸	加工	短语
+fried in blended oil	用调和油煎炸	加工	短语
+fried in dripping	用动物油脂煎炸	加工	短语
+fried in butter	用黄油煎炸	加工	短语
+fried in retail blend oil	用零售调和油煎炸	加工	短语
+roasted in rapeseed oil	用菜籽油烤	加工	短语
+stir-fried in corn oil	用玉米油炒	加工	短语
+stir-fried in rapeseed oil	用菜籽油炒	加工	短语
+stir-fried with vegetables	与蔬菜同炒	加工	短语
+poached in milk	牛奶水波煮	加工	短语
+made with whole milk	用全脂牛奶制作	加工	短语
+made with skimmed milk	用脱脂牛奶制作	加工	短语
+made with semi-skimmed milk	用半脱脂牛奶制作	加工	短语
+made with cook-in sauce	用焖煮酱制作	加工	短语
+made with lean beef	用瘦牛肉制作	加工	短语
+made up with semi-skimmed milk	用半脱脂牛奶冲调	加工	短语
+made up with skimmed milk	用脱脂牛奶冲调	加工	短语
+made up with whole milk	用全脂牛奶冲调	加工	短语
+made up with water	用水冲调	加工	短语
+made up	冲调	加工	单词
+with whole milk	加全脂牛奶	配餐	短语
+with semi-skimmed milk	加半脱脂牛奶	配餐	短语
+with skimmed milk	加脱脂牛奶	配餐	短语
+with vegetable oil	用植物油	加工	短语
+with butter	加黄油	配餐	短语
+with butter ghee	加酥油（ghee）	配餐	短语
+with rapeseed oil	加菜籽油	配餐	短语
+with olive oil	加橄榄油	配餐	短语
+with egg	加蛋	配餐	短语
+with rice	配米饭	配餐	短语
+with cream	含奶油	配餐	短语
+with fruit	含水果	配餐	短语
+with fruit and/or nuts	含水果和/或坚果	配餐	短语
+without nuts	不含坚果	配餐	短语
+with mayonnaise	加蛋黄酱	配餐	短语
+with white sauce	加白酱	配餐	短语
+with tinned tomatoes	加番茄罐头	配餐	短语
+with pie filling	含派馅	配餐	短语
+with butter icing	黄油糖霜	配餐	短语
+with bun	带面包	配餐	短语
+with skin	带皮	部位	短语
+with added fibre	添加膳食纤维	营养	短语
+'with added fibre'	添加膳食纤维	营养	短语
+in batter	裹面糊	加工	短语
+in crumbs	裹碎屑	加工	短语
+in breadcrumbs	裹面包屑	加工	短语
+in flour	裹面粉	加工	短语
+in tomato sauce	番茄酱汁	加工	短语
+in sweet sauce	甜酱汁	加工	短语
+in black bean sauce	豆豉酱	加工	短语
+in brine	盐水浸	加工	短语
+canned in juice	果汁罐装	加工	短语
+canned in brine	盐水罐装	加工	短语
+canned in tomato sauce	番茄酱罐装	加工	短语
+canned in water	水罐装	加工	短语
+canned in sunflower oil	葵花籽油罐装	加工	短语
+canned in olive oil	橄榄油罐装	加工	短语
+canned spray	罐装喷雾	包装	短语
+pasteurised	巴氏杀菌	加工	单词
+UHT	UHT 灭菌	加工	单词
+reheated	重新加热	加工	单词
+re-heated	重新加热	加工	单词
+pot-roasted	锅烤	加工	单词
+pressure cooked	高压烹煮	加工	短语
+slow cooked	慢炖	加工	短语
+deep-fried	深油炸	加工	单词
+dry-fried	干煎	加工	单词
+barbecued	炭烤	加工	单词
+baked/grilled	烤制/烧烤	加工	短语
+grilled/baked	烧烤/烤制	加工	短语
+roasted/grilled	烘烤/烧烤	加工	短语
+grilled rare	烧烤至三分熟	加工	短语
+grilled medium-rare	烧烤至五分熟	加工	短语
+grilled well-done	烧烤至全熟	加工	短语
+roasted medium-rare	烤至五分熟	加工	短语
+roasted well-done	烤至全熟	加工	短语
+roasted well done	烤至全熟	加工	短语
+roasted and salted	烘烤加盐	加工	短语
+baked without sugar	无糖烘烤	加工	短语
+baked with sugar	加糖烘烤	加工	短语
+coated in breadcrumbs	裹面包屑	加工	短语
+coated in batter	裹面糊	加工	短语
+coated in crumbs	裹碎屑	加工	短语
+not coated	未裹层	加工	短语
+not filled	无馅	加工	短语
+cream filled	奶油夹心	加工	短语
+chocolate covered	裹巧克力	加工	短语
+fully coated with chocolate	全裹巧克力	加工	短语
+half coated in chocolate	半裹巧克力	加工	短语
+chocolate flavoured	巧克力味	风味	短语
+assorted flavours	多种口味	风味	短语
+sweet and sour	糖醋	风味	短语
+tomato based	番茄基	加工	短语
+sour-cream based	酸奶油基	加工	短语
+infusion	冲泡	加工	单词
+undiluted	未稀释	加工	单词
+as served	按供应状态	计量	短语
+from steakhouse	牛排馆供应	加工	短语
+from takeaway fish and chip shops	来自外卖炸鱼薯条店	加工	短语
+from fast food outlets	来自快餐店	加工	短语
+takeaway and restaurant	外卖与餐厅	加工	短语
+retail and takeaway	零售与外卖	加工	短语
+standard	标准	分级	单词
+luxury	高档	描述	单词
+extra trimmed	额外修整	部位	短语
+fat trimmed	修去脂肪	部位	短语
+ends trimmed	修去两端	加工	短语
+dressed	已整理	加工	单词
+soaked	浸泡	加工	单词
+tender	嫩	描述	单词
+tough	老硬	描述	单词
+unripe	未成熟	描述	单词
+ripe	成熟	描述	单词
+young	嫩	描述	单词
+old	老	描述	单词
+baby	嫩	描述	单词
+king	大号	描述	单词
+sea	海	描述	单词
+back	背部	部位	单词
+hand	手部（前腿）	部位	单词
+individual	单个	描述	单词
+portions	块	部位	单词
+moist	湿润	描述	单词
+smooth	细滑	描述	单词
+crusty	脆皮	描述	单词
+rich	浓郁	风味	单词
+fine	细	描述	单词
+single	单倍	描述	单词
+double	双倍	描述	单词
+summer	夏季	描述	单词
+winter	冬季	描述	单词
+summer and autumn	夏秋季	描述	短语
+winter and spring	冬春季	描述	短语
+Channel islands	海峡群岛	产地	短语
+Irish	爱尔兰式	菜式	单词
+American	美式	菜式	单词
+American style	美式	菜式	短语
+Swiss style	瑞士式	菜式	短语
+Swiss	瑞士	产地	单词
+West Indian	西印度式	菜式	短语
+Alaskan	阿拉斯加	产地	单词
+strong	浓	风味	单词
+weak	淡	风味	单词
+carbonated	碳酸	加工	单词
+low alcohol	低酒精度	描述	短语
+alcohol-free	无酒精	描述	短语
+extra strong	特烈	描述	短语
+high strength	高酒精度	描述	短语
+low-medium strength	中低酒精度	描述	短语
+best	特酿	描述	单词
+diet	减肥型	描述	单词
+sparkling	起泡	风味	单词
+rose	桃红	风味	单词
+virtually fat free	几乎无脂	营养	短语
+virtually fat free/diet	几乎无脂/减肥型	营养	短语
+full fat	全脂	营养	短语
+half fat	半脂	营养	短语
+skimmed	脱脂	营养	单词
+semi-skimmed	半脱脂	营养	单词
+spreadable	可涂抹	描述	单词
+low fat (26-39%)	低脂（26-39%）	营养	短语
+reduced fat (41-62%)	减脂（41-62%）	营养	短语
+reduced fat (62-75%)	减脂（62-75%）	营养	短语
+polyunsaturated	多不饱和	营养	单词
+not polyunsaturated	非多不饱和	营养	短语
+non-dairy alternative to milk	非乳制牛奶替代品	食品	短语
+extra lean	特瘦	营养	短语
+98-99% beef	98-99% 牛肉	描述	短语
+wholewheat	全麦	食品	单词
+wholegrain	全谷物	食品	单词
+wheatgerm	麦胚	食品	单词
+self raising	自发	加工	短语
+bread/strong	面包用/高筋	食品	短语
+malted wheat	麦芽小麦	食品	短语
+puffed wheat	膨化小麦	食品	短语
+wheat biscuits	小麦饼干	食品	短语
+Weetabix type	维他麦（Weetabix）型	食品	短语
+cornflakes	玉米脆片	食品	单词
+Porridge oats	燕麦粥用燕麦片	食品	短语
+digestive	消化饼干	食品	单词
+cookies	曲奇	食品	单词
+bakewell	贝克韦尔（bakewell）	食品	单词
+sponge	海绵蛋糕	食品	单词
+shortcrust	酥皮	食品	单词
+puff or shortcrust pastry	千层酥皮或酥皮	食品	短语
+flaky/puff	千层酥皮	食品	短语
+flaky	千层酥	食品	单词
+filo	薄酥皮（filo）	食品	单词
+choux	泡芙酥皮	食品	单词
+pastry top and bottom	上下酥皮	食品	短语
+one crust	单层酥皮	食品	短语
+single crust	单层酥皮	食品	短语
+double crust	双层酥皮	食品	短语
+dairy	乳制品	食品	单词
+meat	肉	部位	单词
+fish	鱼	食品	单词
+fat	脂肪	部位	单词
+skin	皮	部位	单词
+ox	牛	部位	单词
+pig	猪	部位	单词
+calf	小牛	部位	单词
+human	人	描述	单词
+white	白	描述	单词
+plain	原味	风味	单词
+dry	干	风味	单词
+soft	软质	描述	单词
+hard	硬质	描述	单词
+mixed	混合	描述	单词
+split	分瓣	加工	单词
+dark	深色	描述	单词
+icing	糖霜	食品	单词
+glace	糖渍	加工	单词
+candied	糖渍	加工	单词
+fondant	翻糖	食品	单词
+Royal	皇家糖霜	食品	单词
+Demerara	德梅拉拉糖	食品	单词
+golden	金色	描述	单词
+sherbert	果味粉糖	食品	单词
+chew sweets	软糖	食品	短语
+spare ribs	猪肋排	部位	短语
+loin chops	腰排	部位	短语
+loin steaks	腰肉排	部位	短语
+loin joint	腰肉整块	部位	短语
+loin medallions	腰肉圆排	部位	短语
+sirloin steak	西冷牛排	部位	短语
+sirloin joint	西冷整块	部位	短语
+fillet steak	里脊牛排	部位	短语
+fillet medallions	里脊圆排	部位	短语
+half fillet	半片里脊	部位	短语
+fore-rib/rib-roast	前肋/肋烤	部位	短语
+silverside	银边肉	部位	单词
+topside	臀腿肉	部位	单词
+stewing steak	炖煮用牛排	部位	短语
+stewing	炖煮用	部位	单词
+braising steak	焖煮用牛排	部位	短语
+best end neck cutlets	颈背肉排	部位	短语
+neck fillet	颈肉里脊	部位	短语
+chump chops	臀肉排	部位	短语
+chump steaks	臀肉排	部位	短语
+leg joint	腿肉整块	部位	短语
+leg chops	腿排	部位	短语
+leg steaks	腿肉排	部位	短语
+leg quarter	后腿四分之一	部位	短语
+wing quarter	翅腿四分之一	部位	短语
+half knuckle	半肘	部位	短语
+half bladeside	半片肩胛肉	部位	短语
+shoulder joint	肩肉整块	部位	短语
+shoulder joint (collar)	肩肉整块（collar）	部位	短语
+shoulder chops (collar)	肩排（collar）	部位	短语
+shoulder steaks (collar)	肩肉排（collar）	部位	短语
+belly joint/slices	腹肉整块/切片	部位	短语
+streaky	腹肉	部位	单词
+middle	中段	部位	单词
+rack of	整排	部位	短语
+escalope	薄肉片（escalope）	部位	单词
+drumsticks	琵琶腿	部位	单词
+thighs	大腿肉	部位	单词
+Chicken wings	鸡翅	部位	短语
+crackling	猪皮脆	部位	单词
+gammon joint	腌猪腿整块	部位	短语
+gammon rashers	腌猪腿片	部位	短语
+self-basting	自淋汁	加工	单词
+white fish	白鱼	食品	短语
+slices	切片	加工	单词
+fillets	鱼片	部位	单词
+oven ready	烤箱即食	加工	短语
+fine cut	细切	加工	短语
+straight cut	直切	加工	短语
+crinkle cut	波纹切	加工	短语
+thick cut	粗切	加工	短语
+packet mix	袋装预拌粉	包装	短语
+twin pot	双杯装	包装	短语
+soft scoop	软质勺取	描述	短语
+ambient	常温	包装	单词
+freshly squeezed	鲜榨	加工	短语
+semi-dried	半干	加工	短语
+smoked (cold-smoked)	冷熏	加工	短语
+butter and salt added	加黄油和盐	加工	短语
+egg fried	蛋炒	加工	短语
+cheese topping	奶酪顶层	加工	短语
+stuffed with vegetables	蔬菜馅	加工	短语
+stuffed with rice	米饭馅	加工	短语
+cream of	奶油	风味	短语
+Christmas	圣诞	描述	单词
+whole and tomato	整粒加番茄	食品	短语
+whole/masoor	整粒/红扁豆	食品	短语
+red/masoor dahl	红扁豆达尔	食品	短语
+red/masoor dahl and tomato	红扁豆达尔加番茄	食品	短语
+mung bean dahl and tomato	绿豆达尔加番茄	食品	短语
+chick pea dahl and spinach	鹰嘴豆达尔加菠菜	食品	短语
+pigeon pea dahl	木豆达尔	食品	短语
+potato and pea	马铃薯豌豆	食品	短语
+cabbage and potato	卷心菜马铃薯	食品	短语
+cabbage and pea	卷心菜豌豆	食品	短语
+cauliflower and potato	花椰菜马铃薯	食品	短语
+potato and cauliflower	马铃薯花椰菜	食品	短语
+spinach and potato	菠菜马铃薯	食品	短语
+cheese and egg	奶酪蛋	食品	短语
+cheese and mushroom	奶酪蘑菇	食品	短语
+egg and potato	蛋马铃薯	食品	短语
+onion and potato	洋葱马铃薯	食品	短语
+lentil and tomato	小扁豆番茄	食品	短语
+tomato and onion	番茄洋葱	食品	短语
+mixed nuts with egg	混合坚果加蛋	食品	短语
+Broccoli in cheese sauce	奶酪酱西兰花	食品	短语
+Cauliflower in white sauce	白酱花椰菜	食品	短语
+Leeks in cheese sauce	奶酪酱韭葱	食品	短语
+Cauliflower cheese	奶酪花椰菜	食品	短语
+Okra with tomatoes and onion	秋葵番茄洋葱	食品	短语
+Rice and black-eye beans	米饭黑眼豆	食品	短语
+Rice and pigeon peas	米饭木豆	食品	短语
+Rice and red kidney beans	米饭红芸豆	食品	短语
+Rice and split peas	米饭分瓣豌豆	食品	短语
+Blackberry and apple	黑莓苹果	食品	短语
+Vegetable stir fry mix	炒菜蔬菜混合料	食品	短语
+mushroom and vegetable varieties	蘑菇蔬菜多种口味	食品	短语
+including chicken	含鸡肉	食品	短语
+twists	螺旋	描述	单词
+fusilli	螺旋意面	食品	单词
+chapati	恰巴提	食品	单词
+Chapatis	恰巴提	食品	单词
+green and brown	绿褐两色	描述	短语
+new and salad	新马铃薯与沙拉马铃薯	描述	短语
+soft/easy peelers	易剥皮柑橘	食品	短语

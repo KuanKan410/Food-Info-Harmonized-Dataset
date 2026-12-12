@@ -1,0 +1,500 @@
+9011001	Arrowroot
+9011002	Barley, pearl, raw
+9011003	Barley, pearl, boiled
+9011006	Buckwheat, groats
+9011011	Cornmeal, sifted
+9011016	Flour, millet, foxtail
+9011021	Flour, rice
+9011023	Sago, raw
+9011027	Tapioca, raw
+9011230	Pastries, Asian
+9011444	Rice, egg fried, takeaway
+9011450	Pasta, plain, fresh, boiled
+9011459	Chapatis, made without fat
+9011462	Bread, malt, fruited
+9011526	Gateau, chocolate based, frozen
+9011527	Cake, chocolate fudge
+9011530	Gateau, fruit, frozen
+9011532	Cake, sponge, with dairy cream and jam, frozen
+9011541	Muffins, English style, white
+9011542	Muffins, English style, white, toasted
+9011544	Scotch pancakes, retail
+9011548	Pie, lemon meringue, retail
+9011715	Pasta, egg, white, dried, raw
+9011716	Pasta, white, dried, raw
+9011717	Pasta shapes, coloured, flavoured, dried, raw
+9011718	Pasta, wholewheat, spaghetti, dried, raw
+9011719	Noodles, egg, dried, raw
+9011720	Pasta, white,  twists, fusilli, dried, boiled in unsalted water
+9011721	Pasta, white, twists, fusilli, dried, boiled in salted water
+9011722	Pasta, white, spaghetti, dried, boiled in unsalted water
+9011723	Pasta, wholewheat, spaghetti, dried, boiled in unsalted water
+9011724	Noodles, egg, medium, dried, boiled in unsalted water
+9011725	Noodles, rice, fine, dried, boiled in unsalted water
+9011726	Pasta, egg, fresh, raw
+9011727	Pasta, egg, white, tagliatelle, fresh, boiled in unsalted water
+9011728	Pasta, egg, fresh, filled with cheese only, boiled in unsalted water
+9011729	Pasta, egg, fresh, filled with cheese and tomato, boiled in unsalted water
+9011730	Pasta, egg, fresh, filled with mushrooms, boiled in unsalted water
+9011731	Pasta, egg, fresh, filled with green vegetables/herbs and cheese, boiled in unsalted water
+9011732	Pasta, egg, fresh, filled with meat, boiled in unsalted water
+9011734	Pasta and sauce mixes, dried, raw
+9011735	Pasta, spaghetti, canned, in tomato sauce
+9011736	Pasta, ravioli, meat filling, canned in tomato sauce
+9011737	Muffins, American, chocolate, retail
+9011738	Muffins, American, not chocolate, retail
+9011739	Jaffa cakes
+9011740	Cake bars, chocolate
+9011742	Breakfast cereal, cornflakes, fortified
+9011745	Breakfast cereal, cornflakes, unfortified
+9011746	Breakfast cereal, cornflakes, crunchy / honey nut coated, fortified
+9011749	Breakfast cereal, cornflakes, frosted, fortified
+9011750	Breakfast cereal, rice, toasted/crisp, fortified
+9011753	Breakfast cereal, rice, chocolate flavoured, fortified
+9011754	Breakfast cereal, Ricicles, Kellogg's
+9011755	Breakfast cereal, honey loops and hoops, including Honey and Nut Cheerios, fortified
+9011756	Breakfast cereal, puffed wheat, unfortified
+9011757	Breakfast cereal, puffed wheat, honey coated, fortified
+9011760	Breakfast cereal, malted flake, fortified
+9011761	Breakfast cereal, malted wheat, fortified
+9011762	Breakfast cereal, wheat and multigrain, chocolate flavoured, fortified
+9011763	Breakfast cereal, bran flakes, fortified
+9011767	Breakfast cereal, bran type cereal, fortified
+9011773	Breakfast cereal, wheat biscuits, Weetabix type, fortified
+9011774	Breakfast cereal, wheat biscuits, Weetabix type, unfortified
+9011775	Breakfast cereal, shredded wheat type, unfortified
+9011777	Breakfast cereal, shredded wheat type with fruit, unfortified
+9011778	Breakfast cereal, Shredded Wheat, honey nut, Nestle
+9011779	Breakfast cereal, fruit and fibre type, fortified
+9011780	Muesli, Swiss style, unfortified
+9011781	Muesli, Swiss style, no added sugar or salt, unfortified
+9011788	Porridge oats, unfortified
+9011789	Porridge oats, unfortified, cooked, made up with semi-skimmed milk
+9011792	Breakfast cereal, instant hot oat, plain, raw, fortified
+9011793	Breakfast cereal, oat, instant, plain, fortified, cooked, made up with semi-skimmed milk
+9011795	Breakfast cereal, Oat, instant, flavoured, unfortified, made up with semi-skimmed milk
+9011796	Biscuits, short, sweet
+9011797	Biscuits, semi-sweet
+9011798	Biscuits, ginger nuts
+9011799	Biscuits, digestive, plain
+9011800	Wafers, plain ice cream wafers, not filled
+9011801	Biscuits, plain, reduced fat
+9011802	Shortbread
+9011803	Biscuits, digestive, with oats, plain
+9011804	Biscuits, jam filled
+9011805	Fig Rolls
+9011806	Biscuits, short or sweet, half coated in chocolate
+9011807	Biscuits, digestive, half coated in chocolate
+9011808	Biscuits, iced
+9011809	Biscuits, fully coated with chocolate
+9011810	Biscuits, fully coated with chocolate, with cream
+9011811	Biscuits, fully coated with chocolate, with marshmallow
+9011812	Chocolate covered wafer biscuit
+9011813	Biscuits, sandwich, cream
+9011814	Flapjacks, retail
+9011815	Biscuits, cookies, chocolate chip, standard
+9011816	Biscuits, cookies, chocolate chip, American style
+9011818	Cereal bars, with fruit and/or nuts, with chocolate, unfortified
+9011819	Cereal bars, with fruit and/or nuts, no chocolate, unfortified
+9011820	Cream crackers
+9011821	Biscuits, cheese flavoured
+9011822	Crispbread, rye
+9011823	Oatcakes, plain, retail
+9011824	Cheese straws/twists, retail
+9011825	Minibreads, toasted, retail
+9011826	Breadsticks, plain
+9011827	Scones, plain, retail
+9011828	Iced buns, retail
+9011829	Cake, fruit, retail
+9011830	Cake, chocolate, with filling and icing, retail
+9011831	Cake, sponge, with jam and butter cream, retail
+9011832	Cake, sponge, soft iced, retail
+9011833	Cake, loaf, retail
+9011834	Cake, Swiss rolls, chocolate covered and filled, retail
+9011835	Cake, battenberg, retail
+9011836	Cake, carrot, iced, retail
+9011837	Shortcake, caramel, chocolate covered, retail
+9011838	Eccles cakes, retail
+9011839	Cakes, fancy iced, individual, retail
+9011840	Cakes from 'healthy eating' ranges
+9011841	Pastries, Danish, retail
+9011842	Pastries, Greek, baklava, retail
+9011843	Pastries, cream filled, retail
+9011844	Pastries, chocolate eclairs, cream filled, retail
+9011845	Tarts, bakewell, iced, retail
+9011846	Jam tarts, retail
+9011847	Pie, fruit, individual, retail
+9011848	Mince pies, retail
+9011849	Doughnuts, with jam
+9011850	Doughnuts, ring, iced
+9011851	Pastry, shortcrust, retail, uncooked
+9011852	Pastry, flaky/puff, retail, uncooked
+9011853	Pastry, shortcrust, retail, cooked
+9011854	Pastry, flaky/puff, retail, cooked
+9011855	Pastry, filo, retail, uncooked
+9011856	Pastry, filo, retail, cooked
+9011857	Rice, white, basmati, raw
+9011858	Rice, white, basmati, boiled in unsalted water
+9011859	Rice, white, basmati, easy cook, raw
+9011860	Rice, white, basmati, easy cook, boiled in unsalted water
+9011861	Rice, white, long grain, raw
+9011862	Rice, white, long grain, boiled in unsalted water
+9011863	Rice, white, long grain, easy cook, raw
+9011864	Rice, white, long grain, easy cook, boiled in unsalted water
+9011865	Rice, white, pudding, raw
+9011866	Rice, brown, basmati, raw
+9011867	Rice, brown, basmati, boiled in unsalted water
+9011868	Rice, brown, wholegrain, raw
+9011869	Rice, brown, wholegrain, boiled in unsalted water
+9011870	Rice, brown, easy cook, raw
+9011871	Rice, brown, easy cook, boiled in unsalted water
+9011872	Rice, wild, raw
+9011873	Rice, wild, boiled in unsalted water
+9011874	Rice, Thai fragrant, raw
+9011875	Rice, Thai fragrant, boiled in unsalted water
+9011876	Rice, red, raw
+9011877	Red rice, boiled in unsalted water
+9011878	Rice, white, Italian Arborio risotto, raw
+9011879	"Rice, white, Italian ""Arborio"" risotto, boiled in unsalted water"
+9011880	Rice, savoury, including chicken, beef, mushroom and vegetable varieties, dried, uncooked
+9011881	Rice, savoury, including chicken, beef, mushroom and vegetable varieties, dried, cooked
+9011884	"Rice, ready-cooked, ""plain"", re-heated"
+9011885	Rice, egg fried, ready cooked, re-heated, retail, not takeaway
+9011886	Flour, wheat, white, plain, soft
+9011887	Flour, wheat, bread/strong, white
+9011888	Flour, wheat, white, self raising
+9011889	Flour, wheat, wholemeal
+9011890	Flour, wheat, wholemeal, bread/strong
+9011891	Flour, wheat, wholemeal, self raising
+9011892	Flour, wheat, brown
+9011893	Flour, wheat, brown, bread/strong
+9011894	Flour, chapati, white
+9011895	Flour, chapati, brown
+9011896	Flour, gram
+9011897	Flour, rye
+9011898	Flour, soya
+9011899	Flour, gari (cassava flour)
+9011901	Couscous, plain, raw
+9011902	Couscous, plain, cooked
+9011903	Semolina, raw
+9011904	Wheat, bulgur, raw
+9011905	Polenta, hydrated, raw
+9011906	Bran, wheat
+9011907	Wheatgerm
+9011910	Bread, naan, peshwari naan, takeaway and retail
+9011911	Puri, homemade
+9011912	Mooli paratha, homemade
+9011913	Gajjeralla
+9011915	Sevyian, homemade
+9011916	Cake rusks
+9011919	Strudel, fruit filled, retail, frozen
+9011920	Pie, apple, pastry, double crust, deep filled, retail
+9011921	Pie, apple, pastry, double crust, retail
+9011922	Pancakes (served with crispy duck), pancakes only, takeaway
+9011923	Bread, white, crusty bloomer, unsliced, fresh, large
+9011925	Tortilla, wheat, soft
+9011936	Pizza, cheese and tomato, retail
+9011937	Bread, garlic and herb, retail
+9011938	Breakfast cereal, crunchy clusters type, without nuts, unfortified
+9011939	Breakfast cereal, crunchy/crispy muesli type cereal, with nuts, unfortified
+9011940	Rusks
+9011941	Noodles, egg, fine, dried, boiled in unsalted water
+9011942	Noodles, egg, thick, dried, boiled in unsalted water
+9011947	Bread, seeded
+9011948	Currant buns, toasted
+9011951	Bannocks, made with wheat flour, homemade
+9011952	Biscuits, gingernut, homemade
+9011954	Macaroni cheese, homemade
+9011955	Sandwich, white bread, bacon, lettuce and tomato
+9011956	Cake, sponge, homemade
+9011957	Cake, sponge, fatless, homemade
+9011958	Scones, plain, homemade
+9011959	Pancakes, savoury, made with semi-skimmed milk, homemade
+9011960	Yorkshire pudding, made with semi-skimmed milk, homemade
+9011961	Pastry, wholemeal, cooked, homemade
+9011962	Dumplings, homemade
+9011963	Sandwich, white bread, cheddar cheese and pickle
+9011964	Sandwich, white bread, chicken salad
+9011965	Sandwich, white bread, ham salad
+9011966	Sandwich, white bread, egg mayonnaise
+9011967	Sandwich, white bread, tuna mayonnaise
+9011968	Rice, pilau, plain, homemade
+9011969	Bread, ciabatta
+9011970	Bagels, plain
+9011971	Bread, brown, average
+9011972	Bread, malted wheat
+9011973	Bread, naan, retail
+9011974	Bread, pitta, white
+9011975	Bread, wheatgerm
+9011976	Bread, white, Danish style
+9011977	Bread, white, farmhouse or split tin
+9011978	Bread, white, French stick
+9011979	Bread, white, premium
+9011980	Bread, white, sliced
+9011981	Bread, wholemeal, average
+9011982	Bread, wholemeal, toasted
+9011983	Bread rolls, brown, soft
+9011984	Bread rolls, malted wheat
+9011985	Bread rolls, white, crusty
+9011986	Bread rolls, wholemeal
+9011987	Chapatis, made with fat, retail
+9011988	Croissants
+9011989	Crumpets, toasted
+9011990	Cakes, crispie, homemade
+9011991	Cake, fruit, rich, iced, homemade
+9011992	Pastry, cheese, shortcrust, homemade
+9011993	Scones, fruit, retail
+9011994	Crumble, fruit, wholemeal, homemade
+9011995	Quiche, cheese and egg, wholemeal, homemade
+9011997	Cheese and onion rolls, pastry, retail
+9011998	Papadums, takeaway
+9011999	Risotto, plain, homemade
+9012038	Milk, human, colostrum
+9012039	Milk, human, transitional
+9012112	Cream, half, fresh
+9012132	Cheese, Caerphilly
+9012152	Cheese, Derby
+9012164	Cheese, Gruyere
+9012173	Cheese, processed, smoked
+9012174	Cheese, Quark
+9012175	Cheese, Red Windsor
+9012176	Cheese, Ricotta
+9012177	Cheese, Roquefort
+9012178	Cheese, Sage Derby
+9012181	Cheese, Stilton, white
+9012184	Yogurt, whole milk, plain
+9012232	Fruit fool, homemade
+9012237	Jelly, made with water
+9012240	Jelly, made with skimmed milk
+9012307	Milk, skimmed, pasteurised, average
+9012308	Milk, skimmed, pasteurised, summer
+9012309	Milk, skimmed, pasteurised, winter
+9012313	Milk, semi-skimmed, pasteurised, average
+9012314	Milk, semi-skimmed, UHT
+9012320	Milk, whole, UHT
+9012321	Milk, Channel Islands, whole, pasteurised
+9012322	Milk, Channel islands, whole, summer
+9012323	Milk, Channel islands, whole, winter
+9012324	Milk, evaporated, light
+9012326	Milk, flavoured, pasteurised, strawberry, banana
+9012327	Milkshake, thick, takeaway
+9012328	Milk, goats, pasteurised
+9012329	Milk, sheeps, raw
+9012332	Cream, fresh, single
+9012333	Cream, fresh, whipping
+9012334	Cream, fresh, double, including Jersey cream
+9012335	Creme fraiche, full fat
+9012336	Creme fraiche, half fat
+9012337	Cream, dairy, extra thick (24% fat)
+9012338	Cream, dairy, UHT, canned spray, 85% cream
+9012339	Cream, dairy, UHT, half fat, canned spray
+9012342	Cream substitute, double
+9012344	Cheese, Brie, with outer rind removed
+9012345	Cheese, Camembert
+9012346	Cheese, Cheddar, English
+9012348	Cheese, Cheddar type, half fat
+9012354	Cheese, Danish blue
+9012355	Cheese, Edam
+9012357	Cheese, goats milk, full fat, soft, white rind
+9012358	Cheese, Gouda
+9012360	Cheese, Mozzarella, fresh
+9012367	Cheese, Stilton, blue
+9012368	Cheese, white, average
+9012372	Fromage frais, virtually fat free, fruit
+9012373	Lassi, sweetened
+9012375	Yogurt, whole milk, fruit
+9012377	Yogurt, Greek style, fruit
+9012379	Yogurt, low fat, plain
+9012380	Yogurt, low fat, fruit
+9012384	Ice cream bars/choc ices, non-dairy, with chocolate flavoured coating
+9012385	Ice cream desserts, frozen
+9012389	Lollies, with real fruit juice
+9012390	Lollies, containing ice-cream
+9012393	Sorbet, fruit
+9012394	Pie, banoffee
+9012395	Cheesecake, fruit, frozen
+9012397	Creme caramel, retail
+9012398	Desserts, dairy, chocolate
+9012401	Mousse, chocolate, low fat
+9012402	Mousse, fruit
+9012405	Profiteroles with sauce, frozen
+9012408	Torte, fruit
+9012409	Trifle, fruit, retail
+9012418	Milk, semi-skimmed, pasteurised, summer and autumn
+9012419	Milk, semi-skimmed, pasteurised, winter and spring
+9012461	Tarts, custard, individual
+9012467	Sambar, homemade
+9012468	Urad dahl, homemade
+9012472	Pilau, vegetable, homemade
+9012475	Pavlova, toffee/chocolate, no fruit
+9012476	Tiramisu
+9012482	Ice cream, virtually fat free alternative
+9012485	Cheese, Red Leicester
+9012486	Cheese, White Cheshire
+9012487	Cheese, Double Gloucester
+9012488	Cheese, Lancashire
+9012489	Cheese, Wensleydale
+9012490	Cheese, Mascarpone
+9012491	Cheese, Brie, rind only
+9012492	Cheese, Port Salut, St Paulin type
+9012493	Cheese, Emmental
+9012494	Cheese, Dolcelatte, rind removed
+9012495	Cheese, Paneer
+9012496	Cheese, Halloumi
+9012497	Fat spread, low fat (26-39%), not polyunsaturated, including dairy type
+9012498	Fat spread, low fat (26-39%), not polyunsaturated, with olive oil
+9012499	Fat spread, low fat (26-39%), polyunsaturated
+9012500	Baking fat and margarine (75-90% fat), hard block
+9012501	Cooking fat, compound, not polyunsaturated
+9012502	Ghee made from vegetable oil
+9012503	Fat spread, reduced fat (41-62%), polyunsaturated
+9012504	Fat spread, reduced fat (41-62%), not polyunsaturated
+9012505	Fat spread, reduced fat (41-62%), not polyunsaturated, with olive oil
+9012506	Fat spread, reduced fat (62-75%), not polyunsaturated
+9012507	Cornetto type ice cream cone
+9012508	Ice cream, dairy, vanilla, soft scoop
+9012509	Ice cream, non dairy, vanilla, soft scoop
+9012510	Ice cream bars/choc ices, chocolate coated, luxury
+9012511	Ice cream, dairy, luxury, with chocolate/caramel
+9012512	Milk, 1% fat, pasteurised
+9012513	Milk drink, fermented, with probiotics
+9012514	Pudding, rice, homemade, with semi-skimmed milk
+9012515	Yogurt, whole milk, twin pot, not fruit
+9012516	Jelly, sugar free, made with water
+9012517	Meringue, homemade
+9012518	Chocolate nut sundae
+9012519	Custard, made up with semi-skimmed milk
+9012520	Milk, condensed, whole, sweetened
+9012521	Milk, skimmed, dried, fortified
+9012522	Milk, evaporated, whole
+9012523	Milk, soya, non-dairy alternative to milk, sweetened, fortified
+9012524	Milk, soya, non-dairy alternative to milk, unsweetened, fortified
+9012525	Cheese, Feta
+9012526	Cheese, Parmesan, fresh
+9012527	Cheese, processed, plain
+9012528	Fromage frais, virtually fat free, natural
+9012530	Yogurt, whole milk, infant, fruit flavour
+9012531	Yogurt, whole milk, twin pot, thick and creamy with fruit
+9012532	Yogurt, virtually fat free/diet, fruit
+9012533	Yogurt, virtually fat free/diet, plain
+9012534	Fromage frais, fruit, children's, fortified
+9012535	Milk, flavoured, pasteurised, chocolate
+9012536	Milk, human, mature
+9012537	Cheese spread, plain, reduced fat
+9012538	Cheese, spreadable, medium fat, soft, white
+9012539	Cheese, cottage, plain
+9012540	Cheese spread, plain
+9012541	Cheese, spreadable, soft white, low fat
+9012542	Cheesecake, fruit, individual
+9012543	Custard, ready to eat, canned and tetra-pak
+9012544	Cream substitute, single
+9012545	Cocoa powder
+9012546	Coffeemate, whitener powder
+9012547	Tzatziki
+9012548	Cheese, Cheddar type, '30% less fat'
+9012549	Cheese, processed, slices, reduced fat
+9012550	Cheese, cottage, plain, reduced fat
+9012551	Cheese, spreadable, full fat, soft, white
+9012552	Pavlova, with fruit and cream
+9012553	Pudding, rice, canned, low fat
+9012554	Milk, skimmed, UHT
+9012555	Yogurt, Greek style, plain
+9012556	Banana split, homemade
+9012557	Blancmange, homemade
+9012560	Pie, cheese and potato, homemade
+9012561	Cheese pudding, homemade
+9012562	Cheesecake, homemade
+9012563	Cocoa powder, made up with semi-skimmed milk
+9012564	Cocoa powder, made up with skimmed milk
+9012565	Cocoa powder, made up with whole milk
+9012566	Complan powder, savoury, made up with water
+9012567	Complan powder, sweet, made up with water
+9012568	Complan powder, sweet, made up with semi-skimmed milk
+9012569	Complan powder, sweet, made up with skimmed milk
+9012570	Complan powder, sweet, made up with whole milk
+9012571	Crème caramel, homemade
+9012572	Custard, confectioners'
+9012573	Custard, egg
+9012574	Custard, made up with skimmed milk
+9012575	Custard, made up with whole milk
+9012580	Pudding, rice, canned
+9012581	Ice cream with cone, non-dairy, vanilla
+9012582	Ice cream with wafers, non-dairy, vanilla
+9012583	Instant dessert powder, made up with skimmed milk
+9012584	Instant dessert powder, made up with whole milk
+9012585	Meringue, with cream, homemade
+9012589	Milk shake, powder, made up with semi-skimmed milk
+9012590	Milk shake, powder, made up with skimmed milk
+9012591	Milk shake, powder, made up with whole milk
+9012592	Cream, fresh, clotted
+9012593	Sauce, cheese, packet mix, dry
+9012594	Peach melba, homemade
+9012595	Raita, yogurt and gram flour, homemade
+9012596	Milk, whole, pasteurised, average
+9012597	Milk, whole, pasteurised, winter and spring
+9012598	Milk, whole, pasteurised, summer and autumn
+9012600	Trifle, homemade
+9012601	Trifle, with Dream Topping
+9012602	Welsh rarebit, homemade
+9012603	Welsh rarebit, wholemeal, homemade
+9012604	Cheese, hard, average
+9012605	Knickerbocker glory, homemade
+9012606	Kulfi, homemade
+9012607	Pudding, rice, homemade, with skimmed milk
+9012608	Pudding, rice, homemade, with whole milk
+9012609	Yogurt, soya, non-dairy alternative to yogurt, fruit, fortified
+9012814	Eggs, duck, boiled and salted
+9012815	Eggs, quail, whole, raw
+9012816	Eggs, turkey, whole, raw
+9012904	Yogurt, low fat, hazelnut
+9012905	Yogurt, low fat, toffee
+9012920	Eggs, duck, whole, raw
+9012936	Quiche, Lorraine, shortcrust pastry, retail
+9012937	Eggs, chicken, whole, raw
+9012938	Eggs, chicken, white, raw
+9012939	Eggs, chicken, yolk, raw
+9012940	Eggs, chicken, whole, boiled
+9012941	Eggs, chicken, white, boiled
+9012942	Eggs, chicken, yolk, boiled
+9012943	Eggs, chicken, whole, poached
+9012944	Eggs, chicken, whole, fried in sunflower oil
+9012945	Eggs, chicken, scrambled, with semi-skimmed milk
+9012946	Omelette, plain, homemade
+9012947	Omelette, cheese, homemade
+9012948	Quiche, cheese and egg, homemade
+9012949	Quiche, vegetable, retail
+9012950	Egg fu yung
+9012951	Macaroon, homemade
+9012952	Quiche, Lorraine, homemade
+9012953	Quiche, Lorraine, wholemeal pastry, homemade
+9012954	Quiche, mushroom, homemade
+9012955	Quiche, mushroom, wholemeal, homemade
+9012956	Omelette, curried, homemade
+9012957	Omelette, Spanish, homemade
+9012958	Souffle, cheese, homemade
+9012959	Souffle, plain, homemade
+9012960	Eggs, chicken, white, dried
+9012961	Eggs, chicken, whole, dried
+9012962	Eggs, chicken, whole, fried, without fat
+9012963	Eggs, chicken, whole, scrambled, without milk
+9013024	Potato chips, crinkle cut, frozen, fried in corn oil
+9013025	Potato chips, straight cut, frozen, fried in corn oil
+9013026	Potato chips, fine cut, frozen, fried in corn oil
+9013027	Potato chips, thick cut, frozen, fried in corn oil
+9013038	Potato croquettes, fried in blended oil
+9013041	Beans, aduki, whole, dried, raw
+9013042	Beans, aduki, whole, dried, boiled in unsalted water
+9013049	Beans, balor, ends trimmed, raw
+9013056	Black gram, urad gram, whole, dried, raw
+9013057	Black gram, urad gram, whole, dried, boiled in unsalted water
+9013058	Black gram, chilki urad dahl, split, dried, raw
+9013059	Black gram, chilki urad dahl, dried, split, boiled in unsalted water
+9013060	Black gram, duhli urad dahl, split, dried, raw
+9013061	Black gram, duhli urad dahl, split, dried, boiled in unsalted water
+9013062	Beans, blackeye, whole, dried, raw
+9013063	Beans, blackeye, whole, dried, boiled in unsalted water
+9013064	Beans, broad, whole, raw
+9013067	Beans, broad, dried, raw
+9013070	Beans, butter, dried, raw
+9013074	Beans, chick peas, Kabuli, whole, dried, raw
+9013076	Beans, chick peas, Kabuli, split, dried, raw

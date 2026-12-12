@@ -1,0 +1,153 @@
+en	zh	category	match_type
+corn-fed	玉米饲养	加工	短语
+cooking	烹调用	描述	单词
+Bread rolls	面包卷	食品	短语
+wild	野生	描述	单词
+farmed	养殖	加工	单词
+Potato powder	马铃薯粉	食品	短语
+'barbecue style'	烧烤风味	风味	短语
+Pangasius	巴丁鱼（pangasius）	食品	单词
+vegetarian	素食	描述	单词
+rainbow	虹鳟	食品	单词
+processed	加工	加工	单词
+kebabs	烤肉串	食品	单词
+green flesh	青肉	部位	短语
+globe	球形	描述	单词
+eating	食用	描述	单词
+butternut	奶油南瓜	食品	单词
+Grey	灰	描述	单词
+Tarragon	龙蒿	食品	单词
+Pomfret	鲳鱼	食品	单词
+Parsley	欧芹	食品	单词
+Mint	薄荷	食品	单词
+Mince pies	百果馅饼	食品	短语
+Lemon juice	柠檬汁	食品	短语
+Ice cream bars/choc ices	冰淇淋棒/巧克力冰棒	食品	短语
+Frankfurter with bun	法兰克福香肠面包	食品	短语
+Dill	莳萝	食品	单词
+Curry powder	咖喱粉	食品	短语
+Currant buns	醋栗面包	食品	短语
+Coriander leaves	芫荽叶	食品	短语
+Cakes	蛋糕	食品	单词
+Bloater	熏鲱鱼（bloater）	食品	单词
+yolk	蛋黄	部位	单词
+purple sprouting	紫花	描述	短语
+pale variety	浅色品种	描述	短语
+chocolate eclairs	巧克力泡芙	食品	短语
+chicken noodle	鸡肉面	食品	短语
+casserole mix	砂锅菜预拌料	食品	短语
+blackcurrant	黑醋栗	食品	单词
+acorn	橡果	食品	单词
+Florence	佛罗伦萨	产地	单词
+Milkshake	奶昔	食品	单词
+English	英格兰	产地	单词
+medium fat	中脂	营养	短语
+goats	山羊	描述	单词
+sheeps	绵羊	描述	单词
+goats milk	山羊奶	食品	短语
+colostrum	初乳	食品	单词
+transitional	过渡乳	食品	单词
+take-away	外卖	加工	单词
+white sauce based	白酱基	加工	短语
+Chinese cook in	中式焖煮	菜式	短语
+Chinese stir fry	中式炒菜	菜式	短语
+re-fried beans	复炸豆	食品	短语
+carrot and coriander	胡萝卜芫荽	食品	短语
+French onion	法式洋葱	食品	短语
+rind only	仅外皮	部位	短语
+rind removed	去外皮	部位	短语
+outer rind removed	去外皮	部位	短语
+white rind	白色外皮	部位	短语
+1% fat	1% 脂肪	营养	短语
+bones removed	去骨	部位	短语
+Oat	燕麦	食品	单词
+Pasta shapes	造型意面	食品	短语
+coloured	着色	加工	单词
+Ghee	酥油（ghee）	食品	单词
+'30% less fat'	脂肪减少 30%	营养	短语
+Milk, condensed, whole	全脂炼乳	食品	组合
+Milk, evaporated, whole	全脂淡炼乳	食品	组合
+Milk, evaporated, light	低脂淡炼乳	食品	组合
+Milk, Channel Islands, whole	海峡群岛全脂牛奶	食品	组合
+Milk, Channel islands, whole	海峡群岛全脂牛奶	食品	组合
+Milk, human, mature	成熟期母乳	食品	组合
+Milk, human, colostrum	初乳	食品	组合
+Milk, human, transitional	过渡乳	食品	组合
+Milk, goats	山羊奶	食品	组合
+Milk, sheeps	绵羊奶	食品	组合
+Milk, 1% fat	1% 脂肪牛奶	食品	组合
+Milk, flavoured	调味牛奶	食品	组合
+Eggs, quail, whole	鹌鹑蛋，整只	食品	组合
+Eggs, turkey, whole	火鸡蛋，整只	食品	组合
+Eggs, duck, whole	鸭蛋，整只	食品	组合
+Eggs, duck, boiled and salted	鸭蛋，水煮加盐	食品	组合
+Beans, aduki, whole	赤豆，整粒	食品	组合
+Beans, blackeye, whole	黑眼豆，整粒	食品	组合
+Beans, broad, whole	蚕豆，整粒	食品	组合
+Beans, chick peas, Kabuli, whole	鹰嘴豆，卡布里型，整粒	食品	组合
+Beans, haricot, whole	白芸豆，整粒	食品	组合
+Beans, mung, whole	绿豆，整粒	食品	组合
+Beans, pigeon peas, whole	木豆，整粒	食品	组合
+Beans, butter	奶油豆（利马豆）	食品	组合
+Beans, soya	大豆	食品	组合
+Beans, pinto, re-fried beans	斑豆，复炸豆	食品	组合
+Lentils, green and brown, whole	绿褐小扁豆，整粒	食品	组合
+Black gram, urad gram, whole	黑绿豆（乌拉德豆），整粒	食品	组合
+Lemons, whole, without pips	柠檬，整果，无籽	食品	组合
+Curry, mung bean, whole	绿豆咖喱，整粒	食品	组合
+Curry, black gram, whole	黑绿豆咖喱，整粒	食品	组合
+Curry, chick pea, whole	鹰嘴豆咖喱，整粒	食品	组合
+Curry, red kidney and mung bean, whole	红芸豆绿豆咖喱，整粒	食品	组合
+Lamb, leg, whole	羊腿，整只	部位	组合
+Lamb, shoulder, whole	羊肩肉，整只	部位	组合
+Chicken, whole	整鸡	食品	组合
+Turkey, whole	整只火鸡	食品	组合
+Flour, chapati, brown	全麦恰巴提面粉	食品	组合
+Bread rolls, brown	黑面包卷	食品	组合
+Noodles, egg, thick	鸡蛋粗面	食品	组合
+Milkshake, thick	浓稠奶昔	食品	组合
+Pepper, white	白胡椒	食品	组合
+Wine, white	白葡萄酒	食品	组合
+Wine, red	红葡萄酒	食品	组合
+Pickle, sweet	甜腌菜	食品	组合
+twists, fusilli	螺旋意面	食品	组合
+Spinach, mature	成熟菠菜	食品	组合
+Cheese, Stilton, blue	斯蒂尔顿蓝纹奶酪	食品	组合
+Cheese, Danish blue	丹麦蓝纹奶酪	食品	组合
+Cheese, Cheddar, English	英格兰切达奶酪	食品	组合
+Cheese, goats milk	山羊奶酪	食品	组合
+Cheese, Sage Derby	鼠尾草德比奶酪	食品	组合
+Cheese, Brie, rind only	布里奶酪，仅外皮	食品	组合
+Cheese, Cheddar type, '30% less fat'	切达型奶酪，脂肪减少 30%	食品	组合
+Sauce, Chinese cook in	中式焖煮酱	食品	组合
+Sauce, Chinese stir fry	中式炒菜酱	食品	组合
+Soup, French onion	法式洋葱汤	食品	组合
+Soup, carrot and coriander	胡萝卜芫荽汤	食品	组合
+Soup, pea and ham	豌豆火腿汤	食品	组合
+Soup, potato and leek	马铃薯韭葱汤	食品	组合
+Soup, carrot and orange	胡萝卜橙汤	食品	组合
+Soup, chicken, cream of	奶油鸡汤	食品	组合
+Soup, mushroom, cream of	奶油蘑菇汤	食品	组合
+Luncheon meat, Chinese	中式午餐肉	食品	组合
+White sauce, sweet	甜白酱	食品	组合
+Ghee, butter	黄油酥油（ghee）	食品	组合
+Pasta shapes, coloured	着色造型意面	食品	组合
+Salted fish, Chinese, bones removed	中式咸鱼，去骨	食品	组合
+Port Salut, St Paulin type	波特萨吕（St Paulin 型）	食品	组合
+Oil, peanut (groundnut)	花生油	食品	组合
+Oil, cod liver	鱼肝油	食品	组合
+Dripping, beef	牛板油	食品	组合
+fried in beef dripping	用牛板油煎炸	加工	短语
+Fromage frais, virtually fat free, natural	几乎无脂原味法式鲜奶酪	食品	组合
+Rice, egg fried	蛋炒饭	食品	组合
+Flour, rice	米粉	食品	组合
+Red rice	红米	食品	短语
+Danish style	丹麦式	菜式	短语
+Cake bars	蛋糕棒	食品	短语
+instant hot oat	即食热燕麦	食品	短语
+sifted	过筛	加工	单词
+groats	碎粒	加工	单词
+Asian	亚洲	菜式	单词
+no chocolate	不含巧克力	配餐	短语
+millet, foxtail	狗尾粟	食品	组合
+Ricotta	瑞可塔奶酪	食品	单词

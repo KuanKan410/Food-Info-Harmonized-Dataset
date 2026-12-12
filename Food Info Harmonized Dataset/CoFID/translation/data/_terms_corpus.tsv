@@ -1,0 +1,965 @@
+en	zh	category	match_type	count	inherited_from
+homemade	家庭自制	加工	单词	557	AUSNUT
+raw	生的	加工	单词	459	AUSNUT
+flesh only				209	
+lean and fat	瘦肉与脂肪	部位	短语	141	USDA
+dried	干制	加工	单词	121	AUSNUT
+boiled in unsalted water				112	
+Lamb	羊肉	食品	单词	106	AUSNUT
+retail	零售	加工	短语	104	USDA
+grilled	烧烤	加工	单词	99	AUSNUT
+Curry	咖喱	食品	单词	97	AUSNUT
+Beef	牛肉	食品	单词	95	AUSNUT
+lean	瘦	部位	单词	92	AUSNUT
+roasted	烘烤	加工	单词	82	AUSNUT
+Pork	猪肉	食品	单词	76	AUSNUT
+whole	整	加工	单词	71	AUSNUT
+weighed with bone				62	
+white	白	风味	单词	61	AUSNUT
+Chicken	鸡肉	食品	单词	60	AUSNUT
+average	平均	加工	短语	55	USDA
+vegetable	蔬菜	食品	单词	47	AUSNUT
+frozen	冷冻	加工	单词	46	AUSNUT
+flesh and skin				46	
+Cheese	奶酪	食品	单词	44	AUSNUT
+Beans	豆类	食品	短语	44	USDA
+meat only	仅肉	部位	短语	42	USDA
+baked	烤制	加工	单词	41	AUSNUT
+Bhaji				41	
+meat and skin	肉与皮	部位	短语	40	USDA
+steamed	蒸的	加工	短语	38	USDA
+wholemeal	全麦	食品	单词	37	AUSNUT
+fresh	新鲜	加工	单词	36	AUSNUT
+Pie	派	食品	单词	35	AUSNUT
+takeaway	外卖	加工	单词	34	AUSNUT
+stewed	炖煮	加工	单词	34	AUSNUT
+chicken	鸡肉	食品	单词	33	AUSNUT
+plain	原味	风味	单词	32	AUSNUT
+fruit	水果	食品	单词	32	AUSNUT
+beef	牛肉	食品	单词	31	AUSNUT
+weighed with bones and skin				31	
+Milk	牛奶	食品	单词	29	AUSNUT
+Rice	米	食品	单词	28	AUSNUT
+drained	沥干	加工	单词	28	AUSNUT
+fried in rapeseed oil				28	
+stewed without sugar				28	
+boiled	水煮	加工	单词	27	AUSNUT
+Breakfast cereal	早餐谷物	食品	短语	27	AUSNUT
+Soup	汤	食品	单词	27	AUSNUT
+weighed with stones				26	
+stewed with sugar				26	
+Bread	面包	食品	单词	25	AUSNUT
+fried in sunflower oil				25	
+fried in corn oil				25	
+loin chops				25	
+Haddock				24	
+Cake	蛋糕	食品	单词	23	AUSNUT
+canned	罐装	加工	单词	23	AUSNUT
+Sauce	酱汁	食品	单词	23	AUSNUT
+fortified	强化	加工	短语	22	USDA
+cooked	熟的	加工	单词	22	AUSNUT
+Biscuits	比司吉	食品	短语	22	USDA
+fried in vegetable oil				22	
+Turkey	火鸡肉	食品	单词	22	AUSNUT
+reduced fat	减脂	营养	短语	21	AUSNUT
+Potato chips	薯片	食品	短语	20	USDA
+Potatoes	土豆	食品	短语	20	USDA
+in batter				20	
+green	绿	风味	单词	19	AUSNUT
+casseroled	砂锅炖制	加工	单词	19	AUSNUT
+Pasta	意面	食品	单词	18	AUSNUT
+brown	褐色	描述	短语	18	USDA
+old	陈	描述	单词	18	USDA
+kernel only				18	
+Oil	食用油	食品	单词	18	AUSNUT
+Bacon rashers				18	
+reheated				18	
+Flour	面粉	食品	单词	17	AUSNUT
+egg	蛋	食品	单词	17	AUSNUT
+Eggs	蛋	食品	短语	17	USDA
+Peas	豌豆	食品	短语	17	USDA
+Cod	鳕鱼	食品	单词	17	AUSNUT
+mince	绞肉	部位	单词	17	AUSNUT
+sweet	甜味	风味	单词	16	AUSNUT
+Pudding	布丁	食品	单词	16	AUSNUT
+lamb	羊肉	食品	单词	16	AUSNUT
+Burger				16	
+unfortified	未强化	营养	单词	15	AUSNUT
+Pastry	酥皮点心	食品	单词	15	AUSNUT
+red	红	风味	单词	15	AUSNUT
+fried	油炸	加工	单词	15	AUSNUT
+microwaved	微波加热	加工	单词	15	AUSNUT
+with vegetable oil				15	
+lentil	小扁豆	食品	单词	15	AUSNUT
+Sausages				15	
+Salmon	三文鱼	食品	单词	15	AUSNUT
+leg	腿肉	部位	单词	15	AUSNUT
+Yogurt	酸奶	食品	短语	14	USDA
+pasteurised				14	
+Melon	甜瓜	食品	单词	14	AUSNUT
+weighed with shells				14	
+made with whole milk				14	
+infusion				14	
+instant	速溶	加工	单词	13	AUSNUT
+made with skimmed milk				13	
+fried in blended oil				13	
+Mushrooms	蘑菇	食品	短语	13	USDA
+whole contents				13	
+ground	研磨	加工	单词	13	AUSNUT
+with butter				13	
+New Zealand	新西兰	产地	短语	13	USDA
+sponge				12	
+made up with semi-skimmed milk				12	
+made with semi-skimmed milk				12	
+Plums	李子	食品	短语	12	USDA
+potato	马铃薯	食品	单词	12	AUSNUT
+Salad	沙拉	食品	单词	12	AUSNUT
+Flan				12	
+Coffee	咖啡	食品	单词	12	AUSNUT
+sirloin steak				12	
+breast	胸肉	部位	单词	12	AUSNUT
+shoulder	肩肉	部位	单词	12	AUSNUT
+back				12	
+rice	米	食品	单词	11	AUSNUT
+chocolate	巧克力	食品	单词	11	AUSNUT
+re-heated				11	
+powder	粉末	加工	单词	11	AUSNUT
+fried in dripping				11	
+weighed with skin				11	
+Apples	苹果	食品	短语	11	USDA
+cooking				11	
+Punjabi				11	
+pot-roasted				11	
+rump steak	臀肉排	部位	短语	11	AUSNUT
+corn-fed				11	
+toasted	烘烤	加工	单词	10	AUSNUT
+savoury	咸味	风味	单词	10	AUSNUT
+wheat	小麦	食品	单词	10	AUSNUT
+made up with skimmed milk				10	
+made up with whole milk				10	
+split				10	
+Cabbage	卷心菜	食品	单词	10	AUSNUT
+Onions	洋葱	食品	短语	10	USDA
+Apricots	杏	食品	短语	10	USDA
+Pears	梨	食品	短语	10	USDA
+best end neck cutlets				10	
+meat	肉类	食品	单词	10	AUSNUT
+Liver	肝脏	部位	单词	10	AUSNUT
+loin steaks				10	
+standard	标准级	分级	单词	9	USDA
+Crumble	酥皮水果烤盘	食品	单词	9	AUSNUT
+poached	水波煮	加工	单词	9	AUSNUT
+Prunes	西梅	食品	短语	9	USDA
+chilled	冷藏的	加工	短语	9	USDA
+salted	加盐	加工	单词	9	AUSNUT
+chick pea				9	
+Casserole	砂锅菜	食品	单词	9	AUSNUT
+weighed with bones				9	
+Rock Salmon/Dogfish				9	
+Whiting	牙鳕	食品	单词	9	AUSNUT
+fillets weighed with bones and skin				9	
+braised	焖的	加工	短语	9	USDA
+barbecued				9	
+diced	切丁	加工	单词	9	AUSNUT
+drumsticks				9	
+ox				9	
+pork	猪肉	食品	单词	9	AUSNUT
+individual				8	
+uncooked	未烹制	加工	单词	8	AUSNUT
+soft	软质	加工	单词	8	AUSNUT
+soya				8	
+apple	苹果	食品	单词	8	AUSNUT
+Pancakes				8	
+Quiche	乳蛋饼	食品	单词	8	AUSNUT
+Cream	奶油	食品	单词	8	AUSNUT
+smoked	烟熏	加工	单词	8	AUSNUT
+low fat	低脂	加工	短语	8	USDA
+Fat spread				8	
+dry	干	加工	单词	8	AUSNUT
+Aubergine				8	
+capsicum	甜椒	食品	单词	8	AUSNUT
+mixed				8	
+Tomatoes	番茄	食品	短语	8	USDA
+Cherries	樱桃	食品	短语	8	USDA
+spinach	菠菜	食品	单词	8	AUSNUT
+Rissoles				8	
+brown rice	糙米	食品	短语	8	USDA
+Pakora/bhajia				8	
+pasta	意面	食品	单词	8	AUSNUT
+Plaice				8	
+purchased cooked	购买时已熟	加工	短语	8	AUSNUT
+Tea	茶	食品	单词	8	AUSNUT
+fat	脂肪	食品	单词	8	AUSNUT
+fillet steak				8	
+fore-rib/rib-roast				8	
+silverside				8	
+stewing steak				8	
+topside				8	
+leg joint				8	
+spare ribs				8	
+Scones				7	
+Pizza	披萨	食品	单词	7	AUSNUT
+cheese	奶酪	食品	单词	7	AUSNUT
+Complan powder				7	
+mung				7	
+Courgette				7	
+Gourd				7	
+Peppers	辣椒	食品	短语	7	USDA
+Squash	冬南瓜	食品	单词	7	AUSNUT
+Sweetcorn				7	
+Pepper	胡椒	食品	单词	7	AUSNUT
+canned in juice				7	
+in crumbs				7	
+Gujerati				7	
+canned in brine				7	
+Sardines				7	
+undiluted				7	
+Wine	葡萄酒	食品	单词	7	AUSNUT
+tomato based				7	
+Dressing	沙拉酱	食品	单词	7	AUSNUT
+lean only	仅瘦肉	部位	短语	7	USDA
+weighed with fat and bone				7	
+skin	皮	部位	短语	7	USDA
+leg quarter				7	
+wing quarter				7	
+Duck	鸭肉	食品	单词	7	AUSNUT
+pig				7	
+Kidney	肾脏	部位	单词	7	AUSNUT
+Pastries				6	
+Muffins				6	
+spaghetti	意大利面	食品	短语	6	USDA
+Noodles	面条	食品	短语	6	USDA
+basmati				6	
+easy cook				6	
+wild				6	
+Sandwich	三明治	食品	单词	6	AUSNUT
+white bread	白面包	食品	短语	6	USDA
+premium	优质	描述	短语	6	USDA
+Bread rolls				6	
+UHT				6	
+dairy	乳制品	食品	单词	6	AUSNUT
+not polyunsaturated				6	
+Custard	蛋奶糊	食品	单词	6	AUSNUT
+made up with water				6	
+mushroom	蘑菇	食品	单词	6	AUSNUT
+Black gram				6	
+pickled	腌渍	加工	单词	6	AUSNUT
+Broccoli	西兰花	食品	单词	6	AUSNUT
+stir-fried in corn oil				6	
+Carrots	胡萝卜	食品	短语	6	USDA
+Spinach	菠菜	食品	单词	6	AUSNUT
+black	黑	风味	单词	6	AUSNUT
+Damsons				6	
+whole fruit				6	
+Greengages				6	
+weighed with peel and pips				6	
+with butter ghee				6	
+Lasagne				6	
+UK type				6	
+in flour				6	
+Mullet	鲻鱼	食品	单词	6	AUSNUT
+Trout	鳟鱼	食品	单词	6	AUSNUT
+cod	鳕鱼	食品	单词	6	AUSNUT
+farmed				6	
+Coley				6	
+Prawns				6	
+diluted	稀释的	加工	短语	6	USDA
+Cheese sauce				6	
+White sauce				6	
+braising steak				6	
+from steakhouse				6	
+strips	条	描述	单词	6	USDA
+chump chops				6	
+neck fillet				6	
+shoulder joint				6	
+stewing				6	
+Heart	心脏	部位	短语	6	USDA
+pastry top and bottom				6	
+canned in tomato sauce				5	
+iced	抹糖霜	加工	单词	5	AUSNUT
+carrot	胡萝卜	食品	单词	5	AUSNUT
+shortcrust				5	
+pastry	酥皮点心	食品	单词	5	AUSNUT
+whole milk	全脂牛奶	食品	短语	5	USDA
+skimmed				5	
+Pilau				5	
+unsweetened	未加糖的	加工	短语	5	USDA
+butter	黄油	食品	单词	5	AUSNUT
+chick peas				5	
+Chinese	中式	风味	短语	5	USDA
+Cassava	木薯	食品	单词	5	AUSNUT
+Sweet potato	红薯	食品	短语	5	AUSNUT
+yellow	黄色	描述	短语	5	USDA
+roasted in rapeseed oil				5	
+Potato powder				5	
+Figs	无花果	食品	短语	5	USDA
+canned in syrup	糖水罐装	加工	短语	5	AUSNUT
+weighed whole				5	
+Pineapple	菠萝	食品	单词	5	AUSNUT
+ready-to-eat	即食	加工	短语	5	USDA
+Peanuts	花生	食品	短语	5	USDA
+potato and pea				5	
+stuffed with vegetables				5	
+fillets				5	
+Halibut	比目鱼	食品	短语	5	USDA
+Lemon sole				5	
+Red snapper				5	
+Shrimps	虾	食品	短语	5	USDA
+Fish fingers				5	
+Crab	蟹	食品	单词	5	AUSNUT
+Chocolate	巧克力	食品	单词	5	AUSNUT
+Lager				5	
+Fruit juice drink/squash				5	
+half knuckle				5	
+loin joint				5	
+light meat				5	
+Tongue	舌	部位	单词	5	AUSNUT
+trimmed	修整的	部位	短语	5	USDA
+shoulder chops (collar)				5	
+Stew	炖菜	食品	单词	5	AUSNUT
+one crust				5	
+flavoured	调味	风味	单词	4	AUSNUT
+boiled in salted water				4	
+medium	中	描述	短语	4	USDA
+cornflakes				4	
+Tarts				4	
+long grain				4	
+Risotto	意式烩饭	食品	单词	4	AUSNUT
+semi-skimmed				4	
+Ice cream	冰淇淋	食品	短语	4	AUSNUT
+vanilla	香草味	风味	单词	4	AUSNUT
+with semi-skimmed milk				4	
+spreadable				4	
+Cocoa powder	可可粉	食品	短语	4	USDA
+Milk shake	奶昔	食品	短语	4	USDA
+packet mix				4	
+Omelette	煎蛋卷	食品	单词	4	AUSNUT
+fine cut				4	
+Kabuli				4	
+Lentils	扁豆	食品	短语	4	USDA
+dahl				4	
+pigeon peas				4	
+Artichoke	洋蓟	食品	单词	4	AUSNUT
+Asparagus	芦笋	食品	单词	4	AUSNUT
+karela				4	
+Jew's ear				4	
+Seaweed	海藻	食品	单词	4	AUSNUT
+Taro	芋头	食品	单词	4	AUSNUT
+Yam				4	
+from takeaway fish and chip shops				4	
+kernels				4	
+baby	婴儿	描述	短语	4	USDA
+canned in water				4	
+Baked beans	茄汁焗豆	食品	短语	4	AUSNUT
+Vegetables	蔬菜	食品	短语	4	USDA
+stir-fried in rapeseed oil				4	
+weighed with core				4	
+Avocado	牛油果	食品	单词	4	AUSNUT
+weighed with skin and stone				4	
+Dates	椰枣	食品	短语	4	USDA
+Gooseberries				4	
+flesh and pips				4	
+Peaches	桃子	食品	短语	4	USDA
+Victoria				4	
+Grapes	葡萄	食品	短语	4	USDA
+Orange juice	橙汁	食品	短语	4	USDA
+semi-dried				4	
+roasted and salted				4	
+Almonds	杏仁	食品	短语	4	USDA
+cauliflower	花椰菜	食品	单词	4	AUSNUT
+whole and tomato				4	
+red/masoor dahl				4	
+tomato	番茄	食品	单词	4	AUSNUT
+stuffed with rice				4	
+with rapeseed oil				4	
+takeaway and restaurant				4	
+Cauliflower cheese				4	
+Moussaka	穆萨卡（moussaka）	食品	单词	4	AUSNUT
+Beanburger				4	
+Bangladeshi				4	
+Bengali				4	
+curry	咖喱	食品	单词	4	AUSNUT
+Eel				4	
+fried in retail blend oil				4	
+Herring	鲱鱼	食品	单词	4	AUSNUT
+fish	鱼肉	食品	单词	4	AUSNUT
+Bass	鲈鱼	食品	短语	4	USDA
+sea				4	
+king				4	
+Mackerel	鲭鱼	食品	单词	4	AUSNUT
+Tuna	金枪鱼	食品	单词	4	AUSNUT
+Fishcakes				4	
+coated in breadcrumbs				4	
+Sugar	糖	食品	单词	4	AUSNUT
+Cider	苹果酒	食品	单词	4	AUSNUT
+assorted flavours				4	
+made up				4	
+Chutney				4	
+Stock cubes				4	
+Icing	糖霜	食品	单词	4	AUSNUT
+carton	纸盒	描述	单词	4	USDA
+Butter	黄油	食品	单词	4	AUSNUT
+ready to drink	即饮	包装	短语	4	AUSNUT
+cream of				4	
+extra trimmed				4	
+brisket	牛腩	部位	短语	4	USDA
+flank	腹肉	部位	短语	4	USDA
+pressure cooked				4	
+Veal	小牛肉	食品	单词	4	AUSNUT
+rack of				4	
+dark meat				4	
+thighs				4	
+fat and skin				4	
+coated	裹层	加工	单词	4	AUSNUT
+fillet medallions				4	
+shoulder joint (collar)				4	
+shoulder steaks (collar)				4	
+hand				4	
+Ham	火腿	食品	单词	4	AUSNUT
+'barbecue style'				4	
+made with cook-in sauce				4	
+malted wheat				3	
+digestive				3	
+fully coated with chocolate				3	
+Flapjacks				3	
+chocolate chip	巧克力豆	食品	短语	3	USDA
+chocolate covered				3	
+Greek				3	
+wholegrain				3	
+bread/strong				3	
+double crust				3	
+Yorkshire pudding				3	
+human	人	描述	单词	3	USDA
+processed				3	
+Jelly	果冻	食品	单词	3	AUSNUT
+made with water	用水冲调	加工	短语	3	AUSNUT
+full fat				3	
+half fat				3	
+Fromage frais				3	
+sweetened	加糖的	加工	短语	3	USDA
+non-dairy	非乳制	营养	短语	3	AUSNUT
+Cheesecake	芝士蛋糕	食品	短语	3	USDA
+Trifle	分层甜点	食品	单词	3	AUSNUT
+low fat (26-39%)				3	
+polyunsaturated				3	
+reduced fat (41-62%)				3	
+condensed	浓缩的	加工	短语	3	USDA
+mature	成熟（陈化）	加工	单词	3	AUSNUT
+slices				3	
+hard				3	
+with whole milk				3	
+turkey	火鸡肉	食品	单词	3	AUSNUT
+Lorraine				3	
+straight cut				3	
+aduki				3	
+broad				3	
+haricot				3	
+pinto	斑豆	食品	单词	3	AUSNUT
+red kidney				3	
+mange-tout				3	
+globe				3	
+Beetroot	甜菜根	食品	单词	3	AUSNUT
+green flesh				3	
+Marrow	骨髓	部位	短语	3	USDA
+Okra	秋葵	食品	单词	3	AUSNUT
+Papaya				3	
+Parsnip	欧防风	食品	单词	3	AUSNUT
+Plantain	大蕉	食品	单词	3	AUSNUT
+butternut				3	
+fried in butter				3	
+Beansprouts				3	
+young				3	
+new and salad				3	
+ripe				3	
+Leeks	韭葱	食品	短语	3	USDA
+eating				3	
+Blackberries	黑莓	食品	短语	3	USDA
+Blackcurrants				3	
+West Indian				3	
+dessert	甜点	食品	短语	3	USDA
+Grapefruit	西柚	食品	短语	3	USDA
+flesh and seeds				3	
+Lemons	柠檬	食品	短语	3	USDA
+peeled	去皮	加工	单词	3	AUSNUT
+Loganberries				3	
+Longans				3	
+Galia				3	
+Mulberries				3	
+Raspberries	树莓	食品	短语	3	USDA
+Redcurrants				3	
+Rhubarb	大黄	食品	单词	3	AUSNUT
+stems only				3	
+Whitecurrants				3	
+Canteloupe-type				3	
+Chestnuts				3	
+Coconut milk	椰奶	食品	短语	3	AUSNUT
+unsalted	未加盐	加工	单词	3	AUSNUT
+red kidney bean				3	
+with egg				3	
+Nut cutlets				3	
+mixed nuts with egg				3	
+Samosas				3	
+Vegetable stir fry mix				3	
+cabbage and potato				3	
+mung bean				3	
+Sushi	寿司	食品	单词	3	AUSNUT
+Chilli				3	
+not coated				3	
+Shepherd's pie				3	
+vegetarian				3	
+okra	秋葵	食品	单词	3	AUSNUT
+Broccoli in cheese sauce				3	
+Cauliflower in white sauce				3	
+black gram				3	
+masala				3	
+egg and potato				3	
+red/masoor dahl and tomato				3	
+Leeks in cheese sauce				3	
+onion	洋葱	食品	单词	3	AUSNUT
+with rice				3	
+Catfish	鲶鱼	食品	短语	3	USDA
+conger				3	
+Flounder	鲽鱼	食品	短语	3	USDA
+coated in crumbs				3	
+Hake				3	
+Monkfish				3	
+Grey				3	
+Red	红	风味	单词	3	AUSNUT
+Skate				3	
+Turbot				3	
+Sprats				3	
+Swordfish	剑鱼	食品	单词	3	AUSNUT
+Roe				3	
+in breadcrumbs				3	
+Pollock				3	
+Alaskan				3	
+Pangasius				3	
+rainbow				3	
+Kippers				3	
+salmon	三文鱼	食品	单词	3	AUSNUT
+white fish				3	
+Scampi				3	
+Pate	肉酱（pâté）	食品	单词	3	AUSNUT
+corn	玉米	食品	单词	3	AUSNUT
+Jam	果酱	食品	单词	3	AUSNUT
+Sweets				3	
+strong				3	
+Beer	啤酒	食品	单词	3	AUSNUT
+bitter	苦	风味	短语	3	USDA
+Liqueurs				3	
+sweet and sour				3	
+Mustard	芥末	食品	短语	3	USDA
+Irish				3	
+Mayonnaise	蛋黄酱	食品	单词	3	AUSNUT
+as served				3	
+Bread sauce				3	
+carbonated				3	
+Fruit juice drink				3	
+no added sugar	未添加糖	营养	短语	3	AUSNUT
+High juice drink				3	
+French	法式	风味	短语	3	USDA
+Drinking chocolate powder				3	
+Horlicks powder				3	
+Onion sauce				3	
+Ovaltine powder				3	
+kebabs				3	
+Rabbit	兔肉	食品	单词	3	AUSNUT
+Giblets	禽杂	部位	单词	3	AUSNUT
+Oxtail				3	
+extra lean				3	
+loin medallions				3	
+belly joint/slices				3	
+streaky				3	
+Chilli con carne				3	
+Chow mein				3	
+Kheema				3	
+98-99% beef				3	
+middle				3	
+Spaghetti bolognese				3	
+meat and sauce only				3	
+single crust				3	
+Tart	水果挞	食品	单词	3	AUSNUT
+with pie filling				3	
+Porridge	麦片粥	食品	单词	3	AUSNUT
+Barley	大麦	食品	单词	2	AUSNUT
+pearl				2	
+egg fried				2	
+Chapatis				2	
+Gateau				2	
+English style	英式	风味	短语	2	AUSNUT
+Scotch pancakes				2	
+wholewheat				2	
+twists				2	
+fusilli				2	
+fine				2	
+in tomato sauce				2	
+American				2	
+chocolate flavoured				2	
+puffed wheat				2	
+wheat biscuits				2	
+Weetabix type				2	
+Muesli	什锦麦片	食品	单词	2	AUSNUT
+Swiss style				2	
+Porridge oats				2	
+not filled				2	
+half coated in chocolate				2	
+with cream				2	
+cream	奶油	食品	单词	2	AUSNUT
+cookies				2	
+American style				2	
+Cereal bars				2	
+with fruit and/or nuts				2	
+rye	黑麦	食品	单词	2	AUSNUT
+Oatcakes				2	
+Cakes				2	
+cream filled				2	
+chocolate eclairs				2	
+bakewell				2	
+Mince pies				2	
+Doughnuts				2	
+flaky/puff				2	
+filo				2	
+Thai fragrant				2	
+including chicken				2	
+mushroom and vegetable varieties				2	
+self raising				2	
+chapati				2	
+Couscous	蒸粗麦粉	食品	单词	2	AUSNUT
+naan	馕	食品	单词	2	AUSNUT
+large	大	描述	短语	2	USDA
+without nuts				2	
+with nuts	配坚果	配餐	短语	2	AUSNUT
+thick				2	
+Currant buns				2	
+Bannocks				2	
+wheatgerm				2	
+sliced	切片	加工	单词	2	USDA
+crusty				2	
+rich				2	
+cheese and egg				2	
+Stilton				2	
+summer				2	
+winter				2	
+Channel islands				2	
+evaporated	蒸发的	加工	短语	2	USDA
+strawberry	草莓	食品	单词	2	AUSNUT
+single				2	
+double				2	
+Creme fraiche				2	
+canned spray				2	
+Cream substitute				2	
+Brie	布里（brie）	食品	单词	2	AUSNUT
+Cheddar type				2	
+virtually fat free				2	
+Greek style				2	
+Ice cream bars/choc ices				2	
+Lollies				2	
+Mousse	慕斯	食品	单词	2	AUSNUT
+summer and autumn				2	
+winter and spring				2	
+custard	蛋奶糊	食品	单词	2	AUSNUT
+Pavlova	帕夫洛娃蛋糕	食品	单词	2	AUSNUT
+with olive oil				2	
+reduced fat (62-75%)				2	
+soft scoop				2	
+luxury				2	
+twin pot				2	
+Meringue	蛋白霜	食品	单词	2	AUSNUT
+non-dairy alternative to milk				2	
+virtually fat free/diet				2	
+Cheese spread	奶酪涂抹酱	食品	短语	2	AUSNUT
+cottage	农家型（cottage）	食品	单词	2	AUSNUT
+Instant dessert powder				2	
+Raita				2	
+Welsh rarebit				2	
+duck	鸭肉	食品	单词	2	AUSNUT
+hazelnut				2	
+yolk				2	
+scrambled	炒蛋的	加工	短语	2	USDA
+Souffle	舒芙蕾	食品	单词	2	AUSNUT
+urad gram				2	
+chilki urad dahl				2	
+duhli urad dahl				2	
+blackeye				2	
+green and brown				2	
+runner				2	
+sugar-snap				2	
+Agar				2	
+Amaranth leaves				2	
+Arrowhead				2	
+Breadfruit				2	
+purple sprouting				2	
+Brussels sprouts				2	
+Celeriac	根芹	食品	单词	2	AUSNUT
+Chard				2	
+Swiss				2	
+Chicory	菊苣	食品	单词	2	AUSNUT
+pale variety				2	
+Cho cho				2	
+Curly kale				2	
+Drumstick leaves				2	
+Drumstick pods				2	
+Fennel	茴香	食品	单词	2	AUSNUT
+Florence				2	
+Gherkins				2	
+Kohl rabi				2	
+unripe				2	
+Matoki				2	
+tender				2	
+soaked				2	
+tough				2	
+shiitake				2	
+Mustard leaves				2	
+chilli				2	
+Pumpkin	南瓜	食品	单词	2	AUSNUT
+Radish				2	
+Salsify				2	
+Spring greens				2	
+Spring onions				2	
+acorn				2	
+Swede	芜菁甘蓝	食品	单词	2	AUSNUT
+Taro leaves				2	
+Turnip	芜菁	食品	单词	2	AUSNUT
+oven ready				2	
+wedges	薯角	食品	单词	2	AUSNUT
+with skin				2	
+boiled 'on the cob' in unsalted water				2	
+Cauliflower	花椰菜	食品	单词	2	AUSNUT
+cherry	樱桃	食品	单词	2	AUSNUT
+reduced sugar	减糖	营养	短语	2	AUSNUT
+reduced salt	减盐	营养	短语	2	AUSNUT
+Tofu	豆腐	食品	短语	2	USDA
+soya bean				2	
+Quorn				2	
+as purchased	按采购状态（含不可食部分）	分级	短语	2	AUSNUT
+Celery	芹菜	食品	单词	2	AUSNUT
+Basil	罗勒	食品	单词	2	AUSNUT
+Coriander leaves				2	
+Curry powder				2	
+Dill				2	
+Ginger	姜	食品	单词	2	AUSNUT
+Mint				2	
+Parsley				2	
+Sage	鼠尾草	食品	单词	2	AUSNUT
+Tarragon				2	
+Oregano	牛至	食品	单词	2	AUSNUT
+Rosemary	迷迭香	食品	单词	2	AUSNUT
+Thyme	百里香	食品	单词	2	AUSNUT
+Fuerte				2	
+Fruit cocktail	什锦水果	食品	短语	2	USDA
+Guava				2	
+weighed with skin and pips				2	
+Limes	青柠	食品	短语	2	USDA
+Lychees				2	
+Passion fruit				2	
+Nashi				2	
+Pomegranate				2	
+Pomelo				2	
+Lemon juice				2	
+weighed as whole fruit				2	
+watermelon	西瓜	食品	短语	2	USDA
+Bananas	香蕉	食品	短语	2	USDA
+Citrus fruit				2	
+soft/easy peelers				2	
+Oranges	橙子	食品	短语	2	USDA
+glace				2	
+Olives				2	
+in brine				2	
+baked without sugar				2	
+baked with sugar				2	
+Blackberry and apple				2	
+Honeydew				2	
+weighed with skin and core				2	
+freshly squeezed				2	
+Kiwi fruit				2	
+Mangoes	芒果	食品	短语	2	USDA
+Nectarines	油桃	食品	短语	2	USDA
+Hass				2	
+Barcelona nuts				2	
+Cashew nuts				2	
+Coconut	椰子	食品	单词	2	AUSNUT
+Pecan nuts				2	
+Pistachio nuts				2	
+Sunflower seeds	葵花籽	食品	短语	2	USDA
+Brazil nuts	巴西坚果	食品	短语	2	USDA
+Hazelnuts	榛子	食品	短语	2	USDA
+Marzipan				2	
+Walnuts	核桃	食品	短语	2	USDA
+smooth				2	
+green bean				2	
+black-eye bean				2	
+mung bean dahl and tomato				2	
+Lentil roast				2	
+Lentil and nut roast				2	
+Nut croquettes				2	
+Nut roast				2	
+Nut and rice roast				2	
+mixed nuts	混合坚果	食品	短语	2	AUSNUT
+Nut and seed roast				2	
+Nut and vegetable roast				2	
+Khichadi				2	
+Coleslaw	凉拌卷心菜	食品	单词	2	AUSNUT
+Pasty	康沃尔馅饼	食品	单词	2	AUSNUT
+with mayonnaise				2	
+baked/grilled				2	
+cheese topping				2	
+aubergine				2	
+pea	豌豆	食品	单词	2	AUSNUT
+potato and cauliflower				2	
+cabbage	卷心菜	食品	单词	2	AUSNUT
+cabbage and pea				2	
+cauliflower and potato				2	
+Islami				2	
+spinach and potato				2	
+Bubble and squeak				2	
+Cannelloni	意式管面	食品	单词	2	AUSNUT
+with white sauce				2	
+with tinned tomatoes				2	
+chick pea dahl and spinach				2	
+in sweet sauce				2	
+whole/masoor				2	
+pigeon pea dahl				2	
+cheese and mushroom				2	
+onion and potato				2	
+lentil and tomato				2	
+Fu-fu				2	
+Lentil and rice roast				2	
+Okra with tomatoes and onion				2	
+Pilaf	皮拉夫饭	食品	单词	2	AUSNUT
+Rice and black-eye beans				2	
+Rice and pigeon peas				2	
+Rice and red kidney beans				2	
+Rice and split peas				2	
+tomato and onion				2	
+poached in milk				2	
+butter and salt added				2	
+Hoki				2	
+Pomfret				2	
+Bloater				2	
+Oysters	牡蛎	食品	短语	2	USDA
+Squid	鱿鱼	食品	短语	2	USDA
+Whelks				2	
+Winkles				2	
+coated in batter				2	
+herring	鲱鱼	食品	单词	2	AUSNUT
+Lobster	龙虾	食品	短语	2	USDA
+prawn	虾	食品	单词	2	AUSNUT
+weighed with shell				2	
+Mussels	贻贝	食品	短语	2	USDA
+grilled/baked				2	
+canned in sunflower oil				2	
+Suet				2	
+coconut	椰子	食品	单词	2	AUSNUT
+Syrup	糖浆	食品	单词	2	AUSNUT
+dark	黑	风味	单词	2	AUSNUT
+Truffles				2	
+Turkish delight	土耳其软糖	食品	短语	2	AUSNUT
+weak				2	
+Cola				2	
+Lemonade	柠檬水	食品	短语	2	USDA
+Lime juice cordial				2	
+low alcohol				2	
+Dips				2	
+sour-cream based				2	
+casserole mix				2	
+Relish				2	
+Stuffing mix				2	
+Yeast	酵母	食品	单词	2	AUSNUT
+Drinking chocolate				2	
+Pesto				2	
+Indian cook in				2	
+traditional cook in				2	
+Potato crisps				2	
+Pot savouries				2	
+Popcorn	爆米花	食品	单词	2	AUSNUT
+low calorie	低热量	加工	短语	2	USDA
+Salad cream				2	
+Barbecue sauce				2	
+Mint sauce				2	
+minestrone	意式杂菜汤	食品	单词	2	AUSNUT
+chicken noodle				2	
+Gravy instant granules				2	
+Instant drinks powder				2	
+Blackcurrant juice drink/squash				2	
+no sugar added	未添加糖	加工	短语	2	USDA
+Barley water				2	
+Shandy				2	
+Lemon curd				2	
+Mincemeat				2	
+Halva				2	
+slow cooked				2	
+sirloin joint				2	
+grilled rare				2	
+grilled medium-rare				2	
+grilled well-done				2	
+roasted medium-rare				2	
+roasted well-done				2	
+chump steaks				2	
+leg chops				2	
+half fillet				2	
+leg steaks				2	
+roasted well done				2	
+half bladeside				2	
+dark meat only				2	
+light meat only				2	
+Poussin				2	
+portions				2	
+deep-fried				2	
+roasted/grilled				2	
+moist				2	
+weighed with fat				2	
+skin and bone				2	
+Goose	鹅肉	食品	单词	2	AUSNUT
+Grouse				2	
+Hare				2	
+Partridge				2	
+Pheasant				2	
+Pigeon				2	
+Venison	鹿肉	食品	单词	2	AUSNUT
+calf				2	
+Sweetbread	胸腺	部位	短语	2	USDA
+Tripe	牛肚	部位	单词	2	AUSNUT
+dressed				2	
+escalope				2	
+battered	挂面糊	加工	单词	2	AUSNUT
+puff or shortcrust pastry				2	
+gammon joint				2	
+Black pudding	黑布丁（血肠）	食品	短语	2	AUSNUT
+dry-fried				2	
+Sweet and sour pork				2	
+Cornish pasty				2	
+Bolognese sauce (with meat)				2	
+Coronation chicken				2	
+Coq au vin				2	
+fat trimmed				2	
+Bacon	培根	食品	单词	2	AUSNUT
+fat only				2	
+Chicken wings				2	
+marinated	腌制	加工	单词	2	AUSNUT
+made with lean beef				2	
+with bun				2	
+steak and kidney				2	
+Chicken chasseur				2	
+Chicken fricassee				2	
+Chicken in white sauce				2	
+chicken vindaloo				2	
+Duck a l'orange				2	
+Frankfurter with bun				2	
+lamb biryani				2	
+Kofta				2	
+stewed with onions				2	
+Toad in the hole				2	
+stir-fried with vegetables				2	
+Pork chops in mustard and cream				2	
+in black bean sauce				2	
+'with added fibre'				2	
+retail and takeaway				2	
+Christmas				2	
+with butter icing				2	
+choux				2	
+Flan case				2	
+with fruit				2	
+blackcurrant				2	
+Gulab jamen/jambu				2	
+jam	果酱	食品	单词	2	AUSNUT
+flaky				2	

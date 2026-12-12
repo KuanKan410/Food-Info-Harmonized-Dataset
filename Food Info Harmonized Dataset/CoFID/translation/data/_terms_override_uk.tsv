@@ -1,0 +1,36 @@
+en	zh	category	match_type	reason
+Biscuits	饼干	食品	短语	英式 biscuits 为饼干；USDA 比司吉 为美式
+Potato chips	薯条	食品	短语	英式 chips 为薯条；USDA 薯片 为美式；与 AUSNUT chips→薯条 一致
+Potatoes	马铃薯	食品	单词	与 AUSNUT potato→马铃薯 统一，避免同库内 马铃薯/土豆 并存
+Peppers	甜椒	食品	单词	CoFID 中 Peppers 指甜椒；辣椒由组合短语 Peppers, capsicum, chilli 覆盖
+Squash	南瓜	食品	单词	CoFID squash 为南瓜；AUSNUT 冬南瓜 为澳式
+Marrow	菜瓜	食品	单词	CoFID marrow 为菜瓜（vegetable marrow）；USDA 骨髓 为美式
+Lentils	小扁豆	食品	单词	与 AUSNUT lentil→小扁豆 统一
+lentil	小扁豆	食品	单词	与 AUSNUT lentil→小扁豆 统一
+evaporated	浓缩	加工	单词	USDA 蒸发的；CoFID 中用于 evaporated milk
+cottage	茅屋	描述	单词	AUSNUT 农家型（cottage）；CoFID cottage cheese 为茅屋奶酪
+mince	肉末	部位	单词	AUSNUT 绞肉；CoFID mince 为肉末
+minced	绞碎的	加工	单词	USDA 切碎
+Pasty	馅饼（pasty）	食品	单词	AUSNUT 康沃尔馅饼；CoFID 另有 Cornish pasty 专指康沃尔馅饼
+Cheesecake	奶酪蛋糕	食品	单词	USDA 芝士蛋糕；项目统一使用奶酪
+yellow	黄	描述	单词	USDA 黄色；与 AUSNUT 黄 一致
+steamed	蒸制	加工	单词	USDA 蒸的；与 AUSNUT 蒸制 一致
+braised	焖煮	加工	单词	USDA 焖的；与 AUSNUT 焖 一致
+chilled	冷藏	加工	单词	USDA 冷藏的；统一为动词式
+diluted	稀释	加工	单词	USDA 稀释的；统一为动词式
+sweetened	加糖	加工	单词	USDA 加糖的；统一为动词式
+unsweetened	未加糖	加工	单词	USDA 未加糖的；与 AUSNUT 未加糖 一致
+trimmed	修整	加工	单词	USDA 修整的；统一为动词式
+scrambled	炒蛋	加工	单词	USDA 炒蛋的；与 AUSNUT 炒蛋 一致
+Rice	米	食品	单词	AUSNUT Rice→米饭 为熟米饭；CoFID 头部 Rice 指生米，与 rice→米 统一
+cheeseburger	奶酪汉堡	食品	短语	USDA 芝士汉堡；项目统一使用奶酪
+Green beans	四季豆	食品	短语	USDA 青豆；与组合短语 Beans, green→四季豆 统一
+half	半	描述	单词	USDA 半个；CoFID 中 half 用于 Cream, half（半脂）等组合短语
+loaf	长条（loaf）	食品	单词	USDA 面包块；CoFID 中用于 Cake, loaf（长条蛋糕）
+condensed	浓缩	加工	单词	USDA 浓缩的；统一为动词式，与 evaporated→浓缩 一致
+pink	粉红	描述	单词	USDA 粉色；CoFID 中用于 Salmon, pink
+Tortilla	薄饼（tortilla）	食品	单词	USDA 玉米薄饼；CoFID 中为小麦薄饼
+dessert	鲜食用	描述	单词	USDA 甜点；CoFID 中 dessert 与 cooking 相对，指鲜食品种
+deep fried	深油炸	加工	短语	与本库 deep-fried→深油炸 统一
+battered	裹面糊	加工	单词	AUSNUT 挂面糊；与本库 in batter→裹面糊 统一
+Fudge	乳脂软糖（fudge）	食品	单词	AUSNUT 软糖；与 chew sweets→软糖 区分
