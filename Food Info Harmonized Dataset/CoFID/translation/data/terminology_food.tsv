@@ -1,5 +1,6 @@
 en	zh	category	match_type	source
 Artichoke, Jerusalem	菊芋	食品	组合	_terms_extra3.tsv
+Avocado, Fuerte	富尔特鳄梨	食品	组合	_terms_extra4.tsv
 Bacon rashers, back	背部培根片	食品	组合	_terms_phrase.tsv
 Bacon rashers, streaky	腹肉培根片	食品	组合	_terms_phrase.tsv
 Barley, pearl	珍珠大麦	食品	组合	_terms_extra2.tsv
@@ -107,6 +108,7 @@ Cheese, Stilton, blue	斯蒂尔顿蓝纹奶酪	食品	组合	_terms_extra1.tsv
 Cheese, Wensleydale	温斯利代尔奶酪	食品	组合	_terms_extra2.tsv
 Cheese, white	白奶酪	食品	组合	_terms_phrase.tsv
 Cheese, White Cheshire	白柴郡奶酪	食品	组合	_terms_extra2.tsv
+Cherries, West Indian	西印度樱桃	食品	组合	_terms_extra4.tsv
 Chicken, dark meat	鸡深色肉	部位	组合	_terms_phrase.tsv
 Chicken, light meat	鸡白肉	部位	组合	_terms_phrase.tsv
 Chicken, whole	整鸡	食品	组合	_terms_extra1.tsv
@@ -178,8 +180,11 @@ Fromage frais, virtually fat free, natural	几乎无脂原味法式鲜奶酪	食
 Ghee, butter	黄油酥油（ghee）	食品	组合	_terms_extra1.tsv
 Giblets, chicken	鸡杂	部位	组合	_terms_phrase.tsv
 Giblets, turkey	火鸡杂	部位	组合	_terms_phrase.tsv
+Gourd, ash	冬瓜	食品	组合	_terms_extra4.tsv
+Gourd, bottle	葫芦	食品	组合	_terms_extra4.tsv
 Gourd, kantola	康托拉瓜（kantola）	食品	组合	_terms_extra3.tsv
 Gourd, ridge	棱角丝瓜	食品	组合	_terms_extra3.tsv
+Gourd, snake	蛇瓜	食品	组合	_terms_extra4.tsv
 Gourd, tinda	印度圆瓜（tinda）	食品	组合	_terms_extra3.tsv
 Haddock, in batter	裹面糊黑线鳕	食品	组合	_terms_phrase.tsv
 Ham, gammon joint	腌猪腿整块火腿	食品	组合	_terms_phrase.tsv
@@ -217,6 +222,7 @@ Liver, ox	牛肝	部位	组合	_terms_phrase.tsv
 Liver, pig	猪肝	部位	组合	_terms_phrase.tsv
 Luncheon meat, Chinese	中式午餐肉	食品	组合	_terms_extra1.tsv
 Marrow, parwal	帕瓦尔瓜	食品	组合	_terms_phrase.tsv
+Melon, Galia	加利亚甜瓜	食品	组合	_terms_extra4.tsv
 Melon, watermelon	西瓜	食品	组合	_terms_phrase.tsv
 Melon, yellow flesh	黄肉甜瓜	食品	组合	_terms_phrase.tsv
 Milk shake, powder	奶昔粉	食品	组合	_terms_phrase.tsv
@@ -250,6 +256,7 @@ Muffins, English style	英式玛芬	食品	组合	_terms_phrase.tsv
 Mullet, Grey	灰鲻	食品	组合	_terms_phrase.tsv
 Mullet, Red	红鲻	食品	组合	_terms_phrase.tsv
 Mushrooms, Chinese	中式蘑菇	食品	组合	_terms_phrase.tsv
+Mushrooms, oyster	平菇	食品	组合	_terms_extra4.tsv
 Mustard, powder	芥末粉	食品	组合	_terms_phrase.tsv
 Mustard, smooth	细滑芥末	食品	组合	_terms_phrase.tsv
 Mustard, wholegrain	全粒芥末	食品	组合	_terms_phrase.tsv
@@ -291,6 +298,7 @@ Peas, dried	干豌豆	食品	组合	_terms_phrase.tsv
 Peas, marrowfat	髓粒豌豆（marrowfat）	食品	组合	_terms_extra3.tsv
 Peas, mushy	糊状豌豆	食品	组合	_terms_extra3.tsv
 Peas, split	分瓣豌豆	食品	组合	_terms_phrase.tsv
+Peas, sugar-snap	甜脆豌豆	食品	组合	_terms_extra4.tsv
 Pepper, black	黑胡椒	食品	组合	_terms_phrase.tsv
 Pepper, capsicum	甜椒	食品	组合	_terms_phrase.tsv
 Pepper, cayenne	辣椒粉	食品	组合	_terms_phrase.tsv
@@ -323,6 +331,7 @@ Port Salut, St Paulin type	波特萨吕（St Paulin 型）	食品	组合	_terms_
 Potato chips, microwave	微波薯条	食品	组合	_terms_extra3.tsv
 Potato crisps, low fat	低脂薯片	食品	组合	_terms_phrase.tsv
 Potatoes, new	新马铃薯	食品	组合	_terms_phrase.tsv
+Potatoes, new and salad	新马铃薯与沙拉马铃薯	食品	组合	_terms_extra4.tsv
 Potatoes, old	老马铃薯	食品	组合	_terms_phrase.tsv
 Pudding, rice	米布丁	食品	组合	_terms_phrase.tsv
 Pudding, sponge	海绵布丁	食品	组合	_terms_phrase.tsv

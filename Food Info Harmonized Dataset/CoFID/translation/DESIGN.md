@@ -14,7 +14,7 @@
 
 ## 2. 术语层结构
 
-`data/terminology_food.tsv`（1,751 条，列 `en, zh, category, match_type, source`）由部件文件经
+`data/terminology_food.tsv`（1,760 条，列 `en, zh, category, match_type, source`）由部件文件经
 `build_terminology.py` 合并生成，优先级：
 
 ```
@@ -87,6 +87,12 @@ acid/Biotin/Vitamin K），`Chlorine, Cl` 两个兄弟库都没有，新增为 *
 第 002 块派发前新增 `_terms_extra3.tsv`（130 条，1,621 → 1,751 条），覆盖该块的蔬菜/水果/
 香料物种与烹饪介质短语；烹调用语沿用 `_terms_mod.tsv` 既有风格（`用菜籽油烤`、`用X油煎炸`、
 `无盐水煮`），新增条目与之对齐，未产生冲突。
+
+第 002 块完成后新增 `_terms_extra4.tsv`（9 条组合条目，1,751 → 1,760 条）：锁定该块暴露的
+两处问题——头部词重复（`豌豆，甜脆豌豆` → `甜脆豌豆`、`马铃薯，新马铃薯与沙拉马铃薯` →
+`新马铃薯与沙拉马铃薯`、`甜瓜，加利亚甜瓜` → `加利亚甜瓜`）与单词条目在特定语境下误用
+（`ash`=灰分 / `bottle`=瓶 / `oyster`=牡蛎 / `West Indian`=西印度式）。回填由
+`backfill_extra4.py` 完成（11 行）。
 
 ## 7. 复现命令
 
