@@ -14,7 +14,7 @@
 
 ## 2. 术语层结构
 
-`data/terminology_food.tsv`（1,583 条，列 `en, zh, category, match_type, source`）由部件文件经
+`data/terminology_food.tsv`（1,621 条，列 `en, zh, category, match_type, source`）由部件文件经
 `build_terminology.py` 合并生成，优先级：
 
 ```
@@ -79,6 +79,10 @@ acid/Biotin/Vitamin K），`Chlorine, Cl` 两个兄弟库都没有，新增为 *
 术语层在第 001 块派发前冻结。块与块之间如需新增术语：追加到新的 `data/_terms_extra*.tsv` →
 `python3 build_terminology.py` → 回填已完成的块 → 再派发下一块。禁止直接改
 `terminology_food.tsv` 或 `foods_zh.csv`。
+
+已发生的增补：第 001 块完成后新增 `_terms_extra2.tsv`（38 条组合条目，1,583 → 1,621 条），
+用于消除「头部词 + 品种」回退造成的重复（如 `奶酪，格吕耶尔奶酪` → `格吕耶尔奶酪`），
+并锁定 `Noodles, egg` 系列与 `Rice, white, pudding`。回填由 `backfill_extra2.py` 完成（38 行）。
 
 ## 7. 复现命令
 

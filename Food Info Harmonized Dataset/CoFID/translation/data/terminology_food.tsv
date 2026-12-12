@@ -1,6 +1,7 @@
 en	zh	category	match_type	source
 Bacon rashers, back	背部培根片	食品	组合	_terms_phrase.tsv
 Bacon rashers, streaky	腹肉培根片	食品	组合	_terms_phrase.tsv
+Barley, pearl	珍珠大麦	食品	组合	_terms_extra2.tsv
 Bass, sea	海鲈鱼	食品	组合	_terms_phrase.tsv
 Beans, aduki	赤豆	食品	组合	_terms_phrase.tsv
 Beans, aduki, whole	赤豆，整粒	食品	组合	_terms_extra1.tsv
@@ -31,6 +32,7 @@ Biscuits, cheese flavoured	奶酪味饼干	食品	组合	_terms_phrase.tsv
 Biscuits, cookies, chocolate chip	巧克力豆曲奇	食品	组合	_terms_phrase.tsv
 Biscuits, digestive	消化饼干	食品	组合	_terms_phrase.tsv
 Biscuits, ginger nuts	姜汁饼干	食品	组合	_terms_phrase.tsv
+Biscuits, gingernut	姜汁饼干	食品	组合	_terms_extra2.tsv
 Biscuits, iced	糖霜饼干	食品	组合	_terms_phrase.tsv
 Biscuits, jam filled	果酱夹心饼干	食品	组合	_terms_phrase.tsv
 Biscuits, melting moments	入口即化饼干	食品	组合	_terms_phrase.tsv
@@ -42,12 +44,14 @@ Biscuits, wholemeal	全麦饼干	食品	组合	_terms_phrase.tsv
 Black gram, urad gram, whole	黑绿豆（乌拉德豆），整粒	食品	组合	_terms_extra1.tsv
 Bread rolls, brown	黑面包卷	食品	组合	_terms_extra1.tsv
 Bread, brown	黑面包	食品	组合	_terms_phrase.tsv
+Bread, ciabatta	恰巴塔面包	食品	组合	_terms_extra2.tsv
 Bread, white	白面包	食品	组合	_terms_phrase.tsv
 Bream, Sea	海鲷	食品	组合	_terms_phrase.tsv
 Burger, beef	牛肉汉堡	食品	组合	_terms_phrase.tsv
 Burger, chicken	鸡肉汉堡	食品	组合	_terms_phrase.tsv
 Burger, chicken/turkey	鸡/火鸡汉堡	食品	组合	_terms_phrase.tsv
 Cabbage, Chinese	大白菜	食品	组合	_terms_phrase.tsv
+Cake, battenberg	巴滕堡蛋糕	食品	组合	_terms_extra2.tsv
 Cake, carrot	胡萝卜蛋糕	食品	组合	_terms_phrase.tsv
 Cake, chocolate	巧克力蛋糕	食品	组合	_terms_phrase.tsv
 Cake, fruit	水果蛋糕	食品	组合	_terms_phrase.tsv
@@ -59,18 +63,46 @@ Casserole, beef	牛肉砂锅菜	食品	组合	_terms_phrase.tsv
 Casserole, sausage	香肠砂锅菜	食品	组合	_terms_phrase.tsv
 Casserole, vegetable	蔬菜砂锅菜	食品	组合	_terms_phrase.tsv
 Cereal bars, with fruit and/or nuts	含水果和/或坚果的谷物棒	食品	组合	_terms_phrase.tsv
+Cheese, Brie	布里奶酪（brie）	食品	组合	_terms_extra2.tsv
 Cheese, Brie, rind only	布里奶酪，仅外皮	食品	组合	_terms_extra1.tsv
+Cheese, Caerphilly	卡菲利奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Camembert	卡芒贝尔奶酪（camembert）	食品	组合	_terms_extra2.tsv
+Cheese, Cheddar	切达奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Cheddar type	切达型奶酪	食品	组合	_terms_extra2.tsv
 Cheese, Cheddar type, '30% less fat'	切达型奶酪，脂肪减少 30%	食品	组合	_terms_extra1.tsv
 Cheese, Cheddar, English	英格兰切达奶酪	食品	组合	_terms_extra1.tsv
 Cheese, cottage	茅屋奶酪	食品	组合	_terms_phrase.tsv
 Cheese, Danish blue	丹麦蓝纹奶酪	食品	组合	_terms_extra1.tsv
+Cheese, Derby	德比奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Dolcelatte	多尔切拉特奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Double Gloucester	双格洛斯特奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Edam	埃丹奶酪（edam）	食品	组合	_terms_extra2.tsv
+Cheese, Emmental	埃门塔尔奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Feta	菲达奶酪	食品	组合	_terms_extra2.tsv
 Cheese, goats milk	山羊奶酪	食品	组合	_terms_extra1.tsv
+Cheese, Gouda	高达奶酪（gouda）	食品	组合	_terms_extra2.tsv
+Cheese, Gruyere	格吕耶尔奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Halloumi	哈罗米奶酪	食品	组合	_terms_extra2.tsv
 Cheese, hard	硬质奶酪	食品	组合	_terms_phrase.tsv
+Cheese, Lancashire	兰开夏奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Mascarpone	马斯卡彭奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Mozzarella	马苏里拉奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Paneer	帕尼尔奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Parmesan	帕玛森奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Port Salut, St Paulin type	波特萨吕奶酪（St Paulin 型）	食品	组合	_terms_extra2.tsv
 Cheese, processed	加工奶酪	食品	组合	_terms_phrase.tsv
+Cheese, Quark	夸克奶酪（quark）	食品	组合	_terms_extra2.tsv
+Cheese, Red Leicester	红莱斯特奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Red Windsor	红温莎奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Ricotta	瑞可塔奶酪	食品	组合	_terms_extra2.tsv
+Cheese, Roquefort	罗克福奶酪	食品	组合	_terms_extra2.tsv
 Cheese, Sage Derby	鼠尾草德比奶酪	食品	组合	_terms_extra1.tsv
 Cheese, spreadable	可涂抹奶酪	食品	组合	_terms_phrase.tsv
+Cheese, Stilton	斯蒂尔顿奶酪	食品	组合	_terms_extra2.tsv
 Cheese, Stilton, blue	斯蒂尔顿蓝纹奶酪	食品	组合	_terms_extra1.tsv
+Cheese, Wensleydale	温斯利代尔奶酪	食品	组合	_terms_extra2.tsv
 Cheese, white	白奶酪	食品	组合	_terms_phrase.tsv
+Cheese, White Cheshire	白柴郡奶酪	食品	组合	_terms_extra2.tsv
 Chicken, dark meat	鸡深色肉	部位	组合	_terms_phrase.tsv
 Chicken, light meat	鸡白肉	部位	组合	_terms_phrase.tsv
 Chicken, whole	整鸡	食品	组合	_terms_extra1.tsv
@@ -214,6 +246,9 @@ Mushrooms, Chinese	中式蘑菇	食品	组合	_terms_phrase.tsv
 Mustard, powder	芥末粉	食品	组合	_terms_phrase.tsv
 Mustard, smooth	细滑芥末	食品	组合	_terms_phrase.tsv
 Mustard, wholegrain	全粒芥末	食品	组合	_terms_phrase.tsv
+Noodles, egg	鸡蛋面	食品	组合	_terms_extra2.tsv
+Noodles, egg, fine	鸡蛋细面	食品	组合	_terms_extra2.tsv
+Noodles, egg, medium	鸡蛋中粗面	食品	组合	_terms_extra2.tsv
 Noodles, egg, thick	鸡蛋粗面	食品	组合	_terms_extra1.tsv
 Nut, mushroom and rice roast	坚果蘑菇米饭烤糕	食品	组合	_terms_phrase.tsv
 Nuts, mixed	混合坚果	食品	组合	_terms_phrase.tsv
@@ -291,6 +326,7 @@ Rice, brown	糙米	食品	组合	_terms_phrase.tsv
 Rice, egg fried	蛋炒饭	食品	组合	_terms_extra1.tsv
 Rice, red	红米	食品	组合	_terms_phrase.tsv
 Rice, white	白米	食品	组合	_terms_phrase.tsv
+Rice, white, pudding	布丁用米	食品	组合	_terms_extra2.tsv
 Rice, wild	野米	食品	组合	_terms_phrase.tsv
 Risotto, chicken	鸡肉烩饭	食品	组合	_terms_phrase.tsv
 Risotto, vegetable	蔬菜烩饭	食品	组合	_terms_phrase.tsv
@@ -376,6 +412,7 @@ Turkey, light meat	火鸡白肉	部位	组合	_terms_phrase.tsv
 Turkey, self-basting	自淋汁火鸡	食品	组合	_terms_phrase.tsv
 Turkey, whole	整只火鸡	食品	组合	_terms_extra1.tsv
 twists, fusilli	螺旋意面	食品	组合	_terms_extra1.tsv
+Wafers, plain ice cream wafers	原味冰淇淋威化	食品	组合	_terms_extra2.tsv
 White sauce, sweet	甜白酱	食品	组合	_terms_extra1.tsv
 Whiting, in crumbs	裹碎屑牙鳕	食品	组合	_terms_phrase.tsv
 Wine, red	红葡萄酒	食品	组合	_terms_extra1.tsv
@@ -383,6 +420,7 @@ Wine, rose	桃红葡萄酒	食品	组合	_terms_phrase.tsv
 Wine, white	白葡萄酒	食品	组合	_terms_extra1.tsv
 Yeast, bakers	面包师用酵母	食品	组合	_terms_phrase.tsv
 Yogurt, low fat	低脂酸奶	食品	组合	_terms_phrase.tsv
+Yogurt, soya	大豆酸奶	食品	组合	_terms_extra2.tsv
 Yogurt, whole milk	全脂酸奶	食品	组合	_terms_phrase.tsv
 '30% less fat'	脂肪减少 30%	营养	短语	_terms_extra1.tsv
 'barbecue style'	烧烤风味	风味	短语	_terms_extra1.tsv
