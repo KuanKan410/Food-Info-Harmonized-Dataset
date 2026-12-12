@@ -21,6 +21,7 @@
 | `translation/data/cross_chunk_divergences.tsv` | 跨块异译明细（暂缓项，见第十节） | — |
 | `translation/data/head_word_divergences.tsv` | 首词异译明细（暂缓项，见第十节） | — |
 | `translation/DELIVERY_REPORT.md` | 本报告 | — |
+| `translation/FIX_SUMMARY.md` | 修复批次、门禁结果与暂缓项的一页总结 | — |
 
 ### 列结构
 

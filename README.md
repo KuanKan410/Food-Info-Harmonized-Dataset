@@ -54,6 +54,7 @@ FIHD/
 │   │       ├── foods_zh.csv                 合并产物：食物表（13,658 行）
 │   │       ├── food_nutrients_zh.csv        合并产物：营养表（1,010,670 行）
 │   │       ├── DELIVERY_REPORT.md           交付报告
+│   │       ├── FIX_SUMMARY.md               修复批次 / 门禁 / 暂缓项一页总结
 │   │       ├── REVIEW_LISTS.md              复核清单（重复名三类 + Q3）
 │   │       ├── PLAN.md, DESIGN.md           设计与实施计划
 │   │       ├── chunk_foods.py               切块
