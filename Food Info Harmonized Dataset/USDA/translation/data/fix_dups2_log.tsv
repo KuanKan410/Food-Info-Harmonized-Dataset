@@ -1,0 +1,5 @@
+food_id	rule	reason	food_name_en	old_zh	new_zh	old_grade	new_grade	old_note	new_note
+2707168	rule 1 (sub)	Egg, white 系列已统一为蛋清（8 行），此 4 行同形异译；Egg white（连写，18 行）另作蛋白，属拼写相关差异，记入待决清单	Egg, white only, raw	蛋，仅蛋白，生的	蛋，仅蛋清，生的	Q1	Q1		
+2707169	rule 1 (sub)	Egg, white 系列已统一为蛋清（8 行），此 4 行同形异译；Egg white（连写，18 行）另作蛋白，属拼写相关差异，记入待决清单	Egg, white, cooked, NS as to fat	蛋，蛋白，熟的，脂肪未指定	蛋，蛋清，熟的，脂肪未指定	Q1	Q1		
+2707170	rule 1 (sub)	Egg, white 系列已统一为蛋清（8 行），此 4 行同形异译；Egg white（连写，18 行）另作蛋白，属拼写相关差异，记入待决清单	Egg, white, cooked, no added fat	蛋，蛋白，熟的，未添加脂肪	蛋，蛋清，熟的，未添加脂肪	Q1	Q1		
+2707171	rule 1 (sub)	Egg, white 系列已统一为蛋清（8 行），此 4 行同形异译；Egg white（连写，18 行）另作蛋白，属拼写相关差异，记入待决清单	Egg, white, cooked, fat added	蛋，蛋白，熟的，添加脂肪	蛋，蛋清，熟的，添加脂肪	Q1	Q1		

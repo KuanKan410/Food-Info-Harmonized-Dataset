@@ -1,10 +1,16 @@
 en	zh	category	match_type
+beef, loin, tenderloin roast	牛肉，腰部，里脊肉烤肉	部位	审查锁定
 high fructose corn syrup	高果糖玉米糖浆	食品	短语
+nonfat or fat free	脱脂或无脂	加工	审查锁定
 separable lean and fat	可分离瘦肉与脂肪	部位	短语
 trimmed to 0" fat	修整至0英寸脂肪	修整	短语
 trimmed to 1/4" fat	修整至1/4英寸脂肪	修整	短语
 trimmed to 1/8" fat	修整至1/8英寸脂肪	修整	短语
 all purpose flour	通用面粉	食品	短语
+broilers or fryers	肉鸡或炸用仔鸡	品种	审查锁定
+brown and serve	烤至棕黄即食	加工	审查锁定
+cornish game hen	科尼什童子鸡	品种	审查锁定
+eye of round	圆眼肉	部位	审查锁定
 fast food restaurant	快餐店	加工	短语
 half and half	半奶油半牛奶	食品	短语
 lean and fat	瘦肉与脂肪	部位	短语
@@ -15,12 +21,15 @@ no added fat	未添加脂肪	加工	短语
 no added salt	未添加盐	加工	短语
 no sugar added	未添加糖	加工	短语
 not further defined	未进一步定义	描述	短语
+not further specified	未进一步说明	描述	审查锁定
 ready to eat	即食	加工	短语
 ready to feed	即饮	加工	短语
 ready to heat	即热	加工	短语
 ready to serve	即食	加工	短语
 separable lean only	可分离纯瘦肉	部位	短语
+thin 'n crispy	薄脆饼底	描述	审查锁定
 whole wheat flour	全麦面粉	食品	短语
+with added vitamin	添加维生素	加工	审查锁定
 added fat	添加脂肪	加工	单词
 added sugar	添加糖	加工	短语
 alaska native	阿拉斯加原住民	产地	短语
@@ -28,6 +37,7 @@ alcoholic beverage	含酒精饮料	食品	短语
 alcoholic beverages	含酒精饮料	食品	短语
 all grades	所有等级	分级	短语
 almond milk	杏仁奶	食品	短语
+american cheese	美式奶酪	食品	审查锁定
 apple juice	苹果汁	食品	短语
 artificial flavor	人工香料	加工	短语
 artificial sweetener	人工甜味剂	加工	短语
@@ -37,6 +47,7 @@ baked potato	烤土豆	食品	短语
 baking chocolate	烘焙巧克力	食品	短语
 baking powder	发酵粉	食品	短语
 baking soda	小苏打	食品	短语
+beef, round	牛肉，腿部	部位	审查锁定
 bell pepper	甜椒	食品	短语
 boiled potato	煮土豆	食品	短语
 bottled water	瓶装水	食品	短语
@@ -45,6 +56,7 @@ bread flour	面包粉	食品	短语
 breakfast cereal	早餐谷物	食品	短语
 breast milk	母乳	食品	短语
 brewed coffee	冲泡咖啡	食品	短语
+brick cheese	砖形奶酪	食品	审查锁定
 brown rice	糙米	食品	短语
 brown sugar	红糖	食品	短语
 caesar salad	凯撒沙拉	食品	短语
@@ -55,8 +67,11 @@ carbonated beverage	碳酸饮料	食品	短语
 carbonated beverages	碳酸饮料	食品	短语
 cereal bar	谷物棒	食品	短语
 cheddar cheese	切达奶酪	食品	短语
+cheese, brick	砖形奶酪	食品	审查锁定
 chef salad	主厨沙拉	食品	短语
 chewing gum	口香糖	食品	短语
+chicken, roasting	烤用鸡	品种	审查锁定
+chicken, stewing	炖用鸡	品种	审查锁定
 chili pepper	辣椒	食品	短语
 chocolate bar	巧克力棒	食品	短语
 chocolate chip	巧克力豆	食品	短语
@@ -78,10 +93,12 @@ corn syrup	玉米糖浆	食品	短语
 cottage cheese	茅屋奶酪	食品	短语
 cottonseed oil	棉籽油	食品	短语
 cream cheese	奶油奶酪	食品	短语
+crunchy thin	脆薄饼底	描述	审查锁定
 dark chocolate	黑巧克力	食品	短语
 dark green	深绿色	描述	短语
 decaffeinated coffee	脱因咖啡	食品	短语
 deep fried	油炸的	加工	短语
+denver cut	丹佛切块	部位	审查锁定
 dried fruit	干果	食品	短语
 drinking water	饮用水	食品	短语
 dry cereal	干谷物	食品	短语
@@ -89,11 +106,14 @@ dry milk	奶粉	食品	短语
 dry mix	干粉混合物	加工	短语
 dry powder	干粉	加工	短语
 egg noodle	鸡蛋面	食品	短语
-egg white	蛋白	食品	短语
+egg roll	春卷	食品	审查锁定
+egg white	蛋清	食品	短语
 egg yolk	蛋黄	食品	短语
 energy bar	能量棒	食品	短语
 energy drink	能量饮料	食品	短语
+english muffin	英式松饼	食品	审查锁定
 evaporated milk	淡奶	食品	短语
+extra crispy	特脆	描述	审查锁定
 fast food	快餐	食品	短语
 fat added	添加脂肪	加工	短语
 fat free	无脂	加工	短语
@@ -108,6 +128,7 @@ fruit cocktail	什锦水果	食品	短语
 fruit juice	果汁	食品	短语
 fruit salad	水果沙拉	食品	短语
 fruit snacks	果味零食	食品	短语
+garden cress	豆瓣菜	食品	审查锁定
 goat milk	山羊奶	食品	短语
 granola bar	格兰诺拉棒	食品	短语
 granulated sugar	砂糖	食品	短语
@@ -116,22 +137,27 @@ green beans	青豆	食品	短语
 green leafy	绿叶	描述	短语
 green salad	绿叶沙拉	食品	短语
 gummi candy	软糖	食品	短语
+ham, steak	火腿排	部位	审查锁定
 hard candy	硬糖	食品	短语
 hard cooked	煮熟的	加工	短语
 high fiber	高纤维	加工	短语
+horned melon	火参果	食品	审查锁定
 hot cereal	热谷物粥	食品	短语
 hot dog	热狗	食品	短语
 hot sauce	辣酱	食品	短语
 human milk	人乳	食品	短语
+hush puppies	玉米面炸丸子	食品	审查锁定
 ice cream	冰淇淋	食品	短语
 infant formula	婴儿配方食品	食品	短语
 instant coffee	速溶咖啡	食品	短语
 instant rice	速食米	食品	短语
+jew's ear	木耳	食品	审查锁定
 kidney beans	腰豆	食品	短语
 leafy greens	绿叶蔬菜	食品	短语
 lean only	仅瘦肉	部位	短语
 lima beans	利马豆	食品	短语
 liquid formula	液态配方	加工	短语
+long rice	长粉	食品	审查锁定
 low calorie	低热量	加工	短语
 low fat	低脂	加工	短语
 low sodium	低钠	加工	短语
@@ -145,6 +171,7 @@ milk chocolate	牛奶巧克力	食品	短语
 milk shake	奶昔	食品	短语
 mineral water	矿泉水	食品	短语
 mozzarella cheese	马苏里拉奶酪	食品	短语
+mustard greens	芥菜叶	食品	审查锁定
 national brand	全国品牌	加工	短语
 natural flavor	天然香料	加工	短语
 navy beans	海军豆	食品	短语
@@ -157,6 +184,8 @@ oat milk	燕麦奶	食品	短语
 oatmeal cookie	燕麦饼干	食品	短语
 olive oil	橄榄油	食品	短语
 orange juice	橙汁	食品	短语
+original recipe	原味配方	描述	审查锁定
+original round	经典圆形	描述	审查锁定
 pan fried	煎的	加工	短语
 parmesan cheese	帕玛森奶酪	食品	短语
 peanut butter	花生酱	食品	短语
@@ -181,6 +210,7 @@ restaurant prepared	餐厅制备的	加工	短语
 rice cereal	米糊	食品	短语
 rice milk	米浆	食品	短语
 rice noodle	米粉	食品	短语
+roasting chicken	烤用鸡	品种	审查锁定
 rye bread	黑麦面包	食品	短语
 salad dressing	沙拉酱	食品	短语
 salt added	添加盐	加工	短语
@@ -188,6 +218,7 @@ salt free	无盐	加工	短语
 sea cucumber	海参	食品	短语
 sesame seeds	芝麻	食品	短语
 sheep milk	绵羊奶	食品	短语
+short loin	短腰	部位	审查锁定
 side dish	配菜	食品	短语
 skim milk	脱脂牛奶	食品	短语
 snack bar	零食棒	食品	短语
@@ -200,8 +231,10 @@ soy milk	豆浆	食品	短语
 soy sauce	酱油	食品	短语
 soybean oil	大豆油	食品	短语
 sports drink	运动饮料	食品	短语
+stewing chicken	炖用鸡	品种	审查锁定
 stir fried	炒的	加工	短语
 store brand	商店品牌	加工	短语
+string bean	豆角	食品	审查锁定
 submarine sandwich	潜艇三明治	食品	短语
 sugar cookie	糖霜饼干	食品	短语
 sugar free	无糖	加工	短语
@@ -212,11 +245,15 @@ tap water	自来水	食品	短语
 tomato juice	番茄汁	食品	短语
 tomato paste	番茄膏	食品	短语
 tomato sauce	番茄酱	食品	短语
+top loin	上里脊	部位	审查锁定
+top round	上圆肉	部位	审查锁定
 tortilla chips	玉米片	食品	短语
 tossed salad	拌沙拉	食品	短语
 trail mix	什锦果仁	食品	短语
 variety meats	杂碎	部位	短语
 vegetable oil	植物油	食品	短语
+weight control	体重控制	描述	审查锁定
+welsh onion	威尔士葱	食品	审查锁定
 wheat bread	小麦面包	食品	短语
 wheat cereal	小麦谷物	食品	短语
 whipped cream	打发奶油	食品	短语
@@ -228,6 +265,7 @@ whole grain	全谷物	食品	短语
 whole milk	全脂牛奶	食品	短语
 whole wheat	全麦	食品	短语
 wild rice	野米	食品	短语
+winter squash	南瓜，冬	食品	审查锁定
 with salt	加盐	加工	短语
 without salt	无盐	加工	短语
  dried	干燥	加工	短语
@@ -316,6 +354,7 @@ brownie	布朗尼	食品	短语
 brunch	早午餐	食品	短语
 buckwheat	荞麦	食品	短语
 bulk	散装	加工	短语
+bullock's-heart	牛心番荔枝	食品	审查锁定
 bun	小圆面包	食品	短语
 burrito	卷饼	食品	短语
 butter	黄油	食品	短语
@@ -353,6 +392,7 @@ cheese	奶酪	食品	短语
 cheeseburger	芝士汉堡	食品	短语
 cheesecake	芝士蛋糕	食品	短语
 cheesy	芝士味	风味	短语
+cherimoya	毛叶番荔枝	食品	审查锁定
 cherries	樱桃	食品	短语
 chia	奇亚籽	食品	短语
 chicken	鸡肉	食品	短语
@@ -364,6 +404,7 @@ chilled	冷藏的	加工	短语
 chinese	中式	风味	短语
 chip	薯片	食品	短语
 chips	薯片	食品	短语
+chives	细香葱	食品	审查锁定
 chloride	氯	成分	单词
 chocolate	巧克力味	风味	短语
 choice	精选级	分级	短语
@@ -382,6 +423,7 @@ cod	鳕鱼	食品	短语
 coffee	咖啡	食品	短语
 cold	冷	加工	单词
 coleslaw	卷心菜沙拉	食品	短语
+collards	芥蓝	食品	审查锁定
 combined	混合	加工	短语
 commercial	商业的	加工	短语
 commodities	商品	描述	单词
@@ -406,6 +448,7 @@ crackers	饼干	食品	短语
 cranberries	蔓越莓	食品	短语
 cream	奶油	食品	短语
 creamy	奶油味	风味	短语
+croaker	石首鱼	食品	审查锁定
 croissant	牛角包	食品	短语
 crustacean	甲壳类	食品	单词
 cube	方块	描述	单词
@@ -415,6 +458,7 @@ cup	杯	描述	单词
 cupcake	杯子蛋糕	食品	短语
 cured	腌制的	加工	短语
 custard	蛋奶冻	食品	短语
+custard-apple	牛心番荔枝	食品	审查锁定
 cut	切块	加工	单词
 cutlet	肉排	部位	短语
 cutting	切	加工	单词
@@ -449,6 +493,7 @@ edamame	毛豆	食品	短语
 edible	可食部	描述	单词
 egg	蛋	食品	短语
 eggplant	茄子	食品	短语
+eggroll	春卷	食品	审查锁定
 eggs	蛋	食品	短语
 enchilada	玉米卷饼	食品	短语
 energy	能量	成分	单词
@@ -481,6 +526,7 @@ flesh	肉	部位	短语
 flounder	鲽鱼	食品	短语
 flour	面粉	食品	短语
 fluoride	氟	成分	单词
+fontina	丰蒂娜	食品	审查锁定
 food	食品	食品	单词
 foods	食品	食品	单词
 for	用于	连接	单词
@@ -515,6 +561,8 @@ green	绿色	描述	短语
 greens	绿叶菜	食品	短语
 grilled	烧烤的	加工	短语
 ground	绞碎	加工	单词
+gruyere	格吕耶尔	食品	审查锁定
+guanabana	刺果番荔枝	食品	审查锁定
 gum	口香糖	食品	短语
 gumbo	秋葵汤	食品	短语
 hadock	黑线鳕	食品	短语
@@ -522,6 +570,7 @@ half	半个	描述	短语
 halibut	比目鱼	食品	短语
 ham	火腿	食品	短语
 hamburger	汉堡	食品	短语
+hand-tossed	手拍饼底	描述	审查锁定
 hazelnuts	榛子	食品	短语
 heart	心脏	部位	短语
 heated	加热的	加工	短语
@@ -531,6 +580,7 @@ high	高	描述	短语
 home	家庭	加工	单词
 homemade	自制的	加工	短语
 honey	蜂蜜	食品	短语
+honeydew	蜜露瓜	食品	审查锁定
 hot	辣	风味	短语
 human	人	描述	单词
 icing	糖霜	食品	短语
@@ -548,13 +598,17 @@ iodine	碘	成分	单词
 iron	铁	成分	单词
 italian	意式	风味	短语
 jam	果酱	食品	短语
+jambolan	爪哇蒲桃	食品	审查锁定
 jarred	罐装的	加工	短语
+java-plum	爪哇蒲桃	食品	审查锁定
 jelly	果冻	食品	短语
 juice	果汁	食品	短语
-junior	 Junior	描述	短语
+junior	较大婴儿	分级	短语
+kale	羽衣甘蓝	食品	审查锁定
 kefir	开菲尔	食品	短语
 ketchup	番茄酱	食品	短语
 kidney	肾脏	部位	短语
+kiwano	火参果	食品	审查锁定
 kiwi	猕猴桃	食品	短语
 lactose	乳糖	食品	短语
 lamb	羊肉	食品	短语
@@ -572,6 +626,7 @@ less	更少	描述	单词
 lettuce	生菜	食品	短语
 light	浅色	描述	短语
 limes	青柠	食品	短语
+lip-on	带脂边	部位	审查锁定
 liquid	液体	加工	短语
 liquor	烈酒	食品	短语
 liver	肝脏	部位	短语
@@ -615,6 +670,7 @@ molybdenum	钼	成分	单词
 moose	驼鹿	食品	单词
 more	更多	描述	单词
 most	最多	描述	单词
+muenster	蒙斯特	食品	审查锁定
 muffin	松饼	食品	短语
 mushrooms	蘑菇	食品	短语
 mussel	贻贝	食品	短语
@@ -624,6 +680,7 @@ n/a	不适用	描述	单词
 na	不适用	描述	单词
 naan	馕	食品	短语
 nachos	玉米片芝士小吃	食品	短语
+namasu	南蛮渍	食品	审查锁定
 natural	天然	风味	短语
 nectarines	油桃	食品	短语
 new	新	描述	单词
@@ -659,8 +716,10 @@ oysters	牡蛎	食品	短语
 pack	包装	描述	单词
 package	包装	描述	单词
 packaged	包装的	加工	短语
+pak-choi	小白菜	食品	审查锁定
 pancake	薄煎饼	食品	短语
 papayas	木瓜	食品	短语
+parsnip	欧防风	食品	审查锁定
 pasta	意面	食品	短语
 pastry	糕点	食品	短语
 patty	肉饼	部位	短语
@@ -670,6 +729,7 @@ peanuts	花生	食品	短语
 pears	梨	食品	短语
 peas	豌豆	食品	短语
 pecans	山核桃	食品	短语
+pepeao	木耳	食品	审查锁定
 pepperoni	意大利辣香肠	食品	短语
 peppers	辣椒	食品	短语
 perch	河鲈	食品	短语
@@ -679,6 +739,7 @@ pie	派	食品	短语
 piece	块	描述	单词
 pieces	块	描述	单词
 pike	梭鱼	食品	短语
+pilinut	披利果	食品	审查锁定
 pineapple	菠萝	食品	短语
 pink	粉色	描述	短语
 pistachios	开心果	食品	短语
@@ -692,6 +753,7 @@ poached	水煮的	加工	短语
 pooled	混合的	加工	短语
 popcorn	爆米花	食品	短语
 pork	猪肉	食品	短语
+porterhouse	红屋牛排	部位	审查锁定
 portion	份	描述	单词
 potassium	钾	成分	单词
 potatoes	土豆	食品	短语
@@ -755,7 +817,7 @@ sauce	酱汁	食品	短语
 sausage	香肠	食品	短语
 sauteed	嫩煎的	加工	短语
 savory	咸香	风味	短语
-scallop	扇贝	食品	短语
+scallop	扇贝形	描述	审查锁定
 scallops	扇贝	食品	短语
 scrambled	炒蛋的	加工	短语
 seafood	海鲜	食品	单词
@@ -802,6 +864,7 @@ souffle	舒芙蕾	食品	短语
 soup	汤	食品	短语
 sour	酸	风味	短语
 sourdough	酸面团	食品	单词
+soursop	刺果番荔枝	食品	审查锁定
 soy-based	大豆基	加工	短语
 soybean	大豆	食品	短语
 soybeans	大豆	食品	短语
@@ -811,6 +874,7 @@ spicy	辣	风味	短语
 spinach	菠菜	食品	短语
 spirits	烈酒	食品	短语
 spread	涂抹酱	食品	短语
+sprouted	发芽	加工	审查锁定
 squash	南瓜	食品	短语
 squid	鱿鱼	食品	短语
 squirrel	松鼠肉	食品	短语
@@ -832,8 +896,10 @@ sugars	糖	成分	单词
 sweet	甜	风味	短语
 sweetbread	胸腺	部位	短语
 sweetened	加糖的	加工	短语
+sweetsop	释迦果	食品	审查锁定
 swordfish	剑鱼	食品	短语
 syrup	糖浆	食品	短语
+t-bone	T骨牛排	部位	审查锁定
 tablespoon	汤匙	描述	单词
 taco	塔可	食品	短语
 take-out	外卖	加工	短语
@@ -868,6 +934,7 @@ trout	鳟鱼	食品	短语
 tuna	金枪鱼	食品	短语
 turkey	火鸡肉	食品	短语
 turnips	芜菁	食品	短语
+turnover	口袋饼	食品	审查锁定
 turtle	龟	食品	单词
 type	类型	描述	单词
 types	类型	描述	单词
@@ -905,6 +972,7 @@ walnuts	核桃	食品	短语
 warm	温	加工	单词
 warmed	温热的	加工	短语
 water	水	食品	短语
+watercress	西洋菜	食品	审查锁定
 watermelon	西瓜	食品	短语
 weight	重量	描述	单词
 wet	湿	加工	单词
@@ -913,6 +981,7 @@ wheat	小麦	食品	短语
 whey	乳清	食品	短语
 whiskey	威士忌	食品	短语
 white	白肉	部位	短语
+whiting	牙鳕	食品	审查锁定
 whole	整只	描述	短语
 wine	葡萄酒	食品	短语
 wing	鸡翅	部位	短语

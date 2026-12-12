@@ -9,6 +9,7 @@
 
 from __future__ import annotations
 
+import pathlib
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -455,7 +456,7 @@ PHRASES = {
     "lobsters": ("龙虾", "食品"),
     "eggs": ("蛋", "食品"),
     "egg": ("蛋", "食品"),
-    "egg white": ("蛋白", "食品"),
+    "egg white": ("蛋清", "食品"),
     "egg yolk": ("蛋黄", "食品"),
     "whole egg": ("全蛋", "食品"),
     "cheese": ("奶酪", "食品"),
@@ -597,7 +598,7 @@ PHRASES = {
     "child": ("儿童", "描述"),
     "children": ("儿童", "描述"),
     "adult": ("成人", "描述"),
-    "junior": (" Junior", "描述"),
+    "junior": ("较大婴儿", "分级"),
     "baby": ("婴儿", "描述"),
     "babies": ("婴儿", "描述"),
     "meal": ("餐食", "食品"),
@@ -798,6 +799,87 @@ PHRASES = {
     "biscuit": ("比司吉", "食品"),
     "pancake": ("薄煎饼", "食品"),
     "waffle": ("华夫饼", "食品"),
+}
+
+# ---- 审查后锁定的术语（2026-12 深度审查 + 同名多译统一）----
+# 这些写法由 data/fix_audit.tsv、data/fix_dups.tsv 逐行确立，此处回填术语层，
+# 保证重新翻译不会退回旧写法。优先级高于 PHRASES/WORDS。
+AUDIT_TERMS = {
+    # 禽类分割
+    "broilers or fryers": ("肉鸡或炸用仔鸡", "品种"),
+    "chicken, roasting": ("烤用鸡", "品种"),
+    "chicken, stewing": ("炖用鸡", "品种"),
+    "roasting chicken": ("烤用鸡", "品种"),
+    "stewing chicken": ("炖用鸡", "品种"),
+    "cornish game hen": ("科尼什童子鸡", "品种"),
+    "ham, steak": ("火腿排", "部位"),
+    # 番荔枝科与冷门果蔬
+    "soursop": ("刺果番荔枝", "食品"),
+    "guanabana": ("刺果番荔枝", "食品"),
+    "custard-apple": ("牛心番荔枝", "食品"),
+    "bullock's-heart": ("牛心番荔枝", "食品"),
+    "cherimoya": ("毛叶番荔枝", "食品"),
+    "sweetsop": ("释迦果", "食品"),
+    "horned melon": ("火参果", "食品"),
+    "kiwano": ("火参果", "食品"),
+    "java-plum": ("爪哇蒲桃", "食品"),
+    "jambolan": ("爪哇蒲桃", "食品"),
+    "pilinut": ("披利果", "食品"),
+    "welsh onion": ("威尔士葱", "食品"),
+    "jew's ear": ("木耳", "食品"),
+    "pepeao": ("木耳", "食品"),
+    "winter squash": ("南瓜，冬", "食品"),
+    "honeydew": ("蜜露瓜", "食品"),
+    "parsnip": ("欧防风", "食品"),
+    "mustard greens": ("芥菜叶", "食品"),
+    "watercress": ("西洋菜", "食品"),
+    "garden cress": ("豆瓣菜", "食品"),
+    "collards": ("芥蓝", "食品"),
+    "kale": ("羽衣甘蓝", "食品"),
+    "chives": ("细香葱", "食品"),
+    "pak-choi": ("小白菜", "食品"),
+    "scallop": ("扇贝形", "描述"),
+    "turnover": ("口袋饼", "食品"),
+    "long rice": ("长粉", "食品"),
+    "string bean": ("豆角", "食品"),
+    "namasu": ("南蛮渍", "食品"),
+    "hush puppies": ("玉米面炸丸子", "食品"),
+    # 奶酪与鱼
+    "fontina": ("丰蒂娜", "食品"),
+    "gruyere": ("格吕耶尔", "食品"),
+    "muenster": ("蒙斯特", "食品"),
+    "brick cheese": ("砖形奶酪", "食品"),
+    "cheese, brick": ("砖形奶酪", "食品"),
+    "american cheese": ("美式奶酪", "食品"),
+    "croaker": ("石首鱼", "食品"),
+    "whiting": ("牙鳕", "食品"),
+    # 牛肉部位
+    "short loin": ("短腰", "部位"),
+    "porterhouse": ("红屋牛排", "部位"),
+    "t-bone": ("T骨牛排", "部位"),
+    "top loin": ("上里脊", "部位"),
+    "lip-on": ("带脂边", "部位"),
+    "eye of round": ("圆眼肉", "部位"),
+    "top round": ("上圆肉", "部位"),
+    "beef, round": ("牛肉，腿部", "部位"),
+    "beef, loin, tenderloin roast": ("牛肉，腰部，里脊肉烤肉", "部位"),
+    # 加工与配方描述
+    "nonfat or fat free": ("脱脂或无脂", "加工"),
+    "with added vitamin": ("添加维生素", "加工"),
+    "not further specified": ("未进一步说明", "描述"),
+    "brown and serve": ("烤至棕黄即食", "加工"),
+    "egg roll": ("春卷", "食品"),
+    "eggroll": ("春卷", "食品"),
+    "english muffin": ("英式松饼", "食品"),
+    "hand-tossed": ("手拍饼底", "描述"),
+    "extra crispy": ("特脆", "描述"),
+    "crunchy thin": ("脆薄饼底", "描述"),
+    "thin 'n crispy": ("薄脆饼底", "描述"),
+    "original recipe": ("原味配方", "描述"),
+    "original round": ("经典圆形", "描述"),
+    "weight control": ("体重控制", "描述"),
+    "sprouted": ("发芽", "加工"),
+    "denver cut": ("丹佛切块", "部位"),
 }
 
 # ---- 单词 ----
@@ -1007,7 +1089,7 @@ WORDS = {
     "baby": ("婴儿", "描述"),
     "infant": ("婴儿", "描述"),
     "toddler": ("幼儿", "描述"),
-    "junior": (" Junior", "描述"),
+    "junior": ("较大婴儿", "分级"),
     "children": ("儿童", "描述"),
     "adult": ("成人", "描述"),
     "human": ("人", "描述"),
@@ -1121,12 +1203,42 @@ WORDS = {
 }
 
 
+def duplicate_keys():
+    """同名字典里重复的键：后者覆盖前者。只报取值不同的，其余是无害重写。"""
+    import ast
+    import collections
+    tree = ast.parse(pathlib.Path(__file__).read_text(encoding="utf-8"))
+    dup, conflict = 0, []
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and isinstance(node.value, ast.Dict):
+            pairs = [(ast.literal_eval(k), ast.literal_eval(v))
+                     for k, v in zip(node.value.keys, node.value.values) if k is not None]
+            seen = collections.defaultdict(list)
+            for en, (zh, _cat) in pairs:
+                seen[en].append(zh)
+            for en, zhs in seen.items():
+                if len(zhs) > 1:
+                    dup += 1
+                    if len(set(zhs)) > 1:
+                        conflict.append((node.targets[0].id, en, zhs))
+    return dup, conflict
+
+
 def main():
     merged = {}
     for en, (zh, cat) in PHRASES.items():
         merged[en] = (zh, cat, "短语")
     for en, (zh, cat) in WORDS.items():
         merged.setdefault(en, (zh, cat, "单词"))
+    for en, (zh, cat) in AUDIT_TERMS.items():
+        prev = merged.get(en)
+        if prev and prev[0] != zh:
+            print(f"  审查覆盖 {en}: {prev[0]} -> {zh}")
+        merged[en] = (zh, cat, "审查锁定")
+    dup, conflict = duplicate_keys()
+    for name, en, zhs in conflict:
+        print(f"  冲突重复键 {name}[{en}]: {zhs}（取最后一个）")
+    print(f"  重复键 {dup} 个，其中取值冲突 {len(conflict)} 个")
     with open(HERE / "terminology_food.tsv", "w", encoding="utf-8", newline="") as f:
         f.write("en\tzh\tcategory\tmatch_type\n")
         for en in sorted(merged, key=lambda x: (-len(x.split()), x)):
