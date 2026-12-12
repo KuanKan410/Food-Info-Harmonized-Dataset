@@ -57,7 +57,7 @@ food_id	food_name_zh	quality_grade	note
 2708290	多谷物片（Sun Chips）	Q2	Sun Chips
 2708291	什锦零食，原味（Chex Mix）	Q2	Chex Mix
 2708292	百吉饼片	Q1	
-2708293	咸味饼干片	Q1	
+2708293	饼干片	Q1	
 2708294	薄煎饼，未进一步说明	Q1	
 2708295	薄煎饼，原味，冷冻	Q1	
 2708296	薄煎饼，水果，冷冻	Q1	
@@ -270,7 +270,7 @@ food_id	food_name_zh	quality_grade	note
 2708503	婴幼儿谷物，燕麦含水果，即食	Q1	
 2708504	婴幼儿谷物，大米含水果，即食	Q1	
 2708505	奇拉基莱斯（墨西哥玉米片炒酱）	Q2	Chilaquiles
-2708506	弗里托玉米片派	Q3	Frito
+2708506	弗里托玉米片派（Frito pie）	Q2	Frito pie 得州-墨西哥菜
 2708507	墨西哥披萨	Q1	
 2708508	塔可或托斯塔达沙拉，含肉	Q2	tostada
 2708509	塔可或托斯塔达沙拉，含鸡肉	Q2	tostada
@@ -481,8 +481,8 @@ food_id	food_name_zh	quality_grade	note
 2708714	馅饼，鸡肉，含蔬菜	Q1	
 2708715	玉米面棒，波多黎各风味	Q1	
 2708716	基比（碎肉小麦丸），波多黎各风味	Q2	Kibby
-2708717	炸鳕鱼饼，波多黎各风味	Q3	Bacalaitos fritos
-2708718	阿亚卡斯玉米粽，波多黎各风味	Q3	Hayacas
+2708717	炸鳕鱼饼（Bacalaitos fritos），波多黎各风味	Q2	Bacalaitos 波多黎各炸鳕鱼
+2708718	阿亚卡斯玉米粽（Hayacas），波多黎各风味	Q2	Hayacas 波多黎各玉米粽
 2708719	可丽饼，含肉	Q1	
 2708720	波兰饺子	Q2	Pierogi
 2708721	意式土豆团子，奶酪	Q2	Gnocchi

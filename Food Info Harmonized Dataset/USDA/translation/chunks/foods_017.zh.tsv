@@ -276,7 +276,7 @@ food_id	food_name_zh	quality_grade	note
 2705509	奶昔，快餐，巧克力以外口味	Q1	
 2705510	奶昔，瓶装的，巧克力味	Q1	
 2705511	奶昔，瓶装的，巧克力以外口味	Q1	
-2705512	利夸多或巴蒂多	Q3	Licuado or Batido
+2705512	利夸多或巴蒂多（拉美奶昔）	Q2	Licuado/Batido 拉美奶昔
 2705513	水果思慕雪，未进一步说明	Q1	
 2705514	水果思慕雪，含完整水果和乳制品	Q1	
 2705515	水果思慕雪，含完整水果和乳制品，添加蛋白质	Q1	
@@ -464,7 +464,7 @@ food_id	food_name_zh	quality_grade	note
 2705697	香蕉布丁	Q1	
 2705698	慕斯	Q1	
 2705699	牛奶焦糖酱	Q2	Dulce de leche
-2705700	巴菲或布尔菲，印度甜点	Q3	Barfi or Burfi
+2705700	巴菲或布尔菲（印度甜点）	Q2	Barfi/Burfi 印度奶糖甜点
 2705701	水果奶油蛋糕	Q2	Trifle
 2705702	提拉米苏	Q1	
 2705703	白酱或肉汁	Q1	

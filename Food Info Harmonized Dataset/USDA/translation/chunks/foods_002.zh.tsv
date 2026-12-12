@@ -92,7 +92,7 @@ food_id	food_name_zh	quality_grade	note
 168103	冷冻酸奶，巧克力，脱脂牛奶，无糖加甜味剂	Q2	sweetened without sugar
 168104	冷冻酸奶，巧克力	Q1	
 168105	冷冻酸奶，除巧克力外口味	Q1	
-168106	Papad	Q3	Papad
+168106	印度薄脆饼（Papad）	Q2	Papad 印度炸脆饼
 168107	米饼，脆饼（含 hain 迷你米饼）	Q2	hain
 168108	糖果，MARS SNACKFOOD US，M&M's 杏仁巧克力糖	Q1	MARS SNACKFOOD US, M&M's
 168109	沙拉酱，卷心菜沙拉，低脂	Q1	
@@ -404,7 +404,7 @@ food_id	food_name_zh	quality_grade	note
 168415	丝瓜，熟的，煮的，沥干的，无盐	Q1	towelgourd
 168416	辣木叶，生的	Q2	drumstick
 168417	辣木叶，熟的，煮的，沥干的，无盐	Q2	drumstick
-168418	Pepeao，干的	Q3	Pepeao
+168418	佩佩奥蘑菇（Pepeao），干的	Q2	Pepeao 智利野生蘑菇
 168419	黄麻，菜用，生的	Q2	jute
 168420	黄麻，菜用，熟的，煮的，沥干的，无盐	Q2	jute
 168421	羽衣甘蓝，生的	Q2	kale

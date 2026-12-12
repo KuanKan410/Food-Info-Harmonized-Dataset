@@ -340,8 +340,8 @@ food_id	food_name_zh	quality_grade	note
 169851	OLIVE GARDEN，经典千层面	Q1	OLIVE GARDEN, lasagna
 169852	OLIVE GARDEN，意大利面配番茄酱	Q2	OLIVE GARDEN, pomodoro
 169853	CARRABBA'S ITALIAN GRILL，意大利面配番茄酱	Q2	CARRABBA'S ITALIAN GRILL, pomodoro
-169854	ON THE BORDER，奶酪玉米卷饼	Q2	ON THE BORDER, enchilada
-169855	餐厅，墨西哥，奶酪玉米卷饼	Q2	enchilada
+169854	ON THE BORDER，辣酱玉米卷	Q2	ON THE BORDER, enchilada
+169855	餐厅，墨西哥，辣酱玉米卷	Q2	enchilada
 169856	餐厅，墨西哥，奶酪玉米粽	Q1	tamales
 169857	CARRABBA'S ITALIAN GRILL，帕玛森鸡，不含螺丝意面	Q2	CARRABBA'S ITALIAN GRILL, cavatappi
 169858	OLIVE GARDEN，帕玛森鸡，不含意面	Q2	OLIVE GARDEN, parmigiana

@@ -64,7 +64,7 @@ food_id	food_name_zh	quality_grade	note
 170075	香葱，冻干	Q1	chives
 170076	酸模，生的	Q2	dock
 170077	酸模，熟的，煮的，沥干的，无盐	Q2	dock
-170078	Eppaw，生的	Q3	Eppaw
+170078	埃帕乌山药（Eppaw），生的	Q2	Eppaw 斯里兰卡山药品种
 170079	豆类，绿豆，成熟种子，发芽的，罐装，沥干固体	Q1	
 170080	墨西哥辣椒，罐装，固体和液体	Q2	jalapeno
 170081	萝卜，白冰柱，生的	Q2	icicle
@@ -392,8 +392,8 @@ food_id	food_name_zh	quality_grade	note
 170403	佛手瓜，果实，熟的，煮的，沥干的，无盐	Q2	chayote
 170404	菊苣，witloof，生的	Q2	witloof
 170405	茼蒿，熟的，煮的，沥干的，无盐	Q2	garland
-170406	羽衣甘蓝，生的	Q2	collards
-170407	羽衣甘蓝，熟的，煮的，沥干的，无盐	Q2	collards
+170406	芥蓝，生的	Q2	collards
+170407	芥蓝，熟的，煮的，沥干的，无盐	Q2	collards
 170408	羽衣甘蓝，冷冻，切碎，未制备	Q2	collards
 170409	玉米，甜，黄，罐装，盐水装，常规装，固体和液体	Q1	brine pack
 170410	洋葱，冷冻，切碎，未制备	Q1	
@@ -417,7 +417,7 @@ food_id	food_name_zh	quality_grade	note
 170428	甜椒，绿，熟的，煮的，沥干的，无盐	Q1	
 170429	甜椒，绿，罐装，固体和液体	Q1	
 170430	木豆，未成熟种子，熟的，煮的，沥干的，无盐	Q1	pigeonpeas
-170431	波伊	Q3	poi
+170431	波伊（夏威夷芋泥）	Q2	Poi 夏威夷发酵芋泥
 170432	商陆嫩芽，（poke），生的	Q2	pokeberry
 170433	商陆嫩芽，（poke），熟的，煮的，沥干的，无盐	Q2	pokeberry
 170434	土豆，白，果肉和皮，烘焙的	Q1	

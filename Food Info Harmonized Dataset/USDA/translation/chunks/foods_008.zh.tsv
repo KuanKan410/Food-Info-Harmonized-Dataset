@@ -226,13 +226,13 @@ food_id	food_name_zh	quality_grade	note
 171237	牛肉，肋眼牛排，带骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的	Q2	lip-on
 171238	牛肉，肋眼牛排，带骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，熟的，烧烤的	Q2	lip-on
 171239	牛肉，肋眼肉烤肉，去骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，熟的，烤的	Q2	lip-on
-171240	奶酪，gjetost	Q3	gjetost
+171240	奶酪，棕奶酪（Gjetost）	Q2	Gjetost 挪威棕奶酪
 171241	奶酪，高达	Q1	gouda
 171242	奶酪，格鲁耶尔	Q2	gruyere
 171243	奶酪，林堡	Q2	limburger
 171244	奶酪，马苏里拉，低水分，部分脱脂	Q1	low moisture, part-skim
 171245	奶酪，蒙斯特	Q2	muenster
-171246	奶酪，neufchatel	Q3	neufchatel
+171246	奶酪，纽夏特（Neufchatel）	Q2	Neufchatel 法国奶酪
 171247	奶酪，帕玛森，磨碎	Q1	parmesan
 171248	奶酪，里科塔，部分脱脂牛奶	Q2	ricotta
 171249	奶酪，罗马诺	Q2	romano
@@ -302,14 +302,14 @@ food_id	food_name_zh	quality_grade	note
 171313	酸奶，希腊，无脂，树莓，CHOBANI	Q1	CHOBANI
 171314	黄油，澄清黄油（ghee）	Q2	ghee
 171315	香料，多香果，磨碎	Q1	allspice
-171316	香料，茴香籽	Q1	anise
+171316	香料，茴芹籽	Q1	anise
 171317	香料，罗勒，干的	Q1	basil
 171318	香料，细叶芹，干的	Q2	chervil
 171319	香料，辣椒粉	Q1	chili powder
 171320	香料，肉桂，磨碎	Q1	cinnamon
 171321	香料，丁香，磨碎	Q1	cloves
 171322	香料，莳萝草，干的	Q1	dill weed
-171323	香料，茴香籽	Q1	fennel
+171323	香料，小茴香籽	Q1	fennel
 171324	香料，葫芦巴籽	Q2	fenugreek
 171325	香料，大蒜粉	Q1	garlic powder
 171326	香料，肉豆蔻，磨碎	Q1	nutmeg

@@ -134,7 +134,8 @@ def main():
     if problems:
         report += [f"- {p}" for p in problems]
     else:
-        report.append("- 无")
+        report.append("- 无（已知问题的修复记录见 DELIVERY_REPORT.md 第六、七节）")
+    report += ["", "> AI生成"]
     (HERE / "TRANSLATION_REPORT.md").write_text("\n".join(report) + "\n", encoding="utf-8")
 
     print(f"合并完成：foods_zh={len(merged)}，nutrients_zh={len(nutrients)}，问题={len(problems)}")

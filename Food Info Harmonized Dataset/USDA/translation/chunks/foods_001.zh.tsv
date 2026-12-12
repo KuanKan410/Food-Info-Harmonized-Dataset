@@ -268,14 +268,14 @@ food_id	food_name_zh	quality_grade	note
 167779	梨，生的，绿色安茹（含美国农业部食品分发计划食品）	Q2	anjou
 167780	西梅泥	Q1	
 167781	蜜饯水果	Q1	
-167782	Abiyuch，生的	Q3	Abiyuch
-167783	Rowal，生的	Q3	Rowal
+167782	非洲山药（Abiyuch），生的	Q2	Abiyuch 西非山药品种
+167783	非洲山药（Rowal），生的	Q2	Rowal 西非山药品种
 167784	番石榴汁，罐装，添加抗坏血酸	Q2	nectar
 167785	芒果汁，罐装	Q2	nectar
 167786	罗望子汁，罐装	Q2	nectar
 167787	石榴汁，瓶装	Q1	
-167788	Nance，罐装，糖浆，沥干的	Q3	Nance
-167789	Nance，冷冻，未加糖的	Q3	Nance
+167788	南美酸浆（Nance），罐装，糖浆，沥干的	Q2	Nance 中美洲水果
+167789	南美酸浆（Nance），冷冻，未加糖的	Q2	Nance 中美洲水果
 167790	Naranjilla（lulo）果肉，冷冻，未加糖的	Q2	Naranjilla, lulo
 167791	角瓜（Kiwano）	Q2	Kiwano
 167792	橙子菠萝混合果汁	Q1	
