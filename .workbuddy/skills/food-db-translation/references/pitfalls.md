@@ -128,3 +128,64 @@ CSV.
 Reporting "474 duplicate rows" alarmed the user; the true actionable subset was 79 rows
 (0.6%), and only 20 groups needed a decision. Always split into
 term collision / singular-plural / source duplicate before presenting numbers.
+
+## Found in the AUSNUT run (3,735 names, 8 chunks)
+
+**21. Per-chunk verification cannot see cross-chunk wording drift.**
+Symptom: chunk 001 said 全强度, chunk 007 said 全浓度 for `full strength`; similar drift for
+`hemp` (大麻籽/火麻籽), `made from dry mix` and `added meat`. Every chunk passed its own
+structural check. Cause: workers only see terminology plus one previous chunk, never the
+whole corpus. Correction: run `scripts/check_cross_chunk.py` on all completed chunks before
+merging; patch every affected row and freeze the winning term in the part files.
+
+**22. A dispatch prompt can contradict established on-disk wording.**
+Symptom: the prompt for chunk 003 said egg `whole` → 全蛋, while chunk 002 had already used
+整只 and been accepted. Symptom 2: the chunk 007 prompt said `full strength` → 全浓度 while
+chunk 001 had 全强度. Cause: prompts were written from the English source, not re-checked
+against accepted translations. Correction: always sample the previous `.zh.tsv` before
+writing a prompt; if prompt and disk disagree, disk wins and the conflict is reported. Do
+not silently override accepted work.
+
+**23. A chunk filter can silently check zero chunks.**
+Symptom: `python verify_chunks.py 1` printed "chunks failed: 0" while checking nothing,
+because the script compared `1` against `001`. Correction: normalise filters (`1`, `001`,
+`foods_001`), print `chunks checked`, and exit non-zero when a filter matches nothing.
+A verifier that checks nothing is worse than no verifier.
+
+**24. Terminology written by the main agent can itself be wrong.**
+Symptom: `rice bran` was registered as 米糠油 while the corpus row meant the bran itself;
+`scotch fillet` was first translated as 苏格兰菲力 ("Scottish tenderloin") although it is rib
+eye. Cause: lookups done from English knowledge without checking every source context.
+Correction: check all occurrences of a term before freezing it; when a worker flags a
+contradiction, verify against the source and correct the term plus every affected row. Three
+AUSNUT corrections came from workers, not from the main agent.
+
+**25. Duplicate analysis returning zero is not proof that translation is clean.**
+A fully distinct corpus (AUSNUT: 3,735 distinct names) produced zero duplicate groups, so the
+usual semantic screen had nothing to catch. Correction: always follow with
+`scripts/check_head_words.py`, which groups by source head noun and surfaces rows whose
+Chinese first segment departs from that head's established wording.
+
+**26. Species and category copy-paste errors hide in plain sight.**
+Symptom: `Ostrich, meat, cooked` → 鸸鹋肉 (emu); `Wine, white, de-alcoholised` → 茶，红茶，脱醇
+(tea). Neither creates a duplicate name. Correction: the head-word scan above found both;
+fix in the chunk file and re-merge, never by editing the deliverable CSV alone.
+
+**27. "Freeze before chunk 1" does not mean "never extend".**
+New vocabulary always appears after chunk 1. Correction: append to a numbered part TSV
+(`_terms_extra.tsv`, `_terms_extra2.tsv` …), rebuild the merged terminology with a script,
+patch any already-finished rows using the old wording, and complete this before the next
+chunk is dispatched. AUSNUT grew from 635 to 878 food terms this way; without part files the
+final table could not be reproduced.
+
+**28. Source wording variants of one concept need an explicit decision.**
+Symptom: `no fat added` (2 rows) alongside `no added fat` (104 rows); `Couscous` alongside
+`Cous cous`. Without a decision they become two Chinese strings. Correction: list all known
+variants at terminology time and map each to one zh; record the variant in `note`.
+
+**29. Cross-database inheritance has deliberate exceptions.**
+Reusing the USDA terminology table gave AUSNUT correct nutrient names (35/36) and units
+(4/4), but `Biscuit` in USDA means the US quick bread (比司吉) while AUSNUT means a sweet or
+savoury cookie (饼干). Correction: inherit the closed vocabularies; separately review the
+food-term table for regional meaning and write every override into the design document with
+its frequency, so a future four-database merge does not "fix" it back.

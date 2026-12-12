@@ -93,6 +93,8 @@ Q3 待精修 0 条。
 ### 4.4 跨块一致性审计（`python check_cross_chunk.py`）
 
 对 9,918 对源/译段落进行短语级比对，剩余 **83 组分歧**，**完整食物名层面 0 组不一致**。
+另以 `check_head_words.py` 扫描 3,735 行，检出 30 组「源头部词 → 中文首段」分歧
+（如 `bean` 的 16 种品种写法），均为语境合理，详见 `data/head_word_divergences.tsv`。
 经逐组判读，剩余项均为语境依赖的合理解释，非错误，例如：
 
 | 英文段 | 多种中文 | 判读 |
@@ -160,6 +162,7 @@ python chunk_foods.py             # 3,735 条 → 8 块 + MANIFEST
 python verify_chunks.py           # 逐块结构校验
 python check_cross_chunk.py       # 跨块短语级一致性审计
 python merge_translations.py      # 合并为两份中文 CSV
+python check_head_words.py        # 交付前全库头部词扫描，输出 data/head_word_divergences.tsv
 python gen_review_lists.py        # 重复名分类 + Q3 清单
 python -m pytest test_merge_output.py -q   # 19 项不变量校验
 ```

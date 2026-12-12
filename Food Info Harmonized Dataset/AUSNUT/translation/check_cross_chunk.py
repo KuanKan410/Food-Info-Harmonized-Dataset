@@ -16,7 +16,7 @@ import collections
 import csv
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path.cwd() if (Path.cwd() / "chunks" / "MANIFEST.tsv").exists() else Path(__file__).resolve().parent
 CHUNKS = HERE / "chunks"
 MANIFEST = CHUNKS / "MANIFEST.tsv"
 OUT = HERE / "data" / "cross_chunk_divergences.tsv"

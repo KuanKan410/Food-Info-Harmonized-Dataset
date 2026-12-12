@@ -15,21 +15,33 @@ target database directory (for example `CoFID`, `Ciqual`, `AUSNUT`).
       terminology_nutrient.tsv
       terminology_unit.tsv
       terminology_food.tsv
+      _terms_head.tsv, _terms_mod.tsv, _terms_extra*.tsv   # part files, not hand-edited
       duplicate_names.csv
+      cross_chunk_divergences.tsv
+      head_word_divergences.tsv
+      source_checksums.txt
     chunks/
       MANIFEST.tsv
       foods_001.tsv ... foods_028.tsv        # id + name, no header
       foods_001.zh.tsv ... foods_028.zh.tsv  # output, 4 columns + header
     foods_zh.csv
     food_nutrients_zh.csv
+    build_terminology.py
     chunk_names.py
     verify_chunks.py
+    check_cross_chunk.py
+    check_head_words.py
     merge_chunks.py
-    rewrite_duplicates.py
+    gen_review_lists.py
     test_merge_output.py
     DELIVERY_REPORT.md
     REVIEW_LISTS.md
 ```
+
+Run the scripts from the `translation/` directory (either copy them there or invoke them by
+absolute path). They resolve `chunks/` and `data/` relative to the current directory when a
+`chunks/MANIFEST.tsv` is present there, so the same script works both from a skill checkout
+and from a per-database translation folder.
 
 ## 1. Scope measurement
 
@@ -112,6 +124,15 @@ dupes = [z for z, c in collections.Counter(r['zh'] for r in rows).items() if c >
 print('shared zh strings (check intentional):', dupes)
 ```
 
+### Building the food terminology from part files
+
+Do not edit the merged table directly. Keep `_terms_head.tsv` (head nouns),
+`_terms_mod.tsv` (descriptors), and numbered `_terms_extra*.tsv` files (terms learned from
+each finished chunk). A `build_terminology.py` concatenates the parts, rejects empty `zh`
+and conflicting duplicates, derives the nutrient/unit tables from a sibling database plus
+explicit additions, and asserts 100% coverage of the current corpus. Run it after every
+terminology change; the command output is the provenance record.
+
 ## 3. Chunk format
 
 `chunks/foods_001.tsv` — tab separated, **no header**, two columns:
@@ -173,7 +194,31 @@ def verify(n):
     return ok
 ```
 
-Also confirm no BOM: `open(p+'.zh.tsv','rb').read(6) == b'food_i'`.
+Also confirm no BOM: `open(p+'.zh.tsv','rb').read(6) == b'food_i'` and no `b'\r\n'`.
+
+Use `scripts/verify_chunks.py` rather than re-typing this snippet. Its chunk filter accepts
+`1`, `001` and `foods_001`; it prints `chunks checked` and exits non-zero when the filter
+matches nothing. Without that guard, `python verify_chunks.py 1` silently checks zero chunks
+and reports a false PASS.
+
+## 5a. Cross-chunk audit (before merging)
+
+```bash
+python scripts/check_cross_chunk.py
+```
+
+It pairs source segments with translated segments by comma position (only when counts
+match), then lists each English segment with its Chinese variants and example ids. Triage:
+
+- real drift (`full strength` 全强度/全浓度, `hemp` 大麻籽/火麻籽, `added meat`,
+  `made from dry mix`) → patch all affected **chunk** files, add the winning wording to a
+  terminology part file, re-run `build_terminology.py`, re-verify the touched chunks;
+- context-dependent (`rice` 米饭/米, `chicken` 鸡肉/鸡蛋, `sparkling` 起泡/气泡) → keep and
+  list in the delivery report.
+
+Do not skip this on a short corpus: AUSNUT had 8 chunks and still produced four real drift
+groups. Note that some apparent divergences are alignment artefacts from parentheticals;
+judge with the ids, never from the counts alone.
 
 ## 6. Merge
 
@@ -192,6 +237,23 @@ for src_row in foods:                       # source order is authoritative
 Report rather than absorb problems: missing ids, extra ids, duplicate ids, unmapped
 nutrient names, unmapped units, invalid grades.
 
+## 6a. Head-word scan and duplicate analysis (after merging)
+
+```bash
+python scripts/check_head_words.py     # source head -> Chinese first segment
+python scripts/gen_review_lists.py     # duplicate target strings, three classes
+```
+
+The head-word scan groups rows by the source name's first segment and reports departures
+from that head's usual Chinese first segment. It finds copy/paste errors that duplicate
+analysis cannot see: `Ostrich, meat, cooked` rendered with the Chinese word for emu, or
+`Wine, white` rendered as tea. Fix these in the chunk file and re-run the merge; never edit
+`foods_zh.csv` directly.
+
+Duplicate analysis remains necessary but may legitimately return zero groups on a fully
+distinct corpus (AUSNUT: 3,735 distinct names → 0 groups). A zero result does not mean the
+translation is clean — the head-word scan is the screen that still works in that case.
+
 ## 7. Invariant tests
 
 See `references/checklist.md` for the full template. The essential ones:
@@ -208,13 +270,24 @@ See `references/checklist.md` for the full template. The essential ones:
 2. Scope table: layer, count, method, coverage.
 3. Grade distribution with definitions.
 4. Verification evidence: test names and pass counts, plus row counts compared.
-5. Known issues: duplicate classification, outliers, source defects.
-6. Reproduction commands, verbatim.
+5. Corrections table: problem → fix → rows affected; distinguish applied fixes from
+   suggestions that were only recorded.
+6. Known issues: duplicate classification, cross-chunk divergences judged as
+   context-dependent, outliers, source defects.
+7. Cross-database inheritance: which terms came from a sibling database and which
+   regional overrides were deliberate.
+8. Reproduction commands, verbatim.
 
 ## Reusing on a sibling database
 
 The three sibling databases share the schema, so the same run applies with these changes:
 re-measure scope (counts differ), reuse `terminology_nutrient.tsv` and
 `terminology_unit.tsv` verbatim (the nutrient vocabulary is harmonised across providers),
-extend `terminology_food.tsv` with the new corpus's top terms, then repeat steps 3–8. Keep
-each database's translation inside its own directory so the provenance stays intact.
+extend `terminology_food.tsv` with the new corpus's top terms, then run the full pipeline
+including the cross-chunk audit and head-word scan. Keep each database's translation inside
+its own directory so the provenance stays intact.
+
+Before reusing the food terminology, check regional meaning: `Biscuit` is the US quick bread
+in USDA but a cookie in AUSNUT, and terms such as `Capsicum`, `Choko`, `Cordial`, `Sultana`
+and `Muesli` have Australian senses that must not inherit the US wording. Record each
+override with its frequency in the new design document.

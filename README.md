@@ -201,7 +201,8 @@ python -m pytest test_merge_output.py -q   # 19 项不变量校验
 重复名三分类复核 → 跨块短语审计 → 不变量测试。方法论与 20 条踩坑记录已沉淀为技能
 `food-db-translation`（`.workbuddy/skills/food-db-translation/`），
 含可复用脚本：切块、块校验、合并、重复名分类，以及 worker 提示词模板。
-AUSNUT 交付另沉淀了 `check_cross_chunk.py`，可移植到其他库使用。
+AUSNUT 交付另沉淀了跨块短语审计（`check_cross_chunk.py`）与合并后头部词扫描
+（`check_head_words.py`），已纳入 `food-db-translation` 技能与分发包，可移植到其他库使用。
 
 ---
 

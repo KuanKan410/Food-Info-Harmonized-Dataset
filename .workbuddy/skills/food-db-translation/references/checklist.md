@@ -4,6 +4,9 @@
 
 - [ ] Scope measured with the `csv` module: distinct food names, distinct nutrient names,
       distinct units, total nutrient rows.
+- [ ] SHA-256 of both source CSVs recorded as a pre-run baseline.
+- [ ] Nutrient/unit tables inherited from a sibling database where the schema is harmonised;
+      every missing entry explicitly decided; regional overrides of food terms documented.
 - [ ] Translation mechanism agreed with the user (model translation of names; scripts for
       nutrients, units and structure) — no rule engine for the name layer.
 - [ ] Delivery format agreed: target-language CSV, column order, whether the original text
@@ -14,19 +17,28 @@
 - [ ] `terminology_food.tsv` covers the top ~500 tokens of the corpus.
 - [ ] All near-pair disambiguations decided **now** (`Cookie`/`Crackers`,
       `corn chips`/`tortilla chips`, `Collards`/`Kale`, `grated`/`shredded`,
-      `low fat`/`reduced fat`, `sugarless`/`sugar free`).
+      `low fat`/`reduced fat`, `sugarless`/`sugar free`, `Muesli`/`Granola`).
+- [ ] Source wording variants mapped to one string (`no fat added` = `no added fat`;
+      `Couscous` = `Cous cous`); species/cut confusables settled (`scotch fillet`, Ostrich/Emu).
+- [ ] Food terminology built from part TSVs by a reproducible `build_terminology.py`.
 - [ ] Chunks written with `MANIFEST.tsv`; sum of counts equals source row count.
 - [ ] Output of one sample chunk exists (10 rows) and has been read back to confirm style.
 
 ## During the run
 
 - [ ] First and last ten rows of each chunk read before writing chunk-specific guidance.
+- [ ] A sample of the last completed `.zh.tsv` read before each dispatch; prompt/disk
+      conflicts resolved in favour of the disk.
 - [ ] Each worker receives: terminology paths, chunk path, output path, exact header,
-      grade definitions, preservation rules, verification requirement.
+      grade definitions, preservation rules, verification requirement, and the instruction
+      to report every term it had to translate without a terminology entry.
 - [ ] Each worker writes via Python `csv` (`delimiter='\t'`, `encoding='utf-8'`,
       `lineterminator='\n'`), header copied verbatim from the previous chunk.
 - [ ] Each chunk verified independently: rows, id order, four columns, non-empty, valid
-      grade, no BOM.
+      grade, no BOM/CRLF, no raw ASCII comma, no repeated head-noun word.
+- [ ] Verifier's `chunks checked` count confirmed > 0; a filter matching nothing fails.
+- [ ] New terms from a worker appended to a part file, terminology rebuilt, affected earlier
+      rows patched, and the new wording frozen — all before the next chunk is dispatched.
 - [ ] Progress recorded (chunks done, rows done, grade totals) after every chunk.
 - [ ] After any 429 or transport error, disk state re-checked before resuming.
 - [ ] If the user requires approval between chunks: report, then stop. Framework
@@ -34,14 +46,21 @@
 
 ## Before delivery
 
+- [ ] Cross-chunk phrase audit run on all completed chunks; real drifts patched in chunk
+      files and re-verified; remaining divergences classified as context-dependent.
 - [ ] Merge run; zero unmapped nutrient or unit names.
+- [ ] Head-word scan run on the merged table; species/category errors fixed in chunk files
+      and the deliverable regenerated (never edited in place).
 - [ ] Duplicate analysis run and classified into term collision / singular-plural / source
-      duplicate, with the term-collision groups judged.
+      duplicate, with the term-collision groups judged. A zero-group result is acceptable
+      only after the head-word scan has been completed.
 - [ ] Invariant test suite green.
 - [ ] Grade distribution matches the translation stage (no silent downgrade).
 - [ ] Source CSVs untouched (compare mtime or checksum against the pre-run value).
-- [ ] Delivery report written with reproduction commands.
-- [ ] Outliers and source defects listed explicitly.
+- [ ] Delivery report written with reproduction commands and a corrections table
+      (problem → fix → rows affected), including fixes that were only *suggested* and not
+      applied — do not present a suggestion as a completed correction.
+- [ ] Outliers, cross-chunk divergences and source defects listed explicitly.
 
 ## Invariant test template
 

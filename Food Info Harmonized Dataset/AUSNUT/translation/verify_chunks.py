@@ -74,7 +74,7 @@ def verify(chunk_dir: Path, base: str, expected_count: int | None) -> tuple[bool
 
 
 def main() -> int:
-    here = Path(__file__).resolve().parent
+    here = Path.cwd() if (Path.cwd() / "chunks" / "MANIFEST.tsv").exists() else Path(__file__).resolve().parent
     chunk_dir = CHUNK_DIR if CHUNK_DIR.is_absolute() else here / CHUNK_DIR
     manifest_p = chunk_dir / "MANIFEST.tsv"
     if not manifest_p.exists():
@@ -106,6 +106,9 @@ def main() -> int:
     print()
     print(f"chunks checked: {checked}")
     print(f"chunks failed : {failures}")
+    if checked == 0:
+        print("ERROR: chunk filter matched no chunks — refusing to report PASS")
+        return 1
     print(f"rows verified : {rows_total}")
     if grade_total:
         total = sum(grade_total.values())
