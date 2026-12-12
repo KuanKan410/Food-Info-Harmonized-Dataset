@@ -117,7 +117,7 @@ Jam	果酱	食品	单词
 Taco	墨西哥玉米卷	食品	单词
 Oats	燕麦	食品	单词
 Spinach	菠菜	食品	单词
-Tart	水果挞	食品	单词
+Tart	挞	食品	单词
 Bread or bread roll	面包或面包卷	食品	短语
 Broccoli	西兰花	食品	单词
 Buffalo	水牛肉	食品	单词
@@ -291,9 +291,10 @@ Cone	甜筒	食品	单词
 Cornmeal (polenta)	玉米粉（玉米糊）	食品	短语
 Couscous	蒸粗麦粉	食品	单词
 Cous cous	蒸粗麦粉	食品	短语
-Crumble	酥皮水果烤盘	食品	单词
+Crumble	水果酥	食品	单词
 Crumpet	英式烤面饼	食品	单词
-Currant	无核小葡萄干	食品	单词
+Currant	醋栗（加仑）	食品	单词
+Currant, dried	无核小葡萄干	食品	短语
 Infant custard or yoghurt	婴儿蛋奶糊或酸奶	食品	短语
 Custard pudding	蛋奶布丁	食品	短语
 Dim sim	澳式炸点心	食品	短语
@@ -354,7 +355,7 @@ Quail	鹌鹑	食品	单词
 Quince	榅桲	食品	单词
 Rabbit	兔肉	食品	单词
 Rhubarb	大黄	食品	单词
-Rissole or patty	肉饼或肉排	食品	短语
+Rissole or patty	饼或排	食品	短语
 Rosemary	迷迭香	食品	单词
 Sage	鼠尾草	食品	单词
 Sago	西米	食品	单词
@@ -365,13 +366,13 @@ Seaweed	海藻	食品	单词
 Semolina	粗面粉	食品	单词
 Shallot	红葱头	食品	单词
 Silver perch	银鲈	食品	短语
-Silverbeet	银甜菜	食品	单词
+Silverbeet	牛皮菜（Silverbeet）	食品	单词
 Brownie	布朗尼	食品	单词
 Snack pack	零食包	食品	短语
 Snapper	笛鲷	食品	单词
 Spaghetti in sauce	酱汁意大利面	食品	短语
 Spam	午餐肉（Spam）	食品	单词
-Squash	冬南瓜	食品	单词
+Squash	西葫芦	食品	单词
 Steamed bun	蒸包	食品	短语
 Stingray	魟鱼	食品	单词
 Swede	芜菁甘蓝	食品	单词
@@ -769,7 +770,7 @@ LSA	亚麻籽、葵花籽与杏仁混合（LSA）	食品	短语
 trail mix	什锦果仁（trail mix）	食品	短语
 wedges	薯角	食品	单词
 pale skin	浅色皮	加工	短语
-pretzels	脆饼	食品	单词
+pretzels	椒盐卷饼	食品	单词
 prawn cracker	虾片	食品	短语
 prawn toast	虾多士	食品	短语
 prawn cocktail	虾仁鸡尾杯	食品	短语

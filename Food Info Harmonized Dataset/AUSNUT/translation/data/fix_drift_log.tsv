@@ -1,0 +1,13 @@
+food_id	rule	reason	food_name_en	old_zh	new_zh	old_grade	new_grade	old_note	new_note
+40010980	rule 1 (sub)	同一短语两种写法，取多数（20:1）	Kava, prepared with water	卡瓦（卡瓦根饮品），用水调制	卡瓦（卡瓦根饮品），用水调配	Q1	Q1	kava 卡瓦根饮品	kava 卡瓦根饮品
+40010444	rule 2 (sub)	同一短语两种写法，取多数（6:1）	Bar, high protein, with cereal	棒状食品，高蛋白质，配谷物	棒状食品，高蛋白，配谷物	Q1	Q1		
+40007650	rule 3 (sub)	同一短语两种写法，取多数（5:1）	Rice, flavoured, instant dry mix	米饭，调味，速溶干粉混合物	米饭，调味，速溶干粉	Q1	Q1		
+40003156	rule 4 (sub)	同一短语两种写法，取多数（4:2）	Cordial, blackcurrant juice, recommended dilution	糖浆饮料，黑加仑果汁，推荐稀释比例	糖浆饮料，黑加仑果汁，建议稀释倍数	Q1	Q1		
+40003167	rule 4 (sub)	同一短语两种写法，取多数（4:2）	Cordial, blackcurrant juice, intense sweetened or diet, recommended dilution	糖浆饮料，黑加仑果汁，添加高强度甜味剂或低热量型，推荐稀释比例	糖浆饮料，黑加仑果汁，添加高强度甜味剂或低热量型，建议稀释倍数	Q1	Q1		
+40010416	rule 5 (sub)	同一短语两种写法，取多数（5:2）	Bar, muesli or snack, high fibre	棒状食品，什锦麦片或零食，高纤维	棒状食品，什锦麦片或零食型，高纤维	Q1	Q1		
+40010431	rule 5 (sub)	同一短语两种写法，取多数（5:2）	Bar, muesli or snack, barley based, high fibre	棒状食品，什锦麦片或零食，大麦基，高纤维	棒状食品，什锦麦片或零食型，大麦基，高纤维	Q1	Q1		
+40010525	rule 6 (sub)	Bar 段取多数写法（38:2）	Infant snack, bar, grain based	婴儿零食，棒状，谷物基	婴儿零食，棒状食品，谷物基	Q1	Q1		
+40010579	rule 6 (sub)	Bar 段取多数写法（38:2）	Infant snack, bar, fruit based	婴儿零食，棒状，水果基	婴儿零食，棒状食品，水果基	Q1	Q1		
+40010402	rule 7 (id)	Snack 段取多数写法（7:1）	Bar, snack, oat based, baked, with chocolate or yoghurt	棒状食品，零食，燕麦基，烤制，配巧克力或酸奶	棒状食品，零食型，燕麦基，烤制，配巧克力或酸奶	Q1	Q1		
+40009222	rule 8 (id)	Tomato, whole 与同库另一行（40010071）统一为整颗	Tomato, whole, canned in tomato juice, undrained	番茄，整，番茄汁罐装，未沥干	番茄，整颗，番茄汁罐装，未沥干	Q1	Q1		
+40010209	rule 9 (id)	Chicken, whole 与全库整只写法统一	Chicken, whole, lean, skin & fat, baked, roasted, fried, grilled or BBQ'd, added fat	鸡肉，整，瘦，带皮与脂肪，烤制、烘烤、油炸或烧烤，添加油脂	鸡肉，整只，瘦，带皮与脂肪，烤制、烘烤、油炸或烧烤，添加油脂	Q1	Q1		
