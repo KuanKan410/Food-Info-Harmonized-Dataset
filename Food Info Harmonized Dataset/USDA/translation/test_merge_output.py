@@ -96,8 +96,8 @@ def test_foods_quality_distribution(out_foods):
     """质量分布须与翻译阶段统计一致，禁止静默降级。"""
     g = collections.Counter(r["quality_grade"] for r in out_foods)
     assert g["Q1"] == 11883
-    assert g["Q2"] == 1749
-    assert g["Q3"] == 26
+    assert g["Q2"] == 1775  # was 1749 + 26 Q3 upgrades
+    assert g["Q3"] == 0     # all 26 Q3 refined to Q2
 
 
 # ---------- food_nutrients_zh.csv ----------

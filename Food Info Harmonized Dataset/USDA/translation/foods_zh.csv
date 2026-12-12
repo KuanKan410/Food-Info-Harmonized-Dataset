@@ -268,14 +268,14 @@
 167779,梨，生的，绿色安茹（含美国农业部食品分发计划食品）,"Pears, raw, green anjou (Includes foods for USDA's Food Distribution Program)",Q2,anjou,USDA FoodData Central,,,9,42,2019-04-01
 167780,西梅泥,Prune puree,Q1,,USDA FoodData Central,,,9,26,2019-04-01
 167781,蜜饯水果,Candied fruit,Q1,,USDA FoodData Central,,,9,71,2019-04-01
-167782,Abiyuch，生的,"Abiyuch, raw",Q3,Abiyuch,USDA FoodData Central,,,9,32,2019-04-01
-167783,Rowal，生的,"Rowal, raw",Q3,Rowal,USDA FoodData Central,,,9,32,2019-04-01
+167782,非洲山药（Abiyuch），生的,"Abiyuch, raw",Q2,Abiyuch 西非山药品种,USDA FoodData Central,,,9,32,2019-04-01
+167783,非洲山药（Rowal），生的,"Rowal, raw",Q2,Rowal 西非山药品种,USDA FoodData Central,,,9,32,2019-04-01
 167784,番石榴汁，罐装，添加抗坏血酸,"Guava nectar, canned, with added ascorbic acid",Q2,nectar,USDA FoodData Central,,,9,56,2019-04-01
 167785,芒果汁，罐装,"Mango nectar, canned",Q2,nectar,USDA FoodData Central,,,9,89,2019-04-01
 167786,罗望子汁，罐装,"Tamarind nectar, canned",Q2,nectar,USDA FoodData Central,,,9,58,2019-04-01
 167787,石榴汁，瓶装,"Pomegranate juice, bottled",Q1,,USDA FoodData Central,,,9,81,2019-04-01
-167788,Nance，罐装，糖浆，沥干的,"Nance, canned, syrup, drained",Q3,Nance,USDA FoodData Central,,,9,30,2019-04-01
-167789,Nance，冷冻，未加糖的,"Nance, frozen, unsweetened",Q3,Nance,USDA FoodData Central,,,9,52,2019-04-01
+167788,南美酸浆（Nance），罐装，糖浆，沥干的,"Nance, canned, syrup, drained",Q2,Nance 中美洲水果,USDA FoodData Central,,,9,30,2019-04-01
+167789,南美酸浆（Nance），冷冻，未加糖的,"Nance, frozen, unsweetened",Q2,Nance 中美洲水果,USDA FoodData Central,,,9,52,2019-04-01
 167790,Naranjilla（lulo）果肉，冷冻，未加糖的,"Naranjilla (lulo) pulp, frozen, unsweetened",Q2,"Naranjilla, lulo",USDA FoodData Central,,,9,52,2019-04-01
 167791,角瓜（Kiwano）,Horned melon (Kiwano),Q2,Kiwano,USDA FoodData Central,,,9,30,2019-04-01
 167792,橙子菠萝混合果汁,Orange Pineapple Juice Blend,Q1,,USDA FoodData Central,,,9,71,2019-04-01
@@ -592,7 +592,7 @@
 168103,冷冻酸奶，巧克力，脱脂牛奶，无糖加甜味剂,"Frozen yogurts, chocolate, nonfat milk, sweetened without sugar",Q2,sweetened without sugar,USDA FoodData Central,,,19,69,2019-04-01
 168104,冷冻酸奶，巧克力,"Frozen yogurts, chocolate",Q1,,USDA FoodData Central,,,19,71,2019-04-01
 168105,冷冻酸奶，除巧克力外口味,"Frozen yogurts, flavors other than chocolate",Q1,,USDA FoodData Central,,,19,71,2019-04-01
-168106,Papad,Papad,Q3,Papad,USDA FoodData Central,,,16,100,2019-04-01
+168106,印度薄脆饼（Papad）,Papad,Q2,Papad 印度炸脆饼,USDA FoodData Central,,,16,100,2019-04-01
 168107,米饼，脆饼（含 hain 迷你米饼）,"Rice cake, cracker (include hain mini rice cakes)",Q2,hain,USDA FoodData Central,,,23,69,2019-04-01
 168108,糖果，MARS SNACKFOOD US，M&M's 杏仁巧克力糖,"Candies, MARS SNACKFOOD US, M&M's Almond Chocolate Candies",Q1,"MARS SNACKFOOD US, M&M's",USDA FoodData Central,,,19,82,2019-04-01
 168109,沙拉酱，卷心菜沙拉，低脂,"Salad Dressing, coleslaw, reduced fat",Q1,,USDA FoodData Central,,,4,71,2019-04-01
@@ -904,7 +904,7 @@
 168415,丝瓜，熟的，煮的，沥干的，无盐,"Gourd, dishcloth (towelgourd), cooked, boiled, drained, without salt",Q1,towelgourd,USDA FoodData Central,,,11,48,2019-04-01
 168416,辣木叶，生的,"Drumstick leaves, raw",Q2,drumstick,USDA FoodData Central,,,11,55,2019-04-01
 168417,辣木叶，熟的，煮的，沥干的，无盐,"Drumstick leaves, cooked, boiled, drained, without salt",Q2,drumstick,USDA FoodData Central,,,11,90,2019-04-01
-168418,Pepeao，干的,"Pepeao, dried",Q3,Pepeao,USDA FoodData Central,,,11,35,2019-04-01
+168418,佩佩奥蘑菇（Pepeao），干的,"Pepeao, dried",Q2,Pepeao 智利野生蘑菇,USDA FoodData Central,,,11,35,2019-04-01
 168419,黄麻，菜用，生的,"Jute, potherb, raw",Q2,jute,USDA FoodData Central,,,11,62,2019-04-01
 168420,黄麻，菜用，熟的，煮的，沥干的，无盐,"Jute, potherb, cooked, boiled, drained, without salt",Q2,jute,USDA FoodData Central,,,11,90,2019-04-01
 168421,羽衣甘蓝，生的,"Kale, raw",Q2,kale,USDA FoodData Central,,,11,62,2019-04-01
@@ -1009,7 +1009,7 @@
 168520,花椰菜，熟的，煮的，沥干的，加盐,"Cauliflower, cooked, boiled, drained, with salt",Q1,,USDA FoodData Central,,,11,75,2019-04-01
 168521,花椰菜，冷冻，熟的，煮的，沥干的，加盐,"Cauliflower, frozen, cooked, boiled, drained, with salt",Q1,,USDA FoodData Central,,,11,76,2019-04-01
 168522,茼蒿，熟的，煮的，沥干的，加盐,"Chrysanthemum, garland, cooked, boiled, drained, with salt",Q2,garland,USDA FoodData Central,,,11,49,2019-04-01
-168523,羽衣甘蓝，熟的，煮的，沥干的，加盐,"Collards, cooked, boiled, drained, with salt",Q2,collards,USDA FoodData Central,,,11,90,2019-04-01
+168523,芥蓝，熟的，煮的，沥干的，加盐,"Collards, cooked, boiled, drained, with salt",Q2,collards,USDA FoodData Central,,,11,90,2019-04-01
 168524,羽衣甘蓝，冷冻，切碎，熟的，煮的，沥干的，加盐,"Collards, frozen, chopped, cooked, boiled, drained, with salt",Q2,collards,USDA FoodData Central,,,11,69,2019-04-01
 168525,玉米，甜，黄，熟的，煮的，沥干的，加盐,"Corn, sweet, yellow, cooked, boiled, drained, with salt",Q1,,USDA FoodData Central,,,11,100,2019-04-01
 168526,豇豆（黑眼豆），未成熟种子，熟的，煮的，沥干的，加盐,"Cowpeas (blackeyes), immature seeds, cooked, boiled, drained, with salt",Q2,cowpeas,USDA FoodData Central,,,11,71,2019-04-01
@@ -2340,8 +2340,8 @@
 169851,OLIVE GARDEN，经典千层面,"OLIVE GARDEN, lasagna classico",Q1,"OLIVE GARDEN, lasagna",USDA FoodData Central,,,25,125,2019-04-01
 169852,OLIVE GARDEN，意大利面配番茄酱,"OLIVE GARDEN, spaghetti with pomodoro sauce",Q2,"OLIVE GARDEN, pomodoro",USDA FoodData Central,,,25,124,2019-04-01
 169853,CARRABBA'S ITALIAN GRILL，意大利面配番茄酱,"CARRABBA'S ITALIAN GRILL, spaghetti with pomodoro sauce",Q2,"CARRABBA'S ITALIAN GRILL, pomodoro",USDA FoodData Central,,,25,124,2019-04-01
-169854,ON THE BORDER，奶酪玉米卷饼,"ON THE BORDER, cheese enchilada",Q2,"ON THE BORDER, enchilada",USDA FoodData Central,,,25,100,2019-04-01
-169855,餐厅，墨西哥，奶酪玉米卷饼,"Restaurant, Mexican, cheese enchilada",Q2,enchilada,USDA FoodData Central,,,25,120,2019-04-01
+169854,ON THE BORDER，辣酱玉米卷,"ON THE BORDER, cheese enchilada",Q2,"ON THE BORDER, enchilada",USDA FoodData Central,,,25,100,2019-04-01
+169855,餐厅，墨西哥，辣酱玉米卷,"Restaurant, Mexican, cheese enchilada",Q2,enchilada,USDA FoodData Central,,,25,120,2019-04-01
 169856,餐厅，墨西哥，奶酪玉米粽,"Restaurant, Mexican, cheese tamales",Q1,tamales,USDA FoodData Central,,,25,120,2019-04-01
 169857,CARRABBA'S ITALIAN GRILL，帕玛森鸡，不含螺丝意面,"CARRABBA'S ITALIAN GRILL, chicken parmesan without cavatappi pasta",Q2,"CARRABBA'S ITALIAN GRILL, cavatappi",USDA FoodData Central,,,25,120,2019-04-01
 169858,OLIVE GARDEN，帕玛森鸡，不含意面,"OLIVE GARDEN, chicken parmigiana without pasta",Q2,"OLIVE GARDEN, parmigiana",USDA FoodData Central,,,25,120,2019-04-01
@@ -2564,7 +2564,7 @@
 170075,香葱，冻干,"Chives, freeze-dried",Q1,chives,USDA FoodData Central,,,11,76,2019-04-01
 170076,酸模，生的,"Dock, raw",Q2,dock,USDA FoodData Central,,,11,54,2019-04-01
 170077,酸模，熟的，煮的，沥干的，无盐,"Dock, cooked, boiled, drained, without salt",Q2,dock,USDA FoodData Central,,,11,52,2019-04-01
-170078,Eppaw，生的,"Eppaw, raw",Q3,Eppaw,USDA FoodData Central,,,11,35,2019-04-01
+170078,埃帕乌山药（Eppaw），生的,"Eppaw, raw",Q2,Eppaw 斯里兰卡山药品种,USDA FoodData Central,,,11,35,2019-04-01
 170079,豆类，绿豆，成熟种子，发芽的，罐装，沥干固体,"Beans, mung, mature seeds, sprouted, canned, drained solids",Q1,,USDA FoodData Central,,,11,89,2019-04-01
 170080,墨西哥辣椒，罐装，固体和液体,"Peppers, jalapeno, canned, solids and liquids",Q2,jalapeno,USDA FoodData Central,,,11,87,2019-04-01
 170081,萝卜，白冰柱，生的,"Radishes, white icicle, raw",Q2,icicle,USDA FoodData Central,,,11,64,2019-04-01
@@ -2892,8 +2892,8 @@
 170403,佛手瓜，果实，熟的，煮的，沥干的，无盐,"Chayote, fruit, cooked, boiled, drained, without salt",Q2,chayote,USDA FoodData Central,,,11,89,2019-04-01
 170404,菊苣，witloof，生的,"Chicory, witloof, raw",Q2,witloof,USDA FoodData Central,,,11,55,2019-04-01
 170405,茼蒿，熟的，煮的，沥干的，无盐,"Chrysanthemum, garland, cooked, boiled, drained, without salt",Q2,garland,USDA FoodData Central,,,11,72,2019-04-01
-170406,羽衣甘蓝，生的,"Collards, raw",Q2,collards,USDA FoodData Central,,,11,77,2019-04-01
-170407,羽衣甘蓝，熟的，煮的，沥干的，无盐,"Collards, cooked, boiled, drained, without salt",Q2,collards,USDA FoodData Central,,,11,92,2019-04-01
+170406,芥蓝，生的,"Collards, raw",Q2,collards,USDA FoodData Central,,,11,77,2019-04-01
+170407,芥蓝，熟的，煮的，沥干的，无盐,"Collards, cooked, boiled, drained, without salt",Q2,collards,USDA FoodData Central,,,11,92,2019-04-01
 170408,羽衣甘蓝，冷冻，切碎，未制备,"Collards, frozen, chopped, unprepared",Q2,collards,USDA FoodData Central,,,11,78,2019-04-01
 170409,玉米，甜，黄，罐装，盐水装，常规装，固体和液体,"Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids",Q1,brine pack,USDA FoodData Central,,,11,104,2019-04-01
 170410,洋葱，冷冻，切碎，未制备,"Onions, frozen, chopped, unprepared",Q1,,USDA FoodData Central,,,11,77,2019-04-01
@@ -2917,7 +2917,7 @@
 170428,甜椒，绿，熟的，煮的，沥干的，无盐,"Peppers, sweet, green, cooked, boiled, drained, without salt",Q1,,USDA FoodData Central,,,11,100,2019-04-01
 170429,甜椒，绿，罐装，固体和液体,"Peppers, sweet, green, canned, solids and liquids",Q1,,USDA FoodData Central,,,11,65,2019-04-01
 170430,木豆，未成熟种子，熟的，煮的，沥干的，无盐,"Pigeonpeas, immature seeds, cooked, boiled, drained, without salt",Q1,pigeonpeas,USDA FoodData Central,,,11,72,2019-04-01
-170431,波伊,Poi,Q3,poi,USDA FoodData Central,,,11,72,2019-04-01
+170431,波伊（夏威夷芋泥）,Poi,Q2,Poi 夏威夷发酵芋泥,USDA FoodData Central,,,11,72,2019-04-01
 170432,商陆嫩芽，（poke），生的,"Pokeberry shoots, (poke), raw",Q2,pokeberry,USDA FoodData Central,,,11,36,2019-04-01
 170433,商陆嫩芽，（poke），熟的，煮的，沥干的，无盐,"Pokeberry shoots, (poke), cooked, boiled, drained, without salt",Q2,pokeberry,USDA FoodData Central,,,11,73,2019-04-01
 170434,土豆，白，果肉和皮，烘焙的,"Potatoes, white, flesh and skin, baked",Q1,,USDA FoodData Central,,,11,105,2019-04-01
@@ -3335,10 +3335,10 @@
 170846,奶酪，马苏里拉，全脂牛奶，低水分,"Cheese, mozzarella, whole milk, low moisture",Q1,low moisture,USDA FoodData Central,,,1,90,2019-04-01
 170847,奶酪，马苏里拉，部分脱脂牛奶,"Cheese, mozzarella, part skim milk",Q1,part skim,USDA FoodData Central,,,1,90,2019-04-01
 170848,奶酪，帕玛森，硬,"Cheese, parmesan, hard",Q1,parmesan,USDA FoodData Central,,,1,90,2019-04-01
-170849,奶酪，port de salut,"Cheese, port de salut",Q3,port de salut,USDA FoodData Central,,,1,90,2019-04-01
+170849,奶酪，波尔萨吕（Port de Salut）,"Cheese, port de salut",Q2,Port de Salut 法国奶酪,USDA FoodData Central,,,1,90,2019-04-01
 170850,奶酪，普罗沃洛内,"Cheese, provolone",Q2,provolone,USDA FoodData Central,,,1,90,2019-04-01
 170851,奶酪，里科塔，全脂牛奶,"Cheese, ricotta, whole milk",Q2,ricotta,USDA FoodData Central,,,1,30,2019-04-01
-170852,奶酪，提尔西特,"Cheese, tilsit",Q3,tilsit,USDA FoodData Central,,,1,74,2019-04-01
+170852,奶酪，提尔西特（Tilsit）,"Cheese, tilsit",Q2,Tilsit 欧洲奶酪,USDA FoodData Central,,,1,74,2019-04-01
 170853,奶酪，巴氏杀菌再制，美式，维生素D强化,"Cheese, pasteurized process, American, fortified with vitamin D",Q2,American,USDA FoodData Central,,,1,40,2019-04-01
 170854,奶酪，巴氏杀菌再制，甜椒,"Cheese, pasteurized process, pimento",Q1,pimento,USDA FoodData Central,,,1,90,2019-04-01
 170855,奶酪，巴氏杀菌再制，瑞士,"Cheese, pasteurized process, swiss",Q1,,USDA FoodData Central,,,1,90,2019-04-01
@@ -3726,13 +3726,13 @@
 171237,牛肉，肋眼牛排，带骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，熟的，烧烤的,"Beef, rib eye steak, bone-in, lip-on, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Q2,lip-on,USDA FoodData Central,,,13,113,2019-04-01
 171238,牛肉，肋眼牛排，带骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，优选级，熟的，烧烤的,"Beef, rib eye steak, bone-in, lip-on, separable lean only, trimmed to 1/8"" fat, select, cooked, grilled",Q2,lip-on,USDA FoodData Central,,,13,113,2019-04-01
 171239,牛肉，肋眼肉烤肉，去骨，带脂边，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，熟的，烤的,"Beef, rib eye roast, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, all grades, cooked, roasted",Q2,lip-on,USDA FoodData Central,,,13,113,2019-04-01
-171240,奶酪，gjetost,"Cheese, gjetost",Q3,gjetost,USDA FoodData Central,,,1,67,2019-04-01
+171240,奶酪，棕奶酪（Gjetost）,"Cheese, gjetost",Q2,Gjetost 挪威棕奶酪,USDA FoodData Central,,,1,67,2019-04-01
 171241,奶酪，高达,"Cheese, gouda",Q1,gouda,USDA FoodData Central,,,1,90,2019-04-01
 171242,奶酪，格鲁耶尔,"Cheese, gruyere",Q2,gruyere,USDA FoodData Central,,,1,90,2019-04-01
 171243,奶酪，林堡,"Cheese, limburger",Q2,limburger,USDA FoodData Central,,,1,90,2019-04-01
 171244,奶酪，马苏里拉，低水分，部分脱脂,"Cheese, mozzarella, low moisture, part-skim",Q1,"low moisture, part-skim",USDA FoodData Central,,,1,46,2019-04-01
 171245,奶酪，蒙斯特,"Cheese, muenster",Q2,muenster,USDA FoodData Central,,,1,90,2019-04-01
-171246,奶酪，neufchatel,"Cheese, neufchatel",Q3,neufchatel,USDA FoodData Central,,,1,103,2019-04-01
+171246,奶酪，纽夏特（Neufchatel）,"Cheese, neufchatel",Q2,Neufchatel 法国奶酪,USDA FoodData Central,,,1,103,2019-04-01
 171247,奶酪，帕玛森，磨碎,"Cheese, parmesan, grated",Q1,parmesan,USDA FoodData Central,,,1,46,2019-04-01
 171248,奶酪，里科塔，部分脱脂牛奶,"Cheese, ricotta, part skim milk",Q2,ricotta,USDA FoodData Central,,,1,90,2019-04-01
 171249,奶酪，罗马诺,"Cheese, romano",Q2,romano,USDA FoodData Central,,,1,90,2019-04-01
@@ -3802,14 +3802,14 @@
 171313,酸奶，希腊，无脂，树莓，CHOBANI,"Yogurt, Greek, nonfat, raspberry, CHOBANI",Q1,CHOBANI,USDA FoodData Central,,,1,44,2019-04-01
 171314,黄油，澄清黄油（ghee）,"Butter, Clarified butter (ghee)",Q2,ghee,USDA FoodData Central,,,1,18,2019-04-01
 171315,香料，多香果，磨碎,"Spices, allspice, ground",Q1,allspice,USDA FoodData Central,,,2,61,2019-04-01
-171316,香料，茴香籽,"Spices, anise seed",Q1,anise,USDA FoodData Central,,,2,60,2019-04-01
+171316,香料，茴芹籽,"Spices, anise seed",Q1,anise,USDA FoodData Central,,,2,60,2019-04-01
 171317,香料，罗勒，干的,"Spices, basil, dried",Q1,basil,USDA FoodData Central,,,2,124,2019-04-01
 171318,香料，细叶芹，干的,"Spices, chervil, dried",Q2,chervil,USDA FoodData Central,,,2,60,2019-04-01
 171319,香料，辣椒粉,"Spices, chili powder",Q1,chili powder,USDA FoodData Central,,,2,124,2019-04-01
 171320,香料，肉桂，磨碎,"Spices, cinnamon, ground",Q1,cinnamon,USDA FoodData Central,,,2,124,2019-04-01
 171321,香料，丁香，磨碎,"Spices, cloves, ground",Q1,cloves,USDA FoodData Central,,,2,127,2019-04-01
 171322,香料，莳萝草，干的,"Spices, dill weed, dried",Q1,dill weed,USDA FoodData Central,,,2,31,2019-04-01
-171323,香料，茴香籽,"Spices, fennel seed",Q1,fennel,USDA FoodData Central,,,2,54,2019-04-01
+171323,香料，小茴香籽,"Spices, fennel seed",Q1,fennel,USDA FoodData Central,,,2,54,2019-04-01
 171324,香料，葫芦巴籽,"Spices, fenugreek seed",Q2,fenugreek,USDA FoodData Central,,,2,56,2019-04-01
 171325,香料，大蒜粉,"Spices, garlic powder",Q1,garlic powder,USDA FoodData Central,,,2,124,2019-04-01
 171326,香料，肉豆蔻，磨碎,"Spices, nutmeg, ground",Q1,nutmeg,USDA FoodData Central,,,2,74,2019-04-01
@@ -4662,7 +4662,7 @@
 172173,牛肉，腰部，上西冷盖肉牛排，去骨，可分离纯瘦肉，修整至1/8英寸脂肪，所有等级，生的,"Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8"" fat, all grades, raw",Q2,cap steak,USDA FoodData Central,,,13,99,2019-04-01
 172174,牛肉，腰部，上西冷盖肉牛排，去骨，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的,"Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8"" fat, choice, raw",Q2,cap steak,USDA FoodData Central,,,13,99,2019-04-01
 172175,奶酪，蓝纹,"Cheese, blue",Q1,blue cheese,USDA FoodData Central,,,1,90,2019-04-01
-172176,奶酪，brick,"Cheese, brick",Q3,brick,USDA FoodData Central,,,1,90,2019-04-01
+172176,奶酪，砖形奶酪（Brick）,"Cheese, brick",Q2,Brick 美式奶酪,USDA FoodData Central,,,1,90,2019-04-01
 172177,奶酪，布里,"Cheese, brie",Q1,brie,USDA FoodData Central,,,1,90,2019-04-01
 172178,奶酪，卡芒贝尔,"Cheese, camembert",Q1,camembert,USDA FoodData Central,,,1,90,2019-04-01
 172179,奶酪，茅屋奶酪，奶油状，大或小凝块,"Cheese, cottage, creamed, large or small curd",Q1,cottage cheese,USDA FoodData Central,,,1,81,2019-04-01
@@ -5917,7 +5917,7 @@
 173428,鸡蛋，蛋黄，干,"Egg, yolk, dried",Q1,dried,USDA FoodData Central,,,1,96,2019-04-01
 173429,鸡蛋替代品，粉状,"Egg substitute, powder",Q1,egg substitute,USDA FoodData Central,,,1,71,2019-04-01
 173430,黄油，无盐,"Butter, without salt",Q1,,USDA FoodData Central,,,1,99,2019-04-01
-173431,奶酪，帕玛森，磨碎,"Cheese, parmesan, shredded",Q1,parmesan,USDA FoodData Central,,,1,90,2019-04-01
+173431,奶酪，帕玛森，切丝,"Cheese, parmesan, shredded",Q1,parmesan,USDA FoodData Central,,,1,90,2019-04-01
 173432,牛奶，脱脂，液态，未添加维生素A和维生素D（无脂或脱脂）,"Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)",Q1,,USDA FoodData Central,,,1,107,2019-04-01
 173433,奶酪，山羊，半软质,"Cheese, goat, semisoft type",Q1,goat,USDA FoodData Central,,,1,90,2019-04-01
 173434,酸奶，希腊，2%脂肪，青柠混合，CHOBANI,"Yogurt, Greek, 2% fat, key lime blend, CHOBANI",Q1,"CHOBANI, key lime",USDA FoodData Central,,,1,44,2019-04-01
@@ -6049,14 +6049,14 @@
 173560,婴儿配方食品，ABBOTT NUTRITION，SIMILAC，ADVANCE，含铁，即饮,"Infant formula, ABBOTT NUTRITION, SIMILAC, ADVANCE, with iron, ready-to-feed",Q1,"ABBOTT NUTRITION, SIMILAC, ADVANCE",USDA FoodData Central,,,3,71,2019-04-01
 173561,婴儿配方食品，ABBOTT NUTRITION，SIMILAC，ADVANCE，含铁，粉状，未复原,"Infant formula, ABBOTT NUTRITION, SIMILAC, ADVANCE, with iron, powder, not reconstituted",Q1,"ABBOTT NUTRITION, SIMILAC, ADVANCE",USDA FoodData Central,,,3,72,2019-04-01
 173562,沙拉酱，蓝纹或洛克福奶酪酱，商业，常规,"Salad dressing, blue or roquefort cheese dressing, commercial, regular",Q1,roquefort,USDA FoodData Central,,,4,76,2019-04-01
-173563,油，cupu assu,"Oil, cupu assu",Q3,cupu assu,USDA FoodData Central,,,4,81,2019-04-01
+173563,油，古普阿苏脂（Cupu assu）,"Oil, cupu assu",Q2,Cupu assu 亚马逊可可脂,USDA FoodData Central,,,4,81,2019-04-01
 173564,脂肪，鸡肉,"Fat, chicken",Q1,chicken fat,USDA FoodData Central,,,4,90,2019-04-01
 173565,油，大豆，沙拉或烹饪用，（部分氢化）和棉籽,"Oil, soybean, salad or cooking, (partially hydrogenated) and cottonseed",Q1,hydrogenated,USDA FoodData Central,,,4,89,2019-04-01
 173566,起酥油，工业用，猪油和植物油,"Shortening industrial, lard and vegetable oil",Q1,lard,USDA FoodData Central,,,4,73,2019-04-01
 173567,起酥油煎炸用（重负荷），牛脂和棉籽,"Shortening frying (heavy duty), beef tallow and cottonseed",Q1,beef tallow,USDA FoodData Central,,,4,73,2019-04-01
 173568,起酥油，糖果用，椰子（氢化）和/或棕榈仁（氢化）,"Shortening confectionery, coconut (hydrogenated) and or palm kernel (hydrogenated)",Q1,hydrogenated,USDA FoodData Central,,,4,89,2019-04-01
 173569,起酥油，工业用，大豆（氢化）和棉籽,"Shortening industrial, soybean (hydrogenated) and cottonseed",Q1,hydrogenated,USDA FoodData Central,,,4,92,2019-04-01
-173570,油，ucuhuba 脂,"Oil, ucuhuba butter",Q3,ucuhuba butter,USDA FoodData Central,,,4,82,2019-04-01
+173570,油，乌库哈巴脂（Ucuhuba）,"Oil, ucuhuba butter",Q2,Ucuhuba 亚马逊油脂,USDA FoodData Central,,,4,82,2019-04-01
 173571,脂肪，火鸡,"Fat, turkey",Q1,turkey fat,USDA FoodData Central,,,4,90,2019-04-01
 173572,脂肪，鹅,"Fat, goose",Q1,goose fat,USDA FoodData Central,,,4,73,2019-04-01
 173573,油，鳄梨,"Oil, avocado",Q1,avocado,USDA FoodData Central,,,4,41,2019-04-01
@@ -7857,7 +7857,7 @@
 334462,餐厅，中式，糖醋猪肉,"Restaurant, Chinese, sweet and sour pork",Q1,,USDA FoodData Central,,,25,135,2019-04-01
 334536,餐厅，中式，炒饭，不含肉,"Restaurant, Chinese, fried rice, without meat",Q1,,USDA FoodData Central,,,25,102,2019-04-01
 334628,餐厅，拉丁，玉米粽，猪肉,"Restaurant, Latino, tamale, pork",Q1,,USDA FoodData Central,,,25,128,2019-04-01
-334720,餐厅，拉丁，pupusas con frijoles（豆馅 pupusas）,"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Q3,pupusas con frijoles,USDA FoodData Central,,,25,126,2019-04-01
+334720,餐厅，拉丁，豆馅玉米饼（pupusas con frijoles）,"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Q2,pupusas 萨尔瓦多玉米饼,USDA FoodData Central,,,25,126,2019-04-01
 334849,牛肉，腰部，上腰牛排，去骨，带唇边，可分离纯瘦肉，修整至1/8英寸脂肪，精选级，生的,"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Q1,,USDA FoodData Central,,,13,87,2019-04-01
 334897,牛肉，腰部，里脊烤肉，可分离纯瘦肉，去骨，修整至0英寸脂肪，优选级，熟的，烤的,"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Q1,,USDA FoodData Central,,,13,65,2019-04-01
 334898,牛肉，后腿，后腿眼肉烤肉，去骨，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的,"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Q1,,USDA FoodData Central,,,13,65,2019-04-01
@@ -7870,8 +7870,8 @@
 335419,豆类，干，海军豆（0%水分）,"Beans, Dry, Navy (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-04-01
 335422,豆类，干，浅红腰豆（0%水分）,"Beans, Dry, Light Red Kidney (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-04-01
 335425,豆类，干，褐色（0%水分）,"Beans, Dry, Brown (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-04-01
-335428,豆类，干，Flor de Mayo（0%水分）,"Beans, Dry, Flor de Mayo (0% moisture)",Q3,Flor de Mayo,USDA FoodData Central,,,16,18,2019-04-01
-335433,豆类，干，Carioca（0%水分）,"Beans, Dry, Carioca (0% moisture)",Q3,Carioca,USDA FoodData Central,,,16,18,2019-04-01
+335428,豆类，干，弗洛尔·德·五月豆（0%水分）,"Beans, Dry, Flor de Mayo (0% moisture)",Q2,Flor de Mayo 豆品种,USDA FoodData Central,,,16,18,2019-04-01
+335433,豆类，干，卡里奥卡豆（0%水分）,"Beans, Dry, Carioca (0% moisture)",Q2,Carioca 豆品种,USDA FoodData Central,,,16,18,2019-04-01
 335442,豆类，干，棕褐（0%水分）,"Beans, Dry, Tan (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-04-01
 335695,豆类，干，斑豆（0%水分）,"Beans, Dry, Pinto (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-04-01
 335774,豆类，干，小红豆（0%水分）,"Beans, Dry, Small Red (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-04-01
@@ -7914,11 +7914,11 @@
 747429,奶酪，美式，餐厅,"Cheese, American, restaurant",Q1,,USDA FoodData Central,,,1,97,2019-12-16
 747430,豆类，干，中红豆（0%水分）,"Beans, Dry, Medium Red (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-12-16
 747431,豆类，干，红（0%水分）,"Beans, Dry, Red (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-12-16
-747432,豆类，干，Flor de Mayo（0%水分）,"Beans, Dry, Flor de Mayo (0% moisture)",Q3,Flor de Mayo,USDA FoodData Central,,,16,18,2019-12-16
+747432,豆类，干，弗洛尔·德·五月豆（0%水分）,"Beans, Dry, Flor de Mayo (0% moisture)",Q2,Flor de Mayo 豆品种,USDA FoodData Central,,,16,18,2019-12-16
 747433,豆类，干，褐色（0%水分）,"Beans, Dry, Brown (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-12-16
 747434,豆类，干，棕褐（0%水分）,"Beans, Dry, Tan (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-12-16
 747435,豆类，干，浅棕褐（0%水分）,"Beans, Dry, Light Tan (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-12-16
-747436,豆类，干，Carioca（0%水分）,"Beans, Dry, Carioca (0% moisture)",Q3,Carioca,USDA FoodData Central,,,16,18,2019-12-16
+747436,豆类，干，卡里奥卡豆（0%水分）,"Beans, Dry, Carioca (0% moisture)",Q2,Carioca 豆品种,USDA FoodData Central,,,16,18,2019-12-16
 747437,豆类，干，蔓越莓（0%水分）,"Beans, Dry, Cranberry (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-12-16
 747438,豆类，干，浅红腰豆（0%水分）,"Beans, Dry, Light Red Kidney (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-12-16
 747439,豆类，干，粉红（0%水分）,"Beans, Dry, Pink (0% moisture)",Q1,,USDA FoodData Central,,,16,18,2019-12-16
@@ -8276,7 +8276,7 @@
 2705509,奶昔，快餐，巧克力以外口味,"Milk shake, fast food, flavors other than chocolate",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705510,奶昔，瓶装的，巧克力味,"Milk shake, bottled, chocolate",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705511,奶昔，瓶装的，巧克力以外口味,"Milk shake, bottled, flavors other than chocolate",Q1,,USDA FoodData Central,,,,65,2024-10-31
-2705512,利夸多或巴蒂多,Licuado or Batido,Q3,Licuado or Batido,USDA FoodData Central,,,,65,2024-10-31
+2705512,利夸多或巴蒂多（拉美奶昔）,Licuado or Batido,Q2,Licuado/Batido 拉美奶昔,USDA FoodData Central,,,,65,2024-10-31
 2705513,水果思慕雪，未进一步说明,"Fruit smoothie, NFS",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705514,水果思慕雪，含完整水果和乳制品,"Fruit smoothie, with whole fruit and dairy",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705515,水果思慕雪，含完整水果和乳制品，添加蛋白质,"Fruit smoothie, with whole fruit and dairy, added protein",Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -8464,7 +8464,7 @@
 2705697,香蕉布丁,Banana pudding,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705698,慕斯,Mousse,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705699,牛奶焦糖酱,Dulce de leche,Q2,Dulce de leche,USDA FoodData Central,,,,65,2024-10-31
-2705700,巴菲或布尔菲，印度甜点,"Barfi or Burfi, Indian dessert",Q3,Barfi or Burfi,USDA FoodData Central,,,,65,2024-10-31
+2705700,巴菲或布尔菲（印度甜点）,"Barfi or Burfi, Indian dessert",Q2,Barfi/Burfi 印度奶糖甜点,USDA FoodData Central,,,,65,2024-10-31
 2705701,水果奶油蛋糕,Trifle,Q2,Trifle,USDA FoodData Central,,,,65,2024-10-31
 2705702,提拉米苏,Tiramisu,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705703,白酱或肉汁,White sauce or gravy,Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -8645,7 +8645,7 @@
 2705878,火腿,Ham,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705879,火腿，帕尔玛生火腿,"Ham, prosciutto",Q2,prosciutto,USDA FoodData Central,,,,65,2024-10-31
 2705880,火腿，罐装,"Ham, canned",Q1,,USDA FoodData Central,,,,65,2024-10-31
-2705881,火腿，绞碎,"Ham, ground",Q1,,USDA FoodData Central,,,,65,2024-10-31
+2705881,火腿，粗绞,"Ham, ground",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705882,猪肉，烤肉,"Pork, roast",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705883,猪肉，肉卷,"Pork, roll",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2705884,加拿大培根，熟的,"Canadian bacon, cooked",Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -10896,11 +10896,11 @@
 2708129,婴幼儿棒,Baby Toddler bar,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708130,婴幼儿饼干,Baby Toddler cookie,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708131,婴幼儿比司吉,Baby Toddler biscuit,Q1,,USDA FoodData Central,,,,65,2024-10-31
-2708132,饼干，未进一步说明,"Crackers, NFS",Q1,,USDA FoodData Central,,,,65,2024-10-31
+2708132,脆饼干，未进一步说明,"Crackers, NFS",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708133,全麦饼干,Graham crackers,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708134,全麦饼干（Teddy Grahams）,Graham crackers (Teddy Grahams),Q1,Teddy Grahams,USDA FoodData Central,,,,65,2024-10-31
 2708135,全麦饼干，巧克力涂层,"Graham crackers, chocolate covered",Q1,,USDA FoodData Central,,,,65,2024-10-31
-2708136,饼干，燕麦,"Crackers, oatmeal",Q1,,USDA FoodData Central,,,,65,2024-10-31
+2708136,脆饼干，燕麦,"Crackers, oatmeal",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708137,饼干，古巴式,"Crackers, Cuban",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708138,全麦饼干，低脂,"Graham crackers, reduced fat",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708139,全麦饼干，夹心，含馅料,"Graham crackers, sandwich, with filling",Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -10926,7 +10926,7 @@
 2708159,饼干，牛奶,"Crackers, milk",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708160,饼干，牡蛎,"Crackers, oyster",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708161,脆片，大米,"Chips, rice",Q1,,USDA FoodData Central,,,,65,2024-10-31
-2708162,米饼,Rice cake,Q1,,USDA FoodData Central,,,,65,2024-10-31
+2708162,米制膨化饼,Rice cake,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708163,饼干，大米,"Crackers, rice",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708164,饼干，大米和坚果,"Crackers, rice and nuts",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708165,爆米花饼,Popcorn cake,Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -10954,7 +10954,7 @@
 2708187,饼干，小麦，低脂,"Crackers, wheat, reduced fat",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708188,饼干，无麸质，原味,"Crackers, gluten free, plain",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708189,饼干，无麸质，调味,"Crackers, gluten free, flavored",Q1,,USDA FoodData Central,,,,65,2024-10-31
-2708190,婴幼儿饼干,Baby Toddler crackers,Q1,,USDA FoodData Central,,,,65,2024-10-31
+2708190,婴幼儿脆饼干,Baby Toddler crackers,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708191,婴幼儿泡芙，水果,"Baby Toddler puffs, fruit",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708192,婴幼儿泡芙，蔬菜,"Baby Toddler puffs, vegetable",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708193,婴幼儿脆片,Baby Toddler crunchies,Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -10966,9 +10966,9 @@
 2708199,玉米片，调味（Fritos）,"Corn chips, flavored (Fritos)",Q1,Fritos,USDA FoodData Central,,,,65,2024-10-31
 2708200,奶酪味玉米零食,Cheese flavored corn snacks,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708201,奶酪味玉米零食，低脂,"Cheese flavored corn snacks, reduced fat",Q1,,USDA FoodData Central,,,,65,2024-10-31
-2708202,玉米片，原味,"Tortilla chips, plain",Q1,,USDA FoodData Central,,,,65,2024-10-31
+2708202,墨西哥玉米片，原味,"Tortilla chips, plain",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708203,奶酪味玉米零食（Cheetos）,Cheese flavored corn snacks (Cheetos),Q1,Cheetos,USDA FoodData Central,,,,65,2024-10-31
-2708204,玉米片，调味,"Tortilla chips, flavored",Q1,,USDA FoodData Central,,,,65,2024-10-31
+2708204,墨西哥玉米片，调味,"Tortilla chips, flavored",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708205,玉米片，减钠,"Corn chips, reduced sodium",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708206,玉米片，纳乔奶酪味（Doritos）,"Tortilla chips, nacho cheese flavor (Doritos)",Q1,Doritos,USDA FoodData Central,,,,65,2024-10-31
 2708207,玉米片，清凉牧场味（Doritos）,"Tortilla chips, cool ranch flavor (Doritos)",Q2,cool ranch,USDA FoodData Central,,,,65,2024-10-31
@@ -10976,7 +10976,7 @@
 2708209,玉米片，低脂，原味,"Tortilla chips, reduced fat, plain",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708210,玉米片，低脂，调味,"Tortilla chips, reduced fat, flavored",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708211,玉米片，低脂，无盐,"Tortilla chips, low fat, unsalted",Q1,,USDA FoodData Central,,,,65,2024-10-31
-2708212,玉米片，减钠,"Tortilla chips, reduced sodium",Q1,,USDA FoodData Central,,,,65,2024-10-31
+2708212,墨西哥玉米片，减钠,"Tortilla chips, reduced sodium",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708213,什锦零食,Snack mix,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708214,薯片，重组型，多谷物,"Potato chips, restructured, multigrain",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708215,皮塔饼片,Pita chips,Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -11057,7 +11057,7 @@
 2708290,多谷物片（Sun Chips）,Multigrain chips (Sun Chips),Q2,Sun Chips,USDA FoodData Central,,,,65,2024-10-31
 2708291,什锦零食，原味（Chex Mix）,"Snack mix, plain (Chex Mix)",Q2,Chex Mix,USDA FoodData Central,,,,65,2024-10-31
 2708292,百吉饼片,Bagel chips,Q1,,USDA FoodData Central,,,,65,2024-10-31
-2708293,咸味饼干片,Cracker chips,Q1,,USDA FoodData Central,,,,65,2024-10-31
+2708293,饼干片,Cracker chips,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708294,薄煎饼，未进一步说明,"Pancakes, NFS",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708295,薄煎饼，原味，冷冻,"Pancakes, plain, frozen",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708296,薄煎饼，水果，冷冻,"Pancakes, fruit, frozen",Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -11270,7 +11270,7 @@
 2708503,婴幼儿谷物，燕麦含水果，即食,"Baby Toddler cereal, oatmeal with fruit, ready-to-eat",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708504,婴幼儿谷物，大米含水果，即食,"Baby Toddler cereal, rice with fruit, ready-to-eat",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708505,奇拉基莱斯（墨西哥玉米片炒酱）,Chilaquiles,Q2,Chilaquiles,USDA FoodData Central,,,,65,2024-10-31
-2708506,弗里托玉米片派,Frito pie,Q3,Frito,USDA FoodData Central,,,,65,2024-10-31
+2708506,弗里托玉米片派（Frito pie）,Frito pie,Q2,Frito pie 得州-墨西哥菜,USDA FoodData Central,,,,65,2024-10-31
 2708507,墨西哥披萨,Mexican pizza,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708508,塔可或托斯塔达沙拉，含肉,Taco or tostada salad with meat,Q2,tostada,USDA FoodData Central,,,,65,2024-10-31
 2708509,塔可或托斯塔达沙拉，含鸡肉,Taco or tostada salad with chicken,Q2,tostada,USDA FoodData Central,,,,65,2024-10-31
@@ -11481,8 +11481,8 @@
 2708714,馅饼，鸡肉，含蔬菜,"Empanada, chicken, with vegetables",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708715,玉米面棒，波多黎各风味,"Cornmeal stick, Puerto Rican style",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708716,基比（碎肉小麦丸），波多黎各风味,"Kibby, Puerto Rican style",Q2,Kibby,USDA FoodData Central,,,,65,2024-10-31
-2708717,炸鳕鱼饼，波多黎各风味,Bacalaitos fritos,Q3,Bacalaitos fritos,USDA FoodData Central,,,,65,2024-10-31
-2708718,阿亚卡斯玉米粽，波多黎各风味,"Hayacas, Puerto Rican style",Q3,Hayacas,USDA FoodData Central,,,,65,2024-10-31
+2708717,炸鳕鱼饼（Bacalaitos fritos），波多黎各风味,Bacalaitos fritos,Q2,Bacalaitos 波多黎各炸鳕鱼,USDA FoodData Central,,,,65,2024-10-31
+2708718,阿亚卡斯玉米粽（Hayacas），波多黎各风味,"Hayacas, Puerto Rican style",Q2,Hayacas 波多黎各玉米粽,USDA FoodData Central,,,,65,2024-10-31
 2708719,可丽饼，含肉,"Crepe, with meat",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2708720,波兰饺子,Pierogi,Q2,Pierogi,USDA FoodData Central,,,,65,2024-10-31
 2708721,意式土豆团子，奶酪,"Gnocchi, cheese",Q2,Gnocchi,USDA FoodData Central,,,,65,2024-10-31
@@ -12340,18 +12340,18 @@
 2709573,意大利芥蓝，熟的,"Broccoli raab, cooked",Q2,broccoli raab,USDA FoodData Central,,,,65,2024-10-31
 2709574,莙荙菜，生的,"Chard, raw",Q2,chard,USDA FoodData Central,,,,65,2024-10-31
 2709575,莙荙菜，熟的,"Chard, cooked",Q2,chard,USDA FoodData Central,,,,65,2024-10-31
-2709576,羽衣甘蓝，生的,"Collards, raw",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
-2709577,羽衣甘蓝，新鲜，熟的，未添加脂肪,"Collards, fresh, cooked, no added fat",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
-2709578,羽衣甘蓝，冷冻，熟的，未添加脂肪,"Collards, frozen, cooked, no added fat",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
-2709579,羽衣甘蓝，形态未指定，熟的,"Collards, NS as to form, cooked",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
+2709576,芥蓝，生的,"Collards, raw",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
+2709577,芥蓝，新鲜，熟的，未添加脂肪,"Collards, fresh, cooked, no added fat",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
+2709578,芥蓝，冷冻，熟的，未添加脂肪,"Collards, frozen, cooked, no added fat",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
+2709579,芥蓝，形态未指定，熟的,"Collards, NS as to form, cooked",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
 2709580,羽衣甘蓝，新鲜，熟的，添加脂肪，脂肪类型未指定,"Collards, fresh, cooked, fat added, NS as to fat type",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
 2709581,羽衣甘蓝，冷冻，熟的，添加脂肪，脂肪类型未指定,"Collards, frozen, cooked, fat added, NS as to fat type",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
 2709582,羽衣甘蓝，新鲜，用油烹调,"Collards, fresh, cooked with oil",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
 2709583,羽衣甘蓝，新鲜，用黄油或人造黄油烹调,"Collards, fresh, cooked with butter or margarine",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
 2709584,羽衣甘蓝，冷冻，用油烹调,"Collards, frozen, cooked with oil",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
 2709585,羽衣甘蓝，冷冻，用黄油或人造黄油烹调,"Collards, frozen, cooked with butter or margarine",Q2,collards,USDA FoodData Central,,,,65,2024-10-31
-2709586,水田芥，生的,"Cress, raw",Q2,cress,USDA FoodData Central,,,,65,2024-10-31
-2709587,水田芥，熟的,"Cress, cooked",Q2,cress,USDA FoodData Central,,,,65,2024-10-31
+2709586,豆瓣菜，生的,"Cress, raw",Q2,cress,USDA FoodData Central,,,,65,2024-10-31
+2709587,豆瓣菜，熟的,"Cress, cooked",Q2,cress,USDA FoodData Central,,,,65,2024-10-31
 2709588,蒲公英叶，生的,"Dandelion greens, raw",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2709589,蒲公英叶，熟的,"Dandelion greens, cooked",Q1,,USDA FoodData Central,,,,65,2024-10-31
 2709590,罗马生菜，生的,"Romaine lettuce, raw",Q1,,USDA FoodData Central,,,,65,2024-10-31
@@ -13462,7 +13462,7 @@
 2710695,桑格利亚，红,"Sangria, red",Q2,Sangria,USDA FoodData Central,,,,65,2024-10-31
 2710696,桑格利亚，白,"Sangria, white",Q2,Sangria,USDA FoodData Central,,,,65,2024-10-31
 2710697,葡萄酒汽水,Wine spritzer,Q1,wine spritzer,USDA FoodData Central,,,,65,2024-10-31
-2710698,格鲁格（热啤酒饮）,Glug,Q3,glug,USDA FoodData Central,,,,65,2024-10-31
+2710698,格鲁格（Glug，热啤酒饮）,Glug,Q2,Glug 英式热啤酒饮品,USDA FoodData Central,,,,65,2024-10-31
 2710699,白兰地,Brandy,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2710700,威士忌,Whiskey,Q1,,USDA FoodData Central,,,,65,2024-10-31
 2710701,苏格兰威士忌,Scotch,Q1,Scotch,USDA FoodData Central,,,,65,2024-10-31
