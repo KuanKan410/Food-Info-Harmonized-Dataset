@@ -135,6 +135,10 @@ def main() -> None:
     lines.append("")
     lines.append("> 处理方案：**A**（保留现有译文不改，另出清单供人工复核）。")
     lines.append("> 数据源：`foods_zh.csv`，共 13,658 条；`food_id` 全局唯一，数据无冲突。")
+    lines.append(">")
+    lines.append("> **更新（2026-12-13）**：同名多译已全部统一（A 类以外的同名不同译归零，"
+                 "见 `check_same_en.py`）；本清单由脚本生成，修复记录见 "
+                 "`DELIVERY_REPORT.md` 第六、八、九节。")
     lines.append("")
     lines.append("## 一、总览")
     lines.append("")
