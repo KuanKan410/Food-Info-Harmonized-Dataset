@@ -1,0 +1,176 @@
+# AUSNUT 食品数据库中文翻译 — 交付报告
+
+> 生成日期：2026-12-12
+> 数据源：`Food Info Harmonized Dataset/USDA/` 同级的 `AUSNUT/`（`foods.csv`、`food_nutrients.csv`）
+> 目标语言：简体中文
+> 分支：`ausnut-translation`；所有产物写入 `AUSNUT/translation/`，原始 CSV 未改动
+
+---
+
+## 一、交付文件
+
+| 文件 | 内容 | 规模 |
+| --- | --- | --- |
+| `translation/foods_zh.csv` | 中文食物名 + 英文原名 + 质量级 + 备注 + 原始元数据 | 3,735 行，475 KB |
+| `translation/food_nutrients_zh.csv` | 中文营养素名 + 中文单位 + 英文原名 + 原数值 | 134,460 行，7.2 MB |
+| `translation/REVIEW_LISTS.md` | 重复译名分类 + Q3 清单（本次均为 0） | — |
+| `translation/DESIGN.md` / `PLAN.md` | 规格与实施计划（含冻结的 12 条口径判决） | — |
+| `translation/DELIVERY_REPORT.md` | 本报告 | — |
+| `translation/data/terminology_*.tsv` | 冻结术语层：食物 878 / 营养素 36 / 单位 4 | — |
+| `translation/chunks/foods_001.zh.tsv` … `foods_008.zh.tsv` | 8 块逐块译文（可追溯） | 3,735 行 |
+| `translation/data/cross_chunk_divergences.tsv` | 跨块短语级分歧审计结果 | 83 组分歧 |
+
+### 列结构
+
+`foods_zh.csv`
+```
+food_id, food_name_zh, food_name_en, quality_grade, note,
+source_database, countries, name_language, food_category_id, nutrient_count, publication_date
+```
+`food_nutrients_zh.csv`
+```
+food_id, nutrient_name_zh, nutrient_name_en, unit, unit_zh, amount_per_100g
+```
+
+**原样保留、逐行校验未改动的字段**：`food_id`、`amount_per_100g`、`publication_date`、
+`food_category_id`、`nutrient_count`、`source_database`、`countries`、`name_language`、`unit`。
+
+编码策略：面向 Excel 的两份交付 CSV 为 `utf-8-sig`（含 BOM）；机器读取的分块与术语文件为
+`utf-8` 无 BOM、LF 换行。
+
+## 二、翻译范围与结果
+
+| 文本层 | 条目数 | 处理方式 | 覆盖率 |
+| --- | --- | --- | --- |
+| 食物名 | 3,735 distinct | 8 块串行，单块子 agent 语义翻译，主 agent 逐块独立校验 | 100% |
+| 营养素名 | 36 distinct | 术语表锁定，脚本查表套用 | 100%（未映射 0） |
+| 单位代码 | 4 distinct | 代码保留，另加 `unit_zh` 列 | 100%（未映射 0） |
+
+单位：`G`、`MG`、`UG`、`kJ` 原样保留，对应中文释义为克、毫克、微克、千焦。
+
+**跨库一致性**：36 个营养素名中 35 个、4 个单位全部继承 `USDA/translation/data/` 的既有译法，
+因此同一概念在 USDA 与 AUSNUT 两份交付物中中文名一致。唯一新增条目为
+`Sugars, added` → 添加糖（GB 28050-2025 以「糖」指果糖、葡萄糖、蔗糖、麦芽糖、乳糖之和，
+添加糖必须与总糖区分）。
+
+## 三、质量分级
+
+| 等级 | 条数 | 占比 | 定义 |
+| --- | --- | --- | --- |
+| Q1 | 3,518 | 94.2% | 全部实词有确定译法 |
+| Q2 | 217 | 5.8% | 主体译出，少数专名/品牌保留拉丁并记入 `note` |
+| Q3 | 0 | 0% | 多处不确定、保留英文 —— 本库无此情形 |
+
+Q2 集中于奶酪品种（bocconcini、quark、Jarlsberg）、品牌（Sustagen、Optifast）、
+澳式糖果（rocky road、white Christmas）与澳洲原生食材，均有中文音译或意译，保留拉丁名仅供溯源。
+
+## 四、验证证据
+
+### 4.1 逐块校验（`python verify_chunks.py`）
+
+8/8 块 PASS，合计 3,735 行；每块独立检查：行数与 MANIFEST 一致、`food_id` 顺序与源块一致、
+4 列结构、无空译文、质量级合法、无 BOM、无 CRLF、中文名内无半角逗号。
+质量分布逐块：486/14、459/41、492/8、452/48、450/50、453/47、493/7、233/2（Q1/Q2）。
+
+### 4.2 不变量测试（`python -m pytest test_merge_output.py -q`）
+
+**19 项全部通过（17.96 秒）**，包括：
+
+- 行数 3,735、ID 顺序逐行一致、ID 全局唯一；
+- 中文译名无空值、中文名内无半角逗号、英文原名逐行回填正确；
+- 6 个元数据列逐行字节一致；
+- 质量级仅 Q1/Q2/Q3，且分布与翻译阶段冻结值完全一致（防静默降级）；
+- 营养值行数 134,460，`amount_per_100g` 与 `food_id` **逐行**比对（非抽样）；
+- 36 营养素名与 4 单位 100% 有中文释义；
+- 两份源 CSV 的 SHA-256 与运行前基线一致（源文件未改动）。
+
+### 4.3 合并与重复名
+
+`merge_translations.py` 报告 `problems: 0`：无缺失 ID、重复 ID、未映射营养素或单位、非法质量级。
+`REVIEW_LISTS.md` 显示重复译名 **0 组**（A 碰撞 0 / B 单复数 0 / C 源重名 0），
+Q3 待精修 0 条。
+
+### 4.4 跨块一致性审计（`python check_cross_chunk.py`）
+
+对 9,918 对源/译段落进行短语级比对，剩余 **83 组分歧**，**完整食物名层面 0 组不一致**。
+经逐组判读，剩余项均为语境依赖的合理解释，非错误，例如：
+
+| 英文段 | 多种中文 | 判读 |
+| --- | --- | --- |
+| `white` | 白(46) / 白米(6) / 白色(4) | 白米、白色为特定食物语境 |
+| `chicken` | 鸡肉(87) / 鸡蛋(19) | 后者来自 `Egg, chicken` 的物种限定 |
+| `rice` | 米饭(20) / 米(9) / 米制(1) | 熟米饭与原料米不同 |
+| `duck` | 鸭肉(10) / 鸭蛋(3) | 物种限定语境 |
+| `sparkling` | 起泡(4) / 气泡(2) | 葡萄酒用「起泡」，饮料用「气泡」 |
+
+## 五、执行中发现并修正的问题
+
+按技能纪律，所有新规则在下一块派发前写入术语表，并回溯重刷受影响行；未留下静默偏差。
+
+| # | 问题 | 修正 | 影响行 |
+| --- | --- | --- | --- |
+| 1 | `scotch fillet` 误译为「苏格兰菲力」（中文「菲力」指 tenderloin） | 肋眼（肉眼），并冻结澳式肉品分割术语 | 2 |
+| 2 | `full strength` 块 001「全强度」/ 块 007「全浓度」漂移 | 统一「全浓度（酒精度…）」 | 4 |
+| 3 | `hemp` 系列「大麻籽/火麻籽」混用 | 统一火麻、火麻籽、配火麻 | 6 |
+| 4 | `made from dry mix` 制作/调制/冲调混用；`added meat` 添加肉/添加肉类混用 | 统一「用干粉混合物制作」「添加肉」 | 5 |
+| 5 | `Ostrich, meat, cooked` 误译为「鸸鹋肉」（鸵鸟≠鸸鹋） | 鸵鸟肉，熟的 | 1 |
+| 6 | `Wine, white, de-alcoholised` 误译为「茶，红茶，脱醇」 | 葡萄酒，白，脱醇 | 1 |
+
+合计 19 行修正。第 5、6 项由合并后的重复名分析与「源头部词 → 中文首段」扫描发现，
+说明逐块校验、短语级审计、交付前全库扫描三层防线均有独立价值。
+
+## 六、源数据缺陷（原文未改，译文按语义处理并在 `note` 记录）
+
+| 源文本 | 问题 | 处理 |
+| --- | --- | --- |
+| `Confectionary` | 拼写错误，应为 Confectionery | 糖果甜点 |
+| `Fromais frais (fromage frais)` | 首词拼写错误 | 鲜奶酪（fromage frais） |
+| `Bulgur (burghul` | 括号未闭合 | 碾碎小麦（burghul） |
+| `topside t`、`braun` | 疑似拼写错误 | 按 topside / brawn 语义翻译 |
+| `Spirit, all types, cooked` | 烈酒标注 cooked，语义异常 | 按术语表保留「熟的」并记注，不改写源数据 |
+| `no fat added` / `no added fat` | 同义语序变体 | 统一「未添加油脂」 |
+| `Couscous` / `Cous cous` | 同义拼写变体 | 统一「蒸粗麦粉」 |
+
+## 七、澳洲特有词汇（本次术语层的关键增量）
+
+`Biscuit` 饼干（**覆盖 USDA 表的美式「比司吉」**）、`Capsicum` 甜椒、`Choko` 佛手瓜、
+`Rockmelon` 网纹甜瓜、`Paw paw` 番木瓜、`Sultana` 无核葡萄干、`Cordial` 糖浆饮料、
+`Muesli` 什锦麦片、`Damper` 澳式炭火面包、`Lamington` 拉明顿蛋糕、`Vegemite` 维吉麦酱、
+`Dim sim` 澳式炸点心、`Chiko roll` 奇科卷、`Pikelet` 澳式小圆饼、`Crumpet` 英式烤面饼、
+`Prawn` 虾、`Barramundi` 尖吻鲈、`Moreton bay bug` 莫顿湾螯虾，以及澳洲原生食材
+卡卡杜李、沃里加尔菠菜、金合欢籽、海蓬子、澳洲檀香果、戴维森李、木蠹蛾幼虫。
+
+## 八、归因与引用
+
+数据版权归 Food Standards Australia New Zealand (FSANZ)，AUSNUT 2011-13，
+许可 CC BY 3.0 AU。引用请同时标注原始数据库与：
+
+> Carter, P. (2026). *Food Info Harmonized Food Composition Dataset (v1): four
+> national databases in a common schema.* Zenodo. https://doi.org/10.5281/zenodo.21527348
+
+本中文译文为衍生作品，数值与原数据库一致，中文术语不改动任何营养值。
+
+## 九、复现方式
+
+```bash
+cd "Food Info Harmonized Dataset/AUSNUT/translation"
+
+python build_terminology.py       # 由 8 份术语零件重建冻结术语层，校验覆盖率
+python chunk_foods.py             # 3,735 条 → 8 块 + MANIFEST
+python verify_chunks.py           # 逐块结构校验
+python check_cross_chunk.py       # 跨块短语级一致性审计
+python merge_translations.py      # 合并为两份中文 CSV
+python gen_review_lists.py        # 重复名分类 + Q3 清单
+python -m pytest test_merge_output.py -q   # 19 项不变量校验
+```
+
+术语层零件：`data/_terms_head.tsv`、`_terms_mod.tsv`、`_terms_extra.tsv` …
+`_terms_extra8.tsv`；合成结果 `data/terminology_food.tsv`（878 条）。
+
+## 十、已知限制
+
+1. 217 条 Q2 含拉丁专名或品牌，中文为音译/意译，建议专业营养师复核后再用于对外标签。
+2. 83 组语境依赖的短语分歧已在 `data/cross_chunk_divergences.tsv` 逐条列出，未强制统一；
+   若后续需要四库合并检索，应先按用途确定「白/白米」「起泡/气泡」等口径。
+3. `food_category_id`、`name_language`、`countries` 在源数据中全为空，分类信息不可用；
+   本译文未补造分类。
