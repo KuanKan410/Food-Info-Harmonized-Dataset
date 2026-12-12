@@ -1,0 +1,34 @@
+mode	food_id	en_filter	zh_old	zh_new	grade	note	reason
+id	40000504		牛肉，切丁或炒制用条状，瘦，生的	牛肉，切丁或炒制肉条，瘦，生的	keep	keep	diced/stir-fry strips 两行统一为「切丁或炒制肉条」
+id	40000505		牛肉，切丁或炒制用条状，瘦，熟的	牛肉，切丁或炒制肉条，瘦，熟的	keep	keep	diced/stir-fry strips 两行统一为「切丁或炒制肉条」
+id	40000253		竹笋，水罐装，加热，沥干	竹笋，水浸罐装，加热，沥干	keep	keep	canned in water 统一为「水浸罐装」（其余 4 行）
+id	40009834		饼干，甜味，夹心，奶油馅，市售	饼干，甜味，三明治型，奶油夹馅，市售	keep	keep	sandwich / cream filling 与同族行（40010180 等）统一
+id	40006143		燕麦，压片，未烹制	燕麦，片状，未烹制	keep	keep	rolled 统一为「片状」（其余 4 行）
+id	40009865		奶油，酸味，乳替代品	奶油，酸味，乳制品替代品	keep	keep	dairy alternative 统一为「乳制品替代品」（其余 4 行）
+id	40004507		冰淇淋，香草味，高档或浓郁型（约15%脂肪）	冰淇淋，香草味，优质或浓郁（脂肪约15%）	keep	keep	premium or rich (~15% fat) 统一（其余 3 行）
+id	40007647		米饭，糙米，半熟或速溶购买品，熟的	米饭，糙米，购买时半熟或速食，熟的	keep	keep	purchased par-cooked or instant 统一（与 40009858/40009859 一致）
+id	40007678		米饭，白米，半熟或速溶购买品，熟的	米饭，白米，购买时半熟或速食，熟的	keep	keep	purchased par-cooked or instant 统一（与 40009858/40009859 一致）
+id	40010541		肉类替代品，菌蛋白/真菌基，炸肉排/鱼类替代品/肉饼/香肠，熟的	肉类替代品，菌蛋白或真菌基，炸肉排/鱼类替代品/肉饼/香肠，熟的	keep	keep	mycoprotein/fungus base 连接符统一为「或」
+id	40010550		肉类替代品，菌蛋白/真菌基，炸肉排/鱼类替代品/肉饼/香肠，按采购状态（含不可食部分）	肉类替代品，菌蛋白或真菌基，炸肉排/鱼类替代品/肉饼/香肠，按采购状态（含不可食部分）	keep	keep	mycoprotein/fungus base 连接符统一为「或」
+id	40010472		肉类替代品，蛋白质（大豆/小麦/豌豆）基，添加维生素和矿物质，按采购状态（含不可食部分）	肉类替代品，蛋白质（大豆、小麦或豌豆）基，添加维生素和矿物质，按采购状态（含不可食部分）	keep	keep	protein (soy/wheat/pea) base 统一（与 40009822/40009823 一致）
+id	40010473		肉类替代品，蛋白质（大豆/小麦/豌豆）基，添加维生素和矿物质，熟的	肉类替代品，蛋白质（大豆、小麦或豌豆）基，添加维生素和矿物质，熟的	keep	keep	protein (soy/wheat/pea) base 统一（与 40009822/40009823 一致）
+id	40004424		冰淇淋，甜筒，软冰淇淋，快餐风格	冰淇淋，甜筒，软冰淇淋，快餐型	keep	keep	fast food style 统一为「快餐型」（其余 2 行）
+id	40009327		火鸡肉，加工午餐肉	火鸡肉，再制午餐肉	keep	keep	processed luncheon meat 统一为「再制午餐肉」（其余 2 行）
+id	40010499		婴儿食品，水果与蔬菜，果泥或炖煮	婴儿食品，水果与蔬菜，泥状或炖煮	keep	keep	puree or stewed 统一为「泥状或炖煮」（其余 2 行）
+id	40006670		派，咸味，鱼类或海鲜	派，咸味，鱼肉或海鲜	keep	keep	fish or seafood 统一为「鱼肉或海鲜」（其余 2 行）
+id	40010483		汤，培根/火腿与蔬菜，市售	汤，培根或火腿与蔬菜，市售	keep	keep	bacon/ham & vegetable 连接符统一为「或」
+id	40008914		炒菜，家庭自制，豆腐	炒菜，家庭自制，配豆腐	keep	keep	with tofu 统一为「配豆腐」（其余 4 行）
+id	40008915		炒菜，市售，豆腐	炒菜，市售，配豆腐	keep	keep	with tofu 统一为「配豆腐」（其余 4 行）
+id	40002251		甜椒，酿馅	甜椒，填馅	keep	stuffed（填馅）	stuffed 统一为「填馅」（其余 5 行，含同族 40006624）
+id	40002607		鸡肉，炸肉排（schnitzel），面包糠裹层，铺番茄酱与奶酪（帕玛森式）	鸡肉，炸肉排，面包糠裹层，铺番茄酱与奶酪（帕玛森式）	keep	keep	schnitzel 统一为「炸肉排」，源词保留在备注
+id	40002763		鸡肉，炸肉排（schnitzel），面包糠裹层，深油炸	鸡肉，炸肉排，面包糠裹层，深油炸	keep	keep	schnitzel 统一为「炸肉排」，源词保留在备注
+id	40010682		猪肉，炸肉排（schnitzel），面包糠裹层，熟的	猪肉，炸肉排，面包糠裹层，熟的	keep	keep	schnitzel 统一为「炸肉排」，源词保留在备注
+id	40010020		奶酪，哈鲁米（halloumi），减盐	奶酪，哈罗米（halloumi），减盐	keep	halloumi 哈罗米奶酪	haloumi (halloumi) 统一为「哈罗米（halloumi）」（40002466）
+id	40002570		鸡肉，挂面糊，配蜂蜜柠檬酱，市售	鸡肉，挂面糊，配蜂蜜与柠檬酱，市售	keep	keep	with honey & lemon sauce 统一（与 40010757 一致）
+id	40010099		高强度甜味剂，含阿斯巴甜/安赛蜜，粉末	高强度甜味剂，含阿斯巴甜或安赛蜜，粉末	keep	keep	containing aspartame/acesulfame-potassium 连接符统一为「或」
+id	40004198		意式冰淇淋或雪葩，乳基，巧克力味或咖啡味	意式冰淇淋或雪葩，乳基，巧克力或咖啡味	keep	keep	chocolate or coffee flavoured 统一（与 40002103 一致）
+id	40003663		闪电泡芙或奶油泡芙，有夹馅，市售，巧克力糖霜	闪电泡芙或奶油泡芙，夹馅，市售，巧克力糖霜	keep	keep	filled 统一为「夹馅」（40010163）
+id	40006471		酱料，咖喱型	酱料，咖喱风味	keep	keep	curry style 统一为「咖喱风味」（40008063）
+id	40010408		早餐谷物，麦麸，颗粒，未强化	早餐谷物，小麦麸，颗粒，未强化	keep	keep	wheat bran 统一为「小麦麸」（40009535）
+id	40010269		袋鼠肉，肉排或里脊，熟的	袋鼠肉，肉排或里脊（肉柳），熟的	keep	keep	steak/fillet 统一为「肉排或里脊（肉柳）」（40009791）
+id	40009858		米饭，带谷物，购买时半熟或速食，熟的	米饭，配谷物，购买时半熟或速食，熟的	keep	keep	with grains 统一为「配谷物」（40010282）

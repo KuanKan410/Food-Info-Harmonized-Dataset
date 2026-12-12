@@ -1,0 +1,36 @@
+food_id	rule	reason	food_name_en	old_zh	new_zh	old_grade	new_grade	old_note	new_note
+40008266	rule 1 (id)	术语层已冻结为「牛皮菜（Silverbeet）」，行未回刷	Silverbeet, cooked	银甜菜，熟的	牛皮菜（Silverbeet），熟的	Q1	Q1		
+40008267	rule 2 (id)	术语层已冻结为「牛皮菜（Silverbeet）」，行未回刷	Silverbeet, raw	银甜菜，生的	牛皮菜（Silverbeet），生的	Q1	Q1		
+40010325	rule 3 (id)	术语层已冻结为「甜脆豌豆」，行未回刷	Sugar snap pea, cooked	甜豌豆，熟的	甜脆豌豆，熟的	Q1	Q1		
+40010326	rule 4 (id)	术语层已冻结为「甜脆豌豆」，行未回刷	Sugar snap pea, raw	甜豌豆，生的	甜脆豌豆，生的	Q1	Q1		
+40010225	rule 5 (id)	术语层已冻结为「翻转苹果挞」，行未回刷；挞与塔混用	Tarte tatin, any type	翻转苹果塔，所有类型	翻转苹果挞，所有类型	Q2	Q2	tarte tatin 翻转苹果塔	tarte tatin 翻转苹果挞
+40009530	rule 6 (id)	与 USDA 审查锁定的 watercress「西洋菜」统一	Watercress, cooked	水田芥，熟的	西洋菜，熟的	Q1	Q1		
+40009532	rule 7 (id)	与 USDA 审查锁定的 watercress「西洋菜」统一	Watercress, raw	水田芥，生的	西洋菜，生的	Q1	Q1		
+40000696	rule 8 (id)	术语层 rib=肋肉（肋排），行未回刷	Beef, rib, marinated, cooked, added fat	牛肉，肋部，腌制，熟的，添加油脂	牛肉，肋肉（肋排），腌制，熟的，添加油脂	Q1	Q1		
+40000929	rule 9 (id)	术语层 stir-fry strips=炒制肉条，行未回刷	Beef, stir-fry strips, lean, fried, no added fat	牛肉，炒制用条状，瘦，油炸，未添加油脂	牛肉，炒制肉条，瘦，油炸，未添加油脂	Q1	Q1		
+40000931	rule 10 (id)	术语层 stir-fry strips=炒制肉条，行未回刷	Beef, stir-fry strips, lean, raw	牛肉，炒制用条状，瘦，生的	牛肉，炒制肉条，瘦，生的	Q1	Q1		
+40005227	rule 11 (id)	术语层 purchased cooked=购买时已熟，行未回刷	Lobster or crayfish, flesh, purchased cooked	龙虾或淡水龙虾，净肉，购买熟制品	龙虾或淡水龙虾，净肉，购买时已熟	Q1	Q1		
+40010087	rule 12 (id)	术语层 protein increased 修正为「蛋白质提高」，行未回刷	Yoghurt, frozen, protein increased, no added sugar	酸奶，冷冻，蛋白质增加，未添加糖	酸奶，冷冻，蛋白质提高，未添加糖	Q1	Q1		
+40003612	rule 13 (id)	术语层 creamy=奶油状，行未回刷	Dressing, creamy, regular fat, commercial	沙拉酱，奶油型，常规脂肪，市售	沙拉酱，奶油状，常规脂肪，市售	Q1	Q1		
+40010367	rule 14 (id)	术语层 creamy=奶油状，行未回刷	Dressing, creamy, fat free, commercial	沙拉酱，奶油基，无脂肪，市售	沙拉酱，奶油状，无脂肪，市售	Q1	Q1		
+40007648	rule 15 (id)	uncooked 的米不是米饭；与 USDA「大米」一致	Rice, brown, uncooked	米饭，糙米，未烹制	大米，糙米，未烹制	Q1	Q1		
+40007682	rule 16 (id)	uncooked 的米不是米饭；与 USDA「大米」一致	Rice, white, uncooked	米饭，白米，未烹制	大米，白米，未烹制	Q1	Q1		
+40007684	rule 17 (id)	uncooked 的米不是米饭；与 USDA「大米」一致	Rice, wild, uncooked	米饭，野米，未烹制	大米，野米，未烹制	Q1	Q1		
+40007650	rule 18 (id)	速溶干粉为未烹制形态，不应作米饭	Rice, flavoured, instant dry mix	米饭，调味，速溶干粉	大米，调味，速溶干粉	Q1	Q1		
+40007820	rule 19 (id)	与 Fish patty or cake（鱼饼）头部重名；备注已作三文鱼鱼饼	Salmon patty or cake, fried, added fat	鱼饼，三文鱼，油炸，添加油脂	三文鱼鱼饼，油炸，添加油脂	Q1	Q1	salmon patty or cake 三文鱼鱼饼	salmon patty or cake 三文鱼鱼饼
+40009351	rule 20 (id)	artificial vanilla 指人造香草精，非「香草味」	Vanilla, artificial	香草味，人工合成	人造香草精	Q1	Q1	artificial vanilla 人造香草精	artificial vanilla 人造香草精
+40001968	rule 21 (id)	「及或」非中文表达；全库 &/or 统一作「和/或」	Butter &/or dairy blend, garlic or herb	黄油及或乳制品混合物，大蒜或香草	黄油和/或乳制品混合物，大蒜或香草	Q1	Q1		
+40009800	rule 22 (id)	洋葱的 mature 指采收成熟，非陈化；其余洋葱行均作「成熟」	Onion, mature, red skinned, peeled, raw	洋葱，成熟（陈化），红皮，去皮，生的	洋葱，成熟，红皮，去皮，生的	Q1	Q1		mature 此处指成熟洋葱（采收成熟期），非陈化
+40009869	rule 23 (id)	Egg, quail 与 40003749 统一作鹌鹑蛋	Egg, quail, whole, cooked	蛋，鹌鹑，整只，熟的	蛋，鹌鹑蛋，整只，熟的	Q1	Q1		
+40009870	rule 24 (id)	Egg, emu 与 40003746 统一作鸸鹋蛋	Egg, emu, whole, cooked	蛋，鸸鹋，整只，熟的	蛋，鸸鹋蛋，整只，熟的	Q1	Q1		
+40010008	rule 25 (id)	与 Coconut, cream 其余行保持头部结构一致	Coconut, cream, reduced fat	椰浆，减脂	椰子，椰浆，减脂	Q1	Q1	coconut cream 椰浆	coconut cream 椰浆
+40003251	rule 26 (id)	术语层 dairy=乳制品，行未回刷	Cream, dairy, not further defined	奶油，乳制，未进一步说明	奶油，乳制品，未进一步说明	Q1	Q1		
+40003268	rule 27 (id)	术语层 dairy=乳制品，行未回刷	Cream, sour, dairy, not further defined	奶油，酸味，乳制，未进一步说明	奶油，酸味，乳制品，未进一步说明	Q1	Q1		
+40003424	rule 28 (id)	术语层 dairy=乳制品，行未回刷	Infant custard or yoghurt, dairy, commercial	婴儿蛋奶糊或酸奶，乳制，市售	婴儿蛋奶糊或酸奶，乳制品，市售	Q1	Q1		
+40003433	rule 29 (id)	术语层 dairy=乳制品，行未回刷	Custard, dairy, vanilla, reduced fat, commercial	蛋奶糊，乳制，香草味，减脂，市售	蛋奶糊，乳制品，香草味，减脂，市售	Q1	Q1		
+40003435	rule 30 (id)	术语层 dairy=乳制品，行未回刷	Custard, dairy, chocolate, commercial	蛋奶糊，乳制，巧克力，市售	蛋奶糊，乳制品，巧克力，市售	Q1	Q1		
+40003441	rule 31 (id)	术语层 dairy=乳制品，行未回刷	Custard, dairy, vanilla, made from dry mix	蛋奶糊，乳制，香草味，用干粉混合物制作	蛋奶糊，乳制品，香草味，用干粉混合物制作	Q1	Q1		
+40003442	rule 32 (id)	术语层 dairy=乳制品，行未回刷	Custard, dairy, vanilla, commercial	蛋奶糊，乳制，香草味，市售	蛋奶糊，乳制品，香草味，市售	Q1	Q1		
+40009866	rule 33 (id)	术语层 dairy=乳制品，行未回刷	Cream, dairy, sugar sweetened, whipped	奶油，乳制，加糖，打发	奶油，乳制品，加糖，打发	Q1	Q1		
+40009874	rule 34 (id)	术语层 dairy=乳制品，行未回刷	Custard, dairy, fruit flavoured, commercial	蛋奶糊，乳制，水果味，市售	蛋奶糊，乳制品，水果味，市售	Q1	Q1		
+40009876	rule 35 (id)	术语层 dairy=乳制品，行未回刷	Custard, dairy, vanilla, lactose free, commercial	蛋奶糊，乳制，香草味，无乳糖，市售	蛋奶糊，乳制品，香草味，无乳糖，市售	Q1	Q1		

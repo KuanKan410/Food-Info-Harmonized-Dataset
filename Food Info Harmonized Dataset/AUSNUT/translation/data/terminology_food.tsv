@@ -386,7 +386,7 @@ Tuna mornay	奶酪焗金枪鱼	食品	短语
 Turnip	芜菁	食品	单词
 Vegetable burger	蔬菜汉堡	食品	短语
 Vine leaf	葡萄叶	食品	短语
-Watercress	水田芥	食品	单词
+Watercress	西洋菜	食品	单词
 Whiting	牙鳕	食品	单词
 Yeast	酵母	食品	单词
 Zucchini slice	西葫芦切片糕点	食品	短语
@@ -827,7 +827,7 @@ alcohol	酒精度	加工	单词
 sweet additions	甜味配料	食品	短语
 chocolate chips	巧克力碎	食品	短语
 premium or rich	优质或浓郁	风味	短语
-protein increased	蛋白质强化	营养	短语
+protein increased	蛋白质提高	营养	短语
 chocolate bar	巧克力棒	食品	短语
 fondue	奶酪火锅	食品	单词
 mulled wine	热红酒	食品	短语
@@ -857,7 +857,7 @@ poke	波奇饭	食品	单词
 waldorf	华尔道夫	风味	单词
 buttercream	奶油霜	食品	单词
 shellfish	贝类	食品	单词
-mochi	麻糬	食品	单词
+mochi	麻薯	食品	单词
 bircher	伯切尔麦片	食品	单词
 kava	卡瓦（卡瓦根饮品）	食品	单词
 bruschetta	意式烤面包	食品	单词
@@ -878,3 +878,8 @@ Indian style	印度风味	风味	短语
 grains	谷物	食品	单词
 coconut milk	椰奶	食品	短语
 recommended dilution	建议稀释倍数	加工	短语
+rice, uncooked	大米	食品	短语
+vanilla, artificial	人造香草精	食品	短语
+tea, black	红茶	食品	短语
+currant, dried	无核小葡萄干	食品	短语
+salmon patty or cake	三文鱼鱼饼	食品	短语

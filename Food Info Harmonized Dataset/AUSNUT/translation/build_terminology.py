@@ -53,7 +53,7 @@ def write(path: Path, header: list[str], rows: list[list[str]]) -> None:
 def build_food() -> int:
     rows: list[tuple[str, str, str, str]] = []
     seen: dict[str, str] = {}
-    for part in ("_terms_head.tsv", "_terms_mod.tsv", "_terms_extra.tsv", "_terms_extra2.tsv", "_terms_extra3.tsv", "_terms_extra4.tsv", "_terms_extra5.tsv", "_terms_extra6.tsv", "_terms_extra7.tsv", "_terms_extra8.tsv"):
+    for part in ("_terms_head.tsv", "_terms_mod.tsv", "_terms_extra.tsv", "_terms_extra2.tsv", "_terms_extra3.tsv", "_terms_extra4.tsv", "_terms_extra5.tsv", "_terms_extra6.tsv", "_terms_extra7.tsv", "_terms_extra8.tsv", "_terms_extra9.tsv"):
         for r in read(DATA / part):
             en = r["en"].strip()
             if not en:
