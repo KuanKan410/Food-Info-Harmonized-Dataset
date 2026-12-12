@@ -360,7 +360,7 @@ food_id	food_name_zh	quality_grade	note
 169871	婴儿食品，胡萝卜，幼儿	Q1	
 169872	婴儿食品，甜点，香蕉布丁，过滤的	Q1	
 169873	婴儿食品，水果，什锦水果，过滤的	Q1	tutti frutti
-169874	婴儿食品，水果，什锦水果，Junior	Q1	tutti frutti, junior
+169874	婴儿食品，水果，什锦水果，较大婴儿	Q1	tutti frutti, junior
 169875	沙拉酱，糖醋	Q1	
 169876	沙拉酱，蓝纹或洛克福奶酪，低热量	Q1	roquefort
 169877	沙拉酱，凯撒，低热量	Q1	caesar
@@ -493,7 +493,7 @@ food_id	food_name_zh	quality_grade	note
 170004	洋葱，黄，嫩煎的	Q1	sauteed
 170005	洋葱，春葱或小葱（含葱叶和葱白），生的	Q1	scallions
 170006	洋葱，嫩青葱，仅葱叶	Q1	
-170007	洋葱，韭葱式，生的	Q2	welsh
+170007	葱，威尔士葱，生的	Q2	welsh
 170008	洋葱，甜，生的	Q1	
 170009	防风草，熟的，煮的，沥干的，无盐	Q1	parsnips
 170010	豌豆，可食荚，生的	Q1	edible-podded

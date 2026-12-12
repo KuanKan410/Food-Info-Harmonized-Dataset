@@ -147,12 +147,12 @@ food_id	food_name_zh	quality_grade	note
 175158	鱼，金枪鱼，白，水浸罐装，沥干固体	Q1	
 175159	鱼，金枪鱼，新鲜，黄鳍，生的	Q1	
 175160	鱼，金枪鱼沙拉	Q1	
-175161	鱼，鳕鱼（whiting），混合品种，熟的，干热	Q1	whiting
+175161	鱼，牙鳕，混合品种，熟的，干热	Q1	whiting
 175162	鱼，狼鱼，大西洋，生的	Q1	
 175163	鱼，黄尾鱼，混合品种，生的	Q1	
 175164	甲壳类，蟹，阿拉斯加王蟹，生的	Q1	
-175165	鱼，鲶鱼，channel，养殖，生的	Q2	channel
-175166	鱼，鲶鱼，channel，养殖，熟的，干热	Q2	channel
+175165	鱼，鲶鱼，斑点叉尾鮰，养殖，生的	Q2	channel
+175166	鱼，鲶鱼，斑点叉尾鮰，养殖，熟的，干热	Q2	channel
 175167	鱼，三文鱼，大西洋，养殖，生的	Q1	
 175168	鱼，三文鱼，大西洋，养殖，熟的，干热	Q1	
 175169	甲壳类，小龙虾，混合品种，养殖，生的	Q1	
@@ -198,8 +198,8 @@ food_id	food_name_zh	quality_grade	note
 175209	豇豆，catjang，成熟种子，熟的，煮的，无盐	Q2	catjang
 175210	眉豆，成熟种子，生的	Q1	
 175211	眉豆，成熟种子，熟的，煮的，无盐	Q1	
-175212	Vitasoy USA，Vitasoy Organic Creamy 原味豆浆	Q1	Vitasoy USA
-175213	Vitasoy USA，Vitasoy Organic Classic 原味豆浆	Q1	Vitasoy USA
+175212	Vitasoy USA，Vitasoy 有机浓滑 原味豆浆	Q1	Vitasoy USA
+175213	Vitasoy USA，Vitasoy 有机经典 原味豆浆	Q1	Vitasoy USA
 175214	Vitasoy USA，Vitasoy Light 香草豆浆	Q1	Vitasoy USA
 175216	豆浆（所有口味），脱脂，含添加钙、维生素A和D	Q1	
 175217	豆浆，巧克力味，脱脂，含添加钙、维生素A和D	Q1	
@@ -218,8 +218,8 @@ food_id	food_name_zh	quality_grade	note
 175230	SILK 香蕉草莓大豆酸奶	Q1	SILK
 175231	SILK 原味奶精	Q2	SILK, creamer
 175232	SILK 法式香草奶精	Q2	SILK, creamer
-175233	Vitasoy USA Organic Nasoya，Tofu Plus 硬	Q1	Vitasoy USA Organic Nasoya, Tofu Plus
-175234	Vitasoy USA Organic Nasoya Sprouted，Tofu Plus 特硬	Q1	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus
+175233	Vitasoy USA 有机 Nasoya，Tofu Plus 硬豆腐	Q1	Vitasoy USA Organic Nasoya, Tofu Plus
+175234	Vitasoy USA 有机 Nasoya 发芽，Tofu Plus 特硬豆腐	Q1	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus
 175235	Vitasoy USA Azumaya，特硬豆腐	Q1	Vitasoy USA Azumaya
 175236	Vitasoy USA Azumaya，硬豆腐	Q1	Vitasoy USA Azumaya
 175237	豆类，黑豆，成熟种子，熟的，煮的，加盐	Q1	
@@ -316,9 +316,9 @@ food_id	food_name_zh	quality_grade	note
 325287	西柚汁，白色，罐装或瓶装的，未加糖的	Q1	
 325430	桃子，黄，生的	Q1	
 325524	种子，葵花籽仁，干烤的，添加盐	Q1	
-325658	香肠，意式，猪肉，温和，熟的，煎的	Q1	
+325658	香肠，意式，猪肉，微辣，熟的，煎的	Q1	
 325871	面包，白，商业制备的	Q1	
-325992	香肠，火鸡肉，早餐肠串，温和，生的	Q1	
+325992	香肠，火鸡肉，早餐肠串，微辣，生的	Q1	
 326135	奶酪，瑞士	Q1	
 326196	羽衣甘蓝，冷冻，熟的，煮的，沥干的，无盐	Q1	kale
 326458	胡萝卜，冷冻，未制备（含美国农业部食品分发计划食品）	Q1	
@@ -341,8 +341,8 @@ food_id	food_name_zh	quality_grade	note
 330415	酸奶，希腊式，草莓，脱脂	Q1	
 330458	油，椰子	Q1	
 330869	火鸡肉，绞碎，93%瘦肉，7%脂肪，平底锅炙烤碎块	Q1	
-331897	鸡肉，烤用或炸用鸡，琵琶腿，仅肉，熟的，焖的	Q1	
-331960	鸡肉，烤用或炸用鸡，胸肉，去皮，去骨，仅肉，熟的，焖的	Q1	
+331897	鸡肉，肉鸡或炸用仔鸡，琵琶腿，仅肉，熟的，焖的	Q1	
+331960	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，熟的，焖的	Q1	
 332282	酱汁，意面，意大利面/玛瑞娜拉，即食	Q1	marinara
 332397	火腿，切片，预包装，熟食肉（96%无脂，添加水）	Q1	
 332597	梨，生的，巴梨（含美国农业部食品分发计划食品）	Q1	
@@ -404,10 +404,10 @@ food_id	food_name_zh	quality_grade	note
 746777	酱汁，莎莎酱，即食	Q1	
 746778	牛奶，减脂，液态，2%乳脂，含添加维生素A和维生素D	Q1	
 746779	香肠，早餐香肠，牛肉，预煮的，未制备	Q1	
-746780	香肠，意式，猪肉，温和，熟的，煎的	Q1	
+746780	香肠，意式，猪肉，微辣，熟的，煎的	Q1	
 746781	香肠，猪肉，乔利佐，肠串或肉馅，熟的，煎的	Q1	chorizo
 746782	牛奶，全脂，3.25%乳脂，含添加维生素D	Q1	
-746783	香肠，火鸡肉，早餐肠串，温和，生的	Q1	
+746783	香肠，火鸡肉，早餐肠串，微辣，生的	Q1	
 746784	糖，砂糖	Q1	
 746785	火鸡肉，绞碎，93%瘦肉，7%脂肪，平底锅炙烤碎块	Q1	
 746952	火腿，切片，餐厅	Q1	

@@ -151,10 +151,10 @@ food_id	food_name_zh	quality_grade	note
 173162	饮料，MONSTER 能量饮料，低碳水	Q1	MONSTER
 173163	饮料，威士忌酸味混合粉	Q1	whiskey sour
 173164	含酒精饮料，威士忌酸，用水、威士忌和混合粉制备	Q1	whiskey sour
-173165	饮料，THE COCA-COLA COMPANY，NOS 能量饮料，原味、葡萄、-loaded cherry、charged citrus，强化维生素B6和B12	Q1	THE COCA-COLA COMPANY, NOS
+173165	饮料，THE COCA-COLA COMPANY，NOS 能量饮料，原味、葡萄、浓郁樱桃、劲爽柑橘，强化维生素B6和B12	Q1	THE COCA-COLA COMPANY, NOS
 173166	饮料，水，瓶装，杨桃莓、石榴含抗氧化物，零卡路里	Q1	yumberry
 173167	饮料，ABBOTT，EAS 乳清蛋白粉	Q1	ABBOTT, EAS
-173168	含酒精饮料，薄荷利口酒，72度	Q2	creme de menthe
+173168	含酒精饮料，薄荷利口酒，72标准酒度	Q2	creme de menthe
 173169	饮料，NESTLE，Boost plus，营养饮品，即饮	Q1	NESTLE, Boost plus
 173170	饮料，SLIMFAST，代餐，高蛋白奶昔，即饮，3-2-1计划	Q1	SLIMFAST, 3-2-1
 173171	饮料，UNILEVER，SLIMFAST，代餐，常规，即饮，3-2-1计划	Q1	UNILEVER, SLIMFAST, 3-2-1
@@ -224,7 +224,7 @@ food_id	food_name_zh	quality_grade	note
 173235	饮料，橙味饮品，早餐型，粉状	Q1	orange-flavor drink
 173236	饮料，橙味饮品，早餐型，粉状，用水制备	Q1	orange-flavor drink
 173237	饮料，橙味饮品，早餐型，低热量，粉状	Q1	orange-flavor drink
-173238	英式玛芬，原味，未强化，不含丙酸钙（含酸面团）	Q1	calcium propionate, sourdough
+173238	英式松饼，原味，未强化，不含丙酸钙（含酸面团）	Q1	calcium propionate, sourdough
 173239	派，苹果，商业制备，未强化面粉	Q1	apple pie
 173240	派，油炸派，樱桃	Q1	fried pies
 173241	玉米薄饼，即烤或即炸，玉米，未添加盐	Q1	tortillas
@@ -265,18 +265,18 @@ food_id	food_name_zh	quality_grade	note
 173276	快餐，圣代，热软糖	Q1	hot fudge sundae
 173277	快餐，卷饼，含豆类和牛肉	Q1	burrito
 173278	快餐，卷饼，含豆类、奶酪和牛肉	Q1	burrito
-173279	PIZZA HUT 12英寸意式辣香肠披萨，Hand-Tossed 饼底	Q1	PIZZA HUT
+173279	PIZZA HUT 12英寸意式辣香肠披萨，手拍饼底	Q1	PIZZA HUT
 173280	PIZZA HUT 12英寸意式辣香肠披萨，Pan 饼底	Q1	PIZZA HUT
-173281	PIZZA HUT 12英寸 Super Supreme 披萨，Hand-Tossed 饼底	Q1	PIZZA HUT, Super Supreme
-173282	DOMINO'S 14英寸奶酪披萨，Classic Hand-Tossed 饼底	Q1	DOMINO'S
-173283	DOMINO'S 14英寸奶酪披萨，Ultimate Deep Dish 饼底	Q1	DOMINO'S
+173281	PIZZA HUT 12英寸 Super Supreme 披萨，手拍饼底	Q1	PIZZA HUT, Super Supreme
+173282	DOMINO'S 14英寸奶酪披萨，经典手拍饼底	Q1	DOMINO'S
+173283	DOMINO'S 14英寸奶酪披萨，终极深盘饼底	Q1	DOMINO'S
 173284	PAPA JOHN'S 14英寸奶酪披萨，Original 饼底	Q1	PAPA JOHN'S
 173285	PAPA JOHN'S 14英寸意式辣香肠披萨，Original 饼底	Q1	PAPA JOHN'S
 173286	PAPA JOHN'S 14英寸 The Works 披萨，Original 饼底	Q1	PAPA JOHN'S, The Works
 173287	PAPA JOHN'S 14英寸奶酪披萨，薄饼底	Q1	PAPA JOHN'S
-173288	LITTLE CAESARS 14英寸意式辣香肠披萨，Large Deep Dish 饼底	Q1	LITTLE CAESARS
+173288	LITTLE CAESARS 14英寸意式辣香肠披萨，大份深盘饼底	Q1	LITTLE CAESARS
 173289	LITTLE CAESARS 14英寸奶酪披萨，薄饼底	Q1	LITTLE CAESARS
-173290	PIZZA HUT 14英寸奶酪披萨，Hand-Tossed 饼底	Q1	PIZZA HUT
+173290	PIZZA HUT 14英寸奶酪披萨，手拍饼底	Q1	PIZZA HUT
 173291	PIZZA HUT 14英寸奶酪披萨，Pan 饼底	Q1	PIZZA HUT
 173292	快餐，披萨连锁，14英寸披萨，奶酪浇头，常规饼底	Q1	
 173293	快餐，披萨连锁，14英寸披萨，奶酪浇头，厚饼底	Q1	
@@ -466,34 +466,34 @@ food_id	food_name_zh	quality_grade	note
 173477	Clif Z bar	Q1	Clif Z bar
 173478	婴儿食品，果汁零食，什锦水果，幼儿	Q1	juice treats
 173479	婴儿食品，肉，牛肉，过滤的	Q1	beef
-173480	婴儿食品，肉，火腿，Junior	Q1	ham, junior
+173480	婴儿食品，肉，火腿，较大婴儿	Q1	ham, junior
 173481	婴儿食品，肉，羊肉，过滤的	Q1	lamb
-173482	婴儿食品，肉，羊肉，Junior	Q1	lamb, junior
+173482	婴儿食品，肉，羊肉，较大婴儿	Q1	lamb, junior
 173483	婴儿食品，肉，鸡肉，过滤的	Q1	chicken
-173484	婴儿食品，肉，火鸡条，Junior	Q1	turkey sticks
+173484	婴儿食品，肉，火鸡条，较大婴儿	Q1	turkey sticks
 173485	婴儿食品，零食，GERBER GRADUATE FRUIT STRIPS，真水果棒	Q1	GERBER GRADUATE FRUIT STRIPS
-173486	婴儿食品，肉，肉条，Junior	Q1	meat sticks
+173486	婴儿食品，肉，肉条，较大婴儿	Q1	meat sticks
 173487	婴儿食品，GERBER，2nd Foods，苹果、胡萝卜和南瓜，有机	Q1	GERBER, 2nd Foods
-173488	婴儿食品，晚餐，蔬菜和饺子及牛肉，Junior	Q1	dumplings, junior
+173488	婴儿食品，晚餐，蔬菜和饺子及牛肉，较大婴儿	Q1	dumplings, junior
 173489	婴儿食品，晚餐，牛肉千层面，幼儿	Q1	lasagna
 173490	婴儿食品，晚餐，通心粉和番茄及牛肉，过滤的	Q1	macaroni
-173491	婴儿食品，晚餐，通心粉和番茄及牛肉，Junior	Q1	macaroni, junior
-173492	婴儿食品，晚餐，意大利面和番茄及肉，Junior	Q1	spaghetti, junior
+173491	婴儿食品，晚餐，通心粉和番茄及牛肉，较大婴儿	Q1	macaroni, junior
+173492	婴儿食品，晚餐，意大利面和番茄及肉，较大婴儿	Q1	spaghetti, junior
 173493	婴儿食品，晚餐，意大利面和番茄及肉，幼儿	Q1	spaghetti
 173494	婴儿食品，晚餐，蔬菜和牛肉，过滤的	Q1	beef
-173495	婴儿食品，晚餐，蔬菜和牛肉，Junior	Q1	beef, junior
+173495	婴儿食品，晚餐，蔬菜和牛肉，较大婴儿	Q1	beef, junior
 173496	婴儿食品，晚餐，鸡汤，过滤的	Q1	chicken soup
 173497	婴儿食品，晚餐，鸡肉炖菜，幼儿	Q1	chicken stew
 173498	婴儿食品，晚餐，蔬菜鸡肉，过滤的	Q1	chicken
 173499	婴儿食品，晚餐，蔬菜、面条和鸡肉，过滤的	Q1	chicken
-173500	婴儿食品，晚餐，火鸡肉和米饭，Junior	Q1	turkey, junior
+173500	婴儿食品，晚餐，火鸡肉和米饭，较大婴儿	Q1	turkey, junior
 173501	婴儿食品，晚餐，蔬菜和火鸡肉，过滤的	Q1	turkey
-173502	婴儿食品，晚餐，蔬菜和火鸡肉，Junior	Q1	turkey, junior
+173502	婴儿食品，晚餐，蔬菜和火鸡肉，较大婴儿	Q1	turkey, junior
 173503	婴儿食品，晚餐，通心粉奶酪，过滤的	Q1	macaroni and cheese
 173504	婴儿食品，蔬菜，青豆和土豆	Q1	green beans, potatoes
 173505	婴儿食品，蔬菜，甜菜，过滤的	Q1	beets
 173506	婴儿食品，蔬菜，胡萝卜，过滤的	Q1	carrots
-173507	婴儿食品，蔬菜，胡萝卜，Junior	Q1	carrots, junior
+173507	婴儿食品，蔬菜，胡萝卜，较大婴儿	Q1	carrots, junior
 173508	婴儿食品，土豆，幼儿	Q1	potatoes
 173509	婴儿食品，谷物，燕麦粥，干，GERBER，SINGLE GRAIN，强化	Q1	GERBER, SINGLE GRAIN
 173510	婴儿食品，蔬菜，奶油南瓜和玉米	Q1	butternut squash

@@ -1,0 +1,398 @@
+food_id	rule	reason	food_name_en	old_zh	new_zh	old_grade	new_grade	old_note	new_note
+171047	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin and giblets and neck, raw	鸡肉，肉鸡或炸鸡，肉和皮及内脏和脖子，生的	鸡肉，肉鸡或炸用仔鸡，肉和皮及内脏和脖子，生的	Q1	Q1	giblets	giblets
+171048	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin and giblets and neck, cooked, fried, batter	鸡肉，肉鸡或炸鸡，肉和皮及内脏和脖子，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，肉和皮及内脏和脖子，熟的，炸的，面糊	Q1	Q1	giblets, batter	giblets, batter
+171049	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin and giblets and neck, cooked, fried, flour	鸡肉，肉鸡或炸鸡，肉和皮及内脏和脖子，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，肉和皮及内脏和脖子，熟的，炸的，面粉	Q1	Q1	giblets, flour	giblets, flour
+171050	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin and giblets and neck, roasted	鸡肉，肉鸡或炸鸡，肉和皮及内脏和脖子，烤的	鸡肉，肉鸡或炸用仔鸡，肉和皮及内脏和脖子，烤的	Q1	Q1	giblets	giblets
+171051	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，肉和皮，熟的，炖的	Q1	Q1		
+171052	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat only, raw	鸡肉，肉鸡或炸鸡，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，仅肉，生的	Q1	Q1		
+171053	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，仅肉，熟的，炸的	Q1	Q1		
+171054	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，仅肉，熟的，烤的	Q1	Q1		
+171055	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, skin only, cooked, roasted	鸡肉，肉鸡或炸鸡，仅皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，仅皮，熟的，烤的	Q1	Q1		
+171056	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, skin only, cooked, stewed	鸡肉，肉鸡或炸鸡，仅皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，仅皮，熟的，炖的	Q1	Q1		
+171057	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, giblets, raw	鸡肉，肉鸡或炸鸡，内脏，生的	鸡肉，肉鸡或炸用仔鸡，内脏，生的	Q1	Q1	giblets	giblets
+171058	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, giblets, cooked, fried	鸡肉，肉鸡或炸鸡，内脏，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，内脏，熟的，炸的	Q1	Q1	giblets	giblets
+171062	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat and skin, raw	鸡肉，肉鸡或炸鸡，白肉，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，白肉，肉和皮，生的	Q1	Q1	light meat	light meat
+171063	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，深色肉，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，深色肉，肉和皮，熟的，炸的，面糊	Q1	Q1	dark meat, batter	dark meat, batter
+171064	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，深色肉，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，深色肉，肉和皮，熟的，炸的，面粉	Q1	Q1	dark meat, flour	dark meat, flour
+171065	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，深色肉，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，深色肉，肉和皮，熟的，烤的	Q1	Q1	dark meat	dark meat
+171066	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，深色肉，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，深色肉，肉和皮，熟的，炖的	Q1	Q1	dark meat	dark meat
+171067	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat only, raw	鸡肉，肉鸡或炸鸡，深色肉，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，深色肉，仅肉，生的	Q1	Q1	dark meat	dark meat
+171068	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，深色肉，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，深色肉，仅肉，熟的，炸的	Q1	Q1	dark meat	dark meat
+171069	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，深色肉，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，深色肉，仅肉，熟的，烤的	Q1	Q1	dark meat	dark meat
+171070	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，深色肉，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，深色肉，仅肉，熟的，炖的	Q1	Q1	dark meat	dark meat
+171071	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，背肉，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，背肉，肉和皮，熟的，烤的	Q1	Q1	back	back
+171072	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，背肉，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，背肉，肉和皮，熟的，炖的	Q1	Q1	back	back
+171073	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat only, raw	鸡肉，肉鸡或炸鸡，背肉，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，背肉，仅肉，生的	Q1	Q1	back	back
+171074	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，背肉，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，背肉，仅肉，熟的，炸的	Q1	Q1	back	back
+171075	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，胸肉，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，胸肉，肉和皮，熟的，烤的	Q1	Q1	breast	breast
+171076	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，胸肉，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，胸肉，肉和皮，熟的，炖的	Q1	Q1	breast	breast
+171077	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，生的	Q1	Q1	breast	breast
+171078	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，胸肉，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，胸肉，仅肉，熟的，炸的	Q1	Q1	breast	breast
+171120	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, thigh, meat only, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，大腿，仅肉，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，大腿，仅肉，熟的	Q2	Q2	rotisserie	rotisserie
+171121	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, wing, meat only, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，鸡翅，仅肉，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，鸡翅，仅肉，熟的	Q2	Q2	rotisserie	rotisserie
+171122	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, back, meat and skin, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，背肉，肉和皮，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，背肉，肉和皮，熟的	Q2	Q2	rotisserie	rotisserie
+171123	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, breast, meat and skin, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，胸肉，肉和皮，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，胸肉，肉和皮，熟的	Q2	Q2	rotisserie	rotisserie
+171140	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，熟的，焖的	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，熟的，焖的	Q1	Q1	breast	breast
+171446	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin and giblets and neck, stewed	鸡肉，肉鸡或炸鸡，肉和皮及内脏和脖子，炖的	鸡肉，肉鸡或炸用仔鸡，肉和皮及内脏和脖子，炖的	Q1	Q1	giblets	giblets
+171447	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin, raw	鸡肉，肉鸡或炸鸡，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，肉和皮，生的	Q1	Q1		
+171448	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，肉和皮，熟的，炸的，面糊	Q1	Q1	batter	batter
+171449	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，肉和皮，熟的，炸的，面粉	Q1	Q1	flour	flour
+171450	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，肉和皮，熟的，烤的	Q1	Q1		
+171451	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，仅肉，熟的，炖的	Q1	Q1		
+171452	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, skin only, raw	鸡肉，肉鸡或炸鸡，仅皮，生的	鸡肉，肉鸡或炸用仔鸡，仅皮，生的	Q1	Q1		
+171453	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, skin only, cooked, fried, batter	鸡肉，肉鸡或炸鸡，仅皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，仅皮，熟的，炸的，面糊	Q1	Q1	batter	batter
+171454	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, skin only, cooked, fried, flour	鸡肉，肉鸡或炸鸡，仅皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，仅皮，熟的，炸的，面粉	Q1	Q1	flour	flour
+171455	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, giblets, cooked, simmered	鸡肉，肉鸡或炸鸡，内脏，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，内脏，熟的，炖的	Q1	Q1	giblets	giblets
+171459	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，白肉，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，白肉，肉和皮，熟的，炸的，面糊	Q1	Q1	light meat, batter	light meat, batter
+171460	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，白肉，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，白肉，肉和皮，熟的，炸的，面粉	Q1	Q1	light meat, flour	light meat, flour
+171461	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，白肉，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，白肉，肉和皮，熟的，烤的	Q1	Q1	light meat	light meat
+171462	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，白肉，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，白肉，肉和皮，熟的，炖的	Q1	Q1	light meat	light meat
+171463	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, meat and skin, raw	鸡肉，肉鸡或炸鸡，深色肉，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，深色肉，肉和皮，生的	Q1	Q1	dark meat	dark meat
+171464	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat only, raw	鸡肉，肉鸡或炸鸡，白肉，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，白肉，仅肉，生的	Q1	Q1	light meat	light meat
+171465	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，白肉，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，白肉，仅肉，熟的，炸的	Q1	Q1	light meat	light meat
+171466	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，白肉，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，白肉，仅肉，熟的，烤的	Q1	Q1	light meat	light meat
+171467	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, light meat, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，白肉，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，白肉，仅肉，熟的，炖的	Q1	Q1	light meat	light meat
+171468	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, separable fat, raw	鸡肉，肉鸡或炸鸡，可分离脂肪，生的	鸡肉，肉鸡或炸用仔鸡，可分离脂肪，生的	Q1	Q1	separable fat	separable fat
+171469	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat and skin, raw	鸡肉，肉鸡或炸鸡，背肉，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，背肉，肉和皮，生的	Q1	Q1	back	back
+171470	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，背肉，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，背肉，肉和皮，熟的，炸的，面糊	Q1	Q1	back, batter	back, batter
+171471	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，背肉，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，背肉，肉和皮，熟的，炸的，面粉	Q1	Q1	back, flour	back, flour
+171472	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，背肉，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，背肉，仅肉，熟的，烤的	Q1	Q1	back	back
+171473	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, back, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，背肉，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，背肉，仅肉，熟的，炖的	Q1	Q1	back	back
+171474	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, meat and skin, raw	鸡肉，肉鸡或炸鸡，胸肉，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，胸肉，肉和皮，生的	Q1	Q1	breast	breast
+171475	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，胸肉，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，胸肉，肉和皮，熟的，炸的，面糊	Q1	Q1	breast, batter	breast, batter
+171476	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，胸肉，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，胸肉，肉和皮，熟的，炸的，面粉	Q1	Q1	breast, flour	breast, flour
+171477	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，胸肉，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，胸肉，仅肉，熟的，烤的	Q1	Q1	breast	breast
+171478	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，胸肉，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，胸肉，仅肉，熟的，炖的	Q1	Q1	breast	breast
+171509	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, breast, skinless, boneless, meat only, with added solution, raw	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，添加溶液，生的	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，添加溶液，生的	Q1	Q1	breast	breast
+171517	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, back, meat only, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，背肉，仅肉，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，背肉，仅肉，熟的	Q2	Q2	rotisserie	rotisserie
+171518	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, breast, meat only, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，胸肉，仅肉，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，胸肉，仅肉，熟的	Q2	Q2	rotisserie	rotisserie
+171519	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, drumstick, rotisserie, original seasoning, meat only, cooked	鸡肉，肉鸡或炸鸡，琵琶腿，旋转烤，原味调味，仅肉，熟的	鸡肉，肉鸡或炸用仔鸡，琵琶腿，旋转烤，原味调味，仅肉，熟的	Q2	Q2	rotisserie	rotisserie
+171520	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, skin only, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，仅皮，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，仅皮，熟的	Q2	Q2	rotisserie	rotisserie
+171521	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers,  rotisserie, original seasoning, drumstick, meat and skin, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，琵琶腿，肉和皮，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，琵琶腿，肉和皮，熟的	Q2	Q2	rotisserie	rotisserie
+171522	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, thigh, meat and skin, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，大腿，肉和皮，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，大腿，肉和皮，熟的	Q2	Q2	rotisserie	rotisserie
+171523	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, rotisserie, original seasoning, wing, meat and skin, cooked	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，鸡翅，肉和皮，熟的	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，鸡翅，肉和皮，熟的	Q2	Q2	rotisserie	rotisserie
+171534	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, grilled	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，熟的，烧烤的	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，熟的，烧烤的	Q1	Q1	breast	breast
+171535	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broiler or fryers, breast, skinless, boneless, meat only, with added solution, cooked, braised	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，添加溶液，熟的，焖的	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，添加溶液，熟的，焖的	Q1	Q1	breast	breast
+171536	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broiler or fryers, breast, skinless, boneless, meat only, with added solution, cooked, grilled	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，添加溶液，熟的，烧烤的	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，添加溶液，熟的，烧烤的	Q1	Q1	breast	breast
+172373	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, drumstick, meat and skin, raw	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，生的	Q1	Q1	drumstick	drumstick
+172374	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, drumstick, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，熟的，炸的，面糊	Q1	Q1	drumstick, batter	drumstick, batter
+172375	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, drumstick, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，琵琶腿，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，琵琶腿，仅肉，熟的，炸的	Q1	Q1	drumstick	drumstick
+172376	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, drumstick, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，深色肉，琵琶腿，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，深色肉，琵琶腿，仅肉，熟的，烤的	Q1	Q1	drumstick, dark meat	drumstick, dark meat
+172377	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, drumstick, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，琵琶腿，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，琵琶腿，仅肉，熟的，炖的	Q1	Q1	drumstick	drumstick
+172378	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat and skin, raw	鸡肉，肉鸡或炸鸡，腿，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，生的	Q1	Q1	leg	leg
+172379	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，腿，仅肉，熟的，炸的	Q1	Q1	leg	leg
+172380	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，腿，仅肉，熟的，烤的	Q1	Q1	leg	leg
+172381	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，腿，仅肉，熟的，炖的	Q1	Q1	leg	leg
+172382	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, neck, meat and skin, raw	鸡肉，肉鸡或炸鸡，脖子，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，脖子，肉和皮，生的	Q1	Q1	neck	neck
+172383	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, neck, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，脖子，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，脖子，仅肉，熟的，炸的	Q1	Q1	neck	neck
+172384	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, neck, meat only, cooked, simmered	鸡肉，肉鸡或炸鸡，脖子，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，脖子，仅肉，熟的，炖的	Q1	Q1	neck	neck
+172385	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, thigh, meat and skin, raw	鸡肉，肉鸡或炸鸡，大腿，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，生的	Q1	Q1	thigh	thigh
+172386	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, thigh, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，熟的，炸的，面糊	Q1	Q1	thigh, batter	thigh, batter
+172387	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, thigh, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，大腿，仅肉，熟的，炸的	Q1	Q1	thigh	thigh
+172388	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, thigh, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，大腿，仅肉，熟的，烤的	Q1	Q1	thigh	thigh
+172389	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, thigh, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，大腿，仅肉，熟的，炖的	Q1	Q1	thigh	thigh
+172390	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat and skin, raw	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，生的	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，生的	Q1	Q1	wing	wing
+172391	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat only, cooked, fried	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，炸的	鸡肉，肉鸡或炸用仔鸡，鸡翅，仅肉，熟的，炸的	Q1	Q1	wing	wing
+172392	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat only, cooked, roasted	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，鸡翅，仅肉，熟的，烤的	Q1	Q1	wing	wing
+172393	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat only, cooked, stewed	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，鸡翅，仅肉，熟的，炖的	Q1	Q1	wing	wing
+172852	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, drumstick, meat only, cooked, braised	鸡肉，肉鸡或炸鸡，深色肉，琵琶腿，仅肉，熟的，焖的	鸡肉，肉鸡或炸用仔鸡，深色肉，琵琶腿，仅肉，熟的，焖的	Q1	Q1	dark meat, drumstick	dark meat, drumstick
+172853	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, thigh, meat only, cooked, braised	鸡肉，肉鸡或炸鸡，深色肉，大腿，仅肉，熟的，焖的	鸡肉，肉鸡或炸用仔鸡，深色肉，大腿，仅肉，熟的，焖的	Q1	Q1	dark meat, thigh	dark meat, thigh
+173611	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, drumstick, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，熟的，炸的，面粉	Q1	Q1	drumstick, flour	drumstick, flour
+173612	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，熟的，烤的	Q1	Q1	drumstick	drumstick
+173613	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, drumstick, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，熟的，炖的	Q1	Q1	drumstick	drumstick
+173614	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, drumstick, meat only, raw	鸡肉，肉鸡或炸鸡，深色肉，琵琶腿，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，深色肉，琵琶腿，仅肉，生的	Q1	Q1	dark meat, drumstick	dark meat, drumstick
+173615	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，腿，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，熟的，炸的，面糊	Q1	Q1	leg, batter	leg, batter
+173616	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，腿，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，熟的，炸的，面粉	Q1	Q1	leg, flour	leg, flour
+173617	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，腿，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，熟的，烤的	Q1	Q1	leg	leg
+173618	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，腿，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，熟的，炖的	Q1	Q1	leg	leg
+173619	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, leg, meat only, raw	鸡肉，肉鸡或炸鸡，腿，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，腿，仅肉，生的	Q1	Q1	leg	leg
+173620	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, neck, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，脖子，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，脖子，肉和皮，熟的，炸的，面糊	Q1	Q1	neck, batter	neck, batter
+173621	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, neck, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，脖子，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，脖子，肉和皮，熟的，炸的，面粉	Q1	Q1	neck, flour	neck, flour
+173622	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, neck, meat and skin, cooked simmered	鸡肉，肉鸡或炸鸡，脖子，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，脖子，肉和皮，熟的，炖的	Q1	Q1	neck	neck
+173623	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, neck, meat only, raw	鸡肉，肉鸡或炸鸡，脖子，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，脖子，仅肉，生的	Q1	Q1	neck	neck
+173624	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, thigh, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，熟的，炸的，面粉	Q1	Q1	thigh, flour	thigh, flour
+173625	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，熟的，烤的	Q1	Q1	thigh	thigh
+173626	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, thigh, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，熟的，炖的	Q1	Q1	thigh	thigh
+173627	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, thigh, meat only, raw	鸡肉，肉鸡或炸鸡，深色肉，大腿，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，深色肉，大腿，仅肉，生的	Q1	Q1	dark meat, thigh	dark meat, thigh
+173628	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat and skin, cooked, fried, batter	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，熟的，炸的，面糊	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，熟的，炸的，面糊	Q1	Q1	wing, batter	wing, batter
+173629	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat and skin, cooked, fried, flour	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，熟的，炸的，面粉	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，熟的，炸的，面粉	Q1	Q1	wing, flour	wing, flour
+173630	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat and skin, cooked, roasted	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，熟的，烤的	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，熟的，烤的	Q1	Q1	wing	wing
+173631	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat and skin, cooked, stewed	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，熟的，炖的	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，熟的，炖的	Q1	Q1	wing	wing
+173632	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, wing, meat only, raw	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，生的	鸡肉，肉鸡或炸用仔鸡，鸡翅，仅肉，生的	Q1	Q1	wing	wing
+174497	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, drumstick, meat and skin, cooked, braised	鸡肉，肉鸡或炸鸡，深色肉，琵琶腿，肉和皮，熟的，焖的	鸡肉，肉鸡或炸用仔鸡，深色肉，琵琶腿，肉和皮，熟的，焖的	Q1	Q1		
+174498	rule 1 (sub)	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡	Chicken, broilers or fryers, dark meat, thigh, meat and skin, cooked, braised	鸡肉，肉鸡或炸鸡，深色肉，大腿，肉和皮，熟的，焖的	鸡肉，肉鸡或炸用仔鸡，深色肉，大腿，肉和皮，熟的，焖的	Q1	Q1		
+331897	rule 2 (sub)	同一英文术语的跨块异译，统一为肉鸡或炸用仔鸡	Chicken, broilers or fryers, drumstick, meat only, cooked, braised	鸡肉，烤用或炸用鸡，琵琶腿，仅肉，熟的，焖的	鸡肉，肉鸡或炸用仔鸡，琵琶腿，仅肉，熟的，焖的	Q1	Q1		
+331960	rule 2 (sub)	同一英文术语的跨块异译，统一为肉鸡或炸用仔鸡	Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised	鸡肉，烤用或炸用鸡，胸肉，去皮，去骨，仅肉，熟的，焖的	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，熟的，焖的	Q1	Q1		
+172394	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, meat and skin and giblets and neck, raw	鸡肉，烤鸡，肉和皮及内脏和脖子，生的	鸡肉，烤用鸡，肉和皮及内脏和脖子，生的	Q1	Q1	roasting, giblets	roasting, giblets
+172395	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, meat only, cooked, roasted	鸡肉，烤鸡，仅肉，熟的，烤的	鸡肉，烤用鸡，仅肉，熟的，烤的	Q1	Q1	roasting	roasting
+172396	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, giblets, raw	鸡肉，烤鸡，内脏，生的	鸡肉，烤用鸡，内脏，生的	Q1	Q1	roasting, giblets	roasting, giblets
+172397	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, giblets, cooked, simmered	鸡肉，烤鸡，内脏，熟的，炖的	鸡肉，烤用鸡，内脏，熟的，炖的	Q1	Q1	roasting, giblets	roasting, giblets
+172398	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, light meat, meat only, raw	鸡肉，烤鸡，白肉，仅肉，生的	鸡肉，烤用鸡，白肉，仅肉，生的	Q1	Q1	roasting, light meat	roasting, light meat
+173633	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, meat and skin and giblets and neck, cooked, roasted	鸡肉，烤鸡，肉和皮及内脏和脖子，熟的，烤的	鸡肉，烤用鸡，肉和皮及内脏和脖子，熟的，烤的	Q1	Q1	roasting, giblets	roasting, giblets
+173635	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, meat and skin, cooked, roasted	鸡肉，烤鸡，肉和皮，熟的，烤的	鸡肉，烤用鸡，肉和皮，熟的，烤的	Q1	Q1	roasting	roasting
+173636	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, meat only, raw	鸡肉，烤鸡，仅肉，生的	鸡肉，烤用鸡，仅肉，生的	Q1	Q1	roasting	roasting
+173637	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, light meat, meat only, cooked, roasted	鸡肉，烤鸡，白肉，仅肉，熟的，烤的	鸡肉，烤用鸡，白肉，仅肉，熟的，烤的	Q1	Q1	roasting, light meat	roasting, light meat
+173638	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, dark meat, meat only, raw	鸡肉，烤鸡，深色肉，仅肉，生的	鸡肉，烤用鸡，深色肉，仅肉，生的	Q1	Q1	roasting, dark meat	roasting, dark meat
+173639	rule 3 (sub)	Chicken, roasting 是适合烤的鸡，不是烤鸡成品	Chicken, roasting, dark meat, meat only, cooked, roasted	鸡肉，烤鸡，深色肉，仅肉，熟的，烤的	鸡肉，烤用鸡，深色肉，仅肉，熟的，烤的	Q1	Q1	roasting, dark meat	roasting, dark meat
+172399	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, meat and skin, and giblets and neck, cooked, stewed	鸡肉，炖鸡，肉和皮，及内脏和脖子，熟的，炖的	鸡肉，炖用鸡，肉和皮，及内脏和脖子，熟的，炖的	Q1	Q1	stewing, giblets	stewing, giblets
+172400	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, meat and skin, raw	鸡肉，炖鸡，肉和皮，生的	鸡肉，炖用鸡，肉和皮，生的	Q1	Q1	stewing	stewing
+172401	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, meat and skin, cooked, stewed	鸡肉，炖鸡，肉和皮，熟的，炖的	鸡肉，炖用鸡，肉和皮，熟的，炖的	Q1	Q1	stewing	stewing
+172402	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, meat only, raw	鸡肉，炖鸡，仅肉，生的	鸡肉，炖用鸡，仅肉，生的	Q1	Q1	stewing	stewing
+172403	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, meat only, cooked, stewed	鸡肉，炖鸡，仅肉，熟的，炖的	鸡肉，炖用鸡，仅肉，熟的，炖的	Q1	Q1	stewing	stewing
+172404	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, dark meat, meat only, raw	鸡肉，炖鸡，深色肉，仅肉，生的	鸡肉，炖用鸡，深色肉，仅肉，生的	Q1	Q1	stewing, dark meat	stewing, dark meat
+172405	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, dark meat, meat only, cooked, stewed	鸡肉，炖鸡，深色肉，仅肉，熟的，炖的	鸡肉，炖用鸡，深色肉，仅肉，熟的，炖的	Q1	Q1	stewing, dark meat	stewing, dark meat
+173640	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, meat and skin, and giblets and neck, raw	鸡肉，炖鸡，肉和皮，及内脏和脖子，生的	鸡肉，炖用鸡，肉和皮，及内脏和脖子，生的	Q1	Q1	stewing, giblets	stewing, giblets
+173641	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, giblets, raw	鸡肉，炖鸡，内脏，生的	鸡肉，炖用鸡，内脏，生的	Q1	Q1	stewing, giblets	stewing, giblets
+173642	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, giblets, cooked, simmered	鸡肉，炖鸡，内脏，熟的，炖的	鸡肉，炖用鸡，内脏，熟的，炖的	Q1	Q1	stewing, giblets	stewing, giblets
+173643	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, light meat, meat only, raw	鸡肉，炖鸡，白肉，仅肉，生的	鸡肉，炖用鸡，白肉，仅肉，生的	Q1	Q1	stewing, light meat	stewing, light meat
+173644	rule 4 (sub)	Chicken, stewing 是适合炖的鸡，不是炖鸡成品	Chicken, stewing, light meat, meat only, cooked, stewed	鸡肉，炖鸡，白肉，仅肉，熟的，炖的	鸡肉，炖用鸡，白肉，仅肉，熟的，炖的	Q1	Q1	stewing, light meat	stewing, light meat
+171095	rule 5 (id)	Turkey, fryer-roasters = 炸烤两用火鸡	Turkey, fryer-roasters, meat and skin, cooked, roasted	火鸡肉，炸烤鸡，肉和皮，熟的，烤的	火鸡肉，炸烤两用火鸡，肉和皮，熟的，烤的	Q2	Q2	fryer-roasters	fryer-roasters
+167761	rule 6 (id)	Soursop = 刺果番荔枝，非释迦果	Soursop, raw	释迦果，生的	刺果番荔枝，生的	Q2	Q2	soursop	soursop
+2709350	rule 7 (id)	Soursop = 刺果番荔枝，非释迦果	Soursop, nectar	释迦果，汁	刺果番荔枝，汁	Q2	Q2	soursop	soursop
+168196	rule 8 (id)	Guanabana = 刺果番荔枝	Guanabana nectar, canned	番荔枝汁，罐装	刺果番荔枝汁，罐装	Q2	Q2	guanabana	guanabana
+171725	rule 9 (id)	Custard-apple/bullock's-heart = 牛心番荔枝	Custard-apple, (bullock's-heart), raw	释迦果，（bullock's-heart），生的	牛心番荔枝，（bullock's-heart），生的	Q2	Q2	custard-apple	custard-apple
+173953	rule 10 (id)	Cherimoya = 毛叶番荔枝，与释迦果区分	Cherimoya, raw	番荔枝，生的	毛叶番荔枝，生的	Q1	Q1	cherimoya	cherimoya
+167849	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat, raw	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离瘦肉与脂肪，生的	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离瘦肉与脂肪，生的	Q2	Q2	Boston butt	Boston butt
+167850	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat, cooked, braised	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离瘦肉与脂肪，熟的，焖的	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离瘦肉与脂肪，熟的，焖的	Q2	Q2	Boston butt	Boston butt
+167851	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, blade, boston (steaks), separable lean and fat, cooked, broiled	猪肉，新鲜的，肩肉，肩胛肉，波士顿（牛排），可分离瘦肉与脂肪，熟的，炙烤的	猪肉，新鲜的，肩肉，肩胛肉，波士顿（猪排），可分离瘦肉与脂肪，熟的，炙烤的	Q2	Q2	Boston	Boston
+168260	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean only, raw	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离纯瘦肉，生的	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离纯瘦肉，生的	Q2	Q2	Boston butt	Boston butt
+168261	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean only, cooked, braised	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离纯瘦肉，熟的，焖的	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离纯瘦肉，熟的，焖的	Q2	Q2	Boston butt	Boston butt
+168262	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, blade, boston (steaks), separable lean only, cooked, broiled	猪肉，新鲜的，肩肉，肩胛肉，波士顿（牛排），可分离纯瘦肉，熟的，炙烤的	猪肉，新鲜的，肩肉，肩胛肉，波士顿（猪排），可分离纯瘦肉，熟的，炙烤的	Q2	Q2	Boston	Boston
+168362	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean only, with added solution cooked, braised	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离纯瘦肉，添加溶液，熟的，焖的	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离纯瘦肉，添加溶液，熟的，焖的	Q2	Q2	Boston butt	Boston butt
+168363	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean only, with added solution, raw	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离纯瘦肉，添加溶液，生的	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离纯瘦肉，添加溶液，生的	Q2	Q2	Boston butt	Boston butt
+168365	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat,with added solution, raw	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离瘦肉与脂肪，添加溶液，生的	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离瘦肉与脂肪，添加溶液，生的	Q2	Q2	Boston butt	Boston butt
+168366	rule 11 (sub)	猪肉 steaks 误作牛排	Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat, with added solution, cooked, braised	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离瘦肉与脂肪，添加溶液，熟的，焖的	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离瘦肉与脂肪，添加溶液，熟的，焖的	Q2	Q2	Boston butt	Boston butt
+167874	rule 12 (id)	ham steak = 火腿排，非牛排	Pork, cured, ham, steak, boneless, extra lean, unheated	猪肉，腌制的，火腿，牛排，去骨，特瘦，未加热的	猪肉，腌制的，火腿，火腿排，去骨，特瘦，未加热的	Q2	Q2	extra lean	extra lean
+167791	rule 13 (id)	Horned melon = 火参果，角瓜是西葫芦	Horned melon (Kiwano)	角瓜（Kiwano）	火参果（Kiwano）	Q2	Q2	Kiwano	Kiwano
+168150	rule 14 (id)	Java plum = 爪哇蒲桃（Syzygium cumini）	Java-plum, (jambolan), raw	爪哇李，（嘉宝果），生的	爪哇蒲桃，（嘉宝果），生的	Q2	Q2	jambolan	jambolan
+169237	rule 15 (id)	Jew's ear = 木耳，直译「犹太耳」不成词	Jew's ear, (pepeao), raw	犹太耳，（pepeao），生的	木耳，（pepeao），生的	Q2	Q2	pepeao	pepeao
+169289	rule 16 (sub)	scallop squash = 扇贝形西葫芦，非贝类	Squash, summer, scallop, raw	南瓜，夏，扇贝，生的	南瓜，夏，扇贝形，生的	Q2	Q2	scallop	scallop
+169290	rule 16 (sub)	scallop squash = 扇贝形西葫芦，非贝类	Squash, summer, scallop, cooked, boiled, drained, without salt	南瓜，夏，扇贝，熟的，煮的，沥干的，无盐	南瓜，夏，扇贝形，熟的，煮的，沥干的，无盐	Q2	Q2	scallop	scallop
+170533	rule 16 (sub)	scallop squash = 扇贝形西葫芦，非贝类	Squash, summer, scallop, cooked, boiled, drained, with salt	南瓜，夏，扇贝，熟的，煮的，沥干的，加盐	南瓜，夏，扇贝形，熟的，煮的，沥干的，加盐	Q2	Q2	scallop	scallop
+170007	rule 17 (id)	Welsh onion = 葱（Allium fistulosum），非洋葱或韭葱	Onions, welsh, raw	洋葱，韭葱式，生的	葱，威尔士葱，生的	Q2	Q2	welsh	welsh
+170274	rule 18 (id)	源数据 NFS 误写为 NSF 且未翻译，与全库 NFS 统一	Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%)	糖果，巧克力，黑，NSF（45-59%可可固形物90%；60-69%可可固形物5%；70-85%可可固形物5%）	糖果，巧克力，黑，未进一步说明（45-59%可可固形物90%；60-69%可可固形物5%；70-85%可可固形物5%）	Q2	Q2	NFS, cacao	NFS, cacao
+170590	rule 19 (id)	Pili nut ≠ 巴西坚果	Nuts, pilinuts, dried	坚果，巴西坚果（pilinuts），干的	坚果，披利果，干的	Q2	Q2	pilinuts	pilinuts
+170687	rule 20 (id)	whole-groat = 全粒，「全米」不成词	Buckwheat flour, whole-groat	荞麦粉，全米	荞麦粉，全粒	Q2	Q2	whole-groat	whole-groat
+2706127	rule 21 (id)	Turkey, neck 不应出现「鸡」	Turkey, neck	火鸡肉，鸡颈	火鸡肉，颈	Q1	Q1		
+2708355	rule 22 (sub)	绿豆制长粉不含米，「米粉」与原料矛盾	Long rice noodles, made from mung beans, cooked	长米粉，由绿豆制成，熟的	长粉，由绿豆制成，熟的	Q1	Q1		
+2708734	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or hot pocket, NFS	酥皮点心或热口袋，未进一步说明	酥皮点心或热口袋饼，未进一步说明	Q1	Q1		
+2708735	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or hot pocket, meatless	酥皮点心或热口袋，无肉	酥皮点心或热口袋饼，无肉	Q1	Q1	hot pocket	hot pocket
+2708736	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or hot pocket, beef	酥皮点心或热口袋，牛肉	酥皮点心或热口袋饼，牛肉	Q1	Q1	hot pocket	hot pocket
+2708737	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or hot pocket, ham	酥皮点心或热口袋，火腿	酥皮点心或热口袋饼，火腿	Q1	Q1	hot pocket	hot pocket
+2708738	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or hot pocket, pizza pocket, meat	酥皮点心或热口袋，披萨口袋，肉	酥皮点心或热口袋饼，披萨口袋饼，肉	Q1	Q1	hot pocket	hot pocket
+2708739	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or hot pocket, pizza pocket	酥皮点心或热口袋，披萨口袋	酥皮点心或热口袋饼，披萨口袋饼	Q1	Q1	hot pocket	hot pocket
+2708740	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or hot pocket, chicken	酥皮点心或热口袋，鸡肉	酥皮点心或热口袋饼，鸡肉	Q1	Q1	hot pocket	hot pocket
+2708742	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or lean pocket	酥皮点心或低脂口袋	酥皮点心或低脂口袋饼	Q1	Q1	lean pocket	lean pocket
+2708743	rule 23 (sub)	hot pocket 类需带「饼」才指食品	Turnover or breakfast pocket, egg	酥皮点心或早餐口袋，蛋	酥皮点心或早餐口袋饼，蛋	Q1	Q1		
+2709818	rule 24 (id)	Cucumber and vegetable 漏译连接词	Cucumber and vegetable namasu	黄瓜蔬菜南蛮渍	黄瓜与蔬菜南蛮渍	Q2	Q2	namasu（日式醋拌菜）	namasu（日式醋拌菜）
+2709870	rule 25 (sub)	string beans = 豆角/四季豆，非刀豆（Canavalia）	Yellow string beans, cooked	黄刀豆，熟的	黄豆角，熟的	Q2	Q2	yellow string beans	yellow string beans
+2710009	rule 25 (sub)	string beans = 豆角/四季豆，非刀豆（Canavalia）	Bean salad, yellow and/or green string beans	豆类沙拉，黄刀豆和/或青豆角	豆类沙拉，黄豆角和/或青豆角	Q2	Q2	string beans	string beans
+2709774	rule 26 (sub)	Chinese cabbage ≠ 卷心菜	Cabbage, Chinese, raw	卷心菜，中式，生的	大白菜，中式，生的	Q1	Q1		
+2709887	rule 26 (sub)	Chinese cabbage ≠ 卷心菜	Cabbage, Chinese, cooked, no added fat	卷心菜，中式，熟的，未添加脂肪	大白菜，中式，熟的，未添加脂肪	Q1	Q1		
+2709888	rule 26 (sub)	Chinese cabbage ≠ 卷心菜	Cabbage, Chinese, cooked, fat added	卷心菜，中式，熟的，添加脂肪	大白菜，中式，熟的，添加脂肪	Q1	Q1		
+171107	rule 27 (sub)	Cornish game hen = 童子鸡，「斗鸡」错种	Chicken, cornish game hens, meat and skin, cooked, roasted	鸡肉，康尼什斗鸡，肉和皮，熟的，烤的	鸡肉，科尼什童子鸡，肉和皮，熟的，烤的	Q2	Q2	cornish game hens	cornish game hens
+171108	rule 27 (sub)	Cornish game hen = 童子鸡，「斗鸡」错种	Chicken, cornish game hens, meat only, raw	鸡肉，康尼什斗鸡，仅肉，生的	鸡肉，科尼什童子鸡，仅肉，生的	Q2	Q2	cornish game hens	cornish game hens
+171109	rule 27 (sub)	Cornish game hen = 童子鸡，「斗鸡」错种	Chicken, cornish game hens, meat only, cooked, roasted	鸡肉，康尼什斗鸡，仅肉，熟的，烤的	鸡肉，科尼什童子鸡，仅肉，熟的，烤的	Q2	Q2	cornish game hens	cornish game hens
+171507	rule 27 (sub)	Cornish game hen = 童子鸡，「斗鸡」错种	Chicken, cornish game hens, meat and skin, raw	鸡肉，康尼什斗鸡，肉和皮，生的	鸡肉，科尼什童子鸡，肉和皮，生的	Q2	Q2	cornish game hens	cornish game hens
+167667	rule 28 (sub)	egg roll = 春卷；蛋卷留给 omelet 类，避免与本库 119 条煎蛋卷混淆	Restaurant, Chinese, egg rolls, assorted	餐厅，中式，蛋卷，什锦	餐厅，中式，春卷，什锦	Q1	Q1		
+2708700	rule 28 (sub)	egg roll = 春卷；蛋卷留给 omelet 类，避免与本库 119 条煎蛋卷混淆	Egg roll, meatless	蛋卷，无肉	春卷，无肉	Q2	Q2	Egg roll	Egg roll
+2708701	rule 28 (sub)	egg roll = 春卷；蛋卷留给 omelet 类，避免与本库 119 条煎蛋卷混淆	Egg roll, with shrimp	蛋卷，含虾	春卷，含虾	Q2	Q2	Egg roll	Egg roll
+2708702	rule 28 (sub)	egg roll = 春卷；蛋卷留给 omelet 类，避免与本库 119 条煎蛋卷混淆	Egg roll, with beef and/or pork	蛋卷，含牛肉和/或猪肉	春卷，含牛肉和/或猪肉	Q2	Q2	Egg roll	Egg roll
+2708703	rule 28 (sub)	egg roll = 春卷；蛋卷留给 omelet 类，避免与本库 119 条煎蛋卷混淆	Egg roll, with chicken or turkey	蛋卷，含鸡肉或火鸡肉	春卷，含鸡肉或火鸡肉	Q2	Q2	Egg roll	Egg roll
+170068	rule 29 (sub)	watercress 全库统一为常用名西洋菜	Watercress, raw	水田芥，生的	西洋菜，生的	Q2	Q2	watercress	watercress
+2709639	rule 29 (sub)	watercress 全库统一为常用名西洋菜	Watercress, raw	水田芥，生的	西洋菜，生的	Q2	Q2	watercress	watercress
+2709640	rule 29 (sub)	watercress 全库统一为常用名西洋菜	Watercress, cooked	水田芥，熟的	西洋菜，熟的	Q2	Q2	watercress	watercress
+168407	rule 30 (sub)	garden cress 与 cress 归入豆瓣菜家族，避免误作 watercress	Cress, garden, raw	水田芥，花园，生的	豆瓣菜，花园，生的	Q2	Q2	cress	cress
+168408	rule 30 (sub)	garden cress 与 cress 归入豆瓣菜家族，避免误作 watercress	Cress, garden, cooked, boiled, drained, without salt	水田芥，花园，熟的，煮的，沥干的，无盐	豆瓣菜，花园，熟的，煮的，沥干的，无盐	Q2	Q2	cress	cress
+169350	rule 30 (sub)	garden cress 与 cress 归入豆瓣菜家族，避免误作 watercress	Cress, garden, cooked, boiled, drained, with salt	水田芥，花园，熟的，煮的，沥干的，加盐	豆瓣菜，花园，熟的，煮的，沥干的，加盐	Q2	Q2	cress	cress
+171957	rule 31 (id)	croaker = 石首鱼科，黄鳍棘鲷是鲷科	Fish, croaker, Atlantic, cooked, breaded and fried	鱼，黄鳍棘鲷，大西洋，熟的，裹面包屑和炸的	鱼，石首鱼，大西洋，熟的，裹面包屑和炸的	Q2	Q2	croaker	croaker
+173713	rule 32 (sub)	whiting 全库统一为牙鳕（7 条已有译法）	Fish, whiting, mixed species, raw	鱼，鳕鱼（whiting），混合品种，生的	鱼，牙鳕，混合品种，生的	Q2	Q2	whiting	whiting
+175161	rule 32 (sub)	whiting 全库统一为牙鳕（7 条已有译法）	Fish, whiting, mixed species, cooked, dry heat	鱼，鳕鱼（whiting），混合品种，熟的，干热	鱼，牙鳕，混合品种，熟的，干热	Q1	Q1	whiting	whiting
+174999	rule 33 (id)	hush puppies = 玉米面炸丸子，非玉米饼	Hush puppies, prepared from recipe	油炸玉米饼，按配方制备	玉米面炸丸子，按配方制备	Q2	Q2	hush puppies	hush puppies
+167515	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	George Weston Bakeries, Thomas English Muffins	George Weston Bakeries，Thomas 英式玛芬	George Weston Bakeries，Thomas 英式松饼	Q1	Q1	George Weston Bakeries, Thomas	George Weston Bakeries, Thomas
+172032	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	Fast foods, english muffin, with cheese and sausage	快餐，英式玛芬，含奶酪和香肠	快餐，英式松饼，含奶酪和香肠	Q1	Q1	english muffin	english muffin
+172033	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	Fast foods, english muffin, with egg, cheese, and canadian bacon	快餐，英式玛芬，含鸡蛋、奶酪和加拿大培根	快餐，英式松饼，含鸡蛋、奶酪和加拿大培根	Q1	Q1	english muffin	english muffin
+172034	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	Fast foods, english muffin, with egg, cheese, and sausage	快餐，英式玛芬，含鸡蛋、奶酪和香肠	快餐，英式松饼，含鸡蛋、奶酪和香肠	Q1	Q1	english muffin	english muffin
+172760	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	Muffins, English, raisin-cinnamon, toasted (includes apple-cinnamon)	英式玛芬，葡萄干-肉桂，烤的（含苹果-肉桂）	英式松饼，葡萄干-肉桂，烤的（含苹果-肉桂）	Q1	Q1	english muffins	english muffins
+172761	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	Muffins, English, wheat	英式玛芬，小麦	英式松饼，小麦	Q1	Q1	english muffins	english muffins
+172762	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	Muffins, English, whole-wheat	英式玛芬，全麦	英式松饼，全麦	Q1	Q1	english muffins	english muffins
+172828	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	English muffins, plain, unenriched, with calcium propionate (includes sourdough)	英式玛芬，原味，未强化，含丙酸钙（含酸面团）	英式松饼，原味，未强化，含丙酸钙（含酸面团）	Q1	Q1	calcium propionate, sourdough	calcium propionate, sourdough
+173238	rule 34 (sub)	English muffin 全库统一为英式松饼（27 条主导译法）	English muffins, plain, unenriched, without calcium propionate (includes sourdough)	英式玛芬，原味，未强化，不含丙酸钙（含酸面团）	英式松饼，原味，未强化，不含丙酸钙（含酸面团）	Q1	Q1	calcium propionate, sourdough	calcium propionate, sourdough
+167698	rule 35 (id)	brown and serve 统一已有译法	Pork sausage rice links, brown and serve, cooked	猪肉香肠米肠，棕色即食，熟的	猪肉香肠米肠，烤至棕黄即食，熟的	Q2	Q2	brown and serve	brown and serve
+2705706	rule 36 (id)	Cheese, brick 与 172176 统一	Cheese, Brick	奶酪，砖型	奶酪，砖形奶酪（Brick）	Q2	Q2	Brick	Brick
+170390	rule 37 (sub)	pak-choi = 小白菜，与大白菜（pe-tsai）区分	Cabbage, chinese (pak-choi), raw	大白菜（pak-choi），生的	小白菜（pak-choi），生的	Q1	Q1	pak-choi	pak-choi
+170391	rule 37 (sub)	pak-choi = 小白菜，与大白菜（pe-tsai）区分	Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt	大白菜（pak-choi），熟的，煮的，沥干的，无盐	小白菜（pak-choi），熟的，煮的，沥干的，无盐	Q1	Q1	pak-choi	pak-choi
+171919	rule 38 (id)	proof 统一为标准酒度，「度」易与温度/浓度混淆	Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 86 proof	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）86度	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）86标准酒度	Q1	Q1	86 proof	86 proof
+171920	rule 39 (id)	proof 统一为标准酒度，「度」易与温度/浓度混淆	Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 90 proof	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）90度	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）90标准酒度	Q1	Q1	90 proof	90 proof
+173168	rule 40 (id)	proof 统一为标准酒度，「度」易与温度/浓度混淆	Alcoholic beverage, creme de menthe, 72 proof	含酒精饮料，薄荷利口酒，72度	含酒精饮料，薄荷利口酒，72标准酒度	Q2	Q2	creme de menthe	creme de menthe
+173663	rule 41 (id)	proof 统一为标准酒度，「度」易与温度/浓度混淆	Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 94 proof	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）94度	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）94标准酒度	Q1	Q1	94 proof	94 proof
+173664	rule 42 (id)	proof 统一为标准酒度，「度」易与温度/浓度混淆	Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 100 proof	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）100度	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）100标准酒度	Q1	Q1	100 proof	100 proof
+173665	rule 43 (id)	proof 统一为标准酒度，「度」易与温度/浓度混淆	Alcoholic beverage, liqueur, coffee, 63 proof	含酒精饮料，利口酒，咖啡，63度	含酒精饮料，利口酒，咖啡，63标准酒度	Q1	Q1	liqueur	liqueur
+169874	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, tutti frutti, junior	婴儿食品，水果，什锦水果，Junior	婴儿食品，水果，什锦水果，较大婴儿	Q1	Q1	tutti frutti, junior	tutti frutti, junior
+170942	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, apricot with tapioca, junior	婴儿食品，水果，杏配木薯粉，Junior	婴儿食品，水果，杏配木薯粉，较大婴儿	Q1	Q1	tapioca, junior	tapioca, junior
+170943	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, pears, junior	婴儿食品，水果，梨，Junior	婴儿食品，水果，梨，较大婴儿	Q1	Q1	junior	junior
+170945	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, plums with tapioca, without ascorbic acid, junior	婴儿食品，水果，李子配木薯粉，未添加抗坏血酸，Junior	婴儿食品，水果，李子配木薯粉，未添加抗坏血酸，较大婴儿	Q1	Q1	tapioca, junior	tapioca, junior
+170948	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, applesauce and apricots, junior	婴儿食品，水果，苹果酱和杏，Junior	婴儿食品，水果，苹果酱和杏，较大婴儿	Q1	Q1	applesauce, junior	applesauce, junior
+170950	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, applesauce and cherries, junior	婴儿食品，水果，苹果酱和樱桃，Junior	婴儿食品，水果，苹果酱和樱桃，较大婴儿	Q1	Q1	applesauce, junior	applesauce, junior
+170951	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, applesauce with banana, junior	婴儿食品，水果，苹果酱配香蕉，Junior	婴儿食品，水果，苹果酱配香蕉，较大婴儿	Q1	Q1	applesauce, junior	applesauce, junior
+170953	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, bananas and pineapple with tapioca, junior	婴儿食品，水果，香蕉和菠萝配木薯粉，Junior	婴儿食品，水果，香蕉和菠萝配木薯粉，较大婴儿	Q1	Q1	tapioca, junior	tapioca, junior
+170958	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, apple and blueberry, junior	婴儿食品，水果，苹果和蓝莓，Junior	婴儿食品，水果，苹果和蓝莓，较大婴儿	Q1	Q1	junior	junior
+170967	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, cereal, mixed, with applesauce and bananas, junior, fortified	婴儿食品，谷物，混合，含苹果酱和香蕉，Junior，强化	婴儿食品，谷物，混合，含苹果酱和香蕉，较大婴儿，强化	Q1	Q1	applesauce, junior	applesauce, junior
+170977	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dessert, dutch apple, junior	婴儿食品，甜点，荷兰苹果，Junior	婴儿食品，甜点，荷兰苹果，较大婴儿	Q1	Q1	dutch apple, junior	dutch apple, junior
+170978	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, cherry cobbler, junior	婴儿食品，樱桃酥，Junior	婴儿食品，樱桃酥，较大婴儿	Q2	Q2	cobbler, junior	cobbler, junior
+170981	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dessert, peach melba, junior	婴儿食品，甜点，桃子梅尔巴，Junior	婴儿食品，甜点，桃子梅尔巴，较大婴儿	Q2	Q2	peach melba, junior	peach melba, junior
+170998	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, banana and strawberry, junior	婴儿食品，水果，香蕉和草莓，Junior	婴儿食品，水果，香蕉和草莓，较大婴儿	Q1	Q1	junior	junior
+171334	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, vegetables, corn, creamed, junior	婴儿食品，蔬菜，玉米，奶油状，Junior	婴儿食品，蔬菜，玉米，奶油状，较大婴儿	Q1	Q1	creamed, junior	creamed, junior
+171337	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, peaches, junior	婴儿食品，水果，桃子，Junior	婴儿食品，水果，桃子，较大婴儿	Q1	Q1	peaches, junior	peaches, junior
+171339	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, prunes with tapioca, without ascorbic acid, junior	婴儿食品，水果，西梅配木薯粉，未添加抗坏血酸，Junior	婴儿食品，水果，西梅配木薯粉，未添加抗坏血酸，较大婴儿	Q1	Q1	tapioca, junior	tapioca, junior
+171344	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, applesauce and pineapple, junior	婴儿食品，水果，苹果酱和菠萝，Junior	婴儿食品，水果，苹果酱和菠萝，较大婴儿	Q1	Q1	applesauce, junior	applesauce, junior
+171346	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, apple and raspberry, junior	婴儿食品，水果，苹果和树莓，Junior	婴儿食品，水果，苹果和树莓，较大婴儿	Q1	Q1	raspberry, junior	raspberry, junior
+171347	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, pears and pineapple, junior	婴儿食品，水果，梨和菠萝，Junior	婴儿食品，水果，梨和菠萝，较大婴儿	Q1	Q1	junior	junior
+171363	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, cereal, oatmeal, with applesauce and bananas, junior, fortified	婴儿食品，谷物，燕麦粥，含苹果酱和香蕉，Junior，强化	婴儿食品，谷物，燕麦粥，含苹果酱和香蕉，较大婴儿，强化	Q1	Q1	oatmeal, applesauce, junior	oatmeal, applesauce, junior
+171364	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, cereal, with egg yolks, junior	婴儿食品，谷物，含蛋黄，Junior	婴儿食品，谷物，含蛋黄，较大婴儿	Q1	Q1	egg yolks, junior	egg yolks, junior
+171366	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, cereal, egg yolks and bacon, junior	婴儿食品，谷物，蛋黄和培根，Junior	婴儿食品，谷物，蛋黄和培根，较大婴儿	Q1	Q1	egg yolks, junior	egg yolks, junior
+171373	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dessert, cherry vanilla pudding, junior	婴儿食品，甜点，樱桃香草布丁，Junior	婴儿食品，甜点，樱桃香草布丁，较大婴儿	Q1	Q1	junior	junior
+171376	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dessert, peach cobbler, junior	婴儿食品，甜点，桃酥，Junior	婴儿食品，甜点，桃酥，较大婴儿	Q2	Q2	cobbler, junior	cobbler, junior
+171377	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dessert, fruit dessert, without ascorbic acid, junior	婴儿食品，甜点，水果甜点，未添加抗坏血酸，Junior	婴儿食品，甜点，水果甜点，未添加抗坏血酸，较大婴儿	Q1	Q1	junior	junior
+171378	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dessert, tropical fruit, junior	婴儿食品，甜点，热带水果，Junior	婴儿食品，甜点，热带水果，较大婴儿	Q1	Q1	junior	junior
+171380	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dessert, custard pudding, vanilla, junior	婴儿食品，甜点，蛋奶冻布丁，香草，Junior	婴儿食品，甜点，蛋奶冻布丁，香草，较大婴儿	Q1	Q1	custard, junior	custard, junior
+172244	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, meat, beef, junior	婴儿食品，肉，牛肉，Junior	婴儿食品，肉，牛肉，较大婴儿	Q1	Q1	junior	junior
+172248	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, meat, chicken, junior	婴儿食品，肉，鸡肉，Junior	婴儿食品，肉，鸡肉，较大婴儿	Q1	Q1	junior	junior
+172249	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, meat, chicken sticks, junior	婴儿食品，肉，鸡肉条，Junior	婴儿食品，肉，鸡肉条，较大婴儿	Q1	Q1	junior	junior
+172251	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, meat, turkey, junior	婴儿食品，肉，火鸡肉，Junior	婴儿食品，肉，火鸡肉，较大婴儿	Q1	Q1	turkey, junior	turkey, junior
+172262	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, vegetables and lamb, junior	婴儿食品，晚餐，蔬菜和羊肉，Junior	婴儿食品，晚餐，蔬菜和羊肉，较大婴儿	Q1	Q1	lamb, junior	lamb, junior
+172264	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, chicken noodle, junior	婴儿食品，晚餐，鸡肉面，Junior	婴儿食品，晚餐，鸡肉面，较大婴儿	Q1	Q1	chicken noodle, junior	chicken noodle, junior
+172265	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, vegetables, noodles and chicken, junior	婴儿食品，晚餐，蔬菜、面条和鸡肉，Junior	婴儿食品，晚餐，蔬菜、面条和鸡肉，较大婴儿	Q1	Q1	junior	junior
+172268	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, vegetables and noodles and turkey, junior	婴儿食品，晚餐，蔬菜和面条及火鸡肉，Junior	婴儿食品，晚餐，蔬菜和面条及火鸡肉，较大婴儿	Q1	Q1	turkey, junior	turkey, junior
+172270	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, macaroni and cheese, junior	婴儿食品，晚餐，通心粉奶酪，Junior	婴儿食品，晚餐，通心粉奶酪，较大婴儿	Q1	Q1	junior	junior
+172272	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, vegetables, green beans, junior	婴儿食品，蔬菜，青豆，Junior	婴儿食品，蔬菜，青豆，较大婴儿	Q1	Q1	green beans, junior	green beans, junior
+172275	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, vegetables, squash, junior	婴儿食品，蔬菜，南瓜，Junior	婴儿食品，蔬菜，南瓜，较大婴儿	Q1	Q1	squash, junior	squash, junior
+172277	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, vegetables, sweet potatoes, junior	婴儿食品，蔬菜，红薯，Junior	婴儿食品，蔬菜，红薯，较大婴儿	Q1	Q1	sweet potatoes, junior	sweet potatoes, junior
+172278	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, applesauce, junior	婴儿食品，水果，苹果酱，Junior	婴儿食品，水果，苹果酱，较大婴儿	Q1	Q1	applesauce, junior	applesauce, junior
+172281	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, mixed vegetable, junior	婴儿食品，晚餐，混合蔬菜，Junior	婴儿食品，晚餐，混合蔬菜，较大婴儿	Q1	Q1	junior	junior
+172282	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, fruit, bananas with tapioca, junior	婴儿食品，水果，香蕉配木薯粉，Junior	婴儿食品，水果，香蕉配木薯粉，较大婴儿	Q1	Q1	tapioca, junior	tapioca, junior
+172283	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, vegetables, mix vegetables junior	婴儿食品，蔬菜，什锦蔬菜 Junior	婴儿食品，蔬菜，什锦蔬菜 较大婴儿	Q1	Q1	junior	junior
+172288	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, broccoli and chicken, junior	婴儿食品，晚餐，西兰花和鸡肉，Junior	婴儿食品，晚餐，西兰花和鸡肉，较大婴儿	Q1	Q1	broccoli, junior	broccoli, junior
+173480	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, meat, ham, junior	婴儿食品，肉，火腿，Junior	婴儿食品，肉，火腿，较大婴儿	Q1	Q1	ham, junior	ham, junior
+173482	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, meat, lamb, junior	婴儿食品，肉，羊肉，Junior	婴儿食品，肉，羊肉，较大婴儿	Q1	Q1	lamb, junior	lamb, junior
+173484	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, meat, turkey sticks, junior	婴儿食品，肉，火鸡条，Junior	婴儿食品，肉，火鸡条，较大婴儿	Q1	Q1	turkey sticks	turkey sticks
+173486	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, meat, meat sticks, junior	婴儿食品，肉，肉条，Junior	婴儿食品，肉，肉条，较大婴儿	Q1	Q1	meat sticks	meat sticks
+173488	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, vegetables and dumplings and beef, junior	婴儿食品，晚餐，蔬菜和饺子及牛肉，Junior	婴儿食品，晚餐，蔬菜和饺子及牛肉，较大婴儿	Q1	Q1	dumplings, junior	dumplings, junior
+173491	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, macaroni and tomato and beef, junior	婴儿食品，晚餐，通心粉和番茄及牛肉，Junior	婴儿食品，晚餐，通心粉和番茄及牛肉，较大婴儿	Q1	Q1	macaroni, junior	macaroni, junior
+173492	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, spaghetti and tomato and meat, junior	婴儿食品，晚餐，意大利面和番茄及肉，Junior	婴儿食品，晚餐，意大利面和番茄及肉，较大婴儿	Q1	Q1	spaghetti, junior	spaghetti, junior
+173495	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, vegetables and beef, junior	婴儿食品，晚餐，蔬菜和牛肉，Junior	婴儿食品，晚餐，蔬菜和牛肉，较大婴儿	Q1	Q1	beef, junior	beef, junior
+173500	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, turkey and rice, junior	婴儿食品，晚餐，火鸡肉和米饭，Junior	婴儿食品，晚餐，火鸡肉和米饭，较大婴儿	Q1	Q1	turkey, junior	turkey, junior
+173502	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, vegetables and turkey, junior	婴儿食品，晚餐，蔬菜和火鸡肉，Junior	婴儿食品，晚餐，蔬菜和火鸡肉，较大婴儿	Q1	Q1	turkey, junior	turkey, junior
+173507	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, vegetables, carrots, junior	婴儿食品，蔬菜，胡萝卜，Junior	婴儿食品，蔬菜，胡萝卜，较大婴儿	Q1	Q1	carrots, junior	carrots, junior
+173513	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, vegetables and chicken, junior	婴儿食品，晚餐，蔬菜和鸡肉，Junior	婴儿食品，晚餐，蔬菜和鸡肉，较大婴儿	Q1	Q1	junior	junior
+173516	rule 44 (sub)	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）	Babyfood, dinner, beef noodle, junior	婴儿食品，晚餐，牛肉面，Junior	婴儿食品，晚餐，牛肉面，较大婴儿	Q1	Q1	beef noodle, junior	beef noodle, junior
+172283	rule 45 (id)	同上，并修正段间缺少分隔符	Babyfood, vegetables, mix vegetables junior	婴儿食品，蔬菜，什锦蔬菜 较大婴儿	婴儿食品，蔬菜，什锦蔬菜，较大婴儿	Q1	Q1	junior	junior
+168653	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean only, trimmed to 0"" fat, select, raw"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，优选级，生的	Q2	Q2	Denver Cut	Denver Cut
+170201	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean only, trimmed to 0"" fat, choice, cooked, grilled"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，精选级，熟的，烧烤的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	Q2	Denver Cut	Denver Cut
+170203	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean only, trimmed to 0"" fat, select, cooked, grilled"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，优选级，熟的，烧烤的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	Q2	Denver Cut	Denver Cut
+170205	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean only, trimmed to 0"" fat, all grades, raw"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，所有等级，生的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，所有等级，生的	Q2	Q2	Denver Cut	Denver Cut
+170605	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean only, trimmed to 0"" fat, all grades, cooked, grilled"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，所有等级，熟的，烧烤的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，所有等级，熟的，烧烤的	Q2	Q2	Denver Cut	Denver Cut
+170608	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean only, trimmed to 0"" fat, choice, raw"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，精选级，生的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，精选级，生的	Q2	Q2	Denver Cut	Denver Cut
+170816	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean and fat, trimmed to 0"" fat, all grades, cooked, grilled"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，烧烤的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，熟的，烧烤的	Q2	Q2	Denver Cut	Denver Cut
+170817	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean and fat, trimmed to 0"" fat, select, raw"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，生的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，生的	Q2	Q2	Denver Cut	Denver Cut
+171211	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean and fat, trimmed to 0"" fat, choice, cooked, grilled"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，熟的，烧烤的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	Q2	Denver Cut	Denver Cut
+171212	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean and fat, trimmed to 0"" fat, select, cooked, grilled"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的，烧烤的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	Q2	Denver Cut	Denver Cut
+171213	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean and fat, trimmed to 0"" fat, all grades, raw"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，生的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离瘦肉与脂肪，修整至0英寸脂肪，所有等级，生的	Q2	Q2	Denver Cut	Denver Cut
+171214	rule 46 (sub)	部位名未翻译	"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean and fat, trimmed to 0"" fat, choice, raw"	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，生的	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，生的	Q2	Q2	Denver Cut	Denver Cut
+170766	rule 47 (sub)	DOMINO'S 饼底类型未翻译	"DOMINO'S 14"" Sausage Pizza, Classic Hand-Tossed Crust"	DOMINO'S 14英寸香肠披萨，Classic Hand-Tossed 饼底	DOMINO'S 14英寸香肠披萨，经典手拍饼底	Q1	Q1	DOMINO'S	DOMINO'S
+172044	rule 47 (sub)	DOMINO'S 饼底类型未翻译	"DOMINO'S 14"" Pepperoni Pizza, Classic Hand-Tossed Crust"	DOMINO'S 14英寸意式辣香肠披萨，Classic Hand-Tossed 饼底	DOMINO'S 14英寸意式辣香肠披萨，经典手拍饼底	Q1	Q1	DOMINO'S	DOMINO'S
+172046	rule 47 (sub)	DOMINO'S 饼底类型未翻译	"DOMINO'S 14"" EXTRAVAGANZZA FEAST Pizza, Classic Hand-Tossed Crust"	DOMINO'S 14英寸 EXTRAVAGANZZA FEAST 披萨，Classic Hand-Tossed 饼底	DOMINO'S 14英寸 EXTRAVAGANZZA FEAST 披萨，经典手拍饼底	Q1	Q1	DOMINO'S, EXTRAVAGANZZA FEAST	DOMINO'S, EXTRAVAGANZZA FEAST
+173282	rule 47 (sub)	DOMINO'S 饼底类型未翻译	"DOMINO'S 14"" Cheese Pizza, Classic Hand-Tossed Crust"	DOMINO'S 14英寸奶酪披萨，Classic Hand-Tossed 饼底	DOMINO'S 14英寸奶酪披萨，经典手拍饼底	Q1	Q1	DOMINO'S	DOMINO'S
+170769	rule 48 (sub)	PIZZA HUT 饼底类型未翻译	"PIZZA HUT 14"" Sausage Pizza, Hand-Tossed Crust"	PIZZA HUT 14英寸香肠披萨，Hand-Tossed 饼底	PIZZA HUT 14英寸香肠披萨，手拍饼底	Q1	Q1	PIZZA HUT	PIZZA HUT
+172040	rule 48 (sub)	PIZZA HUT 饼底类型未翻译	"PIZZA HUT 12"" Cheese Pizza, Hand-Tossed Crust"	PIZZA HUT 12英寸奶酪披萨，Hand-Tossed 饼底	PIZZA HUT 12英寸奶酪披萨，手拍饼底	Q1	Q1	PIZZA HUT	PIZZA HUT
+172052	rule 48 (sub)	PIZZA HUT 饼底类型未翻译	"PIZZA HUT 14"" Pepperoni Pizza, Hand-Tossed Crust"	PIZZA HUT 14英寸意式辣香肠披萨，Hand-Tossed 饼底	PIZZA HUT 14英寸意式辣香肠披萨，手拍饼底	Q1	Q1	PIZZA HUT	PIZZA HUT
+172054	rule 48 (sub)	PIZZA HUT 饼底类型未翻译	"PIZZA HUT 14"" Super Supreme Pizza, Hand-Tossed Crust"	PIZZA HUT 14英寸 Super Supreme 披萨，Hand-Tossed 饼底	PIZZA HUT 14英寸 Super Supreme 披萨，手拍饼底	Q1	Q1	PIZZA HUT, Super Supreme	PIZZA HUT, Super Supreme
+173279	rule 48 (sub)	PIZZA HUT 饼底类型未翻译	"PIZZA HUT 12"" Pepperoni Pizza, Hand-Tossed Crust"	PIZZA HUT 12英寸意式辣香肠披萨，Hand-Tossed 饼底	PIZZA HUT 12英寸意式辣香肠披萨，手拍饼底	Q1	Q1	PIZZA HUT	PIZZA HUT
+173281	rule 48 (sub)	PIZZA HUT 饼底类型未翻译	"PIZZA HUT 12"" Super Supreme Pizza, Hand-Tossed Crust"	PIZZA HUT 12英寸 Super Supreme 披萨，Hand-Tossed 饼底	PIZZA HUT 12英寸 Super Supreme 披萨，手拍饼底	Q1	Q1	PIZZA HUT, Super Supreme	PIZZA HUT, Super Supreme
+173290	rule 48 (sub)	PIZZA HUT 饼底类型未翻译	"PIZZA HUT 14"" Cheese Pizza, Hand-Tossed Crust"	PIZZA HUT 14英寸奶酪披萨，Hand-Tossed 饼底	PIZZA HUT 14英寸奶酪披萨，手拍饼底	Q1	Q1	PIZZA HUT	PIZZA HUT
+170350	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Skin and Breading	POPEYES，炸鸡，Mild，皮和面包屑	POPEYES，炸鸡，微辣，皮和面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+170351	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Thigh, meat only, skin and breading removed	POPEYES，炸鸡，Mild，大腿，仅肉，去皮和面包屑	POPEYES，炸鸡，微辣，大腿，仅肉，去皮和面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+170352	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Wing, meat only, skin and breading removed	POPEYES，炸鸡，Mild，鸡翅，仅肉，去皮和面包屑	POPEYES，炸鸡，微辣，鸡翅，仅肉，去皮和面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+170353	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Breast, meat and skin with breading	POPEYES，炸鸡，Mild，鸡胸，肉和皮含面包屑	POPEYES，炸鸡，微辣，鸡胸，肉和皮含面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+170354	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Drumstick, meat and skin with breading	POPEYES，炸鸡，Mild，琵琶腿，肉和皮含面包屑	POPEYES，炸鸡，微辣，琵琶腿，肉和皮含面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+170748	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Breast, meat only, skin and breading removed	POPEYES，炸鸡，Mild，鸡胸，仅肉，去皮和面包屑	POPEYES，炸鸡，微辣，鸡胸，仅肉，去皮和面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+170749	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Drumstick, meat only, skin and breading removed	POPEYES，炸鸡，Mild，琵琶腿，仅肉，去皮和面包屑	POPEYES，炸鸡，微辣，琵琶腿，仅肉，去皮和面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+170750	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Thigh, meat and skin with breading	POPEYES，炸鸡，Mild，大腿，肉和皮含面包屑	POPEYES，炸鸡，微辣，大腿，肉和皮含面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+170751	rule 49 (sub)	辣度等级未翻译	POPEYES, Fried Chicken, Mild, Wing, meat and skin with breading	POPEYES，炸鸡，Mild，鸡翅，肉和皮含面包屑	POPEYES，炸鸡，微辣，鸡翅，肉和皮含面包屑	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+172088	rule 50 (id)	辣度等级未翻译	POPEYES, Mild Chicken Strips, analyzed 2006	POPEYES，Mild 鸡柳，2006年分析	POPEYES，微辣鸡柳，2006年分析	Q1	Q1	POPEYES, Mild	POPEYES, Mild
+171631	rule 51 (sub)	mild 指辣度，全库统一为微辣	Sausage, Italian, pork, mild, raw	香肠，意式，猪肉，温和，生的	香肠，意式，猪肉，微辣，生的	Q1	Q1	italian, mild	italian, mild
+174074	rule 51 (sub)	mild 指辣度，全库统一为微辣	Sauce, enchilada, red, mild, ready to serve	酱汁，墨西哥卷饼酱，红，温和，即食	酱汁，墨西哥卷饼酱，红，微辣，即食	Q1	Q1		
+174586	rule 51 (sub)	mild 指辣度，全库统一为微辣	Sausage, Italian, pork, mild, cooked, pan-fried	香肠，意式，猪肉，温和，熟的，煎的	香肠，意式，猪肉，微辣，熟的，煎的	Q1	Q1		
+174600	rule 51 (sub)	mild 指辣度，全库统一为微辣	Sausage, turkey, breakfast links, mild, raw	香肠，火鸡肉，早餐肠串，温和，生的	香肠，火鸡肉，早餐肠串，微辣，生的	Q1	Q1		
+325658	rule 51 (sub)	mild 指辣度，全库统一为微辣	Sausage, Italian, pork, mild, cooked, pan-fried	香肠，意式，猪肉，温和，熟的，煎的	香肠，意式，猪肉，微辣，熟的，煎的	Q1	Q1		
+325992	rule 51 (sub)	mild 指辣度，全库统一为微辣	Sausage, turkey, breakfast links, mild, raw	香肠，火鸡肉，早餐肠串，温和，生的	香肠，火鸡肉，早餐肠串，微辣，生的	Q1	Q1		
+746780	rule 51 (sub)	mild 指辣度，全库统一为微辣	Sausage, Italian, pork, mild, cooked, pan-fried	香肠，意式，猪肉，温和，熟的，煎的	香肠，意式，猪肉，微辣，熟的，煎的	Q1	Q1		
+746783	rule 51 (sub)	mild 指辣度，全库统一为微辣	Sausage, turkey, breakfast links, mild, raw	香肠，火鸡肉，早餐肠串，温和，生的	香肠，火鸡肉，早餐肠串，微辣，生的	Q1	Q1		
+170342	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Wing, meat only, skin and breading removed	KFC，炸鸡，ORIGINAL RECIPE，鸡翅，仅肉，去皮和面包屑	KFC，炸鸡，原味配方，鸡翅，仅肉，去皮和面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170346	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Thigh, meat and skin with breading	KFC，炸鸡，ORIGINAL RECIPE，大腿，肉和皮含面包屑	KFC，炸鸡，原味配方，大腿，肉和皮含面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170347	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Wing, meat and skin with breading	KFC，炸鸡，ORIGINAL RECIPE，鸡翅，肉和皮含面包屑	KFC，炸鸡，原味配方，鸡翅，肉和皮含面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170738	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Skin and Breading	KFC，炸鸡，ORIGINAL RECIPE，皮和面包屑	KFC，炸鸡，原味配方，皮和面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170739	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Breast, meat only, skin and breading removed	KFC，炸鸡，ORIGINAL RECIPE，鸡胸，仅肉，去皮和面包屑	KFC，炸鸡，原味配方，鸡胸，仅肉，去皮和面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170740	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Drumstick, meat only, skin and breading removed	KFC，炸鸡，ORIGINAL RECIPE，琵琶腿，仅肉，去皮和面包屑	KFC，炸鸡，原味配方，琵琶腿，仅肉，去皮和面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170741	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Thigh, meat only, skin and breading removed	KFC，炸鸡，ORIGINAL RECIPE，大腿，仅肉，去皮和面包屑	KFC，炸鸡，原味配方，大腿，仅肉，去皮和面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170744	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Breast, meat and skin with breading	KFC，炸鸡，ORIGINAL RECIPE，鸡胸，肉和皮含面包屑	KFC，炸鸡，原味配方，鸡胸，肉和皮含面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170745	rule 52 (sub)	KFC 配方名未翻译（库内 167514 已用原味配方）	KFC, Fried Chicken, ORIGINAL RECIPE, Drumstick, meat and skin with breading	KFC，炸鸡，ORIGINAL RECIPE，琵琶腿，肉和皮含面包屑	KFC，炸鸡，原味配方，琵琶腿，肉和皮含面包屑	Q1	Q1	KFC, ORIGINAL RECIPE	KFC, ORIGINAL RECIPE
+170343	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Skin and Breading	KFC，炸鸡，EXTRA CRISPY，皮和面包屑	KFC，炸鸡，特脆，皮和面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+170344	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Breast, meat only, skin and breading removed	KFC，炸鸡，EXTRA CRISPY，鸡胸，仅肉，去皮和面包屑	KFC，炸鸡，特脆，鸡胸，仅肉，去皮和面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+170345	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Drumstick, meat only, skin and breading removed	KFC，炸鸡，EXTRA CRISPY，琵琶腿，仅肉，去皮和面包屑	KFC，炸鸡，特脆，琵琶腿，仅肉，去皮和面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+170348	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Breast, meat and skin with breading	KFC，炸鸡，EXTRA CRISPY，鸡胸，肉和皮含面包屑	KFC，炸鸡，特脆，鸡胸，肉和皮含面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+170349	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Drumstick, meat and skin with breading	KFC，炸鸡，EXTRA CRISPY，琵琶腿，肉和皮含面包屑	KFC，炸鸡，特脆，琵琶腿，肉和皮含面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+170742	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Thigh, meat only, skin and breading removed	KFC，炸鸡，EXTRA CRISPY，大腿，仅肉，去皮和面包屑	KFC，炸鸡，特脆，大腿，仅肉，去皮和面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+170743	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Wing, meat only, skin and breading removed	KFC，炸鸡，EXTRA CRISPY，鸡翅，仅肉，去皮和面包屑	KFC，炸鸡，特脆，鸡翅，仅肉，去皮和面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+170746	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Thigh, meat and skin with breading	KFC，炸鸡，EXTRA CRISPY，大腿，肉和皮含面包屑	KFC，炸鸡，特脆，大腿，肉和皮含面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+170747	rule 53 (sub)	KFC 产品等级未翻译	KFC, Fried Chicken, EXTRA CRISPY, Wing, meat and skin with breading	KFC，炸鸡，EXTRA CRISPY，鸡翅，肉和皮含面包屑	KFC，炸鸡，特脆，鸡翅，肉和皮含面包屑	Q1	Q1	KFC, EXTRA CRISPY	KFC, EXTRA CRISPY
+173714	rule 54 (sub)	channel catfish 中文标准名	Fish, catfish, channel, wild, cooked, dry heat	鱼，鲶鱼，channel，野生，熟的，干热	鱼，鲶鱼，斑点叉尾鮰，野生，熟的，干热	Q1	Q1	channel catfish	channel catfish
+174186	rule 54 (sub)	channel catfish 中文标准名	Fish, catfish, channel, wild, raw	鱼，鲶鱼，channel，野生，生的	鱼，鲶鱼，斑点叉尾鮰，野生，生的	Q2	Q2	channel	channel
+174187	rule 54 (sub)	channel catfish 中文标准名	Fish, catfish, channel, cooked, breaded and fried	鱼，鲶鱼，channel，熟的，裹面包屑油炸的	鱼，鲶鱼，斑点叉尾鮰，熟的，裹面包屑油炸的	Q2	Q2	channel	channel
+175165	rule 54 (sub)	channel catfish 中文标准名	Fish, catfish, channel, farmed, raw	鱼，鲶鱼，channel，养殖，生的	鱼，鲶鱼，斑点叉尾鮰，养殖，生的	Q2	Q2	channel	channel
+175166	rule 54 (sub)	channel catfish 中文标准名	Fish, catfish, channel, farmed, cooked, dry heat	鱼，鲶鱼，channel，养殖，熟的，干热	鱼，鲶鱼，斑点叉尾鮰，养殖，熟的，干热	Q2	Q2	channel	channel
+170767	rule 55 (sub)	饼底类型未翻译	"DOMINO'S 14"" Sausage Pizza, Ultimate Deep Dish Crust"	DOMINO'S 14英寸香肠披萨，Ultimate Deep Dish 饼底	DOMINO'S 14英寸香肠披萨，终极深盘饼底	Q1	Q1	DOMINO'S	DOMINO'S
+172045	rule 55 (sub)	饼底类型未翻译	"DOMINO'S 14"" Pepperoni Pizza, Ultimate Deep Dish Crust"	DOMINO'S 14英寸意式辣香肠披萨，Ultimate Deep Dish 饼底	DOMINO'S 14英寸意式辣香肠披萨，终极深盘饼底	Q1	Q1	DOMINO'S	DOMINO'S
+173283	rule 55 (sub)	饼底类型未翻译	"DOMINO'S 14"" Cheese Pizza, Ultimate Deep Dish Crust"	DOMINO'S 14英寸奶酪披萨，Ultimate Deep Dish 饼底	DOMINO'S 14英寸奶酪披萨，终极深盘饼底	Q1	Q1	DOMINO'S	DOMINO'S
+172050	rule 56 (sub)	饼底类型未翻译	"LITTLE CAESARS 14"" Cheese Pizza, Large Deep Dish Crust"	LITTLE CAESARS 14英寸奶酪披萨，Large Deep Dish 饼底	LITTLE CAESARS 14英寸奶酪披萨，大份深盘饼底	Q1	Q1	LITTLE CAESARS	LITTLE CAESARS
+173288	rule 56 (sub)	饼底类型未翻译	"LITTLE CAESARS 14"" Pepperoni Pizza, Large Deep Dish Crust"	LITTLE CAESARS 14英寸意式辣香肠披萨，Large Deep Dish 饼底	LITTLE CAESARS 14英寸意式辣香肠披萨，大份深盘饼底	Q1	Q1	LITTLE CAESARS	LITTLE CAESARS
+172047	rule 57 (sub)	LITTLE CAESARS 饼型未翻译	"LITTLE CAESARS 14"" Original Round Cheese Pizza, Regular Crust"	LITTLE CAESARS 14英寸 Original Round 奶酪披萨，常规饼底	LITTLE CAESARS 14英寸 经典圆形 奶酪披萨，常规饼底	Q1	Q1	LITTLE CAESARS	LITTLE CAESARS
+172048	rule 57 (sub)	LITTLE CAESARS 饼型未翻译	"LITTLE CAESARS 14"" Original Round Pepperoni Pizza, Regular Crust"	LITTLE CAESARS 14英寸 Original Round 意式辣香肠披萨，常规饼底	LITTLE CAESARS 14英寸 经典圆形 意式辣香肠披萨，常规饼底	Q1	Q1	LITTLE CAESARS	LITTLE CAESARS
+172049	rule 57 (sub)	LITTLE CAESARS 饼型未翻译	"LITTLE CAESARS 14"" Original Round Meat and Vegetable Pizza, Regular Crust"	LITTLE CAESARS 14英寸 Original Round 肉和蔬菜披萨，常规饼底	LITTLE CAESARS 14英寸 经典圆形 肉和蔬菜披萨，常规饼底	Q1	Q1	LITTLE CAESARS	LITTLE CAESARS
+170369	rule 58 (sub)	饼底类型未翻译	"PIZZA HUT 14"" Pepperoni Pizza, THIN 'N CRISPY Crust"	PIZZA HUT 14英寸意式辣香肠披萨，THIN 'N CRISPY 饼底	PIZZA HUT 14英寸意式辣香肠披萨，薄脆饼底	Q1	Q1	PIZZA HUT, THIN 'N CRISPY	PIZZA HUT, THIN 'N CRISPY
+170768	rule 58 (sub)	饼底类型未翻译	"PIZZA HUT 14"" Sausage Pizza, THIN 'N CRISPY Crust"	PIZZA HUT 14英寸香肠披萨，THIN 'N CRISPY 饼底	PIZZA HUT 14英寸香肠披萨，薄脆饼底	Q1	Q1	PIZZA HUT	PIZZA HUT
+172042	rule 58 (sub)	饼底类型未翻译	"PIZZA HUT 12"" Cheese Pizza, THIN 'N CRISPY Crust"	PIZZA HUT 12英寸奶酪披萨，THIN 'N CRISPY 饼底	PIZZA HUT 12英寸奶酪披萨，薄脆饼底	Q1	Q1	PIZZA HUT	PIZZA HUT
+172051	rule 58 (sub)	饼底类型未翻译	"PIZZA HUT 14"" Cheese Pizza, THIN 'N CRISPY Crust"	PIZZA HUT 14英寸奶酪披萨，THIN 'N CRISPY 饼底	PIZZA HUT 14英寸奶酪披萨，薄脆饼底	Q1	Q1	PIZZA HUT	PIZZA HUT
+170370	rule 59 (sub)	饼底类型未翻译	"DOMINO'S 14"" Pepperoni Pizza, Crunchy Thin Crust"	DOMINO'S 14英寸意式辣香肠披萨，Crunchy Thin 饼底	DOMINO'S 14英寸意式辣香肠披萨，脆薄饼底	Q1	Q1	DOMINO'S, Crunchy Thin	DOMINO'S, Crunchy Thin
+170371	rule 59 (sub)	饼底类型未翻译	"DOMINO'S 14"" Sausage Pizza, Crunchy Thin Crust"	DOMINO'S 14英寸香肠披萨，Crunchy Thin 饼底	DOMINO'S 14英寸香肠披萨，脆薄饼底	Q1	Q1	DOMINO'S, Crunchy Thin	DOMINO'S, Crunchy Thin
+172043	rule 59 (sub)	饼底类型未翻译	"DOMINO'S 14"" Cheese Pizza, Crunchy Thin Crust"	DOMINO'S 14英寸奶酪披萨，Crunchy Thin 饼底	DOMINO'S 14英寸奶酪披萨，脆薄饼底	Q1	Q1	DOMINO'S	DOMINO'S
+173922	rule 60 (sub)	与 173926 已有译法统一	Cereals, QUAKER, Weight Control Instant Oatmeal, maple and brown sugar	谷物，QUAKER，Weight Control 速溶燕麦粥，枫糖和红糖	谷物，QUAKER，体重控制 速溶燕麦粥，枫糖和红糖	Q1	Q1	QUAKER, Weight Control	QUAKER, Weight Control
+173923	rule 60 (sub)	与 173926 已有译法统一	Cereals, QUAKER, Weight Control Instant Oatmeal, banana bread	谷物，QUAKER，Weight Control 速溶燕麦粥，香蕉面包	谷物，QUAKER，体重控制 速溶燕麦粥，香蕉面包	Q1	Q1	QUAKER, Weight Control	QUAKER, Weight Control
+173758	rule 61 (sub)	同组 5 条只翻译了 southern，统一	Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw	豇豆，普通（黑眼豆、crowder、southern），成熟种子，生的	豇豆，普通（黑眼豆、crowder、南方），成熟种子，生的	Q2	Q2	cowpeas, crowder	cowpeas, crowder
+173759	rule 61 (sub)	同组 5 条只翻译了 southern，统一	Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt	豇豆，普通（黑眼豆、crowder、southern），成熟种子，熟的，煮的，无盐	豇豆，普通（黑眼豆、crowder、南方），成熟种子，熟的，煮的，无盐	Q2	Q2	cowpeas, crowder	cowpeas, crowder
+173760	rule 61 (sub)	同组 5 条只翻译了 southern，统一	Cowpeas, common (blackeyes, crowder, southern), mature seeds, canned, plain	豇豆，普通（黑眼豆、crowder、southern），成熟种子，罐装，原味	豇豆，普通（黑眼豆、crowder、南方），成熟种子，罐装，原味	Q2	Q2	cowpeas, crowder	cowpeas, crowder
+173761	rule 61 (sub)	同组 5 条只翻译了 southern，统一	Cowpeas, common (blackeyes, crowder, southern), mature seeds, canned with pork	豇豆，普通（黑眼豆、crowder、southern），成熟种子，罐装含猪肉	豇豆，普通（黑眼豆、crowder、南方），成熟种子，罐装含猪肉	Q2	Q2	cowpeas, crowder	cowpeas, crowder
+170453	rule 62 (sub)	土豆做法名未翻译	Potatoes, o'brien, frozen, unprepared	土豆，o'brien，冷冻，未制备	土豆，奥布赖恩，冷冻，未制备	Q2	Q2	o'brien	o'brien
+170454	rule 62 (sub)	土豆做法名未翻译	Potatoes, o'brien, frozen, prepared	土豆，o'brien，冷冻，制备的	土豆，奥布赖恩，冷冻，制备的	Q2	Q2	o'brien	o'brien
+170498	rule 62 (sub)	土豆做法名未翻译	Potatoes, o'brien, home-prepared	土豆，o'brien，家庭自制	土豆，奥布赖恩，家庭自制	Q2	Q2	o'brien	o'brien
+172342	rule 63 (id)	与 172341 统一	Fish oil, menhaden, fully hydrogenated	鱼油，menhaden，完全氢化	鱼油，鲱鱼（menhaden），完全氢化	Q2	Q2	menhaden, hydrogenated	menhaden, hydrogenated
+174241	rule 64 (id)	与 175141 统一	Fish, scup, cooked, dry heat	鱼，scup，熟的，干热	鱼，灰鲷（scup），熟的，干热	Q2	Q2	scup	scup
+174231	rule 65 (id)	与 171951 统一	Fish, butterfish, cooked, dry heat	鱼，butterfish，熟的，干热	鱼，鲳鱼，熟的，干热	Q2	Q2	butterfish	butterfish
+174235	rule 66 (id)	与其余 3 条 lingcod 统一	Fish, lingcod, cooked, dry heat	鱼，lingcod，熟的，干热	鱼，长齿鳕，熟的，干热	Q2	Q2	lingcod	lingcod
+173848	rule 67 (id)	与 175296 统一，并修正多余空格	Game meat, beefalo, composite of cuts, cooked, roasted	野味， beefalo，混合肉块，熟的，烤的	野味，皮弗娄牛（beefalo），混合部位，熟的，烤的	Q2	Q2	beefalo	beefalo
+173762	rule 68 (sub)	有机认证描述词应译出，品牌名保留	Vitasoy USA, Organic Nasoya Extra Firm Tofu	Vitasoy USA，Organic Nasoya 特硬豆腐	Vitasoy USA，有机 Nasoya 特硬豆腐	Q1	Q1	Vitasoy USA, Nasoya	Vitasoy USA, Nasoya
+173763	rule 68 (sub)	有机认证描述词应译出，品牌名保留	Vitasoy USA, Organic Nasoya Firm Tofu	Vitasoy USA，Organic Nasoya 硬豆腐	Vitasoy USA，有机 Nasoya 硬豆腐	Q1	Q1	Vitasoy USA, Nasoya	Vitasoy USA, Nasoya
+173764	rule 68 (sub)	有机认证描述词应译出，品牌名保留	Vitasoy USA, Organic Nasoya Silken Tofu	Vitasoy USA，Organic Nasoya 嫩豆腐	Vitasoy USA，有机 Nasoya 嫩豆腐	Q1	Q1	Vitasoy USA, Nasoya	Vitasoy USA, Nasoya
+173783	rule 68 (sub)	有机认证描述词应译出，品牌名保留	Vitasoy USA Organic Nasoya, Soft Tofu	Vitasoy USA Organic Nasoya，软豆腐	Vitasoy USA 有机 Nasoya，软豆腐	Q1	Q1	Vitasoy USA, Nasoya	Vitasoy USA, Nasoya
+173785	rule 68 (sub)	有机认证描述词应译出，品牌名保留	Vitasoy USA Organic Nasoya, Tofu Plus Extra Firm	Vitasoy USA Organic Nasoya，Tofu Plus 特硬	Vitasoy USA 有机 Nasoya，Tofu Plus 特硬	Q1	Q1	Vitasoy USA, Nasoya, Tofu Plus	Vitasoy USA, Nasoya, Tofu Plus
+174297	rule 68 (sub)	有机认证描述词应译出，品牌名保留	Vitasoy USA, Organic Nasoya Super Firm Cubed Tofu	Vitasoy USA，Organic Nasoya 特硬方块豆腐	Vitasoy USA，有机 Nasoya 特硬方块豆腐	Q1	Q1	Vitasoy USA, Organic Nasoya Super Firm Cubed Tofu	Vitasoy USA, Organic Nasoya Super Firm Cubed Tofu
+175233	rule 68 (sub)	有机认证描述词应译出，品牌名保留	Vitasoy USA Organic Nasoya, Tofu Plus Firm	Vitasoy USA Organic Nasoya，Tofu Plus 硬	Vitasoy USA 有机 Nasoya，Tofu Plus 硬	Q1	Q1	Vitasoy USA Organic Nasoya, Tofu Plus	Vitasoy USA Organic Nasoya, Tofu Plus
+175234	rule 68 (sub)	有机认证描述词应译出，品牌名保留	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus Super Firm	Vitasoy USA Organic Nasoya Sprouted，Tofu Plus 特硬	Vitasoy USA 有机 Nasoya Sprouted，Tofu Plus 特硬	Q1	Q1	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus
+175212	rule 69 (sub)	同上	Vitasoy USA, Vitasoy Organic Creamy Original Soymilk	Vitasoy USA，Vitasoy Organic Creamy 原味豆浆	Vitasoy USA，Vitasoy 有机浓滑 原味豆浆	Q1	Q1	Vitasoy USA	Vitasoy USA
+175213	rule 70 (sub)	同上	Vitasoy USA, Vitasoy Organic Classic Original Soymilk	Vitasoy USA，Vitasoy Organic Classic 原味豆浆	Vitasoy USA，Vitasoy 有机经典 原味豆浆	Q1	Q1	Vitasoy USA	Vitasoy USA
+175234	rule 71 (sub)	sprouted 未翻译	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus Super Firm	Vitasoy USA 有机 Nasoya Sprouted，Tofu Plus 特硬	Vitasoy USA 有机 Nasoya 发芽，Tofu Plus 特硬	Q1	Q1	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus
+173785	rule 72 (sub)	补上品类词，与同厂 4 条一致	Vitasoy USA Organic Nasoya, Tofu Plus Extra Firm	Vitasoy USA 有机 Nasoya，Tofu Plus 特硬	Vitasoy USA 有机 Nasoya，Tofu Plus 特硬豆腐	Q1	Q1	Vitasoy USA, Nasoya, Tofu Plus	Vitasoy USA, Nasoya, Tofu Plus
+175234	rule 72 (sub)	补上品类词，与同厂 4 条一致	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus Super Firm	Vitasoy USA 有机 Nasoya 发芽，Tofu Plus 特硬	Vitasoy USA 有机 Nasoya 发芽，Tofu Plus 特硬豆腐	Q1	Q1	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus	Vitasoy USA Organic Nasoya Sprouted, Tofu Plus
+175233	rule 73 (sub)	补上品类词，与同厂 4 条一致	Vitasoy USA Organic Nasoya, Tofu Plus Firm	Vitasoy USA 有机 Nasoya，Tofu Plus 硬	Vitasoy USA 有机 Nasoya，Tofu Plus 硬豆腐	Q1	Q1	Vitasoy USA Organic Nasoya, Tofu Plus	Vitasoy USA Organic Nasoya, Tofu Plus
+173165	rule 74 (id)	多出一个连字符且口味名未翻译	Beverages, THE COCA-COLA COMPANY, NOS energy drink, Original, grape, loaded cherry, charged citrus, fortified with vitamins B6 and B12	饮料，THE COCA-COLA COMPANY，NOS 能量饮料，原味、葡萄、-loaded cherry、charged citrus，强化维生素B6和B12	饮料，THE COCA-COLA COMPANY，NOS 能量饮料，原味、葡萄、浓郁樱桃、劲爽柑橘，强化维生素B6和B12	Q1	Q1	THE COCA-COLA COMPANY, NOS	THE COCA-COLA COMPANY, NOS
+168834	rule 75 (id)	多余空格且 genuine 未翻译	Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup	糖浆，巧克力，HERSHEY'S  genuine 巧克力味淡糖浆	糖浆，巧克力，HERSHEY'S 纯正巧克力味淡糖浆	Q2	Q2	HERSHEY'S, Lite	HERSHEY'S, Lite

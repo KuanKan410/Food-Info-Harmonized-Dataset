@@ -18,29 +18,29 @@ food_id	food_name_zh	quality_grade	note
 172029	快餐，比司吉，含鸡蛋、奶酪和培根	Q1	biscuit
 172030	快餐，比司吉，含火腿	Q1	biscuit
 172031	快餐，比司吉，含香肠	Q1	biscuit
-172032	快餐，英式玛芬，含奶酪和香肠	Q1	english muffin
-172033	快餐，英式玛芬，含鸡蛋、奶酪和加拿大培根	Q1	english muffin
-172034	快餐，英式玛芬，含鸡蛋、奶酪和香肠	Q1	english muffin
+172032	快餐，英式松饼，含奶酪和香肠	Q1	english muffin
+172033	快餐，英式松饼，含鸡蛋、奶酪和加拿大培根	Q1	english muffin
+172034	快餐，英式松饼，含鸡蛋、奶酪和香肠	Q1	english muffin
 172035	快餐，法式吐司条	Q1	french toast sticks
 172036	快餐，圣代，草莓	Q1	sundae
 172037	快餐，虾，裹面包屑和炸的	Q1	
 172038	快餐，卷饼，含豆类	Q1	burrito
 172039	快餐，卷饼，含豆类和奶酪	Q1	burrito
-172040	PIZZA HUT 12英寸奶酪披萨，Hand-Tossed 饼底	Q1	PIZZA HUT
+172040	PIZZA HUT 12英寸奶酪披萨，手拍饼底	Q1	PIZZA HUT
 172041	PIZZA HUT 12英寸奶酪披萨，Pan 饼底	Q1	PIZZA HUT
-172042	PIZZA HUT 12英寸奶酪披萨，THIN 'N CRISPY 饼底	Q1	PIZZA HUT
-172043	DOMINO'S 14英寸奶酪披萨，Crunchy Thin 饼底	Q1	DOMINO'S
-172044	DOMINO'S 14英寸意式辣香肠披萨，Classic Hand-Tossed 饼底	Q1	DOMINO'S
-172045	DOMINO'S 14英寸意式辣香肠披萨，Ultimate Deep Dish 饼底	Q1	DOMINO'S
-172046	DOMINO'S 14英寸 EXTRAVAGANZZA FEAST 披萨，Classic Hand-Tossed 饼底	Q1	DOMINO'S, EXTRAVAGANZZA FEAST
-172047	LITTLE CAESARS 14英寸 Original Round 奶酪披萨，常规饼底	Q1	LITTLE CAESARS
-172048	LITTLE CAESARS 14英寸 Original Round 意式辣香肠披萨，常规饼底	Q1	LITTLE CAESARS
-172049	LITTLE CAESARS 14英寸 Original Round 肉和蔬菜披萨，常规饼底	Q1	LITTLE CAESARS
-172050	LITTLE CAESARS 14英寸奶酪披萨，Large Deep Dish 饼底	Q1	LITTLE CAESARS
-172051	PIZZA HUT 14英寸奶酪披萨，THIN 'N CRISPY 饼底	Q1	PIZZA HUT
-172052	PIZZA HUT 14英寸意式辣香肠披萨，Hand-Tossed 饼底	Q1	PIZZA HUT
+172042	PIZZA HUT 12英寸奶酪披萨，薄脆饼底	Q1	PIZZA HUT
+172043	DOMINO'S 14英寸奶酪披萨，脆薄饼底	Q1	DOMINO'S
+172044	DOMINO'S 14英寸意式辣香肠披萨，经典手拍饼底	Q1	DOMINO'S
+172045	DOMINO'S 14英寸意式辣香肠披萨，终极深盘饼底	Q1	DOMINO'S
+172046	DOMINO'S 14英寸 EXTRAVAGANZZA FEAST 披萨，经典手拍饼底	Q1	DOMINO'S, EXTRAVAGANZZA FEAST
+172047	LITTLE CAESARS 14英寸 经典圆形 奶酪披萨，常规饼底	Q1	LITTLE CAESARS
+172048	LITTLE CAESARS 14英寸 经典圆形 意式辣香肠披萨，常规饼底	Q1	LITTLE CAESARS
+172049	LITTLE CAESARS 14英寸 经典圆形 肉和蔬菜披萨，常规饼底	Q1	LITTLE CAESARS
+172050	LITTLE CAESARS 14英寸奶酪披萨，大份深盘饼底	Q1	LITTLE CAESARS
+172051	PIZZA HUT 14英寸奶酪披萨，薄脆饼底	Q1	PIZZA HUT
+172052	PIZZA HUT 14英寸意式辣香肠披萨，手拍饼底	Q1	PIZZA HUT
 172053	PIZZA HUT 14英寸意式辣香肠披萨，Pan 饼底	Q1	PIZZA HUT
-172054	PIZZA HUT 14英寸 Super Supreme 披萨，Hand-Tossed 饼底	Q1	PIZZA HUT, Super Supreme
+172054	PIZZA HUT 14英寸 Super Supreme 披萨，手拍饼底	Q1	PIZZA HUT, Super Supreme
 172055	快餐，披萨连锁，14英寸披萨，肉和蔬菜浇头，常规饼底	Q1	
 172056	快餐，烤饼三明治，含鸡蛋、奶酪和香肠	Q1	griddle cake
 172057	快餐，烤饼三明治，含香肠	Q1	griddle cake
@@ -74,7 +74,7 @@ food_id	food_name_zh	quality_grade	note
 172085	清淡冰淇淋，软质冰淇淋，混合饼干碎	Q1	light, soft serve
 172086	POPEYES，比司吉	Q1	POPEYES, biscuit
 172087	POPEYES，卷心菜沙拉	Q1	POPEYES
-172088	POPEYES，Mild 鸡柳，2006年分析	Q1	POPEYES, Mild
+172088	POPEYES，微辣鸡柳，2006年分析	Q1	POPEYES, Mild
 172089	意大利面配肉酱，冷冻主菜	Q1	entree
 172090	牛肉通心粉配番茄酱，冷冻主菜，低脂	Q1	entree
 172091	意面配切片法兰克福香肠和番茄酱，罐装主菜	Q1	franks, entree
@@ -230,14 +230,14 @@ food_id	food_name_zh	quality_grade	note
 172241	醋，香脂	Q1	balsamic
 172242	调味料混合物，干，sazon，芫荽和胭脂树	Q2	sazon, annatto
 172243	调味料混合物，干，塔可，原味	Q1	taco
-172244	婴儿食品，肉，牛肉，Junior	Q1	junior
+172244	婴儿食品，肉，牛肉，较大婴儿	Q1	junior
 172245	婴儿食品，肉，小牛肉，过滤的	Q1	veal
 172246	婴儿食品，肉，猪肉，过滤的	Q1	pork
 172247	婴儿食品，肉，火腿，过滤的	Q1	ham
-172248	婴儿食品，肉，鸡肉，Junior	Q1	junior
-172249	婴儿食品，肉，鸡肉条，Junior	Q1	junior
+172248	婴儿食品，肉，鸡肉，较大婴儿	Q1	junior
+172249	婴儿食品，肉，鸡肉条，较大婴儿	Q1	junior
 172250	婴儿食品，肉，火鸡肉，过滤的	Q1	turkey
-172251	婴儿食品，肉，火鸡肉，Junior	Q1	turkey, junior
+172251	婴儿食品，肉，火鸡肉，较大婴儿	Q1	turkey, junior
 172252	婴儿食品，手指零食，GERBER，GRADUATES，PUFFS，苹果和肉桂	Q1	GERBER, GRADUATES, PUFFS
 172253	婴儿食品，水，瓶装，GERBER，未添加氟	Q1	GERBER
 172254	婴儿食品，GERBER，3rd Foods，苹果、芒果和猕猴桃	Q1	GERBER, 3rd Foods
@@ -248,33 +248,33 @@ food_id	food_name_zh	quality_grade	note
 172259	婴儿食品，通心粉奶酪，幼儿	Q1	macaroni and cheese
 172260	婴儿食品，晚餐，牛肉和米饭，幼儿	Q1	
 172261	婴儿食品，晚餐，牛肉配蔬菜	Q1	
-172262	婴儿食品，晚餐，蔬菜和羊肉，Junior	Q1	lamb, junior
+172262	婴儿食品，晚餐，蔬菜和羊肉，较大婴儿	Q1	lamb, junior
 172263	婴儿食品，晚餐，鸡肉面，过滤的	Q1	chicken noodle
-172264	婴儿食品，晚餐，鸡肉面，Junior	Q1	chicken noodle, junior
-172265	婴儿食品，晚餐，蔬菜、面条和鸡肉，Junior	Q1	junior
+172264	婴儿食品，晚餐，鸡肉面，较大婴儿	Q1	chicken noodle, junior
+172265	婴儿食品，晚餐，蔬菜、面条和鸡肉，较大婴儿	Q1	junior
 172266	婴儿食品，晚餐，意面配蔬菜	Q1	pasta
 172267	婴儿食品，晚餐，蔬菜和面条及火鸡肉，过滤的	Q1	turkey
-172268	婴儿食品，晚餐，蔬菜和面条及火鸡肉，Junior	Q1	turkey, junior
+172268	婴儿食品，晚餐，蔬菜和面条及火鸡肉，较大婴儿	Q1	turkey, junior
 172269	婴儿食品，晚餐，火鸡肉和米饭，过滤的	Q1	turkey
-172270	婴儿食品，晚餐，通心粉奶酪，Junior	Q1	junior
+172270	婴儿食品，晚餐，通心粉奶酪，较大婴儿	Q1	junior
 172271	婴儿食品，蔬菜，青豆，过滤的	Q1	green beans
-172272	婴儿食品，蔬菜，青豆，Junior	Q1	green beans, junior
+172272	婴儿食品，蔬菜，青豆，较大婴儿	Q1	green beans, junior
 172273	婴儿食品，青豆，丁，幼儿	Q1	dices
 172274	婴儿食品，蔬菜，南瓜，过滤的	Q1	squash
-172275	婴儿食品，蔬菜，南瓜，Junior	Q1	squash, junior
+172275	婴儿食品，蔬菜，南瓜，较大婴儿	Q1	squash, junior
 172276	婴儿食品，蔬菜，红薯，过滤的	Q1	sweet potatoes
-172277	婴儿食品，蔬菜，红薯，Junior	Q1	sweet potatoes, junior
-172278	婴儿食品，水果，苹果酱，Junior	Q1	applesauce, junior
+172277	婴儿食品，蔬菜，红薯，较大婴儿	Q1	sweet potatoes, junior
+172278	婴儿食品，水果，苹果酱，较大婴儿	Q1	applesauce, junior
 172279	婴儿食品，水果，杏配木薯粉，过滤的	Q1	tapioca
 172280	婴儿食品，蔬菜，玉米，奶油状，过滤的	Q1	creamed
-172281	婴儿食品，晚餐，混合蔬菜，Junior	Q1	junior
-172282	婴儿食品，水果，香蕉配木薯粉，Junior	Q1	tapioca, junior
-172283	婴儿食品，蔬菜，什锦蔬菜 Junior	Q1	junior
+172281	婴儿食品，晚餐，混合蔬菜，较大婴儿	Q1	junior
+172282	婴儿食品，水果，香蕉配木薯粉，较大婴儿	Q1	tapioca, junior
+172283	婴儿食品，蔬菜，什锦蔬菜，较大婴儿	Q1	junior
 172284	婴儿食品，蔬菜，田园蔬菜，过滤的	Q1	garden vegetable
 172285	婴儿食品，李子、香蕉和米饭，过滤的	Q1	plums
 172286	婴儿食品，晚餐，火鸡肉、米饭和蔬菜，幼儿	Q1	turkey
 172287	婴儿食品，晚餐，苹果和鸡肉，过滤的	Q1	apples
-172288	婴儿食品，晚餐，西兰花和鸡肉，Junior	Q1	broccoli, junior
+172288	婴儿食品，晚餐，西兰花和鸡肉，较大婴儿	Q1	broccoli, junior
 172289	婴儿配方食品，MEAD JOHNSON，Enfamil Premature High Protein 24卡路里，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ARA, DHA
 172290	婴儿配方食品，MEAD JOHNSON，Enfamil Premature 30卡路里，即饮，含ARA和DHA	Q1	MEAD JOHNSON, ARA, DHA
 172291	婴儿配方食品，MEAD JOHNSON，Enfamil for Supplementing，粉状，含ARA和DHA，未复原	Q1	MEAD JOHNSON, ARA, DHA
@@ -328,7 +328,7 @@ food_id	food_name_zh	quality_grade	note
 172339	类人造黄油，人造黄油-黄油混合物，大豆油和黄油	Q1	
 172340	鱼油，鲱鱼	Q1	herring
 172341	鱼油，鲱鱼（menhaden）	Q2	menhaden
-172342	鱼油，menhaden，完全氢化	Q2	menhaden, hydrogenated
+172342	鱼油，鲱鱼（menhaden），完全氢化	Q2	menhaden, hydrogenated
 172343	鱼油，三文鱼	Q1	salmon
 172344	黄油，清淡，棒状，无盐	Q1	light
 172345	动物脂肪，培根油脂	Q1	bacon grease
@@ -359,39 +359,39 @@ food_id	food_name_zh	quality_grade	note
 172370	油，植物油，大豆，精炼	Q1	refined
 172371	类人造黄油涂抹酱，SMART BALANCE 常规黄油味涂抹酱含亚麻油	Q1	SMART BALANCE
 172372	类人造黄油涂抹酱，SMART BALANCE 清淡黄油味涂抹酱	Q1	SMART BALANCE, light
-172373	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，生的	Q1	drumstick
-172374	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，炸的，面糊	Q1	drumstick, batter
-172375	鸡肉，肉鸡或炸鸡，琵琶腿，仅肉，熟的，炸的	Q1	drumstick
-172376	鸡肉，肉鸡或炸鸡，深色肉，琵琶腿，仅肉，熟的，烤的	Q1	drumstick, dark meat
-172377	鸡肉，肉鸡或炸鸡，琵琶腿，仅肉，熟的，炖的	Q1	drumstick
-172378	鸡肉，肉鸡或炸鸡，腿，肉和皮，生的	Q1	leg
-172379	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，炸的	Q1	leg
-172380	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，烤的	Q1	leg
-172381	鸡肉，肉鸡或炸鸡，腿，仅肉，熟的，炖的	Q1	leg
-172382	鸡肉，肉鸡或炸鸡，脖子，肉和皮，生的	Q1	neck
-172383	鸡肉，肉鸡或炸鸡，脖子，仅肉，熟的，炸的	Q1	neck
-172384	鸡肉，肉鸡或炸鸡，脖子，仅肉，熟的，炖的	Q1	neck
-172385	鸡肉，肉鸡或炸鸡，大腿，肉和皮，生的	Q1	thigh
-172386	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，炸的，面糊	Q1	thigh, batter
-172387	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，炸的	Q1	thigh
-172388	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，烤的	Q1	thigh
-172389	鸡肉，肉鸡或炸鸡，大腿，仅肉，熟的，炖的	Q1	thigh
-172390	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，生的	Q1	wing
-172391	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，炸的	Q1	wing
-172392	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，烤的	Q1	wing
-172393	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，熟的，炖的	Q1	wing
-172394	鸡肉，烤鸡，肉和皮及内脏和脖子，生的	Q1	roasting, giblets
-172395	鸡肉，烤鸡，仅肉，熟的，烤的	Q1	roasting
-172396	鸡肉，烤鸡，内脏，生的	Q1	roasting, giblets
-172397	鸡肉，烤鸡，内脏，熟的，炖的	Q1	roasting, giblets
-172398	鸡肉，烤鸡，白肉，仅肉，生的	Q1	roasting, light meat
-172399	鸡肉，炖鸡，肉和皮，及内脏和脖子，熟的，炖的	Q1	stewing, giblets
-172400	鸡肉，炖鸡，肉和皮，生的	Q1	stewing
-172401	鸡肉，炖鸡，肉和皮，熟的，炖的	Q1	stewing
-172402	鸡肉，炖鸡，仅肉，生的	Q1	stewing
-172403	鸡肉，炖鸡，仅肉，熟的，炖的	Q1	stewing
-172404	鸡肉，炖鸡，深色肉，仅肉，生的	Q1	stewing, dark meat
-172405	鸡肉，炖鸡，深色肉，仅肉，熟的，炖的	Q1	stewing, dark meat
+172373	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，生的	Q1	drumstick
+172374	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，熟的，炸的，面糊	Q1	drumstick, batter
+172375	鸡肉，肉鸡或炸用仔鸡，琵琶腿，仅肉，熟的，炸的	Q1	drumstick
+172376	鸡肉，肉鸡或炸用仔鸡，深色肉，琵琶腿，仅肉，熟的，烤的	Q1	drumstick, dark meat
+172377	鸡肉，肉鸡或炸用仔鸡，琵琶腿，仅肉，熟的，炖的	Q1	drumstick
+172378	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，生的	Q1	leg
+172379	鸡肉，肉鸡或炸用仔鸡，腿，仅肉，熟的，炸的	Q1	leg
+172380	鸡肉，肉鸡或炸用仔鸡，腿，仅肉，熟的，烤的	Q1	leg
+172381	鸡肉，肉鸡或炸用仔鸡，腿，仅肉，熟的，炖的	Q1	leg
+172382	鸡肉，肉鸡或炸用仔鸡，脖子，肉和皮，生的	Q1	neck
+172383	鸡肉，肉鸡或炸用仔鸡，脖子，仅肉，熟的，炸的	Q1	neck
+172384	鸡肉，肉鸡或炸用仔鸡，脖子，仅肉，熟的，炖的	Q1	neck
+172385	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，生的	Q1	thigh
+172386	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，熟的，炸的，面糊	Q1	thigh, batter
+172387	鸡肉，肉鸡或炸用仔鸡，大腿，仅肉，熟的，炸的	Q1	thigh
+172388	鸡肉，肉鸡或炸用仔鸡，大腿，仅肉，熟的，烤的	Q1	thigh
+172389	鸡肉，肉鸡或炸用仔鸡，大腿，仅肉，熟的，炖的	Q1	thigh
+172390	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，生的	Q1	wing
+172391	鸡肉，肉鸡或炸用仔鸡，鸡翅，仅肉，熟的，炸的	Q1	wing
+172392	鸡肉，肉鸡或炸用仔鸡，鸡翅，仅肉，熟的，烤的	Q1	wing
+172393	鸡肉，肉鸡或炸用仔鸡，鸡翅，仅肉，熟的，炖的	Q1	wing
+172394	鸡肉，烤用鸡，肉和皮及内脏和脖子，生的	Q1	roasting, giblets
+172395	鸡肉，烤用鸡，仅肉，熟的，烤的	Q1	roasting
+172396	鸡肉，烤用鸡，内脏，生的	Q1	roasting, giblets
+172397	鸡肉，烤用鸡，内脏，熟的，炖的	Q1	roasting, giblets
+172398	鸡肉，烤用鸡，白肉，仅肉，生的	Q1	roasting, light meat
+172399	鸡肉，炖用鸡，肉和皮，及内脏和脖子，熟的，炖的	Q1	stewing, giblets
+172400	鸡肉，炖用鸡，肉和皮，生的	Q1	stewing
+172401	鸡肉，炖用鸡，肉和皮，熟的，炖的	Q1	stewing
+172402	鸡肉，炖用鸡，仅肉，生的	Q1	stewing
+172403	鸡肉，炖用鸡，仅肉，熟的，炖的	Q1	stewing
+172404	鸡肉，炖用鸡，深色肉，仅肉，生的	Q1	stewing, dark meat
+172405	鸡肉，炖用鸡，深色肉，仅肉，熟的，炖的	Q1	stewing, dark meat
 172406	鸡肉，阉鸡，肉和皮及内脏和脖子，生的	Q2	capons, giblets
 172407	鸡肉，阉鸡，肉和皮及内脏和脖子，熟的，烤的	Q2	capons, giblets
 172408	鸭，家养，肉和皮，生的	Q1	duck

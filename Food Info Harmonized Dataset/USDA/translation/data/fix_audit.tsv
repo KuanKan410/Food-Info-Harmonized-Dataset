@@ -1,0 +1,76 @@
+mode	food_id	en_filter	zh_old	zh_new	grade	note	reason
+sub			肉鸡或炸鸡	肉鸡或炸用仔鸡	keep	keep	broilers or fryers 误作「炸鸡」（成品菜名），应为炸鸡用仔鸡
+sub			烤用或炸用鸡	肉鸡或炸用仔鸡	keep	keep	同一英文术语的跨块异译，统一为肉鸡或炸用仔鸡
+sub		chicken, roasting	烤鸡	烤用鸡	keep	keep	Chicken, roasting 是适合烤的鸡，不是烤鸡成品
+sub		chicken, stewing	炖鸡	炖用鸡	keep	keep	Chicken, stewing 是适合炖的鸡，不是炖鸡成品
+id	171095		炸烤鸡	炸烤两用火鸡	keep	keep	Turkey, fryer-roasters = 炸烤两用火鸡
+id	167761		释迦果，生的	刺果番荔枝，生的	keep	keep	Soursop = 刺果番荔枝，非释迦果
+id	2709350		释迦果，汁	刺果番荔枝，汁	keep	keep	Soursop = 刺果番荔枝，非释迦果
+id	168196		番荔枝汁，罐装	刺果番荔枝汁，罐装	keep	keep	Guanabana = 刺果番荔枝
+id	171725		释迦果，（bullock's-heart），生的	牛心番荔枝，（bullock's-heart），生的	keep	keep	Custard-apple/bullock's-heart = 牛心番荔枝
+id	173953		番荔枝，生的	毛叶番荔枝，生的	keep	keep	Cherimoya = 毛叶番荔枝，与释迦果区分
+sub		pork	（牛排）	（猪排）	keep	keep	猪肉 steaks 误作牛排
+id	167874		火腿，牛排	火腿，火腿排	keep	keep	ham steak = 火腿排，非牛排
+id	167791		角瓜（Kiwano）	火参果（Kiwano）	keep	keep	Horned melon = 火参果，角瓜是西葫芦
+id	168150		爪哇李，（嘉宝果），生的	爪哇蒲桃，（嘉宝果），生的	keep	keep	Java plum = 爪哇蒲桃（Syzygium cumini）
+id	169237		犹太耳，（pepeao），生的	木耳，（pepeao），生的	keep	keep	Jew's ear = 木耳，直译「犹太耳」不成词
+sub		squash, summer, scallop	扇贝	扇贝形	keep	keep	scallop squash = 扇贝形西葫芦，非贝类
+id	170007		洋葱，韭葱式，生的	葱，威尔士葱，生的	keep	keep	Welsh onion = 葱（Allium fistulosum），非洋葱或韭葱
+id	170274		NSF	未进一步说明	keep	keep	源数据 NFS 误写为 NSF 且未翻译，与全库 NFS 统一
+id	170590		坚果，巴西坚果（pilinuts），干的	坚果，披利果，干的	keep	keep	Pili nut ≠ 巴西坚果
+id	170687		全米	全粒	keep	keep	whole-groat = 全粒，「全米」不成词
+id	2706127		火鸡肉，鸡颈	火鸡肉，颈	keep	keep	Turkey, neck 不应出现「鸡」
+sub		long rice noodles	长米粉	长粉	keep	keep	绿豆制长粉不含米，「米粉」与原料矛盾
+sub		turnover or	口袋	口袋饼	keep	keep	hot pocket 类需带「饼」才指食品
+id	2709818		黄瓜蔬菜南蛮渍	黄瓜与蔬菜南蛮渍	keep	keep	Cucumber and vegetable 漏译连接词
+sub		string bean	刀豆	豆角	keep	keep	string beans = 豆角/四季豆，非刀豆（Canavalia）
+sub		cabbage, chinese	卷心菜，中式	大白菜，中式	keep	keep	Chinese cabbage ≠ 卷心菜
+sub		cornish game hen	康尼什斗鸡	科尼什童子鸡	keep	keep	Cornish game hen = 童子鸡，「斗鸡」错种
+sub		egg roll	蛋卷	春卷	keep	keep	egg roll = 春卷；蛋卷留给 omelet 类，避免与本库 119 条煎蛋卷混淆
+sub		watercress	水田芥	西洋菜	keep	keep	watercress 全库统一为常用名西洋菜
+sub		cress, garden	水田芥	豆瓣菜	keep	keep	garden cress 与 cress 归入豆瓣菜家族，避免误作 watercress
+id	171957		黄鳍棘鲷	石首鱼	keep	keep	croaker = 石首鱼科，黄鳍棘鲷是鲷科
+sub		fish, whiting	鳕鱼（whiting）	牙鳕	keep	keep	whiting 全库统一为牙鳕（7 条已有译法）
+id	174999		油炸玉米饼，按配方制备	玉米面炸丸子，按配方制备	keep	keep	hush puppies = 玉米面炸丸子，非玉米饼
+sub			英式玛芬	英式松饼	keep	keep	English muffin 全库统一为英式松饼（27 条主导译法）
+id	167698		棕色即食	烤至棕黄即食	keep	keep	brown and serve 统一已有译法
+id	2705706		奶酪，砖型	奶酪，砖形奶酪（Brick）	keep	keep	Cheese, brick 与 172176 统一
+sub		pak-choi	大白菜（pak-choi）	小白菜（pak-choi）	keep	keep	pak-choi = 小白菜，与大白菜（pe-tsai）区分
+id	171919		86度	86标准酒度	keep	keep	proof 统一为标准酒度，「度」易与温度/浓度混淆
+id	171920		90度	90标准酒度	keep	keep	proof 统一为标准酒度，「度」易与温度/浓度混淆
+id	173168		72度	72标准酒度	keep	keep	proof 统一为标准酒度，「度」易与温度/浓度混淆
+id	173663		94度	94标准酒度	keep	keep	proof 统一为标准酒度，「度」易与温度/浓度混淆
+id	173664		100度	100标准酒度	keep	keep	proof 统一为标准酒度，「度」易与温度/浓度混淆
+id	173665		63度	63标准酒度	keep	keep	proof 统一为标准酒度，「度」易与温度/浓度混淆
+sub		junior	Junior	较大婴儿	keep	keep	婴儿食品阶段 junior 未翻译（库内 strained=过滤的、toddler=幼儿）
+id	172283		什锦蔬菜 较大婴儿	什锦蔬菜，较大婴儿	keep	keep	同上，并修正段间缺少分隔符
+sub		denver cut	Denver Cut	丹佛切块	keep	keep	部位名未翻译
+sub		hand-tossed	Classic Hand-Tossed 饼底	经典手拍饼底	keep	keep	DOMINO'S 饼底类型未翻译
+sub		hand-tossed	Hand-Tossed 饼底	手拍饼底	keep	keep	PIZZA HUT 饼底类型未翻译
+sub		popeyes	，Mild，	，微辣，	keep	keep	辣度等级未翻译
+id	172088		Mild 鸡柳	微辣鸡柳	keep	keep	辣度等级未翻译
+sub		mild	温和	微辣	keep	keep	mild 指辣度，全库统一为微辣
+sub		original recipe	ORIGINAL RECIPE	原味配方	keep	keep	KFC 配方名未翻译（库内 167514 已用原味配方）
+sub		extra crispy	EXTRA CRISPY	特脆	keep	keep	KFC 产品等级未翻译
+sub		catfish, channel	channel	斑点叉尾鮰	keep	keep	channel catfish 中文标准名
+sub		ultimate deep dish	Ultimate Deep Dish 饼底	终极深盘饼底	keep	keep	饼底类型未翻译
+sub		large deep dish	Large Deep Dish 饼底	大份深盘饼底	keep	keep	饼底类型未翻译
+sub		original round	Original Round	经典圆形	keep	keep	LITTLE CAESARS 饼型未翻译
+sub		thin 'n crispy	THIN 'N CRISPY 饼底	薄脆饼底	keep	keep	饼底类型未翻译
+sub		crunchy thin	Crunchy Thin 饼底	脆薄饼底	keep	keep	饼底类型未翻译
+sub		weight control	Weight Control	体重控制	keep	keep	与 173926 已有译法统一
+sub		cowpeas, common	、southern）	、南方）	keep	keep	同组 5 条只翻译了 southern，统一
+sub		o'brien	o'brien	奥布赖恩	keep	keep	土豆做法名未翻译
+id	172342		menhaden	鲱鱼（menhaden）	keep	keep	与 172341 统一
+id	174241		鱼，scup，熟的，干热	鱼，灰鲷（scup），熟的，干热	keep	keep	与 175141 统一
+id	174231		鱼，butterfish，熟的，干热	鱼，鲳鱼，熟的，干热	keep	keep	与 171951 统一
+id	174235		鱼，lingcod，熟的，干热	鱼，长齿鳕，熟的，干热	keep	keep	与其余 3 条 lingcod 统一
+id	173848			野味，皮弗娄牛（beefalo），混合部位，熟的，烤的	keep	keep	与 175296 统一，并修正多余空格
+sub		vitasoy	Organic Nasoya	有机 Nasoya	keep	keep	有机认证描述词应译出，品牌名保留
+sub		vitasoy	Vitasoy Organic Creamy	Vitasoy 有机浓滑	keep	keep	同上
+sub		vitasoy	Vitasoy Organic Classic	Vitasoy 有机经典	keep	keep	同上
+sub		vitasoy	Nasoya Sprouted	Nasoya 发芽	keep	keep	sprouted 未翻译
+sub		vitasoy	Tofu Plus 特硬	Tofu Plus 特硬豆腐	keep	keep	补上品类词，与同厂 4 条一致
+sub		vitasoy	Tofu Plus 硬	Tofu Plus 硬豆腐	keep	keep	补上品类词，与同厂 4 条一致
+id	173165		、-loaded cherry、charged citrus	、浓郁樱桃、劲爽柑橘	keep	keep	多出一个连字符且口味名未翻译
+id	168834		HERSHEY'S  genuine 巧克力味淡糖浆	HERSHEY'S 纯正巧克力味淡糖浆	keep	keep	多余空格且 genuine 未翻译

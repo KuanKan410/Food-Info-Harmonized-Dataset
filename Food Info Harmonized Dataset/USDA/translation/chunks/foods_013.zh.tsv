@@ -1,8 +1,8 @@
 food_id	food_name_zh	quality_grade	note
-173513	婴儿食品，晚餐，蔬菜和鸡肉，Junior	Q1	junior
+173513	婴儿食品，晚餐，蔬菜和鸡肉，较大婴儿	Q1	junior
 173514	婴儿食品，晚餐，混合蔬菜，过滤的	Q1	mixed vegetable
 173515	婴儿食品，蔬菜，什锦蔬菜，过滤的	Q1	mixed vegetables
-173516	婴儿食品，晚餐，牛肉面，Junior	Q1	beef noodle, junior
+173516	婴儿食品，晚餐，牛肉面，较大婴儿	Q1	beef noodle, junior
 173517	婴儿食品，苹果配火腿，过滤的	Q1	apples with ham
 173518	婴儿食品，胡萝卜和牛肉，过滤的	Q1	carrots and beef
 173519	婴儿食品，饮料，GERBER，GRADUATES，FRUIT SPLASHERS	Q1	GERBER, GRADUATES, FRUIT SPLASHERS
@@ -97,40 +97,40 @@ food_id	food_name_zh	quality_grade	note
 173608	类人造黄油涂抹酱，SMART BEAT 超清淡无饱和脂肪	Q1	SMART BEAT
 173609	类人造黄油涂抹酱，SMART BEAT Smart Squeeze	Q1	SMART BEAT
 173610	类人造黄油涂抹酱，SMART BALANCE Omega Plus 涂抹酱（含植物甾醇和鱼油）	Q1	SMART BALANCE, plant sterols
-173611	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，炸的，面粉	Q1	drumstick, flour
-173612	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，烤的	Q1	drumstick
-173613	鸡肉，肉鸡或炸鸡，琵琶腿，肉和皮，熟的，炖的	Q1	drumstick
-173614	鸡肉，肉鸡或炸鸡，深色肉，琵琶腿，仅肉，生的	Q1	dark meat, drumstick
-173615	鸡肉，肉鸡或炸鸡，腿，肉和皮，熟的，炸的，面糊	Q1	leg, batter
-173616	鸡肉，肉鸡或炸鸡，腿，肉和皮，熟的，炸的，面粉	Q1	leg, flour
-173617	鸡肉，肉鸡或炸鸡，腿，肉和皮，熟的，烤的	Q1	leg
-173618	鸡肉，肉鸡或炸鸡，腿，肉和皮，熟的，炖的	Q1	leg
-173619	鸡肉，肉鸡或炸鸡，腿，仅肉，生的	Q1	leg
-173620	鸡肉，肉鸡或炸鸡，脖子，肉和皮，熟的，炸的，面糊	Q1	neck, batter
-173621	鸡肉，肉鸡或炸鸡，脖子，肉和皮，熟的，炸的，面粉	Q1	neck, flour
-173622	鸡肉，肉鸡或炸鸡，脖子，肉和皮，熟的，炖的	Q1	neck
-173623	鸡肉，肉鸡或炸鸡，脖子，仅肉，生的	Q1	neck
-173624	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，炸的，面粉	Q1	thigh, flour
-173625	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，烤的	Q1	thigh
-173626	鸡肉，肉鸡或炸鸡，大腿，肉和皮，熟的，炖的	Q1	thigh
-173627	鸡肉，肉鸡或炸鸡，深色肉，大腿，仅肉，生的	Q1	dark meat, thigh
-173628	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，熟的，炸的，面糊	Q1	wing, batter
-173629	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，熟的，炸的，面粉	Q1	wing, flour
-173630	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，熟的，烤的	Q1	wing
-173631	鸡肉，肉鸡或炸鸡，鸡翅，肉和皮，熟的，炖的	Q1	wing
-173632	鸡肉，肉鸡或炸鸡，鸡翅，仅肉，生的	Q1	wing
-173633	鸡肉，烤鸡，肉和皮及内脏和脖子，熟的，烤的	Q1	roasting, giblets
+173611	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，熟的，炸的，面粉	Q1	drumstick, flour
+173612	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，熟的，烤的	Q1	drumstick
+173613	鸡肉，肉鸡或炸用仔鸡，琵琶腿，肉和皮，熟的，炖的	Q1	drumstick
+173614	鸡肉，肉鸡或炸用仔鸡，深色肉，琵琶腿，仅肉，生的	Q1	dark meat, drumstick
+173615	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，熟的，炸的，面糊	Q1	leg, batter
+173616	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，熟的，炸的，面粉	Q1	leg, flour
+173617	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，熟的，烤的	Q1	leg
+173618	鸡肉，肉鸡或炸用仔鸡，腿，肉和皮，熟的，炖的	Q1	leg
+173619	鸡肉，肉鸡或炸用仔鸡，腿，仅肉，生的	Q1	leg
+173620	鸡肉，肉鸡或炸用仔鸡，脖子，肉和皮，熟的，炸的，面糊	Q1	neck, batter
+173621	鸡肉，肉鸡或炸用仔鸡，脖子，肉和皮，熟的，炸的，面粉	Q1	neck, flour
+173622	鸡肉，肉鸡或炸用仔鸡，脖子，肉和皮，熟的，炖的	Q1	neck
+173623	鸡肉，肉鸡或炸用仔鸡，脖子，仅肉，生的	Q1	neck
+173624	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，熟的，炸的，面粉	Q1	thigh, flour
+173625	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，熟的，烤的	Q1	thigh
+173626	鸡肉，肉鸡或炸用仔鸡，大腿，肉和皮，熟的，炖的	Q1	thigh
+173627	鸡肉，肉鸡或炸用仔鸡，深色肉，大腿，仅肉，生的	Q1	dark meat, thigh
+173628	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，熟的，炸的，面糊	Q1	wing, batter
+173629	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，熟的，炸的，面粉	Q1	wing, flour
+173630	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，熟的，烤的	Q1	wing
+173631	鸡肉，肉鸡或炸用仔鸡，鸡翅，肉和皮，熟的，炖的	Q1	wing
+173632	鸡肉，肉鸡或炸用仔鸡，鸡翅，仅肉，生的	Q1	wing
+173633	鸡肉，烤用鸡，肉和皮及内脏和脖子，熟的，烤的	Q1	roasting, giblets
 173634	加拿大鹅，仅胸肉，去皮，生的	Q1	canada goose
-173635	鸡肉，烤鸡，肉和皮，熟的，烤的	Q1	roasting
-173636	鸡肉，烤鸡，仅肉，生的	Q1	roasting
-173637	鸡肉，烤鸡，白肉，仅肉，熟的，烤的	Q1	roasting, light meat
-173638	鸡肉，烤鸡，深色肉，仅肉，生的	Q1	roasting, dark meat
-173639	鸡肉，烤鸡，深色肉，仅肉，熟的，烤的	Q1	roasting, dark meat
-173640	鸡肉，炖鸡，肉和皮，及内脏和脖子，生的	Q1	stewing, giblets
-173641	鸡肉，炖鸡，内脏，生的	Q1	stewing, giblets
-173642	鸡肉，炖鸡，内脏，熟的，炖的	Q1	stewing, giblets
-173643	鸡肉，炖鸡，白肉，仅肉，生的	Q1	stewing, light meat
-173644	鸡肉，炖鸡，白肉，仅肉，熟的，炖的	Q1	stewing, light meat
+173635	鸡肉，烤用鸡，肉和皮，熟的，烤的	Q1	roasting
+173636	鸡肉，烤用鸡，仅肉，生的	Q1	roasting
+173637	鸡肉，烤用鸡，白肉，仅肉，熟的，烤的	Q1	roasting, light meat
+173638	鸡肉，烤用鸡，深色肉，仅肉，生的	Q1	roasting, dark meat
+173639	鸡肉，烤用鸡，深色肉，仅肉，熟的，烤的	Q1	roasting, dark meat
+173640	鸡肉，炖用鸡，肉和皮，及内脏和脖子，生的	Q1	stewing, giblets
+173641	鸡肉，炖用鸡，内脏，生的	Q1	stewing, giblets
+173642	鸡肉，炖用鸡，内脏，熟的，炖的	Q1	stewing, giblets
+173643	鸡肉，炖用鸡，白肉，仅肉，生的	Q1	stewing, light meat
+173644	鸡肉，炖用鸡，白肉，仅肉，熟的，炖的	Q1	stewing, light meat
 173645	鸡肉，阉鸡，肉和皮，生的	Q2	capons
 173646	鸡肉，阉鸡，肉和皮，熟的，烤的	Q2	capons
 173647	饮料，水，自来水，饮用	Q1	tap water
@@ -149,9 +149,9 @@ food_id	food_name_zh	quality_grade	note
 173660	饮料，PEPSICO QUAKER，Gatorade，G performance O 2，即饮	Q1	PEPSICO QUAKER, Gatorade
 173661	威士忌酸味混合，瓶装，添加钾和钠	Q1	whiskey sour
 173662	含酒精饮料，威士忌酸	Q1	whiskey sour
-173663	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）94度	Q1	94 proof
-173664	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）100度	Q1	100 proof
-173665	含酒精饮料，利口酒，咖啡，63度	Q1	liqueur
+173663	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）94标准酒度	Q1	94 proof
+173664	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）100标准酒度	Q1	100 proof
+173665	含酒精饮料，利口酒，咖啡，63标准酒度	Q1	liqueur
 173666	柠檬水，冷冻浓缩，粉红	Q1	lemonade
 173667	饮料，柠檬水，冷冻浓缩，粉红，用水制备	Q1	lemonade
 173668	鱼，鲱鱼，大西洋，重度熏制	Q1	kippered, herring
@@ -199,8 +199,8 @@ food_id	food_name_zh	quality_grade	note
 173710	鱼，多宝鱼，欧洲，生的	Q2	turbot
 173711	鱼，白鲑，混合品种，生的	Q1	whitefish
 173712	鱼，白鲑，混合品种，熏制	Q1	whitefish
-173713	鱼，鳕鱼（whiting），混合品种，生的	Q2	whiting
-173714	鱼，鲶鱼，channel，野生，熟的，干热	Q1	channel catfish
+173713	鱼，牙鳕，混合品种，生的	Q2	whiting
+173714	鱼，鲶鱼，斑点叉尾鮰，野生，熟的，干热	Q1	channel catfish
 173715	鱼，三文鱼，银鲑，养殖，生的	Q1	coho salmon, farmed
 173716	鱼，三文鱼，银鲑，养殖，熟的，干热	Q1	coho salmon, dry heat
 173717	鱼，鳟鱼，虹鳟，养殖，生的	Q1	rainbow trout, farmed
@@ -244,13 +244,13 @@ food_id	food_name_zh	quality_grade	note
 173755	角豆粉	Q1	carob flour
 173756	鹰嘴豆（garbanzo beans，bengal gram），成熟种子，生的	Q1	chickpeas, bengal gram
 173757	鹰嘴豆（garbanzo beans，bengal gram），成熟种子，熟的，煮的，无盐	Q1	chickpeas, bengal gram
-173758	豇豆，普通（黑眼豆、crowder、southern），成熟种子，生的	Q2	cowpeas, crowder
-173759	豇豆，普通（黑眼豆、crowder、southern），成熟种子，熟的，煮的，无盐	Q2	cowpeas, crowder
-173760	豇豆，普通（黑眼豆、crowder、southern），成熟种子，罐装，原味	Q2	cowpeas, crowder
-173761	豇豆，普通（黑眼豆、crowder、southern），成熟种子，罐装含猪肉	Q2	cowpeas, crowder
-173762	Vitasoy USA，Organic Nasoya 特硬豆腐	Q1	Vitasoy USA, Nasoya
-173763	Vitasoy USA，Organic Nasoya 硬豆腐	Q1	Vitasoy USA, Nasoya
-173764	Vitasoy USA，Organic Nasoya 嫩豆腐	Q1	Vitasoy USA, Nasoya
+173758	豇豆，普通（黑眼豆、crowder、南方），成熟种子，生的	Q2	cowpeas, crowder
+173759	豇豆，普通（黑眼豆、crowder、南方），成熟种子，熟的，煮的，无盐	Q2	cowpeas, crowder
+173760	豇豆，普通（黑眼豆、crowder、南方），成熟种子，罐装，原味	Q2	cowpeas, crowder
+173761	豇豆，普通（黑眼豆、crowder、南方），成熟种子，罐装含猪肉	Q2	cowpeas, crowder
+173762	Vitasoy USA，有机 Nasoya 特硬豆腐	Q1	Vitasoy USA, Nasoya
+173763	Vitasoy USA，有机 Nasoya 硬豆腐	Q1	Vitasoy USA, Nasoya
+173764	Vitasoy USA，有机 Nasoya 嫩豆腐	Q1	Vitasoy USA, Nasoya
 173765	豆浆（所有口味），强化	Q1	soymilk, enhanced
 173766	豆浆，原味和香草，清淡，添加钙、维生素A和D	Q1	soymilk, light
 173767	豆浆，巧克力和其他口味，清淡，添加钙、维生素A和D	Q1	soymilk, light
@@ -269,9 +269,9 @@ food_id	food_name_zh	quality_grade	note
 173780	SILK 黑樱桃大豆酸奶	Q1	SILK, soy yogurt
 173781	SILK 蓝莓大豆酸奶	Q1	SILK, soy yogurt
 173782	SILK 榛子奶精	Q1	SILK, hazelnut creamer
-173783	Vitasoy USA Organic Nasoya，软豆腐	Q1	Vitasoy USA, Nasoya
+173783	Vitasoy USA 有机 Nasoya，软豆腐	Q1	Vitasoy USA, Nasoya
 173784	Vitasoy USA Nasoya，清淡嫩豆腐	Q1	Vitasoy USA, Nasoya, lite silken
-173785	Vitasoy USA Organic Nasoya，Tofu Plus 特硬	Q1	Vitasoy USA, Nasoya, Tofu Plus
+173785	Vitasoy USA 有机 Nasoya，Tofu Plus 特硬豆腐	Q1	Vitasoy USA, Nasoya, Tofu Plus
 173786	Vitasoy USA Azumaya，嫩豆腐	Q1	Vitasoy USA, Azumaya
 173787	HOUSE FOODS Premium 软豆腐	Q1	HOUSE FOODS
 173788	HOUSE FOODS Premium 硬豆腐	Q1	HOUSE FOODS
@@ -334,7 +334,7 @@ food_id	food_name_zh	quality_grade	note
 173845	野味，熊，生的	Q1	bear
 173846	野味，熊，熟的，炖的	Q1	bear
 173847	野牛，绞碎，草饲，熟的	Q1	bison, grass-fed
-173848	野味， beefalo，混合肉块，熟的，烤的	Q2	beefalo
+173848	野味，皮弗娄牛（beefalo），混合部位，熟的，烤的	Q2	beefalo
 173849	小牛肉，澳大利亚，可分离脂肪，生的	Q2	veal
 173850	小牛肉，澳大利亚，肋部，肋烤肉，可分离瘦肉与脂肪，生的	Q2	veal
 173851	野味，野牛，可分离纯瘦肉，生的	Q1	bison
@@ -408,8 +408,8 @@ food_id	food_name_zh	quality_grade	note
 173919	即食谷物，POST SELECTS Blueberry Morning	Q1	POST SELECTS
 173920	谷物，燕麦，速食，强化，枫糖和红糖，干	Q1	oats
 173921	即食谷物，QUAKER WHOLE HEARTS 燕麦谷物	Q1	QUAKER, WHOLE HEARTS
-173922	谷物，QUAKER，Weight Control 速溶燕麦粥，枫糖和红糖	Q1	QUAKER, Weight Control
-173923	谷物，QUAKER，Weight Control 速溶燕麦粥，香蕉面包	Q1	QUAKER, Weight Control
+173922	谷物，QUAKER，体重控制 速溶燕麦粥，枫糖和红糖	Q1	QUAKER, Weight Control
+173923	谷物，QUAKER，体重控制 速溶燕麦粥，香蕉面包	Q1	QUAKER, Weight Control
 173924	谷物，QUAKER，燕麦粥，REAL MEDLEYS，桃杏仁，干	Q1	QUAKER, REAL MEDLEYS
 173925	谷物，QUAKER，燕麦粥，REAL MEDLEYS，樱桃开心果，干	Q1	QUAKER, REAL MEDLEYS
 173926	谷物，QUAKER，速溶燕麦粥，体重控制，肉桂	Q1	QUAKER, oatmeal
@@ -439,7 +439,7 @@ food_id	food_name_zh	quality_grade	note
 173950	蓝莓，冷冻，未加糖的（含美国农业部食品分发计划食品）	Q1	blueberries
 173951	蓝莓，冷冻，加糖的	Q1	blueberries
 173952	carissa，（natal-plum），生的	Q2	carissa, natal-plum
-173953	番荔枝，生的	Q1	cherimoya
+173953	毛叶番荔枝，生的	Q1	cherimoya
 173954	樱桃，酸，红，生的	Q1	cherries, sour
 173955	樱桃，酸，红，罐装，水装，固体和液体	Q1	cherries, sour
 173956	樱桃，酸，红，罐装，淡糖浆装，固体和液体	Q1	cherries, sour

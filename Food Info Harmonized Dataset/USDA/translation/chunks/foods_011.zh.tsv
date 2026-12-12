@@ -246,9 +246,9 @@ food_id	food_name_zh	quality_grade	note
 172757	甜甜圈，酵母发酵，含奶油馅	Q1	doughnuts
 172758	甜甜圈，酵母发酵，糖釉，强化（含蜂蜜小圆面包）	Q1	doughnuts
 172759	甜甜圈，酵母发酵，含果酱馅	Q1	doughnuts
-172760	英式玛芬，葡萄干-肉桂，烤的（含苹果-肉桂）	Q1	english muffins
-172761	英式玛芬，小麦	Q1	english muffins
-172762	英式玛芬，全麦	Q1	english muffins
+172760	英式松饼，葡萄干-肉桂，烤的（含苹果-肉桂）	Q1	english muffins
+172761	英式松饼，小麦	Q1	english muffins
+172762	英式松饼，全麦	Q1	english muffins
 172763	法式吐司，冷冻，即热	Q1	french toast
 172764	松饼，原味，按食谱制备，用低脂（2%）牛奶制成	Q1	muffins
 172765	松饼，蓝莓，商业制备（含迷你松饼）	Q1	muffins
@@ -314,7 +314,7 @@ food_id	food_name_zh	quality_grade	note
 172825	丹麦酥，水果，未强化（含苹果、肉桂、葡萄干、草莓）	Q1	danish pastry
 172826	面包，白，商业制备，烤的，低钠无盐	Q1	white bread
 172827	丹麦酥，柠檬，未强化	Q1	danish pastry
-172828	英式玛芬，原味，未强化，含丙酸钙（含酸面团）	Q1	calcium propionate, sourdough
+172828	英式松饼，原味，未强化，含丙酸钙（含酸面团）	Q1	calcium propionate, sourdough
 172829	鹌鹑，胸肉，仅肉，生的	Q1	quail
 172830	鸡肉，肉鸡，旋转烤，烧烤，鸡翅，肉和皮	Q2	rotisserie, BBQ
 172831	松鸡，胸肉，去皮，生的	Q2	ruffed grouse
@@ -338,8 +338,8 @@ food_id	food_name_zh	quality_grade	note
 172849	火鸡肉，绞碎，无脂，肉饼，炙烤的	Q1	patties
 172850	火鸡肉，绞碎，93%瘦肉，7%脂肪，生的	Q1	
 172851	火鸡肉，绞碎，93%瘦肉，7%脂肪，平底锅炙烤碎块	Q2	pan-broiled crumbles
-172852	鸡肉，肉鸡或炸鸡，深色肉，琵琶腿，仅肉，熟的，焖的	Q1	dark meat, drumstick
-172853	鸡肉，肉鸡或炸鸡，深色肉，大腿，仅肉，熟的，焖的	Q1	dark meat, thigh
+172852	鸡肉，肉鸡或炸用仔鸡，深色肉，琵琶腿，仅肉，熟的，焖的	Q1	dark meat, drumstick
+172853	鸡肉，肉鸡或炸用仔鸡，深色肉，大腿，仅肉，熟的，焖的	Q1	dark meat, thigh
 172854	鸡肉，皮（琵琶腿和大腿），熟的，焖的	Q1	skin
 172855	鸡肉，皮（琵琶腿和大腿），生的	Q1	skin
 172856	鸡肉，深色肉，琵琶腿，仅肉，添加溶液，熟的，烤的	Q1	dark meat

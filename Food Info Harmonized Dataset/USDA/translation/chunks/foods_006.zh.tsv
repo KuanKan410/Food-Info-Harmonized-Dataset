@@ -54,7 +54,7 @@ food_id	food_name_zh	quality_grade	note
 170065	蔬菜，混合，罐装，沥干固体	Q1	
 170066	荸荠，中式，（matai），生的	Q2	matai
 170067	荸荠，中式，罐装，固体和液体	Q1	waterchestnuts
-170068	水田芥，生的	Q2	watercress
+170068	西洋菜，生的	Q2	watercress
 170069	冬瓜，（chinese preserving melon），生的	Q1	
 170070	四棱豆块茎，生的	Q2	winged bean
 170071	山药，生的	Q1	yam
@@ -187,11 +187,11 @@ food_id	food_name_zh	quality_grade	note
 170198	牛肉，腌制的，早餐肉条，熟的	Q1	breakfast strips
 170199	牛肉，腌制的，咸牛肉，牛腩，生的	Q1	corned beef
 170200	牛肉，腌制的，咸牛肉，牛腩，熟的	Q1	corned beef
-170201	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	Denver Cut
+170201	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，精选级，熟的，烧烤的	Q2	Denver Cut
 170202	牛肉，腌制的，午餐肉，凝胶状	Q1	jellied
-170203	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	Denver Cut
+170203	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，优选级，熟的，烧烤的	Q2	Denver Cut
 170204	牛肉，腌制的，熏牛肉	Q1	pastrami
-170205	牛肉，肩肉，肩胛下中心牛排，去骨，Denver Cut，可分离纯瘦肉，修整至0英寸脂肪，所有等级，生的	Q2	Denver Cut
+170205	牛肉，肩肉，肩胛下中心牛排，去骨，丹佛切块，可分离纯瘦肉，修整至0英寸脂肪，所有等级，生的	Q2	Denver Cut
 170206	牛肉，修整零售肉块的混合物，可分离瘦肉与脂肪，修整至0英寸脂肪，精选级，熟的	Q1	
 170207	牛肉，修整零售肉块的混合物，可分离瘦肉与脂肪，修整至0英寸脂肪，优选级，熟的	Q1	
 170208	牛肉，修整零售肉块的混合物，可分离纯瘦肉，修整至0英寸脂肪，所有等级，熟的	Q1	
@@ -260,7 +260,7 @@ food_id	food_name_zh	quality_grade	note
 170271	巧克力，黑，45-59%可可固形物	Q1	cacao
 170272	巧克力，黑，60-69%可可固形物	Q1	cacao
 170273	巧克力，黑，70-85%可可固形物	Q1	cacao
-170274	糖果，巧克力，黑，NSF（45-59%可可固形物90%；60-69%可可固形物5%；70-85%可可固形物5%）	Q2	NFS, cacao
+170274	糖果，巧克力，黑，未进一步说明（45-59%可可固形物90%；60-69%可可固形物5%；70-85%可可固形物5%）	Q2	NFS, cacao
 170275	糖果，酥脆棒含花生酱馅	Q1	
 170276	糖浆，枫糖，加拿大	Q1	maple
 170277	甜味剂，糖浆，龙舌兰	Q1	agave
@@ -328,19 +328,19 @@ food_id	food_name_zh	quality_grade	note
 170339	KFC，比司吉	Q1	KFC
 170340	KFC，卷心菜沙拉	Q1	KFC
 170341	KFC，酥脆鸡柳	Q1	KFC
-170342	KFC，炸鸡，ORIGINAL RECIPE，鸡翅，仅肉，去皮和面包屑	Q1	KFC, ORIGINAL RECIPE
-170343	KFC，炸鸡，EXTRA CRISPY，皮和面包屑	Q1	KFC, EXTRA CRISPY
-170344	KFC，炸鸡，EXTRA CRISPY，鸡胸，仅肉，去皮和面包屑	Q1	KFC, EXTRA CRISPY
-170345	KFC，炸鸡，EXTRA CRISPY，琵琶腿，仅肉，去皮和面包屑	Q1	KFC, EXTRA CRISPY
-170346	KFC，炸鸡，ORIGINAL RECIPE，大腿，肉和皮含面包屑	Q1	KFC, ORIGINAL RECIPE
-170347	KFC，炸鸡，ORIGINAL RECIPE，鸡翅，肉和皮含面包屑	Q1	KFC, ORIGINAL RECIPE
-170348	KFC，炸鸡，EXTRA CRISPY，鸡胸，肉和皮含面包屑	Q1	KFC, EXTRA CRISPY
-170349	KFC，炸鸡，EXTRA CRISPY，琵琶腿，肉和皮含面包屑	Q1	KFC, EXTRA CRISPY
-170350	POPEYES，炸鸡，Mild，皮和面包屑	Q1	POPEYES, Mild
-170351	POPEYES，炸鸡，Mild，大腿，仅肉，去皮和面包屑	Q1	POPEYES, Mild
-170352	POPEYES，炸鸡，Mild，鸡翅，仅肉，去皮和面包屑	Q1	POPEYES, Mild
-170353	POPEYES，炸鸡，Mild，鸡胸，肉和皮含面包屑	Q1	POPEYES, Mild
-170354	POPEYES，炸鸡，Mild，琵琶腿，肉和皮含面包屑	Q1	POPEYES, Mild
+170342	KFC，炸鸡，原味配方，鸡翅，仅肉，去皮和面包屑	Q1	KFC, ORIGINAL RECIPE
+170343	KFC，炸鸡，特脆，皮和面包屑	Q1	KFC, EXTRA CRISPY
+170344	KFC，炸鸡，特脆，鸡胸，仅肉，去皮和面包屑	Q1	KFC, EXTRA CRISPY
+170345	KFC，炸鸡，特脆，琵琶腿，仅肉，去皮和面包屑	Q1	KFC, EXTRA CRISPY
+170346	KFC，炸鸡，原味配方，大腿，肉和皮含面包屑	Q1	KFC, ORIGINAL RECIPE
+170347	KFC，炸鸡，原味配方，鸡翅，肉和皮含面包屑	Q1	KFC, ORIGINAL RECIPE
+170348	KFC，炸鸡，特脆，鸡胸，肉和皮含面包屑	Q1	KFC, EXTRA CRISPY
+170349	KFC，炸鸡，特脆，琵琶腿，肉和皮含面包屑	Q1	KFC, EXTRA CRISPY
+170350	POPEYES，炸鸡，微辣，皮和面包屑	Q1	POPEYES, Mild
+170351	POPEYES，炸鸡，微辣，大腿，仅肉，去皮和面包屑	Q1	POPEYES, Mild
+170352	POPEYES，炸鸡，微辣，鸡翅，仅肉，去皮和面包屑	Q1	POPEYES, Mild
+170353	POPEYES，炸鸡，微辣，鸡胸，肉和皮含面包屑	Q1	POPEYES, Mild
+170354	POPEYES，炸鸡，微辣，琵琶腿，肉和皮含面包屑	Q1	POPEYES, Mild
 170355	酸奶芭菲，低脂，含水果和格兰诺拉	Q1	parfait, granola
 170356	快餐，炸鸡，鸡胸，仅肉，去皮和面包屑	Q1	
 170357	快餐，炸鸡，琵琶腿，仅肉，去皮和面包屑	Q1	
@@ -355,9 +355,9 @@ food_id	food_name_zh	quality_grade	note
 170366	快餐，披萨连锁，14英寸披萨，香肠浇头，薄饼底	Q1	
 170367	快餐，披萨连锁，14英寸披萨，香肠浇头，常规饼底	Q1	
 170368	快餐，烤鸡肉柳三明治，含生菜、番茄和涂抹酱	Q1	filet
-170369	PIZZA HUT 14英寸意式辣香肠披萨，THIN 'N CRISPY 饼底	Q1	PIZZA HUT, THIN 'N CRISPY
-170370	DOMINO'S 14英寸意式辣香肠披萨，Crunchy Thin 饼底	Q1	DOMINO'S, Crunchy Thin
-170371	DOMINO'S 14英寸香肠披萨，Crunchy Thin 饼底	Q1	DOMINO'S, Crunchy Thin
+170369	PIZZA HUT 14英寸意式辣香肠披萨，薄脆饼底	Q1	PIZZA HUT, THIN 'N CRISPY
+170370	DOMINO'S 14英寸意式辣香肠披萨，脆薄饼底	Q1	DOMINO'S, Crunchy Thin
+170371	DOMINO'S 14英寸香肠披萨，脆薄饼底	Q1	DOMINO'S, Crunchy Thin
 170372	PIZZA HUT 14英寸香肠披萨，Pan 饼底	Q1	PIZZA HUT, Pan
 170373	披萨，奶酪浇头，薄饼底，冷冻，熟的	Q1	
 170374	BURGER KING，双层芝士汉堡	Q1	BURGER KING
@@ -376,8 +376,8 @@ food_id	food_name_zh	quality_grade	note
 170387	款冬，罐装	Q2	butterbur
 170388	卷心菜，皱叶，生的	Q2	savoy
 170389	卷心菜，皱叶，熟的，煮的，沥干的，无盐	Q2	savoy
-170390	大白菜（pak-choi），生的	Q1	pak-choi
-170391	大白菜（pak-choi），熟的，煮的，沥干的，无盐	Q1	pak-choi
+170390	小白菜（pak-choi），生的	Q1	pak-choi
+170391	小白菜（pak-choi），熟的，煮的，沥干的，无盐	Q1	pak-choi
 170392	卷心菜，泡菜	Q1	kimchi
 170393	胡萝卜，生的	Q1	
 170394	胡萝卜，熟的，煮的，沥干的，无盐	Q1	
@@ -439,8 +439,8 @@ food_id	food_name_zh	quality_grade	note
 170450	土豆，奶焗（scalloped），干粉混合物，用水、全脂牛奶和黄油制备	Q1	scalloped
 170451	土豆，炸薯条，细丝，加工中添加盐，冷冻，按购买状态	Q1	shoestring
 170452	土豆，炸薯条，细丝，加工中添加盐，冷冻，烤箱加热	Q1	shoestring
-170453	土豆，o'brien，冷冻，未制备	Q2	o'brien
-170454	土豆，o'brien，冷冻，制备的	Q2	o'brien
+170453	土豆，奥布赖恩，冷冻，未制备	Q2	o'brien
+170454	土豆，奥布赖恩，冷冻，制备的	Q2	o'brien
 170455	芋头，塔希提，熟的，无盐	Q2	tahitian taro
 170456	番茄，绿，生的	Q1	
 170457	番茄，红，成熟，生的，全年平均	Q1	
@@ -484,7 +484,7 @@ food_id	food_name_zh	quality_grade	note
 170495	海藻，螺旋藻，干的	Q1	spirulina
 170496	海藻，裙带菜，生的	Q1	wakame
 170497	辣椒，青热辣，生的	Q1	
-170498	土豆，o'brien，家庭自制	Q2	o'brien
+170498	土豆，奥布赖恩，家庭自制	Q2	o'brien
 170499	红葱头，生的	Q2	shallots
 170500	胡萝卜，脱水	Q1	dehydrated
 170501	番茄，碎，罐装	Q1	crushed

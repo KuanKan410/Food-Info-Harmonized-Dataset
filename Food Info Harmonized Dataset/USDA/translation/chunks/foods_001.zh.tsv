@@ -2,7 +2,7 @@ food_id	food_name_zh	quality_grade	note
 167512	Pillsbury 金层酪乳比司吉，人工香料，冷藏面团	Q1	Pillsbury
 167513	Pillsbury，肉桂卷含糖霜，冷藏面团	Q1	Pillsbury
 167514	Kraft Foods，Shake N Bake 原味配方，猪肉裹粉，干	Q1	Kraft Foods, Shake N Bake
-167515	George Weston Bakeries，Thomas 英式玛芬	Q1	George Weston Bakeries, Thomas
+167515	George Weston Bakeries，Thomas 英式松饼	Q1	George Weston Bakeries, Thomas
 167516	华夫饼，酪乳，冷冻，即热	Q1	
 167517	华夫饼，酪乳，冷冻，即热，烘烤的	Q1	
 167518	华夫饼，酪乳，冷冻，即热，微波的	Q1	
@@ -154,7 +154,7 @@ food_id	food_name_zh	quality_grade	note
 167664	餐厅，拉丁，玉米粽，玉米	Q1	
 167665	餐厅，墨西哥，西班牙米饭	Q1	
 167666	餐厅，墨西哥，炒豆泥	Q2	refried beans
-167667	餐厅，中式，蛋卷，什锦	Q1	
+167667	餐厅，中式，春卷，什锦	Q1	
 167668	餐厅，中式，炒饭，不含肉	Q1	
 167669	CRACKER BARREL，牛排薯条	Q1	CRACKER BARREL
 167670	CRACKER BARREL，烧烤西冷牛排	Q1	CRACKER BARREL
@@ -185,7 +185,7 @@ food_id	food_name_zh	quality_grade	note
 167695	蛋黄酱，由豆腐制成	Q1	
 167696	法兰克福香肠，牛肉，低脂	Q1	
 167697	牛奶，酪乳，液态，发酵，低脂	Q1	
-167698	猪肉香肠米肠，棕色即食，熟的	Q2	brown and serve
+167698	猪肉香肠米肠，烤至棕黄即食，熟的	Q2	brown and serve
 167699	沙拉酱，蓝纹或洛克福奶酪酱，无脂	Q1	roquefort
 167700	沙拉酱，蛋黄酱型，无脂	Q1	
 167701	糖果，MARS SNACKFOOD US，MILKY WAY Midnight 棒	Q1	MARS SNACKFOOD US, MILKY WAY
@@ -248,7 +248,7 @@ food_id	food_name_zh	quality_grade	note
 167758	大黄，生的	Q1	
 167759	人心果，生的	Q1	
 167760	马梅果，生的	Q2	mamey sapote
-167761	释迦果，生的	Q2	soursop
+167761	刺果番荔枝，生的	Q2	soursop
 167762	草莓，生的	Q1	
 167763	罗望子，生的	Q1	
 167764	水果沙拉，（菠萝和木瓜和香蕉和番石榴），热带，罐装，浓糖浆，固体和液体	Q1	
@@ -277,7 +277,7 @@ food_id	food_name_zh	quality_grade	note
 167788	南美酸浆（Nance），罐装，糖浆，沥干的	Q2	Nance 中美洲水果
 167789	南美酸浆（Nance），冷冻，未加糖的	Q2	Nance 中美洲水果
 167790	Naranjilla（lulo）果肉，冷冻，未加糖的	Q2	Naranjilla, lulo
-167791	角瓜（Kiwano）	Q2	Kiwano
+167791	火参果（Kiwano）	Q2	Kiwano
 167792	橙子菠萝混合果汁	Q1	
 167793	苹果，生的，富士，带皮（含美国农业部食品分发计划食品）	Q1	
 167794	橙汁，冷藏的，含浓缩汁复原，添加钙和维生素A、D、E	Q1	
@@ -335,9 +335,9 @@ food_id	food_name_zh	quality_grade	note
 167846	猪肉，新鲜的，肩肉，整只，可分离纯瘦肉，熟的，烤的	Q1	
 167847	猪肉，新鲜的，肩肉，臂部野餐肉，可分离纯瘦肉，熟的，焖的	Q2	arm picnic
 167848	猪肉，新鲜的，肩肉，臂部野餐肉，可分离纯瘦肉，熟的，烤的	Q2	arm picnic
-167849	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离瘦肉与脂肪，生的	Q2	Boston butt
-167850	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（牛排），可分离瘦肉与脂肪，熟的，焖的	Q2	Boston butt
-167851	猪肉，新鲜的，肩肉，肩胛肉，波士顿（牛排），可分离瘦肉与脂肪，熟的，炙烤的	Q2	Boston
+167849	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离瘦肉与脂肪，生的	Q2	Boston butt
+167850	猪肉，新鲜的，肩肉，（波士顿臀肉），肩胛肉（猪排），可分离瘦肉与脂肪，熟的，焖的	Q2	Boston butt
+167851	猪肉，新鲜的，肩肉，肩胛肉，波士顿（猪排），可分离瘦肉与脂肪，熟的，炙烤的	Q2	Boston
 167852	猪肉，新鲜的，肩肉，肩胛肉，波士顿（烤肉），可分离纯瘦肉，熟的，烤的	Q2	Boston
 167853	猪肉，新鲜的，肋排，可分离瘦肉与脂肪，生的	Q1	
 167854	猪肉，新鲜的，肋排，可分离瘦肉与脂肪，熟的，焖的	Q1	
@@ -360,7 +360,7 @@ food_id	food_name_zh	quality_grade	note
 167871	猪肉，腌制的，火腿，去骨，特瘦（约5%脂肪），烤的	Q2	extra lean
 167872	猪肉，腌制的，火腿，去骨，常规（约11%脂肪），烤的	Q1	
 167873	猪肉，腌制的，火腿，肉饼，未加热的	Q1	
-167874	猪肉，腌制的，火腿，牛排，去骨，特瘦，未加热的	Q2	extra lean
+167874	猪肉，腌制的，火腿，火腿排，去骨，特瘦，未加热的	Q2	extra lean
 167875	猪肉，腌制的，火腿，整只，可分离瘦肉与脂肪，未加热的	Q1	
 167876	猪肉，腌制的，火腿，整只，可分离纯瘦肉，未加热的	Q1	
 167877	猪肉，腌制的，可分离脂肪（来自火腿和臂部野餐肉），未加热的	Q2	arm picnic

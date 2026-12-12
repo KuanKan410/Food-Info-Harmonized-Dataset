@@ -3,13 +3,13 @@ food_id	food_name_zh	quality_grade	note
 171514	鸡胸肉条，裹面包屑，熟的，微波的	Q1	breast tenders
 171515	鸡胸肉条，裹面包屑，未烹调的	Q1	breast tenders
 171516	鸡肉，肉鸡，旋转烤，烧烤，鸡翅，仅肉	Q2	rotisserie, BBQ
-171517	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，背肉，仅肉，熟的	Q2	rotisserie
-171518	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，胸肉，仅肉，熟的	Q2	rotisserie
-171519	鸡肉，肉鸡或炸鸡，琵琶腿，旋转烤，原味调味，仅肉，熟的	Q2	rotisserie
-171520	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，仅皮，熟的	Q2	rotisserie
-171521	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，琵琶腿，肉和皮，熟的	Q2	rotisserie
-171522	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，大腿，肉和皮，熟的	Q2	rotisserie
-171523	鸡肉，肉鸡或炸鸡，旋转烤，原味调味，鸡翅，肉和皮，熟的	Q2	rotisserie
+171517	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，背肉，仅肉，熟的	Q2	rotisserie
+171518	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，胸肉，仅肉，熟的	Q2	rotisserie
+171519	鸡肉，肉鸡或炸用仔鸡，琵琶腿，旋转烤，原味调味，仅肉，熟的	Q2	rotisserie
+171520	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，仅皮，熟的	Q2	rotisserie
+171521	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，琵琶腿，肉和皮，熟的	Q2	rotisserie
+171522	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，大腿，肉和皮，熟的	Q2	rotisserie
+171523	鸡肉，肉鸡或炸用仔鸡，旋转烤，原味调味，鸡翅，肉和皮，熟的	Q2	rotisserie
 171524	鸡肉，肉鸡，旋转烤，烧烤，皮	Q2	rotisserie, BBQ
 171525	火鸡肉，琵琶腿，来自整鸟，仅肉，添加溶液，生的	Q1	
 171526	火鸡肉，鸡翅，来自整鸟，仅肉，添加溶液，生的	Q1	
@@ -20,9 +20,9 @@ food_id	food_name_zh	quality_grade	note
 171531	火鸡肉，大腿，来自整鸟，仅肉，生的	Q1	
 171532	火鸡肉，大腿，来自整鸟，仅肉，烤的	Q1	
 171533	火鸡肉，零售部位，大腿，肉和皮，生的	Q1	retail parts
-171534	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，熟的，烧烤的	Q1	breast
-171535	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，添加溶液，熟的，焖的	Q1	breast
-171536	鸡肉，肉鸡或炸鸡，胸肉，去皮，去骨，仅肉，添加溶液，熟的，烧烤的	Q1	breast
+171534	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，熟的，烧烤的	Q1	breast
+171535	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，添加溶液，熟的，焖的	Q1	breast
+171536	鸡肉，肉鸡或炸用仔鸡，胸肉，去皮，去骨，仅肉，添加溶液，熟的，烧烤的	Q1	breast
 171537	汤，奶油芦笋，罐装，浓缩	Q1	condensed
 171538	汤，牛肉高汤或肉汤，罐装，即食	Q1	bouillon
 171539	汤，牛肉面，罐装，浓缩	Q1	condensed
@@ -117,7 +117,7 @@ food_id	food_name_zh	quality_grade	note
 171628	火腿和奶酪糕或卷	Q1	loaf or roll
 171629	火腿和奶酪涂抹酱	Q1	spread
 171630	头肉冻，猪肉	Q2	headcheese
-171631	香肠，意式，猪肉，温和，生的	Q1	italian, mild
+171631	香肠，意式，猪肉，微辣，生的	Q1	italian, mild
 171632	香肠，猪肉和火鸡肉，预煮	Q1	pre-cooked
 171633	法兰克福香肠，肉和禽肉，熟的，煮的	Q1	
 171634	法兰克福香肠，肉和禽肉，熟的，烧烤的	Q1	
@@ -211,7 +211,7 @@ food_id	food_name_zh	quality_grade	note
 171722	蔓越莓，生的	Q1	cranberries
 171723	蔓越莓，干的，加糖的（含美国农业部食品分发计划食品）	Q1	cranberries
 171724	醋栗，zante，干的	Q2	currants, zante
-171725	释迦果，（bullock's-heart），生的	Q2	custard-apple
+171725	牛心番荔枝，（bullock's-heart），生的	Q2	custard-apple
 171726	椰枣，deglet noor	Q2	deglet noor
 171727	接骨木果，生的	Q2	elderberries
 171728	牛肉，澳大利亚，进口，草饲，外部脂肪，生的	Q2	external fat
@@ -405,8 +405,8 @@ food_id	food_name_zh	quality_grade	note
 171916	饮料，葡萄饮品，罐装	Q1	grape drink
 171917	饮料，茶，绿，冲泡，常规	Q1	green tea
 171918	饮料，茶，速溶，柠檬，添加抗坏血酸	Q1	instant tea
-171919	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）86度	Q1	86 proof
-171920	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）90度	Q1	90 proof
+171919	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）86标准酒度	Q1	86 proof
+171920	含酒精饮料，蒸馏酒，所有（杜松子酒、朗姆酒、伏特加、威士忌）90标准酒度	Q1	90 proof
 171921	碳酸饮料，巧克力味汽水	Q1	chocolate soda
 171922	饮料，水，瓶装，非碳酸，EVIAN	Q1	EVIAN
 171923	饮料，Powerade Zero Ion4，无热量，各种口味	Q1	Powerade Zero Ion4
@@ -443,7 +443,7 @@ food_id	food_name_zh	quality_grade	note
 171954	鱼，白鲑，熏制	Q2	cisco
 171955	鱼，鳕鱼，大西洋，生的	Q1	cod
 171956	鱼，鳕鱼，大西洋，熟的，干热	Q1	cod, dry heat
-171957	鱼，黄鳍棘鲷，大西洋，熟的，裹面包屑和炸的	Q2	croaker
+171957	鱼，石首鱼，大西洋，熟的，裹面包屑和炸的	Q2	croaker
 171958	鱼，cusk，生的	Q2	cusk
 171959	鱼，mahimahi，生的	Q2	mahimahi
 171960	鱼，石首鱼，淡水，生的	Q1	drum
