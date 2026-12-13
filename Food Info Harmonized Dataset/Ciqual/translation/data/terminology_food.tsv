@@ -1,6 +1,6 @@
 en	zh	category	match_type	source
 Yaourt ou lait fermenté	酸奶或发酵乳	dairy	组合	_terms_head.tsv
-aliment moyen	平均食品	class	短语	_terms_mod.tsv
+aliment moyen	（平均值）	class	短语	_terms_mod.tsv
 au four	烤箱烤制	preparation	短语	_terms_mod.tsv
 avec peau	带皮的	preparation	短语	_terms_mod.tsv
 base de	以…为基料	class	短语	_terms_mod.tsv
