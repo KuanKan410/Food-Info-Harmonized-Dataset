@@ -1,0 +1,500 @@
+20022505	Oeuf au plat, sans matière grasse
+20022506	Omelette au fromage, faite maison
+20022507	Omelette aux lardons, faite maison
+20022508	Omelette aux champignons, faite maison
+20022509	Omelette à la ciboulette, faite maison
+20022510	Tortilla espagnole aux oignons (omelette aux pommes de terre et oignons), préemballée
+20022511	Omelette, garnitures diverses : légumes, fromages, viandes... (aliment moyen)
+20023000	Gâteau (aliment moyen)
+20023001	Cheesecake, préemballé
+20023005	Gâteau Paris-Brest (pâte à choux crème mousseline praliné)
+20023006	Forêt noire, pâtisserie type génoise au chocolat et crème multi-couches, avec ou sans cerises
+20023007	Gâteau mousse de fruits sur génoise, type miroir, bavarois
+20023008	Entremets type Opéra
+20023009	Fraisier ou framboisier
+20023021	Baba au rhum, artisanal
+20023022	Canelé
+20023023	Kouign amann, préemballé
+20023024	Macaron moelleux fourré à la confiture ou à la crème
+20023027	Macaron sec
+20023030	Bûche de Noël pâtissière
+20023031	Brownie au chocolat et aux fruits à coques, préemballé
+20023032	Brownie au chocolat, préemballé
+20023033	Rocher coco ou congolais (petit gâteau à la noix de coco), préemballé
+20023050	Biscuit de Savoie
+20023080	Quatre-quarts (beurre, oeufs, sucre, farine), artisanal
+20023081	Quatre-quarts (beurre, oeufs, sucre, farine), préemballé
+20023082	Barre pâtissière, préemballée
+20023103	Gâteau moelleux au citron, préemballé
+20023120	Gâteau breton fourré à la crème de pruneaux, préemballé
+20023121	Far breton aux pruneaux
+20023122	Kouign Amann, artisanal
+20023200	Pain d'épices, préemballé
+20023220	Pain d'épices fourré aux fruits ou nonnette, préemballé
+20023300	Baklava ou baklawa (pâtisserie orientale aux amandes et sirop)
+20023301	Corne de gazelle (pâtisserie orientale aux amandes en forme de croissant recouverte de sucre glace)
+20023399	Pâte brisée, préemballée, cuite (aliment moyen)
+20023402	Pâte à pizza fine, préemballée, crue
+20023410	Pâte brisée, matière grasse végétale, préemballée, crue
+20023412	Pâte brisée, matière grasse végétale, préemballée, cuite
+20023414	Pâte brisée, pur beurre, préemballée, crue
+20023415	Pâte brisée, pur beurre, surgelée, préemballée, crue
+20023416	Pâte brisée, pur beurre, préemballée, cuite
+20023420	Pâte feuilletée, matière grasse végétale, crue
+20023424	Pâte feuilletée, pur beurre, préemballée, crue
+20023425	Pâte feuilletée, pur beurre, surgelée, préemballée, crue
+20023426	Pâte feuilletée, pur beurre, préemballée, cuite
+20023430	Feuille de brick ou khatfa, préemballée, cuite à sec sans matière grasse
+20023440	Pâte sablée, préemballée, crue
+20023442	Pâte sablée, préemballée, cuite
+20023444	Pâte sablée, pur beurre, préemballée, crue
+20023445	Pâte phyllo ou pâte filo, crue
+20023446	Pâte sablée, pur beurre, surgelée, préemballée, crue
+20023448	Pâte sablée, pur beurre, préemballée, cuite
+20023455	Chou à la crème, sans précision (chantilly ou pâtissière)
+20023456	Chou à la crème chantilly, Saint-honoré
+20023457	Chou à la crème pâtissière
+20023467	Chouquette
+20023472	Profiterole avec glace vanille et sauce chocolat
+20023474	Profiteroles (crème pâtissière et sauce chocolat), rayon frais
+20023477	Éclair
+20023479	Tarte aux fruits et crème pâtissière
+20023480	Chausson aux pommes
+20023481	Tarte normande aux pommes (garniture farine, oeufs, crème, sucre, calvados), artisanale
+20023485	Tarte au citron
+20023490	Tarte ou tartelette aux pommes
+20023491	Tarte aux fraises, artisanale
+20023493	Crumble aux pommes, préemballé
+20023494	Tarte aux abricots
+20023495	Tarte aux fruits rouges
+20023496	Tarte tatin aux pommes
+20023497	Tarte au chocolat, fabrication artisanale
+20023498	Tarte ou tartelette aux fruits (aliment moyen)
+20023525	Flan pâtissier aux oeufs ou à la parisienne
+20023531	Charlotte aux fruits
+20023534	Gâteau de semoule aux raisins et caramel, rayon frais
+20023536	Gâteau de riz au caramel, rayon frais
+20023540	Gâteau moka ou gâteau au café
+20023585	Gâteau au chocolat, préemballé
+20023586	Gâteau au chocolat type fondant ou mi-cuit, préemballé
+20023588	Gâteau ou cake au yaourt, préemballé
+20023594	Gâteau moelleux nature type génoise, préemballé
+20023680	Galette des rois feuilletée, fourrée à la pomme
+20023684	Galette des rois feuilletée, fourrée frangipane, et Pithiviers
+20023799	Crêpe, nature, préemballée, rayon frais
+20023800	Crêpe, nature, préemballée, rayon température ambiante
+20023801	Galette de sarrasin, nature, souple (à garnir) préemballée
+20023802	Gâteau basque à la crème pâtissière
+20023803	Gâteau basque aux cerises
+20023804	Crêpe fourrée au chocolat et aux billes de céréales croustillantes, préemballée
+20023805	Blinis
+20023815	Crêpe fourrée au sucre, préemballée
+20023820	Crêpe fourrée à la confiture, faite maison
+20023821	Crêpe fourrée au chocolat ou à la pâte à tartiner chocolat et noisettes, faite maison
+20023827	Pancake (petite crêpe épaisse), sucrée, préemballée
+20023828	Pancake (petite crêpe épaisse), fourrée à la pâte à tartiner chocolat noisette, préemballée
+20023829	Crêpe fourrée au chocolat, préemballée
+20023830	Crêpe fourrée fraise, préemballée
+20023849	Gaufre fine fourrée au miel, au caramel ou à la vergeoise, préemballée
+20023850	Gaufre bruxelloise ou liégeoise nature, artisanale
+20023851	Gaufre moelleuse (type bruxelloise ou liégeoise), nature ou sucrée, préemballée
+20023852	Gaufre moelleuse (type bruxelloise ou liégeoise), au chocolat, préemballée
+20023853	Gaufre croustillante (fine ou sèche), nature ou sucrée, préemballée
+20023880	Beignet ou donut rond moelleux, sans fourrage, saupoudré de sucre
+20023881	Beignet ou donut fourré aux fruits (fourrage type confiture), préemballé
+20023885	Beignet ou donut fourré ou nappé goût chocolat ou chocolat noisette, préemballé
+20023900	Pâtisserie (aliment moyen)
+20023909	Cake aux fruits (confits et/ou raisins secs), préemballé
+20023925	Gâteau marbré au chocolat, préemballé
+20023935	Gâteau moelleux nature, préemballé
+20023937	Gâteau moelleux aux fruits, préemballé
+20023938	Gâteau moelleux aux fruits à coque, type gâteau creusois, préemballé
+20023939	Gâteau moelleux fourré au chocolat, type mini-cake, mini-roulé, ourson…, préemballé
+20023941	Gâteau moelleux fourré aux fruits type mini-roulé ou mini-cake fourré, préemballé
+20023943	Gâteau moelleux aux pépites de chocolat, type mini-cake, préemballé
+20023944	Gâteau moelleux fourré au chocolat et enrobé ou nappé de chocolat, préemballé
+20023945	Gâteau moelleux fourré au chocolat et au lait, enrobé de chocolat, préemballé
+20023951	Muffin, aux fruits (myrtilles et autres), préemballé
+20023952	Muffin, au chocolat, préemballé
+20024000	Biscuit sec, sans précision
+20024001	Biscuit sec nature
+20024002	Biscuit sec à teneur garantie en vitamines
+20024003	Biscuit sec à teneur garantie en vitamines et minéraux
+20024004	Biscuit sec aux fruits, hyposodé ou à teneur réduite en sel
+20024006	Biscuit sec au soja, enrichi en vitamines et minéraux
+20024008	Biscuit sec fourré aux fruits, allégé en matière grasse
+20024009	Spéculoos
+20024010	Biscuit sec, avec matière grasse végétale
+20024011	Biscuit sec, assortiment
+20024012	Biscuit sec au chocolat, sans sucres ajoutés, avec édulcorants, enrichi en vitamines
+20024013	Biscuit sec, sans sucres ajoutés, avec édulcorant
+20024014	Biscuit sec avec tablette de chocolat et fourrage au lait
+20024015	Biscuit sec petit beurre
+20024016	Biscuit sec avec tablette de chocolat
+20024017	Biscuit sec petit beurre au chocolat (tablette ou pépites)
+20024018	Biscuit sec sans gluten, petit beurre
+20024019	Biscuit sec sans gluten, au chocolat
+20024020	Biscuit sec aux céréales complètes
+20024021	Biscuit sec petit beurre au blé complet
+20024028	Biscuit sec au sésame, non enrichi
+20024029	Biscuit sec au sésame, enrichi en vitamines et minéraux
+20024031	Biscuit sec sans chocolat, allégé en matière grasse
+20024034	Biscuit sec pour petit déjeuner, sans chocolat, non enrichi
+20024035	Biscuit sec pour petit déjeuner, allégé en sucres
+20024036	Biscuit sec au chocolat, non enrichi
+20024037	Biscuit sec fourré à la pâte ou purée de fruits (ex : figue)
+20024038	Biscuit sec, sablé, nappé de chocolat
+20024040	Biscuit sec pour petit déjeuner, au chocolat, non enrichi
+20024041	Biscuit sec pour petit déjeuner, tous parfums, enrichi en vitamines et minéraux
+20024042	Biscuit sec au chocolat, enrichi en vitamines et minéraux
+20024048	Biscuit sec, sablé, galette ou palet, autre que pur beurre
+20024049	Biscuit sec, sablé, galette ou palet, au beurre
+20024050	Biscuit sec, sablé, galette ou palet, au beurre, au chocolat
+20024051	Biscuit (génoise), nappé de chocolat, type barquette
+20024052	Biscuit sec (tartelette), nappé au chocolat, préemballé
+20024054	Biscuit sec, sablé, galette ou palet, aux fruits
+20024056	Florentin (biscuit sec au chocolat et aux amandes)
+20024057	Biscuit sec, sablé, fourré aux fruits type lunette de Romans
+20024061	Biscuit meringué fourré (chocolat, noisette, noix de coco…), nappé ou sur base de chocolat
+20024070	Biscuit sec à la noix de coco
+20024071	Sablé pâtissier, artisanal
+20024224	"Biscuit au chocolat fourré (""sandwiché"") parfum vanille, rond, noir et blanc"
+20024225	"Goûter sec fourré (""sandwiché"") parfum lait ou vanille"
+20024230	"Goûter sec fourré (""sandwiché"") parfum chocolat, au blé complet"
+20024231	"Goûter sec fourré (""sandwiché"") parfum chocolat"
+20024240	"Goûter sec fourré (""sandwiché"") parfum fruits"
+20024300	Gaufrette (éventail, cigarette…), sans fourrage
+20024311	Gaufrette fourrée et/ou enrobée de chocolat
+20024312	Gaufrette fourrée, aux fruits à coque (noisette, amande, praliné, etc.), avec ou sans chocolat
+20024313	Gaufrette, fourrée vanille
+20024320	Gaufrette fourrée, aux fruits
+20024370	Crêpe dentelle nature
+20024371	Crêpe dentelle, nappée de chocolat
+20024430	Biscuit sec aux oeufs à la cuillère (cuiller) ou boudoir
+20024441	Biscuit sec, type langue de chat ou cigarette russe
+20024520	Meringue
+20024614	Biscuit sec croquant aux amandes (ex. canistrelli)
+20024615	Biscuit sec fin ou tuile, aux amandes
+20024616	Biscuit sec fin ou tuile, saveur citron ou orange
+20024630	Madeleine, pur beurre, préemballée
+20024631	Madeleine au chocolat (nappage, pépites ou fourrage…), préemballée
+20024632	Madeleine ordinaire, préemballée
+20024654	Biscuit sec ou galette à l'avoine, nappée de chocolat
+20024655	Biscuit sec ou galette à l'avoine
+20024656	Cookie aux cranberries et au chocolat blanc, préemballé
+20024657	Biscuit sec, type batonnet, stick, vrille ou torsade, nappé de chocolat
+20024658	Biscuit sec feuilleté, type palmier ou autres, nappé de chocolat
+20024659	Biscuit sec feuilleté, type palmier ou autres, préemballé
+20024660	Biscuit sec feuilleté, type palmier ou autres, artisanal
+20024663	Tarte aux poires amandine
+20024664	Gâteau aux amandes type financier, préemballé
+20024666	Mille-feuille
+20024674	Gâteau moelleux sans gluten (cake, madeleine…), préemballé
+20024675	Gâteau moelleux sans gluten (cake, brownie…), au chocolat, préemballé
+20024676	Cookie au chocolat et aux fruits à coque (noisettes, amandes, noix de pécan…), préemballé
+20024678	Biscuit (génoise), nappé aux fruits, type barquette
+20024679	Biscuit sec (tartelette), nappé aux fruits, préemballé
+20024680	Biscuit moelleux fourré à l'orange et enrobé de sucre glace
+20024684	Cookie au chocolat, préemballé
+20024685	Cône ou cornet classique, pour glace
+20024686	Biscuit (génoise), fourré aux fruits (ex : orange, cerise…), nappé de chocolat
+20024687	Cookie aux pépites de chocolat et à la noix de coco, préemballé
+20024689	Biscuit pour bébé
+20024998	Poisson blanc en sauce, préemballé (aliment moyen)
+20024999	Dessert (aliment moyen)
+20025001	Blanquette de veau, préemballée
+20025002	Cassoulet, appertisé
+20025003	Choucroute garnie, préemballée
+20025009	Hachis parmentier à la viande, préemballé
+20025010	Petit salé ou saucisse aux lentilles, préemballé
+20025013	Pot-au-feu, préemballé
+20025018	Ratatouille cuisinée, préemballée
+20025019	Ravioli au boeuf, sauce tomate, appertisé
+20025020	Soufflé au fromage
+20025026	Épinard à la crème, préemballé
+20025029	Couscous au mouton
+20025031	Paëlla, préemballée
+20025033	Boeuf bourguignon, préemballé
+20025035	Sauté d'agneau au curry, préemballé
+20025037	Gratin ou cassolette de poisson et / ou fruits de mer, préemballé, cru
+20025038	Gratin ou cassolette de poisson et / ou fruits de mer, préemballé, cuit
+20025043	Couscous à la viande ou au poulet, allégé en matière grasse, préemballé,
+20025052	Gratin d'aubergine, préemballé
+20025056	Gratin dauphinois, préemballé
+20025057	Poêlée de pommes de terre préfrites, lardons ou poulet, et autres, sans légumes verts, préemballée
+20025063	Lapin à la moutarde, préemballé
+20025065	Boeuf aux carottes, préemballé
+20025071	Potée auvergnate (chou et porc)
+20025073	Endive au jambon, préemballée
+20025077	Saumon sauce à l'oseille, préemballé
+20025081	Lasagnes ou canellonis à la viande (bolognaise), préemballés
+20025085	Pâtes à la bolognaise (spaghetti, tagliatelles…), préemballées
+20025086	Poisson blanc à la bordelaise (chapelure, huile…), préemballé
+20025088	Riz cantonais, préemballé
+20025089	Cordon bleu de volaille, préemballé
+20025098	Cassoulet au porc, appertisé
+20025099	Cassoulet au canard ou oie, appertisé
+20025101	Gratin de chou-fleur, préemballé
+20025103	Tomate farcie, préemballée
+20025106	Chou farci, préemballé
+20025107	Couscous au poisson
+20025108	Samossa ou samoussa ou brick garni, préemballé, cuit
+20025110	Ravioli chinois à la vapeur à la crevette, cuit
+20025111	Chili con carne, préemballé
+20025121	Coq au vin
+20025122	Gratin de pâtes au jambon, préemballé
+20025123	Moussaka, préemballée
+20025124	Navarin d'agneau aux légumes
+20025125	Paupiette de veau
+20025126	Paupiette de volaille
+20025127	Couscous royal (avec plusieurs viandes), préemballé
+20025128	Poisson blanc à la provençale ou niçoise (sauce tomate), préemballé
+20025131	Lasagnes ou cannellonis aux légumes, préemballées, cuits
+20025135	Pâtes à la carbonara (spaghetti, tagliatelles…), préemballées
+20025137	Tartiflette (pommes de terre, reblochon, lardons…), préemballée
+20025138	Couscous au poulet
+20025139	Lasagnes ou cannellonis au poisson, préemballées
+20025140	Poisson blanc à la florentine (sauce aux épinards), préemballé
+20025143	Poisson blanc à la parisienne (sauce aux champignons), préemballé
+20025146	Poisson blanc sauce oseille, préemballé
+20025149	Pâtes fraîches farcies (ex : raviolis, tortellinis, ravioles du Dauphiné), au fromage, préemballées, cuites
+20025150	Couscous de légumes, préemballé
+20025151	Feuilleté ou friand au poisson et/ou fruits de mer, préemballé, à cuire
+20025152	Couscous à la viande, préemballé
+20025154	Gratin de poisson et purée ou brandade aux pommes de terre ou parmentier de poisson, préemballé
+20025155	Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, cuites
+20025157	Pâtes fraîches farcies (ex : raviolis, tortellinis), au boeuf (ex : bolognaise), préemballées, crues
+20025158	Pâtes fraîches farcies (ex : raviolis, tortellinis), au boeuf (ex : bolognaise), préemballées, cuites
+20025159	Tajine de mouton, préemballé
+20025162	Gratin de légumes, préemballé
+20025163	Boulettes au boeuf, cuites
+20025164	Osso buco de veau à la milanaise (jarret de porc , légumes, vin blanc)
+20025169	Spécialité chinoise type bouchée à la vapeur, préemballée, cuite
+20025172	Viande en sauce (aliment moyen)
+20025173	Escalope panée, viennoise ou milanaise, veau, cuite
+20025174	Poulet au curry et au lait de coco, préemballé
+20025175	Meloukhia, plat à base de boeuf et corète, fait maison
+20025181	Pâtes fraîches farcies (ex : raviolis, tortellinis, ravioles du Dauphiné), au fromage, préemballées, crues
+20025182	Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, crues
+20025183	Nouilles aux crevettes, préemballées, sautées/poêlées
+20025186	Boulettes au porc et au boeuf (à la suédoise), préemballées, crues
+20025187	Risotto, aux légumes, préemballé
+20025188	Risotto, aux fruits de mer, préemballé
+20025189	Risotto, aux fromages, préemballé
+20025190	Poulet basquaise, préemballé
+20025192	Ravioli aux légumes, à la sauce tomate, appertisés
+20025193	Pâtes fraîches farcies (ex : raviolis, tortellinis), aux légumes, préemballées, cuites
+20025194	Boulettes au boeuf et à l'agneau (type kefta), préemballées, crues
+20025195	Parmentier de canard, préemballé, à cuire
+20025196	Riste d'aubergines (aubergines, tomates, oignons), préemballée
+20025198	Pâtes en sauce aux fromages (spaghetti, tagliatelles…), préemballées
+20025199	Palet ou galette de légumes, préfrit, surgelé
+20025200	Palette à la diable, préemballée
+20025201	Langue de boeuf sauce madère, préemballée
+20025203	Pâtes fraîches farcies (ex : raviolis, tortellinis), aux légumes, préemballées, crues
+20025204	Tajine de poulet, préemballé
+20025207	Porc au caramel, préemballé
+20025208	Palet ou galette de légumes, préfrit, surgelé, cuit
+20025210	Saumon farci, préemballé
+20025213	Paupiette de veau, préemballée, rôtie/cuite au four
+20025216	Pâtes fraîches farcies (ex : raviolis, tortellinis), cuites (aliment moyen)
+20025217	Feuille de vigne farcie au riz ou dolmas, égouttée, préemballée
+20025219	Lasagnes ou cannellonis aux légumes et au fromage de chèvre, préemballés, cuits
+20025220	Choucroute cuisinée aux lardons, sans garniture, égouttée, cuite
+20025221	Boulettes au boeuf et à l'agneau (type kefta), préemballées, cuites
+20025222	Boulettes au porc et au boeuf (à la suédoise), préemballées, cuites
+20025223	Bouchées ou émincé végétal au soja et blé (convient aux véganes ou végétaliens), préemballé
+20025224	Bouchées ou émincé au soja et blé  (ne convient pas aux véganes ou végétaliens), préemballé
+20025225	Nuggets ou croquette panée de blé (sans soja), préemballé
+20025226	Nuggets ou croquette panée de soja et blé (ne convient pas aux véganes ou végétaliens), préemballé
+20025227	Nuggets ou croquette panée de soja et blé (convient aux véganes ou végétaliens), préemballé
+20025228	Pané soja et blé (ne convient pas aux véganes ou végétaliens)
+20025229	Bâtonnet pané soja et blé (convient aux véganes ou végétaliens), préemballée
+20025230	Pané soja, blé et fromage, type cordon bleu, préemballé
+20025231	Ravioli au tofu, à la sauce tomate, préemballés
+20025232	Saucisse végétale au blé ou seitan, préemballé
+20025233	Galette de céréales au fromage (sans soja), préemballée
+20025234	Galette de céréales aux légumes (sans soja), préemballée
+20025238	Gratin de légumes, fait maison
+20025242	Paëlla (poulet fruit de mer, chorizo, colin), fait maison
+20025243	Nouilles asiatiques instantanées, aromatisées, cuites
+20025396	Feuilleté ou friand jambon fromage, préemballé
+20025398	Feuilleté ou friand au fromage, préemballé, à cuire
+20025399	Feuilleté ou friand aux escargots, préemballé
+20025400	Croque-monsieur, jambon, fromage et beurre, fait maison
+20025401	Feuilleté ou friand au fromage, préemballé, cuit
+20025402	Feuilleté ou friand à la viande, préemballé
+20025403	Hot-dog, préemballé
+20025404	Pizza au fromage ou pizza margherita, préemballée
+20025405	Quiche lorraine, préemballée
+20025409	Crêpe ou galette béchamel et jambon, préemballée
+20025410	Crêpe ou galette béchamel, jambon et fromage, préemballée
+20025411	Crêpe ou galette béchamel et champignon, préemballée, surgelée
+20025412	Bouchée à la reine, à la viande/volaille/quenelle
+20025413	Hamburger, de restauration rapide
+20025414	Cheeseburger, de restauration rapide
+20025415	Double cheeseburger, de restauration rapide
+20025416	Burger au poisson, de restauration rapide
+20025417	Tarte aux légumes, préemballée
+20025418	Croissant au jambon fromage, fait maison
+20025419	Rouleau de printemps
+20025428	Sandwich grec ou kebab, pita, crudités
+20025429	Sandwich grec ou kebab, baguette, crudités
+20025431	Sandwich baguette, thon crudités mayonnaise, fait maison
+20025433	Accra de poisson, préemballé
+20025434	Sandwich panini, jambon cru mozzarella, tomates
+20025435	Pizza jambon fromage, préemballée
+20025437	Gougère
+20025438	Samoussa ou samossa ou brick garni, fait maison, cuit
+20025444	Tarte au fromage, préemballée
+20025454	Tarte à la provençale, préemballée
+20025456	Sushi ou maki aux produits de la mer
+20025457	Pizza à la viande, type bolognaise, préemballée
+20025459	Burritos au boeuf
+20025460	Fajita au poulet, préparé maison avec un kit
+20025462	Pizza au chorizo ou salami, préemballée
+20025463	Pizza aux fruits de mer, préemballée
+20025464	Pizza au saumon, préemballée
+20025468	Pizza au chèvre et lardons, préemballée
+20025472	Pizza aux légumes ou pizza 4 saisons, préemballée
+20025475	Sandwich baguette, jambon, oeuf, crudités, beurre
+20025476	Sandwich baguette, poulet crudités mayonnaise, fait maison
+20025477	Pizza champignons fromage, préemballée
+20025478	Pizza aux fromages, préemballée
+20025485	Sandwich baguette, jambon emmental, préemballé
+20025488	Sandwich baguette, saumon fumé beurre
+20025490	Sandwich baguette, thon maïs crudités, préemballé
+20025501	Sandwich panini, trois fromages
+20025502	Burger au poulet, de restauration rapide
+20025503	Bouchée à la reine, au poisson et fruits de mer, faite maison
+20025506	Brochette mixte de viande
+20025508	Feuilleté ou friand jambon fromage, fait maison
+20025509	Préparation à base de fromage(s) pour fondue savoyarde, préemballée
+20025510	Gnocchi à la pomme de terre, cuit
+20025511	Légumes farcis (sauf tomate)
+20025512	Nuggets ou croquette panée de volaille, préemballé
+20025513	Pan bagnat
+20025516	Pizza (aliment moyen)
+20025517	Sandwich baguette, jambon beurre, fait maison
+20025518	Sandwich baguette, camembert beurre, fait maison
+20025519	Sandwich baguette, pâté cornichons
+20025520	Sandwich baguette, saucisson beurre, fait maison
+20025521	Sandwich baguette, jambon emmental beurre
+20025522	Sandwich (aliment moyen)
+20025523	Toasts ou canapés salés, garnitures diverses, préemballés
+20025524	Tomate à la provençale, fait maison
+20025525	Sauce tomate cuisinée pour pizza
+20025528	Pissaladière, préemballée
+20025529	Tarte à l'oignon, préemballée
+20025530	Sandwich baguette, crudités diverses mayonnaise
+20025531	Sandwich baguette, dinde crudités mayonnaise
+20025532	Sandwich baguette, oeuf crudités mayonnaise
+20025533	Sandwich baguette, porc crudités mayonnaise
+20025535	Sandwich baguette, merguez ketchup moutarde
+20025536	Sandwich baguette, salami beurre
+20025537	Carpaccio de saumon avec marinade, fait maison
+20025538	Carpaccio de boeuf, avec marinade (huile, herbes, fromage), fait maison
+20025539	Brochette de poisson
+20025540	Brochette de crevettes
+20025541	Brochette d'agneau
+20025542	Croque-madame, fait maison
+20025543	Sandwich baguette (aliment moyen)
+20025546	Fromage pané au jambon, préemballé
+20025547	Croque-monsieur, préemballé
+20025548	Pizza jambon fromage champignons ou pizza royale, reine ou regina, préemballée
+20025549	Crêpe ou galette béchamel et fromage, préemballée
+20025550	Flammenkueche ou tarte flambée aux lardons, préemballée
+20025551	Beignet de viande, volaille ou poisson, fait maison, cuit
+20025552	Crêpe ou galette béchamel, jambon et fromage et champignon, préemballée
+20025553	Tarte ou tourte aux poireaux, préemballée
+20025555	Tarte au saumon, préemballée
+20025556	Beignet de légumes
+20025557	Brick à l'oeuf, fait maison, cuit
+20025558	Samossa ou samoussa ou brick au boeuf, fait maison, cuit
+20025559	Brick à la pomme de terre, fait maison, cuit
+20025560	Tourte au riesling (porc, riesling, champignons), préemballée
+20025561	Tarte à la tomate, préemballée
+20025562	Crêpe ou galette complète (oeuf, jambon, fromage), préemballée
+20025564	Tarte aux noix de Saint-Jacques, préemballée
+20025565	Yakitori (brochettes japonaises grillées en sauce)
+20025566	Brochette de porc, crue
+20025568	Pastilla au poulet, préemballée
+20025570	Pizza aux lardons, oignons et fromage, préemballée
+20025571	Falafel ou boulette de pois-chiche et/ou fève, vente à emporter
+20025572	Crêpe ou galette aux noix de Saint-Jacques, préemballée
+20025573	Tarte ou quiche salée (aliment moyen)
+20025575	Sandwich pain de mie complet, thon crudités, préemballé
+20025576	Sandwich pain de mie complet, jambon fromage, préemballé
+20025577	Sandwich pain de mie complet, poulet crudités, préemballé
+20025578	Feuilleté ou friand salé (aliment moyen)
+20025580	Bouchée à la reine, garnie (aliment moyen)
+20025581	Crêpe ou galette béchamel et champignon, préemballée, cuite
+20025582	Nem ou pâté impérial, au poulet, préemballé, cuit
+20025583	Nem ou pâté impérial, au porc, préemballé, cuit
+20025584	Nem ou pâté impérial, aux crevettes et/ou au crabe, préemballé, cuit
+20025585	Brochette de boeuf, cuite
+20025586	Brochette de volaille, cuite
+20025587	Parmentier de canard, préemballé, cuit
+20025588	Gratin de légumes en sauce blanche type béchamel, préemballé, cuit
+20025589	Boulette végétale au soja et/ou blé, préemballée
+20025590	Falafel ou boulette de pois-chiche et/ou fève, préemballé
+20025591	Galette ou pavé aux lentilles, soja et légumes, préemballé
+20025592	Galette ou pavé au blé (seitan) et légumes, préemballé
+20025593	Galette ou pavé au blé et soja (convient aux véganes ou végétaliens), préemballé
+20025594	Galette ou pavé au blé et soja (ne convient pas aux véganes ou végétaliens), préemballé
+20025595	Galette ou pavé au soja et fromage, préemballé
+20025596	Galette ou pavé au soja et légumes, préemballé
+20025597	Galette ou pavé au soja, fromage et légumes, préemballé
+20025598	Seitan, préemballé
+20025599	Sandwich pain de mie complet, jambon, préemballé
+20025600	Salade de céleri rémoulade, préemballée
+20025601	Salade de thon et légumes, appertisée
+20025602	Salade composée avec viande ou poisson, appertisée
+20025604	Salade verte, crue, sans assaisonnement
+20025605	Champignons à la grecque, préemballés
+20025606	Salade de pommes de terre, faite maison
+20025608	Taboulé ou salade de semoule aux légumes, préemballé
+20025609	Salade de pomme de terre à la piémontaise, préemballée
+20025610	Salade de museau de boeuf, avec sauce, préemballée
+20025614	Salade de riz, appertisée
+20025615	Salade de pâtes au fromage et légumes, avec sauce
+20025616	Crudité, sans assaisonnement (aliment moyen)
+20025619	Salade de pâtes aux légumes et poisson ou viande, avec sauce, préemballée
+20025620	Guacamole, préemballé
+20025621	Houmous, préemballé
+20025623	Tarte au maroilles ou flamiche au maroilles, préemballée
+20025624	Caviar d'aubergine, préemballé
+20025625	Crêpe ou galette au poisson et / ou fruits de mer, préemballée
+20025626	Macédoine de légumes en salade, avec sauce, préemballée
+20025628	Salade César au poulet (salade verte, fromage, croûtons, sauce), préemballée
+20025629	Salade végétarienne à base de boulgour et/ou quinoa et légumes, préemballée
+20025632	Sandwich baguette, thon crudités mayonnaise, vente à emporter
+20025633	Sandwich baguette, jambon beurre, vente à emporter
+20025634	Sandwich baguette, jambon emmental, vente à emporter
+20025635	Lasagnes ou cannellonis au fromage et aux épinards, préemballés
+20025638	Sandwich baguette, poulet crudités mayonnaise, vente à emporter
+20025639	Sandwich baguette, saucisson beurre, vente à emporter
+20025640	Sandwich baguette, camembert beurre, vente à emporter
+20025641	Sandwich pain de mie complet, saucisson ou rosette, préemballé
+20025642	Salade de céleri et carotte rémoulade, préemballée
+20025643	Burger au poulet, préemballé
+20025644	Cheeseburger, préemballé
+20025645	Sandwich pain de mie complet, bacon crudités, préemballé
+20025646	Wrap végétarien fromage crudités
+20025647	Wrap poulet crudités
+20025648	Wrap jambon crudités
+20025649	Crêpe ou galette chèvre, lardon, préemballée
+20025650	Sandwich pain de mie complet, thon oeuf crudités, préemballé
+20025651	Sandwich pain de mie complet, saumon fumé, préemballé
+20025652	Sandwich pain de mie complet, jambon oeuf crudités, préemballé
+20025653	Sandwich pain de mie complet, jambon fromage crudités, préemballé
+20025654	Sandwich pain de mie complet, jambon crudités, préemballé
+20025655	Sandwich pain viennois, jambon oeuf crudités, préemballé
+20025656	Sandwich pain viennois, thon oeuf crudités, préemballé
+20025657	Sandwich pain viennois, poulet oeuf crudités, préemballé
+20025658	Sandwich pain viennois, poulet crudités, préemballé
+20025659	Sandwich pain polaire, poulet crudités, préemballé
+20025660	Sandwich pain polaire, saumon, préemballé
+20025661	Sandwich pain polaire, jambon fromage, préemballé
+20025662	Sandwich pain de mie complet, poulet, préemballé
+20025663	Sandwich baguette, poulet crudités, préemballé
