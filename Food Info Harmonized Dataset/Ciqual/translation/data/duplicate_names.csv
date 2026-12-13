@@ -1,0 +1,19 @@
+﻿class,group_size,food_name_zh,food_id,food_name_fr,quality_grade
+A_collision,2,南瓜，生的,20020044,"Potiron, cru",Q2
+A_collision,2,南瓜，生的,20020139,"Courge, crue",Q2
+A_collision,2,干香肠,20030300,Saucisson sec,Q1
+A_collision,2,干香肠,20030309,Saucisse sèche,Q1
+A_collision,2,沙丁鱼，番茄酱汁，罐藏，沥干,20026027,"Pilchard, sauce tomate, appertisé, égoutté",Q1
+A_collision,2,沙丁鱼，番茄酱汁，罐藏，沥干,20026035,"Sardine, sauce tomate, appertisée, égouttée",Q1
+A_collision,2,禽肉，熟的（平均值）,20036042,"Volaille, viande cuite (aliment moyen)",Q1
+A_collision,2,禽肉，熟的（平均值）,20036900,"Volaille, cuite (aliment moyen)",Q1
+A_collision,2,羽衣甘蓝，生的,20020218,"Chou frisé, cru",Q2
+A_collision,2,羽衣甘蓝，生的,20020346,"Chou kale, cru",Q2
+A_collision,2,芋头，果肉，蒸制，采自马提尼克,20020803,"Chou dur ou chou caraïbe ou macabo, pulpe, cuit à la
+vapeur, prélevé à la Martinique",Q2
+A_collision,2,芋头，果肉，蒸制，采自马提尼克,20020811,"Dachine, pulpe, cuit à la vapeur, prélevé à la
+Martinique",Q2
+A_collision,2,野兔肉，生的,20014004,"Lièvre, viande crue",Q1
+A_collision,2,野兔肉，生的,20034003,"Lapin de garenne, viande crue",Q1
+A_collision,2,野生虾，熟制,20010033,"Crevette bouquet, sauvage, cuite",Q2
+A_collision,2,野生虾，熟制,20010100,"Crevette sauvage, cuite",Q1

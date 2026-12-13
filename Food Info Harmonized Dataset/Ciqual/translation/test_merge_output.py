@@ -23,7 +23,7 @@ METADATA_COLS = ["source_database", "countries", "name_language",
 GRADES = {"Q1", "Q2", "Q3"}
 
 # Frozen after the translation stage. Update only together with a full re-run.
-EXPECTED_GRADES = None  # set from the 7 verified chunks before delivery
+EXPECTED_GRADES = {"Q1": 2168, "Q2": 1274}  # frozen from 7 verified chunks (Q3=0, absent)
 
 
 def read(path: Path, enc: str = "utf-8"):
