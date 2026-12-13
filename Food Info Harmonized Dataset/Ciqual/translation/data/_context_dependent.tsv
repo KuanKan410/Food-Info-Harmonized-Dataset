@@ -44,3 +44,4 @@ boire	23	饮用（à boire 可饮用/饮品）
 réchauffer	22	加热（à réchauffer 需加热）
 (extra	18	括号残片：(extra vierge) 特级初榨，整段锁定
 (fromage	16	括号残片：(fromage …) 奶酪语境，按短语锁定
+noix	38	语境词：牛肉/小牛肉部位→坚果状肉块（块001）；扇贝/海扇贝→贝柱（块002）；坚果食用品种（noix de cajou 腰果、noix 核桃）→按果仁翻译。按主体语境翻译，不强行统一
