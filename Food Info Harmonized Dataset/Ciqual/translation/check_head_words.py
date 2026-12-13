@@ -20,7 +20,7 @@ from pathlib import Path
 
 # ---------------------------------------------------------------- CONFIG
 SRC = Path("foods_zh.csv")
-EN_COL = "food_name_en"
+EN_COL = "food_name_fr"   # Ciqual source column name in foods_zh.csv
 ZH_COL = "food_name_zh"
 ID_COL = "food_id"
 OUT = Path("data/head_word_divergences.tsv")

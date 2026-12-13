@@ -25,7 +25,7 @@ from pathlib import Path
 # ---------------------------------------------------------------- CONFIG
 SRC = Path("foods_zh.csv")
 ID_COL = "food_id"
-SRC_NAME_COL = "food_name_en"
+SRC_NAME_COL = "food_name_fr"   # Ciqual source column name in foods_zh.csv
 ZH_COL = "food_name_zh"
 GRADE_COL = "quality_grade"
 NOTE_COL = "note"
