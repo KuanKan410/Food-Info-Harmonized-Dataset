@@ -1,0 +1,3366 @@
+segment	count	is_head
+cru	255	0
+préemballée	244	0
+crue	217	0
+préemballé	208	0
+cuit	90	0
+embouteillée	83	0
+chair sans peau	78	0
+sucré	66	0
+rayon frais	64	0
+appertisé	59	0
+nature	58	0
+cuite	53	0
+Boeuf	52	1
+sans sel ajouté	47	0
+sans sucres ajoutés	46	0
+sucrée	46	0
+avec édulcorants	43	0
+plate	42	0
+sans noyau	39	0
+égoutté	38	0
+bouilli/cuit à l'eau	33	0
+gazeuse	33	0
+Porc	32	1
+chair et peau	32	0
+prélevé à la Martinique	32	0
+surgelée	32	0
+préemballées	31	0
+Yaourt ou lait fermenté	30	1
+appertisée	29	0
+bouillie/cuite à l'eau	29	0
+à cuire	28	0
+surgelé	27	0
+Veau	26	1
+aromatisé	26	0
+0% MG	25	0
+Agneau	24	1
+Sandwich baguette	24	1
+Poulet	23	1
+aux fruits	23	0
+avec sauce	23	0
+cuit à la vapeur	22	0
+préemballée à réchauffer	22	0
+pur jus	22	0
+viande crue	22	0
+déshydratée reconstituée	21	0
+fait maison	21	0
+prélevée à la Martinique	21	0
+cuites	20	0
+frais	20	0
+enrichi en vitamine D	19	0
+égouttée	19	0
+Foie	17	1
+rôtie/cuite au four	17	0
+standard	17	0
+élevage	17	0
+Biscuit ou cracker apéritif	16	1
+crues	16	0
+doux	16	0
+Fromage blanc ou spécialité laitière	15	1
+graine	15	0
+cuit (aliment moyen)	14	0
+cuite (aliment moyen)	13	0
+faite maison	13	0
+fraîche	13	0
+sans pépins	13	0
+tablette	13	0
+viande et peau crues	13	0
+Biscuit sec	12	1
+Sandwich pain de mie complet	12	1
+Tomate	12	1
+UHT	12	0
+allégé en matière grasse	12	0
+aromatisée	12	0
+artisanal	12	0
+cuisse	12	0
+entier	12	0
+semi-conserve	12	0
+sèche	12	0
+séché	12	0
+séchée	12	0
+veau	12	0
+Carotte	11	1
+Champignon	11	1
+Cheval	11	1
+Pâtes sèches	11	1
+Saumon	11	1
+agneau	11	0
+cuite à la vapeur	11	0
+enrichi en vitamines et minéraux	11	0
+enrichies en vitamines et minéraux	11	0
+grillée	11	0
+non enrichi	11	0
+poudre	11	0
+rôti/cuit au four	11	0
+salée	11	0
+sec	11	0
+tout type de fruits	11	0
+Coeur	10	1
+Dessert au soja	10	1
+Dinde	10	1
+Glace ou crème glacée	10	1
+Jambon cuit	10	1
+Jus multifruit	10	1
+Maquereau	10	1
+non enrichies en vitamines et minéraux	10	0
+pur beurre	10	0
+sur lit de fruits	10	0
+viande rôtie/cuite au four	10	0
+2-3% MG	9	0
+63)	9	0
+Fromage blanc	9	1
+Plat légumes	9	1
+Pâtes fraîches farcies (ex : raviolis	9	1
+Rognon	9	1
+demi-sel	9	0
+pulpe	9	0
+purée	9	0
+rayon ambiant	9	0
+sans précision	9	0
+égouttés	9	0
+07)	8	0
+Anchois	8	1
+Brocoli	8	1
+Canard	8	1
+Fromage frais type petit suisse	8	1
+Sardine	8	1
+avec pépins	8	0
+boeuf	8	0
+canard	8	0
+déshydraté	8	0
+porc	8	0
+poulet	8	0
+sans précision sur la teneur en sucres et édulcorants (aliment moyen)	8	0
+séché ou déshydraté	8	0
+séchée ou déshydratée	8	0
+Artichaut	7	1
+Oeuf	7	1
+Petits pois	7	1
+allégée en sucres	7	0
+au chocolat	7	0
+au lait partiellement écrémé	7	0
+crus	7	0
+cuits	7	0
+fermenté	7	0
+filets	7	0
+gazeuse ou plate	7	0
+multivitaminé	7	0
+non égoutté	7	0
+poudre soluble	7	0
+préemballés	7	0
+prêt à boire	7	0
+sauvage	7	0
+surgelées	7	0
+surgelés	7	0
+tortellinis)	7	0
+vente à emporter	7	0
+à base de concentré	7	0
+à tartiner	7	0
+Cervelle	6	1
+Cola	6	1
+Foie gras	6	1
+Haricot vert	6	1
+Langue	6	1
+Mouton	6	1
+Nectar multifruit	6	1
+Pomme de terre	6	1
+Pâte brisée	6	1
+Sole	6	1
+chair	6	0
+crue (aliment moyen)	6	0
+cuit à l'étouffée	6	0
+de restauration rapide	6	0
+enrichis en vitamines et minéraux	6	0
+grillé/poêlé	6	0
+non allégé en matière grasse	6	0
+non enrichi en vitamines et minéraux	6	0
+non enrichie	6	0
+pelée	6	0
+pur jus filtré	6	0
+sablé	6	0
+sans peau	6	0
+sans précision (aliment moyen)	6	0
+sans précision sur la teneur en matière grasse	6	0
+sauté/poêlé	6	0
+soufflé	6	0
+supérieur	6	0
+viande et peau rôties/cuites au four	6	0
+à l'huile	6	0
+42)	5	0
+59)	5	0
+Boisson au soja	5	1
+Boisson au thé	5	1
+Boisson gazeuse aux fruits (teneur en fruits < 10%)	5	1
+Cacahuète	5	1
+Café	5	1
+Champignon de Paris ou champignon de couche	5	1
+Courgette	5	1
+Céréales pour petit déjeuner riches en fibres	5	1
+Fenouil	5	1
+Frites de pommes de terre	5	1
+Fromage frais ou spécialité fromagère non affinée	5	1
+Fève	5	1
+Haricot flageolet	5	1
+Lait fermenté type yaourt au bifidus	5	1
+Macédoine ou cocktail ou salade de fruits	5	1
+Matière grasse tartinable à teneur en MG <= 41%	5	1
+Matière grasse tartinable à teneur en MG > 41% et <= 62%	5	1
+Patate douce	5	1
+Pomme	5	1
+Pâte sablée	5	1
+Pêche	5	1
+allégée en matière grasse	5	0
+appertisés	5	0
+aromatisé ou aux fruits	5	0
+artisanale	5	0
+au fromage	5	0
+au naturel	5	0
+au sirop léger	5	0
+dinde	5	0
+en poudre	5	0
+enrichie en vitamine(s)	5	0
+enrichie en vitamines et minéraux	5	0
+etc.)	5	0
+feuille	5	0
+frit	5	0
+fumé	5	0
+grillée/poêlée	5	0
+mais toujours avec autre ingrédient)	5	0
+nappé de chocolat	5	0
+non enrichis en vitamines et minéraux	5	0
+tranches	5	0
+viande	5	0
+Épinard	5	1
+à base de blé	5	0
+à la crème	5	0
+à teneur réduite en sel	5	0
+épaule crue	5	0
+34)	4	0
+7-8% MG	4	0
+Amande	4	1
+Anguille	4	1
+Asperge	4	1
+Biscuit sec pour petit déjeuner	4	1
+Boisson gazeuse aromatisée	4	1
+Boisson plate aux fruits (teneur en fruits >= 10% et < 50%)	4	1
+Boisson à l'eau minérale ou de source	4	1
+Boisson énergisante	4	1
+Cabillaud	4	1
+Calmar ou calamar ou encornet	4	1
+Chips de pommes de terre nature ou aromatisées	4	1
+Chou de Bruxelles	4	1
+Chou rouge	4	1
+Chou-fleur	4	1
+Crevette	4	1
+Crème dessert	4	1
+Céleri branche	4	1
+Gombo	4	1
+Haricot beurre	4	1
+Lait fermenté ou yaourt à boire	4	1
+Lait fermenté à boire	4	1
+Limonade	4	1
+Maïs doux	4	1
+Merguez	4	1
+Merlan	4	1
+Navet	4	1
+Nem ou pâté impérial	4	1
+Oie	4	1
+Oignon	4	1
+Poireau	4	1
+Poivron rouge	4	1
+Potimarron	4	1
+Purée de pomme de terre	4	1
+Pâte feuilletée	4	1
+Ris	4	1
+Salsifis	4	1
+Sandwich pain viennois	4	1
+Sorbet	4	1
+Spécialité de fruits	4	1
+Substitut de repas hypocalorique	4	1
+Thon	4	1
+Tonic ou bitter	4	1
+Turbot	4	1
+Yaourt au lait de brebis	4	1
+amandes	4	0
+appertisées	4	0
+au L Casei	4	0
+au caramel	4	0
+aux oeufs	4	0
+avec féculent et lait/crème	4	0
+avec féculent et viande/poisson	4	0
+base orange	4	0
+base pomme	4	0
+choix	4	0
+découenné	4	0
+enrichi en calcium	4	0
+enrichi en vitamines	4	0
+enrichie en calcium	4	0
+enrichie en vitamines	4	0
+galette ou palet	4	0
+instantané	4	0
+jambon	4	0
+légère	4	0
+nappée de chocolat	4	0
+noix	4	0
+poulet crudités	4	0
+prête à boire (reconstituée avec du lait demi-écrémé)	4	0
+riche en oméga 3	4	0
+salés	4	0
+sans fruit	4	0
+"type ""compote sans sucres ajoutés"""	4	0
+vert	4	0
+viande cuite	4	0
+égouttées	4	0
+88)	3	0
+Abricot	3	1
+Ail	3	1
+Aubergine	3	1
+Bette ou blette	3	1
+Biscuit (génoise)	3	1
+Biscuit sec au chocolat	3	1
+Biscuit sec feuilleté	3	1
+Boisson gazeuse aux fruits (teneur en fruits >= 10% et < 50%)	3	1
+Boisson à l'amande	3	1
+Bonbon tendre	3	1
+Bouchée à la reine	3	1
+Bouillon de viande et légumes type pot-au-feu	3	1
+Caille	3	1
+Carrelet ou plie ou plie commune	3	1
+Chayote ou christophine ou chouchou	3	1
+Chewing-gum	3	1
+Chicorée et café	3	1
+Chou vert	3	1
+Châtaigne	3	1
+Compote	3	1
+Compote de pomme	3	1
+Coquille Saint-Jacques	3	1
+Courge butternut (doubeurre)	3	1
+Croissant pur beurre	3	1
+Croûton	3	1
+Crème 30% MG	3	1
+Crème ou spécialité à base de crème légère	3	1
+Céleri-rave	3	1
+Dessert de fruits	3	1
+Dorade royale ou daurade ou vraie daurade	3	1
+Eau minérale	3	1
+Escalope panée	3	1
+Faisan	3	1
+Fromage type feta	3	1
+Fromage à pâte molle et croûte fleurie	3	1
+Giraumon (variété locale)	3	1
+Giraumon (variété phoenix)	3	1
+Gressin	3	1
+Hareng	3	1
+Hareng fumé	3	1
+Haricot blanc	3	1
+Haricot rouge	3	1
+Igname	3	1
+Jus d'orange	3	1
+Jus de grenade	3	1
+Jus de tomate	3	1
+Lait de chèvre	3	1
+Lait demi-écrémé	3	1
+Lait en poudre	3	1
+Lait entier	3	1
+Langoustine	3	1
+Lapin	3	1
+Lentille	3	1
+Lieu noir	3	1
+Limande-sole	3	1
+Maroilles	3	1
+Matière grasse tartinable	3	1
+Matière grasse tartinable à teneur en MG > 62%	3	1
+Meloukhia	3	1
+Merlu	3	1
+Mortadelle	3	1
+Muesli floconneux aux fruits	3	1
+Nectarine ou brugnon	3	1
+Noix de cajou	3	1
+Noix de coco	3	1
+Pain blanc	3	1
+Pain de campagne	3	1
+Pain de mie blanc	3	1
+Pintade	3	1
+Pois chiche	3	1
+Poivron vert	3	1
+Pomme de terre nouvelle ou primeur	3	1
+Pop-corn ou maïs éclaté	3	1
+Potiron	3	1
+Poudre cacaotée ou au chocolat pour boisson	3	1
+Poule	3	1
+Purée de fruits	3	1
+Pétales de céréales	3	1
+Raie	3	1
+Risotto	3	1
+Riz blanc	3	1
+Saint-Nectaire	3	1
+Salade composée à base de crudités	3	1
+Sandwich pain polaire	3	1
+Saumon fumé	3	1
+Sel blanc alimentaire	3	1
+Soupe asiatique	3	1
+Sésame	3	1
+Thon germon ou thon blanc	3	1
+Topinambour	3	1
+Truite arc en ciel	3	1
+Vanille	3	1
+Yaourt au lait de chèvre	3	1
+allégé en sucres	3	0
+au blé complet	3	0
+au sirop	3	0
+aux légumes	3	0
+aux stérols végétaux	3	0
+blanc (blanc d'oeuf)	3	0
+bloc	3	0
+bouillie/cuite à l'eau (aliment moyen)	3	0
+collier cru	3	0
+crudités	3	0
+côte crue	3	0
+côte ou côtelette	3	0
+décortiquées	3	0
+découenné dégraissé	3	0
+dégraissé	3	0
+dénoyauté	3	0
+déshydraté reconstitué	3	0
+désossé	3	0
+en bac	3	0
+enrobé de chocolat	3	0
+etc	3	0
+filet sans peau cru	3	0
+fraise	3	0
+frite	3	0
+fromage et crudités	3	0
+fruit	3	0
+fruit mûr	3	0
+fruits à coque et/ou graines	3	0
+graine décortiquée	3	0
+ignigène ou gemme)	3	0
+jaune (jaune d'oeuf)	3	0
+matière grasse végétale	3	0
+moyennement minéralisée (St-Amand	3	0
+non allégée en matière grasse	3	0
+non instantané	3	0
+non égouttée	3	0
+oeufs	3	0
+pasteurisé	3	0
+poitrine crue	3	0
+précuit	3	0
+préemballée (aliment moyen)	3	0
+préfrite	3	0
+préfrites	3	0
+prêt à consommer	3	0
+pur jus (aliment moyen)	3	0
+pur porc	3	0
+raisins	3	0
+rayon frais (aliment moyen)	3	0
+riz)	3	0
+râpé	3	0
+réfrigérées	3	0
+salé	3	0
+sans matière grasse	3	0
+sans sucres	3	0
+sauce tomate	3	0
+sucre	3	0
+tagliatelles…)	3	0
+tout type de fruits (en taux de sucres : compotes allégées en sucres < desserts de fruits < compotes)	3	0
+type palmier ou autres	3	0
+viennoise ou milanaise	3	0
+volaille	3	0
+Échalote	3	1
+Églefin	3	1
+à finir de cuire	3	0
+à l'huile d'olive	3	0
+à teneur réduite en sucres	3	0
+03)	2	0
+26)	2	0
+40)	2	0
+6% MG environ	2	0
+64)	2	0
+68)	2	0
+74)	2	0
+82)	2	0
+Abricot au sirop	2	1
+Abricot au sirop léger	2	1
+Abricot pays	2	1
+Agar (algue)	2	1
+Ananas au jus d'ananas	2	1
+Ananas au sirop léger	2	1
+Andouille	2	1
+Andouillette	2	1
+Aneth	2	1
+Autruche	2	1
+Baba au rhum	2	1
+Bambou	2	1
+Banane	2	1
+Banane plantain	2	1
+Bar commun ou loup	2	1
+Bar commun ou loup (Méditerranée)	2	1
+Basilic	2	1
+Betterave rouge	2	1
+Beurre à 39-41% MG	2	1
+Beurre à 60-62% MG	2	1
+Beurre à 80% MG	2	1
+Beurre à 80% MG minimum	2	1
+Bigorneau	2	1
+Biscuit apéritif	2	1
+Biscuit sec (tartelette)	2	1
+Biscuit sec au sésame	2	1
+Biscuit sec fin ou tuile	2	1
+Biscuit sec ou galette à l'avoine	2	1
+Biscuit sec sans gluten	2	1
+Blé dur complet	2	1
+Boisson lactée aromatisée au café	2	1
+Boisson lactée aromatisée au chocolat	2	1
+Boisson plate aux fruits (teneur en fruits < 10%)	2	1
+Boisson plate aux fruits (teneur en fruits >= 50%)	2	1
+Boisson plate aux fruits (teneur en fruits non spécifiée)	2	1
+Boisson pour le sport	2	1
+Bonbon dur et sucette	2	1
+Boudin blanc	2	1
+Boudin noir	2	1
+Bouillon de boeuf	2	1
+Bouillon de légumes	2	1
+Bouillon de volaille	2	1
+Boules de maïs soufflées au miel	2	1
+Boulettes au boeuf et à l'agneau (type kefta)	2	1
+Boulettes au porc et au boeuf (à la suédoise)	2	1
+Boulgour de blé	2	1
+Brioche nature	2	1
+Brochet	2	1
+Bulot ou buccin	2	1
+Burger au poulet	2	1
+Café décaféiné	2	1
+Canneberge ou cranberry	2	1
+Cardon	2	1
+Carpe	2	1
+Cerf	2	1
+Cerfeuil	2	1
+Chapon	2	1
+Cheeseburger	2	1
+Chevreau	2	1
+Chevreuil	2	1
+Chicorée	2	1
+Chips de maïs ou tortilla chips	2	1
+Chocolat chaud	2	1
+Chorizo supérieur	2	1
+Chou blanc	2	1
+Chou chinois pak choï ou pak choy (feuilles vertes ressemblant à des blettes)	2	1
+Chou chinois pé-tsaï	2	1
+Chou frisé	2	1
+Chou romanesco ou brocoli à pomme	2	1
+Chou-rave	2	1
+Citron	2	1
+Clam	2	1
+Concombre	2	1
+Confit de canard	2	1
+Confiture	2	1
+Coriandre	2	1
+Cornichon	2	1
+Courge	2	1
+Courge spaghetti	2	1
+Crabe	2	1
+Croissant au jambon fromage	2	1
+Croissant ordinaire	2	1
+Croque-monsieur	2	1
+Crosne	2	1
+Crottin de chèvre	2	1
+Crème 12 à 25% MG	2	1
+Crème dessert au chocolat	2	1
+Crème dessert à la vanille	2	1
+Crêpe	2	1
+Crêpe ou galette béchamel	2	1
+Crêpe ou galette béchamel et champignon	2	1
+Céréales instantanées	2	1
+Céréales pour petit déjeuner	2	1
+Céréales pour petit déjeuner au chocolat et caramel	2	1
+Céréales pour petit déjeuner au miel ou caramel	2	1
+Céréales pour petit déjeuner chocolatées	2	1
+Céréales pour petit déjeuner fourrées au chocolat ou chocolat-noisettes	2	1
+Céréales pour petit déjeuner fourrées au lait ou à la vanille	2	1
+Dessert végétal sans soja (amande	2	1
+Dés	2	1
+Eau minérale Didier	2	1
+Eau minérale Ogeu	2	1
+Emmental ou emmenthal	2	1
+Endive	2	1
+Escargot	2	1
+Espadon	2	1
+Estragon	2	1
+Faisselle	2	1
+Falafel ou boulette de pois-chiche et/ou fève	2	1
+Feuille de brick ou khatfa	2	1
+Feuilleté ou friand au fromage	2	1
+Feuilleté ou friand jambon fromage	2	1
+Figue	2	1
+Flocons de pomme de terre	2	1
+Flétan du Groënland ou flétan noir ou flétan commun	2	1
+Foie de morue	2	1
+Framboise	2	1
+Frik (blé dur immature concassé)	2	1
+Fromage blanc et crème fouettée	2	1
+Fromage bleu au lait de vache	2	1
+Fromage de chèvre bûche	2	1
+Fromage fondu en portion (triangle)	2	1
+Fromage à pâte molle et croûte lavée	2	1
+Fromage à pâte pressée non cuite	2	1
+Fromage à pâte pressée non cuite type maasdam	2	1
+Fruit à pain	2	1
+Fruits à coques et cacahuète	2	1
+Galette de maïs soufflé	2	1
+Galette des rois feuilletée	2	1
+Galette ou pavé au soja	2	1
+Gaufre moelleuse (type bruxelloise ou liégeoise)	2	1
+Gaufrette fourrée	2	1
+Gelée au madère	2	1
+Gingembre	2	1
+Gnocchi à la pomme de terre	2	1
+"Goûter sec fourré (""sandwiché"") parfum chocolat"	2	1
+"Graine germée de haricot mungo ou pousse de ""soja"""	2	1
+Grains de blé soufflés au miel ou caramel	2	1
+Gratin de légumes	2	1
+Gratin ou cassolette de poisson et / ou fruits de mer	2	1
+Grenouille	2	1
+Guimauve ou marshmallow	2	1
+Gâteau au chocolat	2	1
+Gâteau moelleux fourré au chocolat et au lait	2	1
+Gâteau moelleux sans gluten (cake	2	1
+Gésier	2	1
+Haricot mungo	2	1
+Homard	2	1
+Huile ou graisse de coco	2	1
+Jambon cru fumé	2	1
+Julienne ou lingue	2	1
+Jus d'ananas	2	1
+Jus de citron	2	1
+Jus de citron vert	2	1
+Jus de fruit de la passion ou maracudja	2	1
+Jus de fruits	2	1
+Jus de mandarine commune	2	1
+Jus de pamplemousse (pomélo)	2	1
+Jus de pomme	2	1
+"Jus de prune de cythère verte ""géante"" (variété locale)"	2	1
+"Jus de prune de cythère verte ""naine"" (variété hybride)"	2	1
+Jus de raisin	2	1
+Lait 1er âge	2	1
+Lait 2e âge	2	1
+Lait fermenté à boire ou lait ribot	2	1
+Lait gélifié aromatisé	2	1
+Lait écrémé	2	1
+Langouste	2	1
+Lapin de garenne	2	1
+Lardon fumé	2	1
+Lardon nature	2	1
+Lentille blonde	2	1
+Lentille corail	2	1
+Lentille verte	2	1
+Lieu jaune ou colin	2	1
+Lieu ou colin d'Alaska	2	1
+Lin	2	1
+Litchi	2	1
+Lotte ou baudroie	2	1
+Légumes pour couscous	2	1
+Macédoine de légumes	2	1
+Mahi-mahi	2	1
+Manioc	2	1
+Menthe	2	1
+Moringa	2	1
+Morue	2	1
+Mousse aux fruits	2	1
+Muesli croustillant au chocolat	2	1
+Muesli croustillant aux fruits	2	1
+Muesli croustillant aux fruits à coque et/ou graines uniquement	2	1
+Muffin	2	1
+Mulet	2	1
+Myrtille	2	1
+Mûre (de ronce)	2	1
+Noisette grillée	2	1
+Noix de macadamia	2	1
+Noix de pécan	2	1
+Oignon rouge	2	1
+Olive noire	2	1
+Orge perlée	2	1
+Pain au chocolat	2	1
+Pain au lait	2	1
+Pain de mie complet	2	1
+Palet ou galette de légumes	2	1
+Panais	2	1
+Pancake (petite crêpe épaisse)	2	1
+Pangas	2	1
+Parmentier de canard	2	1
+Pastille rafraîchissante	2	1
+Pastis	2	1
+Paupiette de veau	2	1
+Perche ou perche européenne	2	1
+Persil	2	1
+Petit pain grillé suédois au blé complet	2	1
+Petit pot légumes	2	1
+Petits pois et carottes	2	1
+Pigeon	2	1
+Pistache	2	1
+Poire	2	1
+Poire au sirop léger	2	1
+Pois cassé	2	1
+Pois mange-tout ou pois gourmand	2	1
+Poisson pané	2	1
+Poitrine de porc en salaison	2	1
+Poivron	2	1
+Poivron jaune	2	1
+Polenta ou semoule de maïs	2	1
+Pollen	2	1
+Pomme Golden	2	1
+Pomme Granny Smith	2	1
+Pomme de terre dauphine	2	1
+Pomme de terre duchesse	2	1
+Pomme de terre noisette	2	1
+Pomme de terre sautée/poêlée/rissolée	2	1
+Potatoes ou wedges ou quartiers de pommes de terre épicés	2	1
+Poulpe	2	1
+Prune de cythère	2	1
+Pruneau	2	1
+Pâte à pizza	2	1
+Pâtes fraîches	2	1
+Pâté de foie de porc	2	1
+Pâté ou terrine de campagne	2	1
+Pétales de céréales au chocolat	2	1
+Pétales de céréales aux fruits	2	1
+Pétales de maïs glacés au sucre	2	1
+Pétales de maïs nature	2	1
+Pêche blanche	2	1
+Quatre-quarts (beurre	2	1
+Quinoa	2	1
+Raclette (fromage)	2	1
+Rascasse ou rascasse de profondeur	2	1
+Rhubarbe	2	1
+Riz au lait	2	1
+Riz blanc étuvé	2	1
+Riz complet	2	1
+Riz rouge	2	1
+Riz sauvage	2	1
+Riz soufflé chocolaté	2	1
+Romarin	2	1
+Rouget-barbet de roche	2	1
+Roussette ou petite roussette ou saumonette	2	1
+Rutabaga	2	1
+Sandwich grec ou kebab	2	1
+Sandwich panini	2	1
+Sanglier	2	1
+Sauce au curry	2	1
+Sauce au poivre	2	1
+Sauce crudités ou sauce salade	2	1
+Saucisse de Strasbourg ou knack	2	1
+Saucisson sec pur porc	2	1
+Sauge	2	1
+Soupe au cresson	2	1
+Soupe au pistou	2	1
+Soupe au potiron	2	1
+Soupe aux asperges	2	1
+Soupe aux champignons	2	1
+Soupe aux légumes et aux vermicelles	2	1
+Soupe aux légumes variés	2	1
+Soupe aux légumes verts	2	1
+Soupe aux poireaux et pommes de terre	2	1
+Soupe de poissons et/ou crustacés	2	1
+Soupe minestrone	2	1
+Soupe à l'oignon	2	1
+Soupe à la tomate	2	1
+Soupe à la tomate et aux vermicelles	2	1
+Soupe à la volaille et aux légumes	2	1
+Soupe à la volaille et aux vermicelles	2	1
+Spécialité laitière riche en protéines	2	1
+Surimi	2	1
+Tarama	2	1
+Taro	2	1
+Tartine craquante	2	1
+Thon albacore	2	1
+Thon à l'huile de tournesol	2	1
+Thym	2	1
+Tortilla souple (à garnir)	2	1
+Tournesol	2	1
+Truite	2	1
+Truite ou truite fario	2	1
+Truite saumonée	2	1
+Vivaneau	2	1
+Volaille	2	1
+Yaourt à la grecque nature	2	1
+ail et fines herbes	2	0
+aile	2	0
+allumettes	2	0
+assortiment	2	0
+au beurre	2	0
+au boeuf (ex : bolognaise)	2	0
+au fromage et aux légumes	2	0
+au fromage frais	2	0
+au lait de brebis	2	0
+au lait de vache 100%	2	0
+au sésame	2	0
+au vinaigre	2	0
+autres fruits ou mélange de fruits (extra ou classique)	2	0
+aux amandes	2	0
+aux copeaux de chocolat	2	0
+aux fruits ou fruits à coque	2	0
+avec couenne	2	0
+avec féculent	2	0
+avec lait et beurre	2	0
+avec matière grasse	2	0
+avec ou sans fruits à coque	2	0
+avec ou sans fruits à coque et/ou graines	2	0
+avec pâtes	2	0
+avoine	2	0
+bio	2	0
+boeuf et mouton	2	0
+boisson instantanée	2	0
+boule…)	2	0
+braisé ou grillé/poêlé	2	0
+café	2	0
+camembert beurre	2	0
+caramel ou vanille)	2	0
+carottes	2	0
+carré cru	2	0
+cassis)	2	0
+chanvre	2	0
+chaude	2	0
+coco	2	0
+collier braisé ou bouilli	2	0
+crottin ou bûchette	2	0
+crème de cassis)	2	0
+cuisse crue	2	0
+cuit à la vapeur sous pression	2	0
+côte (sans feuille)	2	0
+côte grillée/poêlée	2	0
+demi-écrémé	2	0
+diluée dans l'eau	2	0
+doux (aliment moyen)	2	0
+doux ou fort	2	0
+dès 12 mois	2	0
+dès 18 mois	2	0
+dès 4/6 mois	2	0
+dès 6/8 mois	2	0
+dès 8/12 mois	2	0
+découennée dégraissée	2	0
+déshydratée	2	0
+déshydratés	2	0
+embouteilée	2	0
+en barquette	2	0
+en saumure	2	0
+en épis	2	0
+enrichi en calcium et vitamine D	2	0
+enrichie en vitamine D	2	0
+enrichie en vitamine(s) et/ou minéraux	2	0
+enrobé de cire	2	0
+entrecôte crue	2	0
+escalope crue	2	0
+extrudée et grillée	2	0
+extrudées	2	0
+faiblement minéralisée (Belgique)	2	0
+faiblement minéralisée (Grèce)	2	0
+faiblement minéralisée (Italie)	2	0
+faiblement minéralisée (Le Pestrin	2	0
+faiblement minéralisée (Ogeu-les-Bains	2	0
+faiblement minéralisée (Volvic	2	0
+fait maison (avec farine pour machine à pain)	2	0
+farine)	2	0
+faux-filet cru	2	0
+faux-filet grillé/poêlé	2	0
+faux-filet rôti/cuit au four	2	0
+fermier	2	0
+feuilleté (flûtes	2	0
+filet	2	0
+filet cru	2	0
+filet sans peau grillé/poêlé	2	0
+fluide	2	0
+fluide ou épaisse	2	0
+fond	2	0
+fraises	2	0
+froide	2	0
+fromage)	2	0
+fruit vert	2	0
+fumée	2	0
+garnie	2	0
+gigot cru	2	0
+gigot rôti/cuit au four	2	0
+gourmande	2	0
+gousse	2	0
+grillé	2	0
+grillée à sec	2	0
+groseilles	2	0
+génisse	2	0
+infusé	2	0
+iodé	2	0
+jambon beurre	2	0
+jambon emmental	2	0
+jambon fromage	2	0
+jambon oeuf crudités	2	0
+jarret cru	2	0
+jaune ou rouge	2	0
+laitier	2	0
+lentin comestible ou shiitaké	2	0
+léger	2	0
+légumes	2	0
+machoiron	2	0
+miettes	2	0
+moyennement minéralisée (Les Aires	2	0
+moyennement minéralisée (St-Romain-le-Puy	2	0
+nappé aux fruits	2	0
+nature ou aux fruits (aliment moyen)	2	0
+nature ou sucrée	2	0
+noix et corail	2	0
+non fluoré (marin	2	0
+non fourrées	2	0
+non iodé	2	0
+oeuf	2	0
+palmiers…)	2	0
+pané	2	0
+panée	2	0
+partie maigre grillée/poêlée	2	0
+petit pain spécial	2	0
+pied cru	2	0
+poisson-chat	2	0
+poitrine	2	0
+pot individuel	2	0
+poudre reconstituée avec lait écrémé	2	0
+poudre à reconstituer	2	0
+poulet crudités mayonnaise	2	0
+praire ou palourde	2	0
+praline)	2	0
+précuite	2	0
+préfrit	2	0
+raffinée	2	0
+ravioles du Dauphiné)	2	0
+riche en sels minéraux (Martinique)	2	0
+riche en sels minéraux (Propiac	2	0
+riche en sels minéraux (Saint-Yorre	2	0
+riche en sels minéraux (St-Antonin-Noble-Val	2	0
+rôti cru	2	0
+rôti cuit	2	0
+salées	2	0
+sans bateau	2	0
+sans caféine	2	0
+sans croûte	2	0
+sans fourrage	2	0
+sans gluten	2	0
+sans précision sur la teneur en sucres (aliment moyen)	2	0
+sans précision sur la teneur en sucres ni sur le rayon (aliment moyen)	2	0
+sans précision sur le rayon (aliment moyen)	2	0
+sans sucres ajoutés (mélange chairs et/ou purées de fruits	2	0
+sans édulcorants	2	0
+saucisson beurre	2	0
+sauté/poêlé sans matière grasse	2	0
+selle	2	0
+semi-épaisse	2	0
+soufflées ou extrudées	2	0
+source ou riche en fibres	2	0
+standard (aliment moyen)	2	0
+steak haché 15% MG cru	2	0
+steak haché 20% MG cru	2	0
+steak ou bifteck cru	2	0
+sucré (aliment moyen)	2	0
+sucrée (mélange chairs et/ou purées de fruits	2	0
+sucrées	2	0
+tende de tranche crue	2	0
+tende de tranche grillée/poêlée	2	0
+tende de tranche rôtie/cuite au four	2	0
+thon crudités mayonnaise	2	0
+thon oeuf crudités	2	0
+tige	2	0
+tomates	2	0
+torsades	2	0
+tortellinis	2	0
+tout type	2	0
+très faiblement minéralisée (Portugal)	2	0
+tubercule	2	0
+"type ""sirop 0%"""	2	0
+type barquette	2	0
+type mini-cake	2	0
+type palet	2	0
+Écrevisse	2	1
+Édulcorant à l'aspartame	2	1
+Épaule de porc	2	1
+à base de flocons	2	0
+à bourguignon ou pot-au-feu	2	0
+à cuisiner	2	0
+à l'huile de tournesol	2	0
+à la sauce tomate	2	0
+à teneur réduite en matière grasse	2	0
+épaisse	2	0
+"""à tartiner"""	1	0
+(mélange chairs et/ou purées de fruits	1	0
+0% MG (aliment moyen)	1	0
+04)	1	0
+09)	1	0
+10% MG environ	1	0
+16% alcool	1	0
+19)	1	0
+2% MG	1	0
+20B)	1	0
+22)	1	0
+2° alcool) et sans sucres ajoutés	1	0
+3% MG environ	1	0
+30% de morceaux	1	0
+30)	1	0
+31)	1	0
+33)	1	0
+4% MG environ	1	0
+43)	1	0
+45)	1	0
+48)	1	0
+5% MG environ	1	0
+50% de morceaux	1	0
+6-7% MG	1	0
+67)	1	0
+7% MG environ	1	0
+70)	1	0
+73)	1	0
+81)	1	0
+974)	1	0
+>= 35% MG	1	0
+Abat	1	1
+Abondance	1	1
+Abricot au sirop (sans précision sur léger ou classique)	1	1
+Accra de poisson	1	1
+Ail séché	1	1
+Alcool fort (type rhum)	1	1
+Alcool pur	1	1
+Aligot (purée de pomme de terre à la tomme fraîche)	1	1
+Amarante	1	1
+Amidon de maïs ou fécule de maïs	1	1
+Amidon de riz	1	1
+Ananas	1	1
+Ananas Victoria ou Queen Victoria	1	1
+Andouillette de Troyes	1	1
+Anone ou chérimole	1	1
+Ao-nori (Ulva sp.	1	1
+Apéritif anisé sans alcool	1	1
+Apéritif à base de vin ou vermouth	1	1
+Araignée de mer	1	1
+Ascophylle noueux ou goémon noir (Ascophyllum nodosum)	1	1
+Asiago	1	1
+Asperge blanche	1	1
+Asperge verte	1	1
+Avocat	1	1
+Avoine	1	1
+Baie de goji	1	1
+Baklava ou baklawa (pâtisserie orientale aux amandes et sirop)	1	1
+Banane jaune	1	1
+Bar rayé ou bar d'Amérique	1	1
+Barre chocolat au lait avec nougat	1	1
+Barre chocolatée aux fruits secs	1	1
+Barre chocolatée biscuitée	1	1
+Barre chocolatée non biscuitée enrobée	1	1
+"Barre céréalière ""équilibre"" au chocolat"	1	1
+"Barre céréalière ""équilibre"" aux fruits"	1	1
+Barre céréalière au chocolat	1	1
+Barre céréalière au chocolat et aux fruits	1	1
+Barre céréalière aux amandes ou noisettes	1	1
+Barre céréalière aux fruits	1	1
+Barre céréalière diététique hypocalorique	1	1
+Barre céréalière pour petit déjeuner au lait	1	1
+Barre glacée chocolatée	1	1
+Barre ou confiserie chocolatée au lait	1	1
+Barre pâtissière	1	1
+Barre à la noix de coco	1	1
+Base de pizza (pâte et sauce à la crème)	1	1
+Base de pizza (pâte et sauce à la tomate)	1	1
+Batavia	1	1
+Baudroie rousse ou Lotte	1	1
+Beaufort	1	1
+Beignet de crevette	1	1
+Beignet de légumes	1	1
+Beignet de viande	1	1
+Beignet ou donut fourré aux fruits (fourrage type confiture)	1	1
+Beignet ou donut fourré ou nappé goût chocolat ou chocolat noisette	1	1
+Beignet ou donut rond moelleux	1	1
+Beurre de cacahuète ou pâte d'arachide	1	1
+Beurre ou assimilé allégé (léger ou à teneur réduite en matière grasse)	1	1
+Beurre ou assimilé sans précision sur la teneur en matière grasse	1	1
+Beurre sans précision sur la teneur en matière grasse (allégé ou non)	1	1
+Bicarbonate de soude	1	1
+Biscotte	1	1
+Biscotte au blé complet	1	1
+Biscotte au germe de blé	1	1
+Biscotte aux céréales	1	1
+Biscotte briochée	1	1
+Biscotte classique	1	1
+"Biscuit au chocolat fourré (""sandwiché"") parfum vanille"	1	1
+Biscuit de Savoie	1	1
+Biscuit meringué fourré (chocolat	1	1
+Biscuit moelleux fourré à l'orange et enrobé de sucre glace	1	1
+Biscuit ou cracker apéritif (aliment moyen)	1	1
+Biscuit pour bébé	1	1
+Biscuit sec au soja	1	1
+Biscuit sec aux céréales complètes	1	1
+Biscuit sec aux fruits	1	1
+Biscuit sec aux oeufs à la cuillère (cuiller) ou boudoir	1	1
+Biscuit sec avec tablette de chocolat	1	1
+Biscuit sec avec tablette de chocolat et fourrage au lait	1	1
+Biscuit sec croquant aux amandes (ex. canistrelli)	1	1
+Biscuit sec fourré aux fruits	1	1
+Biscuit sec fourré à la pâte ou purée de fruits (ex : figue)	1	1
+Biscuit sec nature	1	1
+Biscuit sec petit beurre	1	1
+Biscuit sec petit beurre au blé complet	1	1
+Biscuit sec petit beurre au chocolat (tablette ou pépites)	1	1
+Biscuit sec sans chocolat	1	1
+Biscuit sec à la noix de coco	1	1
+Biscuit sec à teneur garantie en vitamines	1	1
+Biscuit sec à teneur garantie en vitamines et minéraux	1	1
+"Bière ""coeur de marché"" (4-5° alcool)"	1	1
+"Bière ""de spécialités"" ou d'abbaye"	1	1
+"Bière ""spéciale"" (5-6° alcool)"	1	1
+Bière blanche	1	1
+Bière brune	1	1
+Bière faiblement alcoolisée (3° alcool)	1	1
+Bière forte (>8° alcool)	1	1
+Bière sans alcool	1	1
+Bière sans alcool (<1	1	1
+Blanquette de veau	1	1
+Bleu de Gex ou fromage bleu du Haut-Jura ou bleu de Septmoncel	1	1
+Blinis	1	1
+Blé de Khorasan	1	1
+Blé dur (grains entiers)	1	1
+Blé dur précuit	1	1
+Blé khorasan complet soufflé	1	1
+Boeuf aux carottes	1	1
+Boeuf bourguignon	1	1
+Boeuf braisé	1	1
+Bogue	1	1
+Boisson au riz	1	1
+Boisson au soja et jus de fruits concentrés	1	1
+Boisson au(x) fruit(s) et au lait	1	1
+Boisson aux fruits avec de la purée de fruits type smoothie (teneur en fruits >= 50%)	1	1
+Boisson aux fruits avec de la purée de fruits type smoothie (teneur en fruits >=50%)	1	1
+Boisson aux fruits pour bébé dès 4/6mois	1	1
+Boisson concentrée à diluer	1	1
+Boisson gazeuse aux fruits (teneur en jus non spécifiée)	1	1
+Boisson gazeuse à la pomme (teneur en fruits >= 50%)	1	1
+Boisson infantile céréales lactées (aliment moyen)	1	1
+Boisson infantile céréales lactées aux fruits pour le goûter dès 4/6 mois	1	1
+Boisson infantile céréales lactées aux légumes pour diner dès 12 mois	1	1
+Boisson infantile céréales lactées aux légumes pour dîner dès 4/6 mois	1	1
+Boisson infantile céréales lactées pour le petit déjeuner	1	1
+Boisson infantile céréales lactées pour le petit déjeuner dès 12 mois	1	1
+Boisson infantile céréales lactées pour le petit déjeuner dès 4/6 mois	1	1
+Boisson infantile céréales lactées pour le petit déjeuner dès 8/9 mois	1	1
+Boisson infantile lactées aux fruits pour le goûter dès 4/6 mois (sans céréales)	1	1
+Boisson lactée aromatisée (sans précision sur l'arôme)	1	1
+Boisson lactée aromatisée à la fraise	1	1
+Boisson lactée aromatisée à la vanille	1	1
+Boisson plate au(x) fruits et au(x) légume(s)	1	1
+Boisson plate aux fruits  (teneur en fruits < 10%)	1	1
+Boisson plate aux fruits  (teneur en fruits >= 10% et < 50%)	1	1
+Boisson préparée à partir de boisson concentrée à diluer type menthe	1	1
+Boisson préparée à partir de sirop ou de boisson concentrée à diluer type menthe	1	1
+Boisson préparée à partir de sirop à diluer type menthe	1	1
+Boisson rafraîchissante sans alcool (aliment moyen)	1	1
+Boisson végétale	1	1
+Boisson à base de plantes pour bébé	1	1
+Boisson à l'aloe vera	1	1
+Boisson à l'avoine	1	1
+Boisson à la châtaigne	1	1
+Boisson à la noix de coco	1	1
+Boisson à la sève de bouleau	1	1
+Bonbon dragéifié	1	1
+Bonbon dur	1	1
+Bonbon dur type collier	1	1
+Bonbon gélifié	1	1
+Bonbon gélifié à la réglisse	1	1
+Bonite ou bonite à dos rayé	1	1
+Bouchée apéritive de fromage au lait de vache non affiné	1	1
+Bouchée chocolat fourrage fruits à coques et/ou praliné	1	1
+Bouchée/bonbon au chocolat fourrage gaufrettes ou biscuit	1	1
+Bouchées ou émincé au soja et blé  (ne convient pas aux véganes ou végétaliens)	1	1
+Bouchées ou émincé végétal au soja et blé (convient aux véganes ou végétaliens)	1	1
+Boudin	1	1
+Boudin antillais	1	1
+Boudin blanc truffé	1	1
+Boulette d'Avesne	1	1
+Boulette végétale au soja et/ou blé	1	1
+Boulettes au boeuf	1	1
+Bresaola	1	1
+Bretzel	1	1
+Brick à l'oeuf	1	1
+Brick à la pomme de terre	1	1
+Brie	1	1
+Brie de Meaux	1	1
+Brie de Melun	1	1
+Brioche	1	1
+Brioche (ou briochettes) aux pépites de chocolat ou fourrée au chocolat	1	1
+Brioche fourrée aux fruits	1	1
+"Brioche fourrée crème pâtissière (type ""chinois"")"	1	1
+Brioche pur beurre (ex : gâche vendéenne) nature	1	1
+Brocciu ou brucciu corse	1	1
+Brochette d'agneau	1	1
+Brochette de boeuf	1	1
+Brochette de crevettes	1	1
+Brochette de poisson	1	1
+Brochette de porc	1	1
+Brochette de volaille	1	1
+Brochette mixte de viande	1	1
+Brousse (fromage de brebis frais au lactosérum)	1	1
+Brownie au chocolat	1	1
+Brownie au chocolat et aux fruits à coques	1	1
+Brèdes chou de Chine ou bok choy ou pak choï	1	1
+Brème	1	1
+Burger au poisson	1	1
+Burrata	1	1
+Burritos au boeuf	1	1
+Bâtonnet pané soja et blé (convient aux véganes ou végétaliens)	1	1
+Bûche de Noël pâtissière	1	1
+Bûche glacée	1	1
+Cabillaud ou morue du Pacifique	1	1
+Cacahuète caramélisée ou chouchou	1	1
+Cacahuète enrobée d'un biscuit salé ou aromatisé	1	1
+Cacahuète enrobée de chocolat dragéifiée	1	1
+Cacao	1	1
+Café au lait	1	1
+Café au lait ou cappuccino	1	1
+Café au lait ou cappuccino au chocolat	1	1
+Café expresso	1	1
+Cake aux fruits (confits et/ou raisins secs)	1	1
+Cake salé (garniture : fromage	1	1
+Calisson d'Aix en Provence	1	1
+Camembert	1	1
+Camembert au lait cru ou thermisé	1	1
+Camembert au lait pasteurisé	1	1
+Cancoillotte (spécialité fromagère fondue)	1	1
+Canelé	1	1
+Cannelle	1	1
+Cantal	1	1
+Cantal entre-deux	1	1
+Cantal jeune	1	1
+Capelan	1	1
+Carambole	1	1
+Caramel liquide ou nappage caramel	1	1
+Carangue	1	1
+Cardamome	1	1
+Cardine franche	1	1
+Carpaccio de boeuf	1	1
+Carpaccio de saumon avec marinade	1	1
+Carré de l'Est	1	1
+Carvi	1	1
+Cassis	1	1
+Cassoulet	1	1
+Cassoulet au canard ou oie	1	1
+Cassoulet au porc	1	1
+Caviar	1	1
+Caviar d'aubergine	1	1
+Caviar de tomates	1	1
+Cerise acérola	1	1
+Ceriser	1	1
+Cervelas	1	1
+Cervelas obernois	1	1
+Cervelas à l'ail	1	1
+Chabichou (fromage de chèvre)	1	1
+Chair à saucisse	1	1
+Chair à saucisse crue	1	1
+Champagne	1	1
+Champignon noir	1	1
+Champignons à la grecque	1	1
+Chanvre ou chènevis	1	1
+Chaource	1	1
+Chapelure	1	1
+Charcuterie (aliment moyen)	1	1
+Charlotte aux fruits	1	1
+Chausson aux pommes	1	1
+Chayote ou christophine ou chouchou à peau blanche	1	1
+Chayote ou christophine ou chouchou à peau verte	1	1
+Cheddar	1	1
+Cheesecake	1	1
+Chevrot (fromage de chèvre)	1	1
+Chia	1	1
+Chicorée rouge	1	1
+Chicorée verte	1	1
+Chili con carne	1	1
+Chinchard	1	1
+Chinchard gras	1	1
+Chinchard maigre	1	1
+Chipolata crue	1	1
+Chipolata cuite	1	1
+Chips	1	1
+Chips d'abricot pays	1	1
+Chips de chair de giraumon (variété locale)	1	1
+Chips de chair de giraumon (variété phoenix)	1	1
+Chlorelle (chlorella)	1	1
+Chocolat	1	1
+Chocolat au lait	1	1
+Chocolat au lait aux céréales croustillantes	1	1
+Chocolat au lait aux fruits secs (noisettes	1	1
+Chocolat au lait fourré au praliné	1	1
+Chocolat au lait sans sucres ajoutés	1	1
+Chocolat blanc	1	1
+Chocolat blanc aux fruits secs (noisettes	1	1
+Chocolat noir 40% de cacao et plus	1	1
+Chocolat noir 50 % de cacao environ	1	1
+Chocolat noir 70 % de cacao environ	1	1
+Chocolat noir aux fruits (orange	1	1
+Chocolat noir aux fruits secs (noisettes	1	1
+Chocolat noir fourrage confiseur à la menthe	1	1
+Chocolat noir fourré praliné	1	1
+Chocolat noir sans sucres ajoutés	1	1
+Chorizo	1	1
+Chou dur ou chou caraïbe ou macabo	1	1
+Chou farci	1	1
+Chou kale	1	1
+Chou à la crème	1	1
+Chou à la crème chantilly	1	1
+Chou à la crème pâtissière	1	1
+Choucroute cuisinée aux lardons	1	1
+Choucroute garnie	1	1
+Chouquette	1	1
+Châtaigne ou marron	1	1
+Ciboule ou ciboulette	1	1
+Ciboulette	1	1
+Cidre (aliment moyen)	1	1
+Cidre aromatisé aux fruits	1	1
+Cidre bouché demi-sec	1	1
+Cidre brut	1	1
+Cidre doux	1	1
+Cidre traditionnel	1	1
+Citron givré ou orange givrée (sorbet)	1	1
+Citron vert ou lime	1	1
+Citronnade	1	1
+Citrouille	1	1
+Clafoutis aux fruits	1	1
+Clou de girofle	1	1
+Clémentine ou mandarine	1	1
+Cocktail ou boisson apéritive sans alcool à base de jus de fruits et de sirop	1	1
+Cocktail ou boisson apéritive sans alcool à base de jus de fruits sans sirop	1	1
+Cocktail type punch	1	1
+Cocktail à base de rhum	1	1
+Cocktail à base de whisky	1	1
+Coeur de palmier	1	1
+Coing	1	1
+Compote d'abricot	1	1
+Compote de pêche	1	1
+Compote de rhubarbe	1	1
+Compote ou assimilé	1	1
+Comté	1	1
+Confiserie au chocolat dragéifiée	1	1
+Confit de foie de porc	1	1
+Confit de foie de volaille	1	1
+Confiture d'abricot	1	1
+Confiture d'abricot (extra ou classique)	1	1
+Confiture de cerise (extra ou classique)	1	1
+Confiture de figue (extra ou classique)	1	1
+Confiture de fraise	1	1
+Confiture de fraise (extra ou classique)	1	1
+Confiture de framboise	1	1
+Confiture de framboise (extra ou classique)	1	1
+Confiture de lait	1	1
+Confiture de myrtille (extra ou classique)	1	1
+Confiture de mûre (extra ou classique)	1	1
+Confiture de prune	1	1
+Confiture de pêche (extra ou classique)	1	1
+Confiture de rhubarbe (extra ou classique)	1	1
+Confiture ou marmelade	1	1
+Confiture ou marmelade ou gelée	1	1
+Congre ou congre commun	1	1
+Cookie au chocolat	1	1
+Cookie au chocolat et aux fruits à coque (noisettes	1	1
+Cookie aux cranberries et au chocolat blanc	1	1
+Cookie aux pépites de chocolat et à la noix de coco	1	1
+Coppa	1	1
+Coq au vin	1	1
+Coque	1	1
+Corb	1	1
+Cordon bleu de volaille	1	1
+Corne de gazelle (pâtisserie orientale aux amandes en forme de croissant recouverte de sucre glace)	1	1
+Corned-beef	1	1
+Corégone lavaret ou lavaret	1	1
+Coulirou	1	1
+Coulis de fruits rouges (framboises	1	1
+Coulommiers	1	1
+Coupe glacée parfum pêche Melba ou poire Belle-Hélène	1	1
+Coupe glacée type café ou chocolat liégeois	1	1
+Courge hokkaïdo	1	1
+Courge melonnette	1	1
+Courge musquée	1	1
+Couronne des rois (brioche) aux fruits confits	1	1
+Court-bouillon pour poissons	1	1
+Couscous au mouton	1	1
+Couscous au poisson	1	1
+Couscous au poulet	1	1
+Couscous de légumes	1	1
+Couscous royal (avec plusieurs viandes)	1	1
+Couscous à la viande	1	1
+Couscous à la viande ou au poulet	1	1
+Crabe ou tourteau	1	1
+Cracker de table au blé complet	1	1
+Cracker de table au fromage et aux graines	1	1
+Cracker de table au froment	1	1
+Cracker de table aux graines	1	1
+Cresson	1	1
+Cresson alénois	1	1
+Cresson de fontaine	1	1
+Crevette blanche ou crevette tropicale (rose)	1	1
+Crevette bouquet	1	1
+Crevette grise	1	1
+Crevette sauvage	1	1
+Crevette tropicale (rose)	1	1
+Crevette tropicale (tigrée)	1	1
+Crevettes	1	1
+Crevettes grises	1	1
+Criste marine	1	1
+Croissant	1	1
+Croissant aux amandes	1	1
+Croque-madame	1	1
+Croquette de pomme de terre	1	1
+Crottin de Chavignol (fromage de chèvre)	1	1
+Croûton nature	1	1
+Crudité	1	1
+Crumble aux pommes	1	1
+Crème 12 à 20% MG	1	1
+Crème anglaise	1	1
+Crème aux oeufs (petit pot de crème chocolat	1	1
+Crème brûlée	1	1
+Crème caramel	1	1
+Crème chantilly	1	1
+Crème d'Isigny	1	1
+Crème de camembert	1	1
+Crème de cassis	1	1
+Crème de marron ou confiture de châtaigne	1	1
+Crème de pruneaux	1	1
+Crème dessert au café	1	1
+Crème dessert au caramel	1	1
+Crème dessert au chocolat et billes de céréales chocolatées	1	1
+Crème pâtissière instantanée	1	1
+Crêpe dentelle	1	1
+Crêpe dentelle nature	1	1
+Crêpe fourrée au chocolat	1	1
+Crêpe fourrée au chocolat et aux billes de céréales croustillantes	1	1
+Crêpe fourrée au chocolat ou à la pâte à tartiner chocolat et noisettes	1	1
+Crêpe fourrée au sucre	1	1
+Crêpe fourrée fraise	1	1
+Crêpe fourrée à la confiture	1	1
+Crêpe ou galette au poisson et / ou fruits de mer	1	1
+Crêpe ou galette aux noix de Saint-Jacques	1	1
+Crêpe ou galette béchamel et fromage	1	1
+Crêpe ou galette béchamel et jambon	1	1
+Crêpe ou galette chèvre	1	1
+Crêpe ou galette complète (oeuf	1	1
+Cumin	1	1
+Curcuma	1	1
+Curry	1	1
+Câpres	1	1
+Céleri rave	1	1
+Céréales pour petit déjeuner (aliment moyen)	1	1
+Céréales pour petit déjeuner très riches en fibres	1	1
+Cône ou cornet classique	1	1
+Dachine	1	1
+Datte	1	1
+Datte du désert	1	1
+Denté ou denté commun	1	1
+Dessert (aliment moyen)	1	1
+Dessert glacé feuilleté	1	1
+Dessert glacé type mystère ou vacherin	1	1
+Dessert glacé type sundae	1	1
+Dessert infantile lacté	1	1
+Dessert infantile lacté au riz ou à la semoule	1	1
+Dessert infantile lacté type crème dessert	1	1
+Dessert végétal sans soja	1	1
+Dessert végétal sans soja (coco	1	1
+Diabolo (limonade et sirop)	1	1
+Dorade grise ou daurade grise	1	1
+Dorade grise ou daurade grise ou griset	1	1
+Dorade rose ou daurade rose ou pageot rose	1	1
+Double cheeseburger	1	1
+Dourian ou durian	1	1
+Dragée amande	1	1
+Dulse (Palmaria palmata)	1	1
+Eau de coco	1	1
+Eau de source gazeuse ou plate	1	1
+Eau de vie de fruits	1	1
+Eau de vie de vin type armagnac ou cognac	1	1
+Eau de vie type calvados	1	1
+Eau du robinet	1	1
+Eau minérale (aliment moyen)	1	1
+Eau minérale Abatilles	1	1
+Eau minérale Aix-les-Bains	1	1
+Eau minérale Aizac	1	1
+Eau minérale Amanda	1	1
+Eau minérale Appollinaris	1	1
+Eau minérale Arcens	1	1
+Eau minérale Ardesy	1	1
+Eau minérale Avra	1	1
+Eau minérale Badoit	1	1
+Eau minérale Beckerich	1	1
+Eau minérale Biovive	1	1
+Eau minérale Celtic	1	1
+Eau minérale Chambon	1	1
+Eau minérale Chantemerle	1	1
+Eau minérale Chateauneuf	1	1
+Eau minérale Chateldon	1	1
+Eau minérale Chaudfontaine	1	1
+Eau minérale Christinen Brunnen	1	1
+Eau minérale Cilaos	1	1
+Eau minérale Clos de l'Abbaye	1	1
+Eau minérale Contrex	1	1
+Eau minérale Courmayeur	1	1
+Eau minérale Dax	1	1
+Eau minérale Eden (La Goa)	1	1
+Eau minérale Evian	1	1
+Eau minérale Hydroxydase	1	1
+Eau minérale Hépar	1	1
+Eau minérale La Cairolle	1	1
+Eau minérale La Française	1	1
+Eau minérale Levissima	1	1
+Eau minérale Luchon	1	1
+Eau minérale Luso	1	1
+Eau minérale Mont-Blanc	1	1
+Eau minérale Mont-Roucous	1	1
+Eau minérale Montcalm	1	1
+Eau minérale Montclar	1	1
+Eau minérale Nessel	1	1
+Eau minérale Néro	1	1
+Eau minérale Orezza	1	1
+Eau minérale Orée du bois	1	1
+Eau minérale Parot	1	1
+Eau minérale Penacova	1	1
+Eau minérale Perrier	1	1
+Eau minérale Plancoet	1	1
+Eau minérale Prince Noir	1	1
+Eau minérale Propiac	1	1
+Eau minérale Puits St-Georges	1	1
+Eau minérale Quézac	1	1
+Eau minérale Reine des basaltes	1	1
+Eau minérale Rozana	1	1
+Eau minérale Sail-les-Bains	1	1
+Eau minérale Salvetat	1	1
+Eau minérale San Bernardo	1	1
+Eau minérale San Pellegrino	1	1
+Eau minérale Spa-Reine	1	1
+Eau minérale St-Alban	1	1
+Eau minérale St-Amand	1	1
+Eau minérale St-Antonin	1	1
+Eau minérale St-Diéry	1	1
+Eau minérale St-Géron	1	1
+Eau minérale St-Michel-de-Mourcairol	1	1
+Eau minérale St-Yorre	1	1
+Eau minérale Ste-Marguerite	1	1
+Eau minérale Thonon	1	1
+Eau minérale Treignac	1	1
+Eau minérale Vals	1	1
+Eau minérale Vals-Vivaraise	1	1
+Eau minérale Valvert	1	1
+Eau minérale Vauban	1	1
+Eau minérale Velleminfroy	1	1
+Eau minérale Ventadour	1	1
+Eau minérale Vernet	1	1
+Eau minérale Vernière	1	1
+Eau minérale Vichy Célestins	1	1
+Eau minérale Vittel	1	1
+Eau minérale Volvic	1	1
+Eau minérale Volvic active	1	1
+Eau minérale Wattwiller	1	1
+Ecorce d'orange confite	1	1
+Ecrevisses	1	1
+Edam	1	1
+Edulcorant à base de sucre et aspartame (petits morceaux)	1	1
+Emmental de Savoie ou emmenthal de Savoie	1	1
+Empereur	1	1
+Endive au jambon	1	1
+Entremets type Opéra	1	1
+Epice (aliment moyen)	1	1
+Epinard	1	1
+Escargot en sauce au beurre persillé	1	1
+Esturgeon d’Europe occidentale	1	1
+Extrait de levure	1	1
+Faisselle au coulis de fruits	1	1
+Fajita au poulet	1	1
+Far breton aux pruneaux	1	1
+Farce porc et boeuf crue	1	1
+Farine d'orge	1	1
+Farine d'épeautre (grand épeautre)	1	1
+Farine de blé tendre ou froment T110	1	1
+Farine de blé tendre ou froment T150	1	1
+Farine de blé tendre ou froment T45 (pour pâtisserie)	1	1
+Farine de blé tendre ou froment T55 (pour pains)	1	1
+Farine de blé tendre ou froment T65	1	1
+Farine de blé tendre ou froment T80	1	1
+Farine de blé tendre ou froment avec levure incorporée	1	1
+Farine de châtaigne	1	1
+Farine de maïs	1	1
+Farine de millet	1	1
+Farine de pois chiche	1	1
+Farine de pulpe de patate douce	1	1
+Farine de riz	1	1
+Farine de sarrasin	1	1
+Farine de seigle T130	1	1
+Farine de seigle T170	1	1
+Farine de seigle T85	1	1
+Farine de soja complète	1	1
+Feijoa	1	1
+Fenugrec	1	1
+Feta	1	1
+Feuille de vigne farcie au riz ou dolmas	1	1
+Feuilleté ou friand au poisson et/ou fruits de mer	1	1
+Feuilleté ou friand aux escargots	1	1
+Feuilleté ou friand salé (aliment moyen)	1	1
+Feuilleté ou friand à la viande	1	1
+Ficelle picarde	1	1
+Figue de Barbarie	1	1
+Filet de bacon	1	1
+Fines tranches végétales	1	1
+Flammenkueche ou tarte flambée aux lardons	1	1
+Flan aux oeufs	1	1
+Flan de légumes aux oeufs	1	1
+Flan pâtissier aux oeufs ou à la parisienne	1	1
+Fleur de sel	1	1
+Flocons d'avoine	1	1
+Flocons d'avoine bouillis/cuits à l'eau	1	1
+Florentin (biscuit sec au chocolat et aux amandes)	1	1
+Flétan de l'Atlantique ou flétan	1	1
+Focaccia	1	1
+Fond de veau	1	1
+Fond de veau pour sauces et cuisson	1	1
+Fond de volaille pour sauces et cuisson	1	1
+Fondant au chocolat noir et crème anglaise	1	1
+Fondue de poireau	1	1
+Fontina	1	1
+Forêt noire	1	1
+Fougasse	1	1
+Fourme d'Ambert	1	1
+Fourme de Montbrison	1	1
+Fraise	1	1
+Fraisier ou framboisier	1	1
+Fromage (aliment moyen)	1	1
+Fromage blanc fondu en portion (carré ou bâtonnet)	1	1
+Fromage blanc fondu en portion (carré)	1	1
+Fromage bleu d'Auvergne	1	1
+Fromage bleu des Causses	1	1
+Fromage de brebis corse à pâte molle	1	1
+Fromage de brebis à pâte molle et croûte fleurie	1	1
+Fromage de brebis à pâte pressée non cuite des Pyrénées	1	1
+Fromage de chèvre demi-sec	1	1
+Fromage de chèvre frais	1	1
+Fromage de chèvre lactique affiné	1	1
+Fromage de chèvre pané à dorer	1	1
+Fromage de chèvre sec	1	1
+Fromage de chèvre à pâte molle et croûte fleurie (type camembert	1	1
+Fromage de chèvre à pâte molle non pressée non cuite et croûte naturelle	1	1
+Fromage de chèvre à pâte pressée non cuite	1	1
+Fromage de chèvre à tartiner	1	1
+Fromage de lactosérum de brebis	1	1
+Fromage de tête	1	1
+Fromage fondu	1	1
+Fromage fondu en tranchettes	1	1
+Fromage pané au jambon	1	1
+Fromage pour tartiflette (pâte molle et croûte mixte)	1	1
+Fromage à effilocher ou à dérouler	1	1
+Fromage à pâte molle	1	1
+Fromage à pâte molle et croûte lavée (aliment moyen)	1	1
+Fromage à pâte molle et croûte mixte (lavée et fleurie) colorée	1	1
+Fromage à pâte molle type carré ou brique	1	1
+Fromage à pâte pressée cuite (aliment moyen)	1	1
+Fromage à pâte pressée cuite type emmental ou emmenthal	1	1
+Fromage à pâte pressée demi-cuite	1	1
+Fructose	1	1
+Fruit confit	1	1
+Fruit cru (aliment moyen)	1	1
+Fruit de la passion ou maracudja	1	1
+Fruit du jacquier ou jacque	1	1
+Fruit séché (aliment moyen)	1	1
+Fruits de mer	1	1
+Fruits de mer (aliment moyen)	1	1
+Fruits rouges	1	1
+Fucus vésiculeux (Fucus serratus ou Fucus vesiculosus)	1	1
+Fumet de poisson	1	1
+Fève à écosser	1	1
+Fécule de pomme de terre	1	1
+Galantine	1	1
+Galette de céréale(s) soufflée(s)	1	1
+Galette de céréales au fromage (sans soja)	1	1
+Galette de céréales aux légumes (sans soja)	1	1
+Galette de céréales soufflées	1	1
+Galette de riz complet soufflé	1	1
+Galette de riz soufflé	1	1
+Galette de sarrasin	1	1
+Galette ou pavé au blé (seitan) et légumes	1	1
+Galette ou pavé au blé et soja (convient aux véganes ou végétaliens)	1	1
+Galette ou pavé au blé et soja (ne convient pas aux véganes ou végétaliens)	1	1
+Galette ou pavé au soja et fromage	1	1
+Galette ou pavé au soja et légumes	1	1
+Galette ou pavé aux lentilles	1	1
+Gari	1	1
+Gaufre bruxelloise ou liégeoise nature	1	1
+Gaufre croustillante (fine ou sèche)	1	1
+Gaufre fine fourrée au miel	1	1
+Gaufrette	1	1
+Gaufrette (éventail	1	1
+Gaufrette fourrée et/ou enrobée de chocolat	1	1
+Gelée	1	1
+Gelée de framboise (extra ou classique)	1	1
+Gelée de groseille (extra ou classique)	1	1
+Gelée de mûre (extra ou classique)	1	1
+Gelée royale	1	1
+Germe de blé	1	1
+Gibier à plumes	1	1
+Gibier à poil	1	1
+Gin	1	1
+Glace au yaourt	1	1
+Glace à l'eau	1	1
+Glace à l'eau ou sorbet ou crème glacée	1	1
+Gnocchi à la semoule	1	1
+Gorgonzola	1	1
+Gouda	1	1
+Gouda au cumin	1	1
+Gougère	1	1
+Goyave	1	1
+"Goûter sec fourré (""sandwiché"") parfum fruits"	1	1
+"Goûter sec fourré (""sandwiché"") parfum lait ou vanille"	1	1
+Gracilaire ou ogonori (Gracilaria verrucosa)	1	1
+Graine de couscous (semoule de blé dur précuite)	1	1
+Graine germée de lentille	1	1
+Graine germée de luzerne	1	1
+Graine germée de radis	1	1
+Graisse d'oie	1	1
+Graisse de canard	1	1
+Graisse de dinde	1	1
+Graisse de poulet	1	1
+Grana Padano	1	1
+Gratin d'aubergine	1	1
+Gratin dauphinois	1	1
+Gratin de chou-fleur	1	1
+Gratin de légumes en sauce blanche type béchamel	1	1
+Gratin de poisson et purée ou brandade aux pommes de terre ou parmentier de poisson	1	1
+Gratin de pâtes au jambon	1	1
+Grenade	1	1
+Grenadier (de roche)	1	1
+Griotte	1	1
+Grondin	1	1
+Grondin perlon	1	1
+Groseille	1	1
+Groseille à maquereau	1	1
+Gruyère	1	1
+Gruyère IGP France	1	1
+Guacamole	1	1
+Gâteau (aliment moyen)	1	1
+Gâteau Paris-Brest (pâte à choux crème mousseline praliné)	1	1
+Gâteau au chocolat type fondant ou mi-cuit	1	1
+Gâteau aux amandes type financier	1	1
+Gâteau basque aux cerises	1	1
+Gâteau basque à la crème pâtissière	1	1
+Gâteau breton fourré à la crème de pruneaux	1	1
+Gâteau de riz au caramel	1	1
+Gâteau de semoule aux raisins et caramel	1	1
+Gâteau marbré au chocolat	1	1
+Gâteau moelleux au citron	1	1
+Gâteau moelleux aux fruits	1	1
+Gâteau moelleux aux fruits à coque	1	1
+Gâteau moelleux aux pépites de chocolat	1	1
+Gâteau moelleux fourré au chocolat	1	1
+Gâteau moelleux fourré au chocolat et enrobé ou nappé de chocolat	1	1
+Gâteau moelleux fourré aux fruits type mini-roulé ou mini-cake fourré	1	1
+Gâteau moelleux nature	1	1
+Gâteau moelleux nature type génoise	1	1
+Gâteau moka ou gâteau au café	1	1
+Gâteau mousse de fruits sur génoise	1	1
+Gâteau ou cake au yaourt	1	1
+Gélatine	1	1
+Gélifiant pour confitures	1	1
+Hachis parmentier à la viande	1	1
+Haché de volaille	1	1
+Haché végétal à base de soja	1	1
+Haché à base de boeuf et soja	1	1
+Haddock (fumé) ou églefin fumé	1	1
+Hamburger	1	1
+Hareng gras	1	1
+Hareng maigre	1	1
+Hareng mariné ou rollmops	1	1
+Haricot coco	1	1
+Haricot de Lima ou pois savon ou pois du Cap ou pois souche	1	1
+Haricot de mer (Himanthalia elongata)	1	1
+Haricot plat	1	1
+Haricots blancs à la sauce tomate	1	1
+Haricots verts	1	1
+Harissa (sauce au piment)	1	1
+Herbes aromatiques fraîches (aliment moyen)	1	1
+Herbes de Provence	1	1
+Hoki	1	1
+Hoki de Nouvelle-Zélande	1	1
+Hot-dog	1	1
+Houmous	1	1
+Huile combinée	1	1
+Huile combinée (mélange d'huiles)	1	1
+Huile d'amande	1	1
+Huile d'arachide	1	1
+Huile d'argan ou d'argane	1	1
+Huile d'avocat	1	1
+Huile d'olive vierge extra	1	1
+Huile de beurre ou beurre concentré	1	1
+Huile de cameline	1	1
+Huile de chanvre	1	1
+Huile de colza	1	1
+Huile de coton	1	1
+Huile de foie de morue	1	1
+Huile de germe de blé	1	1
+Huile de hareng	1	1
+Huile de lin	1	1
+Huile de maïs	1	1
+Huile de noisette	1	1
+Huile de noix	1	1
+Huile de noyaux d'abricot	1	1
+Huile de palme	1	1
+Huile de pavot	1	1
+Huile de pépins de raisin	1	1
+Huile de sardine	1	1
+Huile de saumon	1	1
+Huile de soja	1	1
+Huile de son de riz	1	1
+Huile de sésame	1	1
+Huile de tournesol	1	1
+Huile ou beurre de cacao	1	1
+Huile ou beurre de karité	1	1
+Huile ou graisse de coco (coprah)	1	1
+Huile ou graisse de palmiste	1	1
+Huile pour friture	1	1
+Huile végétale (aliment moyen)	1	1
+Huître	1	1
+Huître creuse	1	1
+Huître plate	1	1
+Igname cousse-couche	1	1
+Igname jaune	1	1
+Igname saint martin	1	1
+Ile flottante	1	1
+Isolat de soja	1	1
+Jambon cru	1	1
+Jambon de Bayonne	1	1
+Jambon de dinde ou blanc de dinde en tranche	1	1
+Jambon de porc à cuire ou jambon à rôtir/cuire au four	1	1
+Jambon de poulet ou blanc de poulet en tranche	1	1
+Jambon de volaille ou blanc de volaille	1	1
+Jambon en croûte	1	1
+Jambon persillé en gelée	1	1
+Jambon sec	1	1
+Jambon sec Serrano	1	1
+Jambon sec de Parme	1	1
+Jambon à l'os braisé	1	1
+Jambonneau	1	1
+Joëls (petits poissons entiers) pour friture	1	1
+Julienne ou brunoise de légumes	1	1
+Jus d'orange sanguine	1	1
+Jus de canneberge ou cranberry	1	1
+Jus de carambole	1	1
+Jus de carotte	1	1
+Jus de cerise des Antilles ou d'acérola	1	1
+Jus de citron punch (variété petit calibre)	1	1
+Jus de citron vert (variété gros calibre)	1	1
+Jus de clémentine ou mandarine	1	1
+Jus de corossol	1	1
+Jus de fruit(s) et de légume(s)	1	1
+Jus de fruits (aliment moyen)	1	1
+Jus de lime	1	1
+Jus de légumes	1	1
+Jus de mandarine macaque	1	1
+Jus de mangue	1	1
+Jus de moubin	1	1
+Jus de pamplemousse (pomelo)	1	1
+Jus de pamplemousse (variété locale)	1	1
+Jus de pruneau	1	1
+Kaki	1	1
+Kaki de brousse	1	1
+Kamanioc	1	1
+Ketchup	1	1
+Ketchup allégé en sucres	1	1
+Kir (vin blanc	1	1
+Kir royal (champagne	1	1
+Kiwi	1	1
+Kombu breton (Laminaria digitata)	1	1
+Kombu ou kombu japonais (Saccharina japonica)	1	1
+Kombu royal (Saccharina latissima)	1	1
+Kombucha	1	1
+Kouign Amann	1	1
+Kouign amann	1	1
+Ktipiti	1	1
+Kumquat	1	1
+Kéfir d'eau et de fruits	1	1
+Kéfir de lait	1	1
+Lait	1	1
+Lait concentré sans sucres ajoutés	1	1
+Lait concentré sucré	1	1
+Lait de brebis	1	1
+Lait de bufflesse	1	1
+Lait de coco	1	1
+Lait de croissance infantile	1	1
+Lait de grand mélange	1	1
+Lait de jument	1	1
+Lait de poule	1	1
+Lait demi-écrémé (aliment moyen)	1	1
+Lait demi-écrémé (ou à teneur en matière grasse légèrement inférieure)	1	1
+Lait emprésuré aromatisé	1	1
+Lait entier (aliment moyen)	1	1
+Lait fermenté type yaourt aux esters de stérol	1	1
+Lait infantile pour prématurés	1	1
+Lait à 1	1	1
+Laitue	1	1
+Laitue de mer (Ulva sp.)	1	1
+Laitue iceberg	1	1
+Laitue romaine	1	1
+Langres	1	1
+Langue de boeuf sauce madère	1	1
+Lapin à la moutarde	1	1
+Lard gras	1	1
+Lardon	1	1
+Lasagnes ou canellonis à la viande (bolognaise)	1	1
+Lasagnes ou cannellonis au fromage et aux épinards	1	1
+Lasagnes ou cannellonis au poisson	1	1
+Lasagnes ou cannellonis aux légumes	1	1
+Lasagnes ou cannellonis aux légumes et au fromage de chèvre	1	1
+Laurier	1	1
+Levure chimique ou poudre à lever	1	1
+Levure de bière en paillettes	1	1
+Levure de boulanger déshydratée	1	1
+Levure de boulanger fraîche	1	1
+Lichen de mer ou pioca ou goémon rouge (Chondrus crispus)	1	1
+Limande	1	1
+Lingue bleue	1	1
+Liqueur	1	1
+Livarot	1	1
+Lièvre	1	1
+Liégeois aux fruits	1	1
+Liégeois ou viennois (chocolat	1	1
+Lompe	1	1
+Longan	1	1
+Lotte de rivière	1	1
+Loup de l'Atlantique	1	1
+Loup tacheté	1	1
+Lupin	1	1
+Luzerne	1	1
+Lécithine de soja	1	1
+Légume cuit (aliment moyen)	1	1
+Légume sec	1	1
+Légumes	1	1
+Légumes (3-4 sortes en mélange)	1	1
+Légumes farcis (sauf tomate)	1	1
+Légumes pour potages	1	1
+Légumes pour ratatouille	1	1
+Macaron moelleux fourré à la confiture ou à la crème	1	1
+Macaron sec	1	1
+Macédoine de légumes en salade	1	1
+Madeleine	1	1
+Madeleine au chocolat (nappage	1	1
+Madeleine ordinaire	1	1
+Mango bassignac	1	1
+Mangue	1	1
+Mangue José	1	1
+Mangue julie	1	1
+Mangue moussache	1	1
+Mangue verte	1	1
+Maquereau espagnol ou maquereau blanc ou billard	1	1
+Marjolaine	1	1
+Marmelade d'orange ou confiture d'orange (extra ou classique)	1	1
+Marmelade ou confiture d'autres agrumes ou mélange d'agrumes (extra ou classique)	1	1
+Marmelade ou confiture d'orange	1	1
+Marron glacé	1	1
+Marsala	1	1
+Marsala aux oeufs	1	1
+Mascarpone	1	1
+Matière grasse laitière à 15-25% MG	1	1
+Matière grasse ou graisse végétale solide (type margarine) pour friture ou graisse à frire	1	1
+Mayonnaise (70% MG min.)	1	1
+Mayonnaise à teneur réduite en matière grasse ou mayonnaise allégée	1	1
+Maërl ou lithothamne (Lithothamnion)	1	1
+Melon cantaloup (par ex.: Charentais)	1	1
+Melon miel ou melon honeydew	1	1
+Merguez crue	1	1
+Meringue	1	1
+Merlu blanc du Cap	1	1
+Mesclun ou salade	1	1
+Miel	1	1
+Mil	1	1
+Mil complet	1	1
+Milkshake	1	1
+Mille-feuille	1	1
+Mimolette	1	1
+Mimolette demi-vieille (6 mois d'affinage minimum)	1	1
+Mimolette extra-vieille (18 mois d'affinage minimum)	1	1
+Mimolette jeune (moins de 6 mois d'affinage)	1	1
+Mimolette vieille (12 mois d'affinage minimum)	1	1
+Miso	1	1
+Mont d'or ou vacherin du Haut-Doubs (produit en France) ou vacherin-Mont d'Or (produit en Suisse)	1	1
+Morbier	1	1
+Mortadelle pistachée pur porc	1	1
+Moule	1	1
+Moule commune	1	1
+Moule de Méditerranée	1	1
+Moules	1	1
+Moules farcies (matière grasse	1	1
+Moules marinières (oignons et vin blanc)	1	1
+Moules à la sauce catalane ou escabèche (tomate)	1	1
+Moussaka	1	1
+Mousse au chocolat (base laitière)	1	1
+Mousse au chocolat ou café	1	1
+Mousse au chocolat traditionnelle	1	1
+Mousse au chocolat végétale	1	1
+Mousse de canard	1	1
+Mousse de foie de porc	1	1
+Mousse de foie de porc supérieure ou crème de foie	1	1
+Mousse de fromage blanc sur lit de fruits	1	1
+Mousse liégeoise (chocolat	1	1
+Mousse à la crème de marrons	1	1
+Moutarde	1	1
+Moutarde à l'ancienne	1	1
+"Mozzarella au lait de bufflonne ou buflesse (""di bufala"")"	1	1
+Mozzarella au lait de vache	1	1
+Muesli (aliment moyen)	1	1
+Muesli enrichi en vitamines et minéraux (aliment moyen)	1	1
+Muesli non enrichi en vitamines et minéraux (aliment moyen)	1	1
+Muffin anglais	1	1
+Muffin anglais complet	1	1
+Munster	1	1
+Museau de boeuf	1	1
+Mâche	1	1
+Mélange apéritif de fruits exotiques	1	1
+Mélange apéritif de graines et fruits séchés	1	1
+Mélange apéritif de graines et raisins secs	1	1
+Mélange apéritif de graines grillées	1	1
+Mélange apéritif de graines salées et fruits séchés	1	1
+Mélange apéritif de graines salées et raisins secs	1	1
+Mélange de céréales et légumes secs	1	1
+Mélange de flocons de céréales	1	1
+Mélange de fromages râpés (ex : spécial gratins	1	1
+Mélasse de canne	1	1
+Mérou	1	1
+Mûre noire (du mûrier)	1	1
+Navarin d'agneau aux légumes	1	1
+Nectar	1	1
+Nectar d'abricot	1	1
+Nectar d'ananas	1	1
+Nectar d'orange	1	1
+Nectar de banane	1	1
+Nectar de fraise	1	1
+Nectar de fruit de la passion ou maracuja	1	1
+Nectar de goyave	1	1
+Nectar de mangue	1	1
+Nectar de papaye	1	1
+Nectar de poire	1	1
+Nectar de pomme	1	1
+Nectar de pêche	1	1
+Neufchâtel	1	1
+Noisette	1	1
+Noix	1	1
+Noix de muscade	1	1
+Noix du Brésil ou noix d'Amazonie	1	1
+Nori (Porphyra sp.	1	1
+Nougat glacé	1	1
+Nougat tendre	1	1
+Nouilles asiatiques cuisinées (boeuf	1	1
+Nouilles asiatiques instantanées	1	1
+Nouilles aux crevettes	1	1
+Nuggets ou croquette panée de blé (sans soja)	1	1
+Nuggets ou croquette panée de poisson	1	1
+Nuggets ou croquette panée de poulet	1	1
+Nuggets ou croquette panée de poulet (contenant du soja)	1	1
+Nuggets ou croquette panée de soja et blé (convient aux véganes ou végétaliens)	1	1
+Nuggets ou croquette panée de soja et blé (ne convient pas aux véganes ou végétaliens)	1	1
+Nuggets ou croquette panée de volaille	1	1
+Nèfle du Japon	1	1
+Oeuf au jambon en gelée	1	1
+Oeuf au plat	1	1
+Oeuf brouillé	1	1
+Oeuf cru	1	1
+Oeuf d'oie	1	1
+Oeuf de caille	1	1
+Oeuf de cane	1	1
+Oeuf de dinde	1	1
+Oeuf dur	1	1
+Oeuf poché	1	1
+Oeuf à la coque	1	1
+Oeufs au lait	1	1
+Oeufs de cabillaud	1	1
+Oeufs de lompe ou oeufs de lump	1	1
+Oeufs de saumon du Pacifique	1	1
+Oeufs de truite	1	1
+Oignon au vinaigre	1	1
+Oignon blanc ou jaune	1	1
+Oignon jaune	1	1
+Oignon nouveau ou oignon frais ou cébette	1	1
+Olive (aliment moyen)	1	1
+Olive noire (aliment moyen)	1	1
+Olive verte	1	1
+Olives vertes	1	1
+Omble chevalier	1	1
+Omelette	1	1
+Omelette au fromage	1	1
+Omelette aux champignons	1	1
+Omelette aux lardons	1	1
+Omelette nature	1	1
+Omelette norvégienne	1	1
+Omelette à la ciboulette	1	1
+Orange	1	1
+Orange amère	1	1
+Oreille de porc demi-sel	1	1
+Orge complète	1	1
+Origan	1	1
+Ormeau	1	1
+Orphie commune	1	1
+Oseille	1	1
+Ossau-Iraty (fromage de brebis)	1	1
+Osso buco de veau à la milanaise (jarret de porc	1	1
+Pain (aliment moyen)	1	1
+Pain au lait aux pépites de chocolat	1	1
+Pain au levain	1	1
+Pain au son	1	1
+Pain aux céréales et/ou aux graines	1	1
+Pain aux céréales et/ou graines	1	1
+Pain aux graines sans gluten	1	1
+Pain aux raisins (viennoiserie)	1	1
+Pain azyme	1	1
+Pain bagel	1	1
+Pain bis (à la farine T80 ou T110)	1	1
+Pain blanc (par ex. : baguette	1	1
+Pain blanc précuit	1	1
+Pain brioché ou viennois	1	1
+Pain complet au seigle	1	1
+Pain complet ou intégral (à la farine T150)	1	1
+Pain d'épices	1	1
+Pain d'épices fourré aux fruits ou nonnette	1	1
+Pain de mie aux céréales et/ou graines	1	1
+Pain de mie blanc sans gluten	1	1
+Pain de mie brioché	1	1
+Pain de seigle et froment	1	1
+Pain de tradition française (par ex. : baguette	1	1
+Pain grillé au blé complet	1	1
+Pain grillé au froment	1	1
+Pain grillé aux céréales	1	1
+Pain grillé brioché	1	1
+Pain panini	1	1
+Pain perdu	1	1
+Pain pita	1	1
+Pain pour burger ou hot dog (bun)	1	1
+Pain pour burger ou hot dog (bun) complet	1	1
+Pain sans gluten	1	1
+Pain sans gluten précuit	1	1
+Palette à la diable	1	1
+Pamplemousse chinois	1	1
+Pan bagnat	1	1
+Panaché (limonade et bière)	1	1
+Panaché préemballé (<1° alc.)	1	1
+Pancetta ou poitrine roulée sèche	1	1
+Panettone (brioche italienne aux raisins secs et écorces d'orange confite)	1	1
+Panna cotta	1	1
+Pané soja	1	1
+Pané soja et blé (ne convient pas aux véganes ou végétaliens)	1	1
+Papaye	1	1
+Papaye Colombo (fruit mûr)	1	1
+Paprika	1	1
+Parmesan	1	1
+Pastilla au poulet	1	1
+Pastèque	1	1
+Paupiette de volaille	1	1
+Pavot	1	1
+Pavé au poivre (charcuterie)	1	1
+Paëlla	1	1
+Paëlla (poulet fruit de mer	1	1
+Pecorino (fromage de brebis)	1	1
+Pecten d'Amérique ou peigne du Canada	1	1
+Perche du Nil	1	1
+Petit pain grillé suédois au froment	1	1
+Petit pain grillé suédois aux céréales et graines	1	1
+Petit pain grillé suédois aux fruits	1	1
+Petit pain grillé suédois brioché	1	1
+Petit pot fruit avec banane pour bébé	1	1
+Petit pot fruit sans banane pour bébé	1	1
+Petit salé ou saucisse aux lentilles	1	1
+Picodon (fromage de chèvre)	1	1
+Pied de porc demi-sel	1	1
+Pignon de pin	1	1
+Pilchard	1	1
+Piment	1	1
+Piperade basquaise	1	1
+Pissaladière	1	1
+Pissenlit	1	1
+Pizza (aliment moyen)	1	1
+Pizza au chorizo ou salami	1	1
+Pizza au chèvre	1	1
+Pizza au chèvre et lardons	1	1
+Pizza au fromage ou pizza margherita	1	1
+Pizza au poulet	1	1
+Pizza au saumon	1	1
+Pizza au speck ou jambon cru	1	1
+Pizza au thon	1	1
+Pizza aux fromages	1	1
+Pizza aux fruits de mer	1	1
+Pizza aux lardons	1	1
+Pizza aux légumes ou pizza 4 saisons	1	1
+Pizza champignons fromage	1	1
+Pizza jambon fromage	1	1
+Pizza jambon fromage champignons ou pizza royale	1	1
+Pizza kebab	1	1
+Pizza type raclette ou tartiflette	1	1
+Pizza à la viande	1	1
+Poire Conférence	1	1
+Poire Williams	1	1
+Poire belle Hélène	1	1
+Pois d'Angole	1	1
+Pois d'Angole vert	1	1
+Pois mange-tout ou pois gourmands	1	1
+Poisson blanc	1	1
+Poisson blanc en sauce	1	1
+Poisson blanc sauce oseille	1	1
+Poisson blanc à la bordelaise (chapelure	1	1
+Poisson blanc à la florentine (sauce aux épinards)	1	1
+Poisson blanc à la parisienne (sauce aux champignons)	1	1
+Poisson blanc à la provençale ou niçoise (sauce tomate)	1	1
+Poisson cuit (aliment moyen)	1	1
+Poitrine de porc demi-sel	1	1
+Poivre blanc	1	1
+Poivre de Cayenne ou piment de Cayenne	1	1
+Poivre noir	1	1
+Pomelo (dit Pamplemousse)	1	1
+Pomelo (dit Pamplemousse) jaune	1	1
+Pomelo (dit Pamplemousse) rose	1	1
+Pomme Canada	1	1
+Pomme Chantecler	1	1
+Pomme Gala	1	1
+Pomme Pink lady	1	1
+Pomme de terre de conservation	1	1
+Pomme de terre grenaille	1	1
+Pomme de terre poêlée	1	1
+Pomme de terre sautée/poêlée/rissolée à la graisse de canard	1	1
+Pomme de terre vapeur	1	1
+Pomme liane	1	1
+Pont l'Évêque	1	1
+Porc au caramel	1	1
+Pot-au-feu	1	1
+Potée auvergnate (chou et porc)	1	1
+Poudre cacaotée pour bébé	1	1
+Poudre maltée	1	1
+Poulet au curry et au lait de coco	1	1
+Poulet basquaise	1	1
+Poulet blanc	1	1
+Poulet fermier	1	1
+Poulet éviscéré sans abats	1	1
+Pouligny Saint-Pierre (fromage de chèvre)	1	1
+Pourpier	1	1
+"Poêlée de légumes assaisonnés aux champignons (""champêtre"")"	1	1
+Poêlée de légumes assaisonnés grillée	1	1
+Poêlée de légumes assaisonnés sans champignon	1	1
+Poêlée de légumes assaisonnés à l'asiatiques ou wok de légumes	1	1
+Poêlée de pommes de terre préfrites	1	1
+Poêlée de pommes de terre à la sarladaise (graisse de canard	1	1
+Praline	1	1
+Printanière ou jardinière de légumes	1	1
+Profiterole avec glace vanille et sauce chocolat	1	1
+Profiteroles (crème pâtissière et sauce chocolat)	1	1
+Protéine de soja texturée	1	1
+Provolone	1	1
+Prune	1	1
+Prune Reine-Claude	1	1
+Prune mirabelle	1	1
+Prune violette	1	1
+Préparation aux fruits divers (35% de fruits min	1	1
+Préparation culinaire à base de soja	1	1
+Préparation de fruits divers (en taux de sucres : confitures allégées en sucres < préparations de fruits < confitures)	1	1
+Préparation à base de fromage(s) pour fondue savoyarde	1	1
+Purée de marrons	1	1
+Purée de pomme de terre (aliment moyen)	1	1
+Purée de pommes	1	1
+Pyropia)	1	0
+Pâte d'amande	1	1
+Pâte de fruits	1	1
+Pâte phyllo ou pâte filo	1	1
+Pâte à pizza fine	1	1
+Pâte à tartiner chocolat et noisette	1	1
+Pâtes en sauce aux fromages (spaghetti	1	1
+Pâtes ou nouilles asiatiques sèches	1	1
+Pâtes à la bolognaise (spaghetti	1	1
+Pâtes à la carbonara (spaghetti	1	1
+Pâtisserie (aliment moyen)	1	1
+Pâté (aliment moyen)	1	1
+Pâté au jambon	1	1
+Pâté au poivre vert	1	1
+Pâté breton	1	1
+Pâté de foie d'oie	1	1
+Pâté de foie de volaille	1	1
+Pâté de gibier	1	1
+Pâté de lapin	1	1
+Pâté en croûte	1	1
+Pâté ou terrine aux champignons (forestier)	1	1
+Pélardon (fromage de chèvre)	1	1
+Pétales de céréales aux fruits à coque	1	1
+Pétillant de fruits	1	1
+Pétoncle ou peigne du Pérou	1	1
+Pêche jaune	1	1
+Pêche melba	1	1
+Quatre épices	1	1
+Quenelle au tofu (ne convient pas aux véganes ou végétaliens)	1	1
+Quenelle de poisson	1	1
+Quenelle de poisson en sauce	1	1
+Quenelle de veau en sauce	1	1
+Quenelle de volaille	1	1
+Quenelle de volaille en sauce	1	1
+Quenelle nature	1	1
+Quiche lorraine	1	1
+Raclette (fromage) fumée	1	1
+Raclette de Savoie (fromage)	1	1
+Radis noir	1	1
+Radis rouge	1	1
+Raifort	1	1
+Raisin Chasselas	1	1
+Raisin blanc	1	1
+Raisin cru (aliment moyen)	1	1
+Raisin noir	1	1
+Raisin noir Muscat	1	1
+Raisin sec	1	1
+Ramboutan ou rambutan	1	1
+Ratatouille cuisinée	1	1
+Ravioli au boeuf	1	1
+Ravioli au tofu	1	1
+Ravioli aux légumes	1	1
+Ravioli chinois à la vapeur à la crevette	1	1
+Reblochon	1	1
+Requin	1	1
+Rhum	1	1
+Ricotta	1	1
+Rillettes d'oie	1	1
+Rillettes de Tours (porc)	1	1
+Rillettes de canard	1	1
+Rillettes de crabe	1	1
+Rillettes de maquereau	1	1
+Rillettes de poisson	1	1
+Rillettes de poulet	1	1
+Rillettes de saumon	1	1
+Rillettes de thon	1	1
+Rillettes du Mans (porc)	1	1
+Rillettes pur oie	1	1
+Rillettes pur porc	1	1
+Rillettes supérieures de porc	1	1
+Rillettes traditionnelles de porc	1	1
+Riste d'aubergines (aubergines	1	1
+Riz	1	1
+Riz au lait vanille	1	1
+Riz basmati	1	1
+Riz cantonais	1	1
+Riz semi-complet	1	1
+Riz soufflé nature	1	1
+Riz thaï	1	1
+Riz thaï ou basmati	1	1
+Rocamadour (fromage de chèvre)	1	1
+Rocher chocolat fourré praliné	1	1
+Rocher coco ou congolais (petit gâteau à la noix de coco)	1	1
+Rond de jambon cuit	1	1
+Roquefort (fromage de brebis)	1	1
+Roquette	1	1
+Rosette ou fuseau	1	1
+Rostis ou galette de pomme de terre	1	1
+Rouget-barbet	1	1
+Roulade de porc pistachée	1	1
+Rouleau de printemps	1	1
+Rôti de volaille en salaison	1	1
+Sablé pâtissier	1	1
+Sabre	1	1
+Safran	1	1
+Saindoux	1	1
+Saint-Félicien	1	1
+Saint-Marcellin	1	1
+Saint-Paulin (fromage à pâte pressée non cuite demi-ferme)	1	1
+Saint-Pierre	1	1
+Saint-honoré	1	0
+Sainte-Maure (fromage de chèvre)	1	1
+Sainte-Maure de Touraine (fromage de chèvre)	1	1
+Saké ou alcool de riz	1	1
+Salade Alaska au surimi	1	1
+Salade César au poulet (salade verte	1	1
+Salade composée avec viande ou poisson	1	1
+Salade composée à base de crudités et poulet	1	1
+Salade composée à base de crudités et produits de la mer	1	1
+Salade de betterave	1	1
+Salade de carottes râpées	1	1
+Salade de cervelas	1	1
+Salade de chou et carotte ou coleslaw	1	1
+Salade de chou rouge	1	1
+Salade de concombre à la crème/fromage blanc	1	1
+Salade de céleri et carotte rémoulade	1	1
+Salade de céleri rémoulade	1	1
+Salade de fruits	1	1
+Salade de lentilles et saucisse fumée	1	1
+Salade de museau de boeuf	1	1
+Salade de museau de porc	1	1
+Salade de pomme de terre au thon	1	1
+Salade de pomme de terre à la piémontaise	1	1
+Salade de pomme de terre à la saucisse	1	1
+Salade de pommes de terre	1	1
+Salade de pâtes au fromage et légumes	1	1
+Salade de pâtes au jambon cru	1	1
+Salade de pâtes au poulet	1	1
+Salade de pâtes au poulet et crudités	1	1
+Salade de pâtes au surimi	1	1
+Salade de pâtes aux légumes et poisson ou viande	1	1
+Salade de pâtes aux poulet	1	1
+Salade de riz	1	1
+Salade de riz au thon et légumes	1	1
+Salade de thon et légumes	1	1
+Salade feuille de chêne	1	1
+Salade grecque	1	1
+Salade ou chicorée frisée	1	1
+Salade sucrine	1	1
+Salade verte	1	1
+Salade végétarienne à base de boulgour et/ou quinoa et légumes	1	1
+Salami	1	1
+Salami pur porc	1	1
+Salami type danois	1	1
+Salers	1	1
+Salicorne (Salicornia sp.)	1	1
+Salsifis noir	1	1
+Samossa ou samoussa ou brick au boeuf	1	1
+Samossa ou samoussa ou brick garni	1	1
+Samoussa ou samossa ou brick garni	1	1
+Sandre	1	1
+Sandwich (aliment moyen)	1	1
+Sandwich baguette (aliment moyen)	1	1
+Sang	1	1
+Sangria	1	1
+Sarrasin complet	1	1
+Sarriette	1	1
+Sauce (aliment moyen)	1	1
+Sauce Caesar	1	1
+Sauce aigre douce	1	1
+Sauce algérienne	1	1
+Sauce américaine	1	1
+Sauce andalouse	1	1
+Sauce armoricaine	1	1
+Sauce au beurre	1	1
+Sauce au beurre blanc	1	1
+Sauce au chocolat	1	1
+Sauce au fromage pour risotto ou pâtes	1	1
+Sauce au poivre vert	1	1
+Sauce au roquefort	1	1
+Sauce au vin rouge	1	1
+Sauce au yaourt	1	1
+Sauce aux champignons	1	1
+Sauce aux champignons et à la crème	1	1
+Sauce aïoli	1	1
+Sauce barbecue	1	1
+Sauce basquaise ou sauce aux poivrons	1	1
+Sauce bourguignonne	1	1
+Sauce burger	1	1
+Sauce béarnaise	1	1
+Sauce béchamel	1	1
+Sauce béchamel au beurre	1	1
+Sauce carbonara	1	1
+Sauce chasseur	1	1
+Sauce chaude (aliment moyen)	1	1
+Sauce cocktail	1	1
+Sauce d'huître	1	1
+Sauce froide (aliment moyen)	1	1
+Sauce grand veneur	1	1
+Sauce hollandaise	1	1
+Sauce indienne type tandoori ou tikka masala	1	1
+Sauce kebab	1	1
+Sauce madère	1	1
+Sauce moutarde	1	1
+Sauce nuoc mâm ou sauce au poisson	1	1
+Sauce pesto	1	1
+Sauce pesto rosso	1	1
+Sauce pommes frites	1	1
+Sauce pour nems à base de nuoc-mam dilué	1	1
+Sauce rouille	1	1
+Sauce samouraï	1	1
+Sauce soja	1	1
+Sauce soja sucrée	1	1
+Sauce tartare	1	1
+Sauce teriyaki	1	1
+Sauce tomate au fromage	1	1
+Sauce tomate aux champignons	1	1
+Sauce tomate aux oignons	1	1
+Sauce tomate aux olives	1	1
+Sauce tomate aux petits légumes	1	1
+Sauce tomate cuisinée pour pizza	1	1
+Sauce tomate à la viande ou sauce bolognaise	1	1
+Sauce vinaigrette (50 à 75% d'huile)	1	1
+Sauce vinaigrette allégée en matière grasse (25 à 50% d'huile)	1	1
+Sauce vinaigrette à l'huile d'olive (50 à 75% d'huile)	1	1
+Sauce végétale type bolognaise	1	1
+Sauce à l'oseille	1	1
+Sauce à l'échalote à la crème	1	1
+Sauce à la crème	1	1
+Sauce à la crème aux herbes	1	1
+Sauce à la crème aux épices	1	1
+Saucisse (aliment moyen)	1	1
+Saucisse alsacienne fumée ou gendarme	1	1
+Saucisse cocktail	1	1
+Saucisse de Francfort	1	1
+Saucisse de Montbéliard	1	1
+Saucisse de Morteau	1	1
+Saucisse de Morteau bouillie/cuite à l'eau	1	1
+Saucisse de Toulouse crue	1	1
+Saucisse de Toulouse cuite	1	1
+Saucisse de foie	1	1
+Saucisse de jambon pur porc	1	1
+Saucisse de volaille façon charcutière	1	1
+Saucisse de volaille type knack	1	1
+Saucisse de volaille type knack (contenant du soja)	1	1
+Saucisse fumée à cuire	1	1
+Saucisse sèche	1	1
+Saucisse végétale au blé ou seitan	1	1
+Saucisse végétale au tofu (convient aux véganes ou végétaliens)	1	1
+Saucisson brioché	1	1
+Saucisson de cheval type cervelas	1	1
+Saucisson pur porc cuit	1	1
+Saucisson sec	1	1
+Saucisson sec allégé en matière grasse	1	1
+Saucisson sec aux noix et/ou noisettes	1	1
+Saucisson sec de Lyon pur porc	1	1
+Saucisson à l'ail	1	1
+Saumon argenté du Pacifique (coho)	1	1
+Saumon farci	1	1
+Saumon sauce à l'oseille	1	1
+Saupe	1	1
+Sauté d'agneau au curry	1	1
+Scarole	1	1
+Seiche	1	1
+Seigle complet	1	1
+Seitan	1	1
+Sel au céleri	1	1
+Sel marin gris	1	1
+Selles-sur-Cher (fromage de chèvre)	1	1
+Semoule au lait	1	1
+Semoule de blé dur	1	1
+Semoule ou graine de couscous	1	1
+Semoule ou graine de couscous complète	1	1
+Semoule ou graine de couscous semi-complète	1	1
+Sirop d'agave	1	1
+Sirop d'érable	1	1
+Sirop léger pour fruits appertisés au sirop	1	1
+Sirop léger pour poire appertisée	1	1
+Sirop pour fruits appertisés au sirop	1	1
+Sirop à diluer	1	1
+Smoothie	1	1
+Snack pour enfants à base de fromage fondu et de gressins	1	1
+Soja	1	1
+Sole tropicale ou sole-langue	1	1
+Son d'avoine	1	1
+Son de blé	1	1
+Son de maïs	1	1
+Son de riz	1	1
+Sorgho complet	1	1
+Soufflé au fromage	1	1
+Soupe (aliment moyen)	1	1
+Soupe au boeuf et aux vermicelles	1	1
+Soupe aux céréales et aux légumes	1	1
+Soupe aux lentilles	1	1
+Soupe aux légumes avec fromage	1	1
+Soupe aux pois cassés	1	1
+Soupe chorba frik	1	1
+Soupe froide type gaspacho ou gazpacho	1	1
+Soupe marocaine	1	1
+Soupe miso	1	1
+Soupe pour bébé légumes	1	1
+Soupe pour bébé légumes et pomme de terre	1	1
+Soupe à la carotte	1	1
+Spiruline (Spirulina sp.)	1	1
+Spiruline (algue)	1	1
+Sprat	1	1
+Spécialité chinoise type bouchée à la vapeur	1	1
+Spécialité culinaire à base de crème et d'aromates 19% MG	1	1
+Spécialité culinaire à base de crème légère et d'aromates 12% MG	1	1
+Spécialité de fruits divers	1	1
+Spécialité fromagère fondante au fromage blanc et aux noix	1	1
+Spécialité fromagère fondue aromatisée en cubes pour l’apéritif (cubes de fromage fondu au lait de vache)	1	1
+Spécialité fromagère non affinée en coque	1	1
+Spécialité laitière ou dessert lacté	1	1
+Spécialité végétale type fromage	1	1
+Spécialité végétale type fromage en tranche ou râpé	1	1
+Spécialité végétale type fromage à tartiner	1	1
+Spécialité végétale type pâté	1	1
+Spécialité à base de crème légère 4% MG environ	1	1
+Spécialité à base de crème légère 4-5% MG	1	1
+Spécialité à diluer au citron pour boissons ou usages culinaires	1	1
+Spéculoos	1	1
+Sucre blanc	1	1
+Sucre roux	1	1
+Sucre vanillé	1	1
+Sureau	1	1
+Sushi ou maki aux produits de la mer	1	1
+Sébaste du nord ou grand sébaste	1	1
+Sénégal…)	1	0
+Taboulé ou salade de semoule au poulet	1	1
+Taboulé ou salade de semoule aux légumes	1	1
+Tacaud	1	1
+Tahin ou purée de sésame	1	1
+Tajine de mouton	1	1
+Tajine de poulet	1	1
+Tamarin	1	1
+Tapenade	1	1
+Tapioca ou perles du Japon	1	1
+Tarte au chocolat	1	1
+Tarte au citron	1	1
+Tarte au fromage	1	1
+Tarte au maroilles ou flamiche au maroilles	1	1
+Tarte au saumon	1	1
+Tarte aux abricots	1	1
+Tarte aux fraises	1	1
+Tarte aux fruits et crème pâtissière	1	1
+Tarte aux fruits rouges	1	1
+Tarte aux légumes	1	1
+Tarte aux noix de Saint-Jacques	1	1
+Tarte aux poires amandine	1	1
+Tarte normande aux pommes (garniture farine	1	1
+Tarte ou quiche salée (aliment moyen)	1	1
+Tarte ou tartelette aux fruits (aliment moyen)	1	1
+Tarte ou tartelette aux pommes	1	1
+Tarte ou tourte aux poireaux	1	1
+Tarte tatin aux pommes	1	1
+Tarte à l'oignon	1	1
+Tarte à la provençale	1	1
+Tarte à la tomate	1	1
+Tarte épinard chèvre	1	1
+Tartiflette (pommes de terre	1	1
+Tartine craquante extrudée	1	1
+Tartine craquante extrudées	1	1
+Tartine croustillante au seigle	1	1
+Tempeh	1	1
+Terrine de canard	1	1
+Terrine de fruits de mer (par ex. de Saint-Jacques)	1	1
+Terrine de lapin	1	1
+Terrine de poisson	1	1
+Terrine ou mousse de légumes	1	1
+Thon listao ou bonite à ventre rayé	1	1
+Thon rouge	1	1
+Thon à la tomate	1	1
+Thé	1	1
+Thé infusé	1	1
+Thé noir	1	1
+Thé vert	1	1
+Tielle sétoise	1	1
+Tilapia	1	1
+Tiramisu au café	1	1
+Tiramisu aux fruits	1	1
+Tisane infusée ou infusion	1	1
+Toast ou pain grillé brioché aux raisins secs	1	1
+Toasts ou canapés salés	1	1
+Tofu fumé	1	1
+Tofu nature	1	1
+Tofu soyeux	1	1
+Tomate allongée	1	1
+Tomate cerise	1	1
+Tomate côtelée ou coeur de boeuf	1	1
+Tomate farcie	1	1
+Tomate grappe	1	1
+Tomate marmande	1	1
+Tomate noire de Crimée	1	1
+Tomate ronde	1	1
+Tomate sans précision	1	1
+Tomate verte	1	1
+Tomate à la provençale	1	1
+Tome des Bauges	1	1
+Tomme ou tome	1	1
+Tomme ou tome de Savoie	1	1
+Tomme ou tome de vache	1	1
+Tomme ou tome des Pyrénées	1	1
+Tortilla espagnole aux oignons (omelette aux pommes de terre et oignons)	1	1
+Tourte au riesling (porc	1	1
+Tripes	1	1
+Tripes à la mode de Caen (estomac et pied de boeuf	1	1
+Tripes à la tomate ou à la provençale	1	1
+Truite de mer	1	1
+Tzatziki à base de fromage frais	1	1
+Tzatziki à base de yaourt	1	1
+Tétragone cornue	1	1
+Tête de moine	1	1
+UHT (aliment moyen)	1	0
+Valençay (fromage de chèvre)	1	1
+Vermicelle de riz	1	1
+Vermicelle de soja	1	1
+Vermicelles de riz sèches	1	1
+Vermicelles de soja sèches	1	1
+Vermicelles multicolores	1	1
+Viande blanche	1	1
+Viande cuite (aliment moyen)	1	1
+Viande des Grisons	1	1
+Viande en sauce (aliment moyen)	1	1
+Viande rouge	1	1
+Viennoiserie (aliment moyen)	1	1
+Vietnam	1	0
+Vin (aliment moyen)	1	1
+Vin blanc mousseux	1	1
+Vin blanc mousseux aromatisé	1	1
+Vin blanc sec	1	1
+Vin cuisiné (alcool évaporé)	1	1
+Vin doux	1	1
+Vin rosé	1	1
+Vin rouge	1	1
+Vinaigre	1	1
+Vinaigre balsamique	1	1
+Vinaigre de cidre	1	1
+Vinaigre de vin rouge	1	1
+Vodka	1	1
+Wakamé atlantique (Alaria esculenta)	1	1
+Whisky	1	1
+Wrap jambon crudités	1	1
+Wrap poulet crudités	1	1
+Wrap végétarien fromage crudités	1	1
+Yakitori (brochettes japonaises grillées en sauce)	1	1
+Yaourt à la grecque aromatisé	1	1
+Yaourt à la grecque sur lit de fruits	1	1
+aigre-doux	1	0
+ail et persil)	1	0
+aile crue	1	0
+allegé en matière grasse	1	0
+allégé en matière grasse (type camembert)	1	0
+allégée en sucres (extra ou classique)	1	0
+allégées en matière grasse (et assimilés )	1	0
+amande	1	0
+amande immature	1	0
+ananas	1	0
+appertisé (purée de tomates mi-réduite à 11%)	1	0
+appertisée (aliment moyen)	1	0
+aromatisé chocolat	1	0
+aromatisé ou aux fruits (aliment moyen)	1	0
+aromatisé ou non	1	0
+aromatisée ou au jus de fruits	1	0
+aromatisée ou non	1	0
+aromatisées	1	0
+au blé et aux oeufs	1	0
+au caramel enrobé de chocolat	1	0
+au caramel ou à la vergeoise	1	0
+au chocolat ou non	1	0
+au dextrose	1	0
+au jus	1	0
+au lait cru	1	0
+au lait de brebis 100%	1	0
+au lait de brebis 70% minimum et lait de chèvre 30% maximum	1	0
+au lait de chèvre	1	0
+au lait entier	1	0
+au lait ou à la crème	1	0
+au poisson et fruits de mer	1	0
+au poivre	1	0
+au porc	1	0
+au poulet	1	0
+au saumon fumé	1	0
+au sirop (sans précision sur léger ou classique)	1	0
+au soja	1	0
+autre que pur beurre	1	0
+autres fruits	1	0
+autres fruits ou mélange de fruits	1	0
+aux cinq baies	1	0
+aux crevettes et/ou au crabe	1	0
+aux céréales	1	0
+aux fines herbes ou aux oignons	1	0
+aux fromages	1	0
+aux fruits (aliment moyen)	1	0
+aux fruits (myrtilles et autres)	1	0
+aux fruits de mer	1	0
+aux fruits à coque (noisette	1	0
+aux graines	1	0
+aux oeufs de cabillaud	1	0
+aux protéines de soja	1	0
+avec marinade (huile	1	0
+avec matière grasse végétale	1	0
+avec ou sans cerises	1	0
+avec ou sans chocolat	1	0
+avec ou sans poisson	1	0
+avec peau	1	0
+avec poulet et pâtes	1	0
+avec préparations de fruits ou caramel	1	0
+avec édulcorant	1	0
+avec édulcorants (aliment moyen)	1	0
+bac ou pot (aliment moyen)	1	0
+bacon crudités	1	0
+baguette	1	0
+baie	1	0
+bardière découennée crue	1	0
+base raisin	1	0
+basse-côte crue	1	0
+bavarois	1	0
+bavette d'aloyau crue	1	0
+bavette d'aloyau grillée/poêlée	1	0
+beignet ou pétale à la crevette	1	0
+beurre	1	0
+blanche	1	0
+blanche ou violette	1	0
+blanchi	1	0
+blanchie	1	0
+bloc (aliment moyen)	1	0
+blé et fromage	1	0
+boeuf et porc	1	0
+boisson plate au citron (teneur en fruits >= 10% et < 50%)	1	0
+bouilli/cuit à l'eau (aliment moyen)	1	0
+bouilli/cuite à l'eau	1	0
+bouillis/cuits à l'eau	1	0
+boule de macreuse crue	1	0
+boule de macreuse grillée/poêlée	1	0
+boule de macreuse rôtie/cuite au four	1	0
+braisé	1	0
+braisé ou bouilli/cuit à l'eau	1	0
+braisée	1	0
+braisée ou bouillie/cuite à l'eau	1	0
+brownie…)	1	0
+brun	1	0
+bâtonnet	1	0
+bâtonnet enrobage chocolat	1	0
+bâtonnet enrobage fruits	1	0
+bâtonnets	1	0
+cabécou)	1	0
+cacaotée ou au chocolat pour boisson	1	0
+café crème ou cappuccino	1	0
+calvados)	1	0
+cannelle ou nature	1	0
+carottes…)	1	0
+carré cuit	1	0
+carré grillé/poêlé	1	0
+cerise…)	1	0
+cerneau	1	0
+champignons)	1	0
+chanterelle ou girolle	1	0
+charcuterie et fromage	1	0
+chorizo	1	0
+cigarette…)	1	0
+classique	1	0
+coeur	1	0
+coeur fondant	1	0
+colin)	1	0
+collier braisé	1	0
+complet	1	0
+concentré	1	0
+confit	1	0
+coulis	1	0
+croquant	1	0
+croquante	1	0
+croûtons	1	0
+cru (Thaïlande	1	0
+crudités diverses mayonnaise	1	0
+crue (petits pois	1	0
+crus (framboises	1	0
+crème	1	0
+crème dessert	1	0
+crêpe dentelle fourrée	1	0
+cuisiné	1	0
+cuisiné (alcool évaporé)	1	0
+cuisinée	1	0
+cuisinée à la crème	1	0
+cuisse avec peau	1	0
+cuit au micro-onde	1	0
+cuite (Penaeus brasiliensis)	1	0
+cuite au court-bouillon	1	0
+cuite à sec sans matière grasse	1	0
+cuites (aliment moyen)	1	0
+cuites en friteuse	1	0
+cuites à la vapeur	1	0
+cèpe	1	0
+céréales et lait	1	0
+cône	1	0
+cône (taille standard)	1	0
+côte découverte crue	1	0
+côte et feuille	1	0
+côte filet crue	1	0
+côte filet grillée/poêlée	1	0
+côte première crue	1	0
+côte première grillée/poêlée	1	0
+côtelette crue	1	0
+côtelette grillée/poêlée	1	0
+de Paris	1	0
+de dégustation	1	0
+demi-sel (aliment moyen)	1	0
+dilué dans l'eau	1	0
+dinde crudités mayonnaise	1	0
+double concentré	1	0
+double crème environ 30% MG	1	0
+dès 4-6 mois	1	0
+dès 6 mois	1	0
+dès 6-8 mois	1	0
+décaféiné	1	0
+découennée	1	0
+dégraisssé	1	0
+dégraissé découenne	1	0
+dégraissée	1	0
+désossée	1	0
+en pastilles	1	0
+en pot	1	0
+en rôti	1	0
+en sachet micro-ondable	1	0
+en sauce	1	0
+en tablette	1	0
+en tranche	1	0
+en vrac	1	0
+enrichie en calcium et vitamine D	1	0
+enrichie et/ou restaurée en vitamine(s) et/ou minéraux (aliment moyen)	1	0
+enrichies en vitamines et minéraux (aliment moyen)	1	0
+enrobée de chocolat	1	0
+entrecôte	1	0
+entrecôte grillée/poêlée	1	0
+environ 38% MG	1	0
+escalope cuite	1	0
+escalope de jambon crue	1	0
+escalope de jambon cuite	1	0
+escalope grillée/poêlée	1	0
+escalope rôtie/cuite au four	1	0
+et Pithiviers	1	0
+et autres	1	0
+etc (autre que ail et fines herbes)	1	0
+ex Enteromorpha sp.)	1	0
+extrait alcoolique	1	0
+extrait aqueux	1	0
+fabrication artisanale	1	0
+faiblement minéralisée (Aix-les-Bains	1	0
+faiblement minéralisée (Aizac	1	0
+faiblement minéralisée (Arcachon	1	0
+faiblement minéralisée (Chambon	1	0
+faiblement minéralisée (Dax	1	0
+faiblement minéralisée (Evian	1	0
+faiblement minéralisée (Luchon	1	0
+faiblement minéralisée (Luxembourg)	1	0
+faiblement minéralisée (Montclar	1	0
+faiblement minéralisée (Plancoet	1	0
+faiblement minéralisée (Prades	1	0
+faiblement minéralisée (Sail-les-Bains	1	0
+faiblement minéralisée (Suisse)	1	0
+faiblement minéralisée (Thonon	1	0
+faiblement minéralisée (Vergèse	1	0
+faiblement minéralisée (aliment moyen)	1	0
+faiblement minéraliséee (Wattwiller	1	0
+feuilles de corète séchées	1	0
+figues et noix	1	0
+filet (grillé ou non)	1	0
+filet au vin blanc	1	0
+filet avec peau	1	0
+filet grillé	1	0
+filet maigre	1	0
+filet mignon cru	1	0
+filet mignon cuit	1	0
+filet rôti/cuit au four	1	0
+filet sauce moutarde	1	0
+filet sauce tomate	1	0
+filets sans arêtes à l'huile d'olive	1	0
+fluide (aliment moyen)	1	0
+fluoré à 25 mg /100 g (marin	1	0
+fondant	1	0
+fondante	1	0
+fourré au fromage frais	1	0
+fourré aux fruits (ex : orange	1	0
+fourré aux fruits type lunette de Romans	1	0
+fourrée au chocolat	1	0
+fourrée aux fruits	1	0
+fourrée frangipane	1	0
+fourrée ou enrobée	1	0
+fourrée vanille	1	0
+fourrée à la pomme	1	0
+fourrée à la pâte à tartiner chocolat noisette	1	0
+fourrées ou farcies (anchois	1	0
+fraiche	1	0
+framboise	1	0
+frit ou poêlé avec matière grasse	1	0
+fromage	1	0
+fromage et beurre	1	0
+fromage et légumes	1	0
+fromage à base de lactosérum de brebis et/ou de chèvre non affiné	1	0
+fromages	1	0
+fumés	1	0
+garnie (aliment moyen)	1	0
+garnitures diverses	1	0
+garnitures diverses : légumes	1	0
+gaufrette fourrée	1	0
+gazeuse (aliment moyen)	1	0
+gigot braisé	1	0
+gigot grillé/poêlé	1	0
+gorge découennée crue	1	0
+goût bacon	1	0
+goût cacahuète	1	0
+goût fromage	1	0
+goût fumé	1	0
+goût pomme de terre	1	0
+graine entière	1	0
+grillé/poêlé (aliment moyen)	1	0
+grillée/poêlée (aliment moyen)	1	0
+gîte à la noix cru	1	0
+gîte à la noix cuit	1	0
+hachage sans jarret	1	0
+haché ou purée ou en branches	1	0
+hampe crue	1	0
+hampe grillée/poêlée	1	0
+haricots verts	1	0
+haut de cuisse	1	0
+haut de cuisse cru	1	0
+herbes	1	0
+huile…)	1	0
+hyposodé ou à teneur réduite en sel	1	0
+instantané ou non	1	0
+instantanée	1	0
+jambon cru mozzarella	1	0
+jambon crudités	1	0
+jambon emmental beurre	1	0
+jambon et fromage	1	0
+jambon et fromage et champignon	1	0
+jambon fromage crudités	1	0
+jambon sans jarret	1	0
+jambonneau arrière	1	0
+jarret bouilli/cuit à l'eau	1	0
+jarret braisé ou bouilli	1	0
+jaune	1	0
+jeunes pousses pour salades	1	0
+joue	1	0
+joue crue	1	0
+jus non filtré	1	0
+label rouge	1	0
+lapin	1	0
+lardon	1	0
+lardons ou poulet	1	0
+lardons…)	1	0
+liquide (aliment lacté destiné aux enfants en bas âge)	1	0
+légumes…) non instantanées	1	0
+madeleine…)	1	0
+magret cru	1	0
+magret fumé	1	0
+magret grillé/poêlé	1	0
+maigre	1	0
+maigre 80/20 cru	1	0
+maigre 90/10 cru	1	0
+manchons marinés	1	0
+mariné	1	0
+marinés	1	0
+marinés à l'huile	1	0
+marinés à l'orientale (huile	1	0
+merguez ketchup moutarde	1	0
+miettes et ou pattes décortiquées	1	0
+mini bretzel ou sticks	1	0
+mini cône	1	0
+mini-chou fourré	1	0
+mini-roulé	1	0
+moelleux (réhydraté à 35-45%)	1	0
+morille	1	0
+moulu	1	0
+moyennement minéralisée (Allemagne)	1	0
+moyennement minéralisée (Arcens	1	0
+moyennement minéralisée (Asperjoc	1	0
+moyennement minéralisée (Belgique)	1	0
+moyennement minéralisée (Dax	1	0
+moyennement minéralisée (Italie)	1	0
+moyennement minéralisée (La Salvetat	1	0
+moyennement minéralisée (Quézac	1	0
+moyennement minéralisée (Rapaggio	1	0
+moyennement minéralisée (Soultzmatt	1	0
+moyennement minéralisée (St-Alban	1	0
+moyennement minéralisée (St-Amand-les-Eaux	1	0
+moyennement minéralisée (St-Galmier	1	0
+moyennement minéralisée (St-Géron	1	0
+moyennement minéralisée (St-Maurice	1	0
+moyennement minéralisée (Vals	1	0
+moyennement minéralisée (Vals-les-Bains	1	0
+moyennement minéralisée (Vittel	1	0
+mélange d'huile d'olive et de graines	1	0
+mélange de jeunes pousses	1	0
+mélange de variétés (blanc	1	0
+mélange japonais	1	0
+mélange ou cocktail	1	0
+mélange surgelé	1	0
+méridionale ou méditerranéenne	1	0
+mûre	1	0
+nappé au chocolat	1	0
+nappé caramel	1	0
+nappé ou sur base de chocolat	1	0
+nature (sans sésame)	1	0
+nature ou aromatisé	1	0
+nature ou aux fruits	1	0
+noir et blanc	1	0
+noisette	1	0
+noix de coco…)	1	0
+noix de pécan…)	1	0
+noix grillée/poêlée	1	0
+noix rôtie/cuite au four	1	0
+non allégé en matière grasse (aliment moyen)	1	0
+non allégé en matière grasse (type camembert)	1	0
+non allégée en sucres (aliment moyen)	1	0
+non dégraissé	1	0
+non enrichi en vitamines	1	0
+non enrichies en vitamines et minéraux (aliment moyen)	1	0
+non fluoré	1	0
+non fluorée	1	0
+non iodée	1	0
+non salé	1	0
+non salée	1	0
+oeuf crudités mayonnaise	1	0
+oeuf et produits de la mer	1	0
+oie	1	0
+oignon)	1	0
+oignons et fromage	1	0
+oignons)	1	0
+olives	1	0
+onglet cru	1	0
+onglet grillé/poêlé	1	0
+oronge vraie	1	0
+ou daurade sébaste	1	0
+ou dorade sébaste	1	0
+ou griset	1	0
+ou scorsonère d'Espagne	1	0
+ourson…	1	0
+pain frais	1	0
+paleron	1	0
+paleron cru	1	0
+palette	1	0
+palette crue	1	0
+par ex. mirabelle	1	0
+partie maigre rôtie/cuite au four	1	0
+partiellement séché	1	0
+passé au grille-pain	1	0
+pastille	1	0
+pelé	1	0
+persillade…)	1	0
+petit beurre	1	0
+petit pot enfant	1	0
+pilon cru	1	0
+piments…)	1	0
+pita	1	0
+plat de côtes braisé ou bouilli/cuit à l'eau	1	0
+plat de côtes cru	1	0
+plat à base de boeuf et corète	1	0
+plate (aliment moyen)	1	0
+pleurote	1	0
+poire)	1	0
+poisson	1	0
+poitrine cutter	1	0
+poivrons	1	0
+pommes de terre	1	0
+porc crudités mayonnaise	1	0
+porc et boeuf	1	0
+poudre soluble (préparation de suite)	1	0
+poudre soluble (préparation pour nourrissons)	1	0
+poulet et fromage	1	0
+poulet oeuf crudités	1	0
+pour apéritif	1	0
+pour cuisson au four	1	0
+pour cuisson en friteuse	1	0
+pour cuisson micro-onde	1	0
+pour glace	1	0
+pousse	1	0
+pousses	1	0
+praliné	1	0
+praliné)	1	0
+premballée	1	0
+préemballé (aliment moyen)	1	0
+prélevé à La Réunion	1	0
+prélevée à La Réunion (Carica papaya L.)	1	0
+prélevée à La Réunion (Mangifera indica L.)	1	0
+prélevée à La Réunion (Sechium edule)	1	0
+prélevées à La Réunion (Brassica rapa subsp. Chinensis)	1	0
+préparé maison avec un kit	1	0
+prêt à boire (1+ 5)	1	0
+prêt à consommer (préparation de suite)	1	0
+prêt à consommer (préparation pour nourrissons)	1	0
+prête à boire (reconstituée avec de l'eau)	1	0
+pur boeuf	1	0
+pur jus filtré pasteurisé	1	0
+purée cuisinée à la crème	1	0
+pâtisserie type génoise au chocolat et crème multi-couches	1	0
+pâté cornichons	1	0
+pépites ou fourrage…)	1	0
+qualité supérieure	1	0
+quetsche	1	0
+queue bouillie/cuite à l'eau	1	0
+queue crue	1	0
+racine crue	1	0
+racine cuite	1	0
+racine fraîche	1	0
+rayon frais ou appertisée (aliment moyen)	1	0
+rayon température ambiante	1	0
+reblochon	1	0
+reconstituée	1	0
+reconstituée avec lait demi-écrémé et eau	1	0
+reconstituée avec lait entier et matière grasse	1	0
+reine ou regina	1	0
+reine-claude (extra ou classique)	1	0
+rhum raisins	1	0
+riche en oméga 3 (aliment moyen)	1	0
+riche en sels minéraux (Allemagne)	1	0
+riche en sels minéraux (Ardes	1	0
+riche en sels minéraux (Beauregard	1	0
+riche en sels minéraux (Chateauneuf	1	0
+riche en sels minéraux (Chateldon	1	0
+riche en sels minéraux (Chatenois	1	0
+riche en sels minéraux (Cilaos	1	0
+riche en sels minéraux (Contrexéville	1	0
+riche en sels minéraux (Italie)	1	0
+riche en sels minéraux (Le Breuil sur Couze	1	0
+riche en sels minéraux (Les Aires	1	0
+riche en sels minéraux (St-Amand	1	0
+riche en sels minéraux (St-Diéry	1	0
+riche en sels minéraux (Vittel	1	0
+riesling	1	0
+rond	1	0
+rond de gîte cru	1	0
+rosbif rôti/cuit au four	1	0
+rosé des prés	1	0
+rouelle de jambon crue	1	0
+rouelle de jambon cuite	1	0
+rouge	1	0
+roulés aux câpres	1	0
+rumsteck cru	1	0
+rumsteck grillé/poêlé	1	0
+râpé ou haché de jambon	1	0
+râpé ou haché de jambon de volaille	1	0
+réchauffé	1	0
+réchauffée à la poêle	1	0
+régionales ou d'une brasserie (degré d'alcool variable)	1	0
+réhydratée	1	0
+rôti filet avec chaînette	1	0
+rôties/cuites au four	1	0
+rôtis/cuits au four	1	0
+salami beurre	1	0
+salé (aliment moyen)	1	0
+salé à 3 g/L	1	0
+salé à 6 g/L	1	0
+sans alcool	1	0
+sans assaisonnement	1	0
+sans assaisonnement (aliment moyen)	1	0
+sans chocolat	1	0
+sans fromage	1	0
+sans garniture	1	0
+sans gluten (à base de lentilles corail)	1	0
+sans gluten (à base de riz et maïs)	1	0
+sans huile	1	0
+sans légumes verts	1	0
+sans morceaux	1	0
+sans mouille	1	0
+sans os	1	0
+sans précision (chantilly ou pâtissière)	1	0
+sans précision (origine France ou Suisse)	1	0
+sans précision sur la teneur en fruits et les ingrédients autres que fruits	1	0
+sans précision sur la teneur en matière grasse (aliment moyen)	1	0
+sans précision sur la teneur en sucres (allégée en sucres ou non	1	0
+sans précision sur la teneur en sucres et édulcorants ni sur l'enrichissement (aliment moyen)	1	0
+sans précision sur le type de lait (pasteurisé ou cru)	1	0
+sans précision sur le type de lait - pasteurisé ou cru -	1	0
+sans précision sur teneur en matière grasse et sucre (aliment moyen)	1	0
+sans pédoncule	1	0
+sans pépin	1	0
+sans sel ajouté (aliment moyen)	1	0
+sans soja	1	0
+sans sucres ajoutés…) ni sur le rayon (aliment moyen)	1	0
+sauce	1	0
+sauce)	1	0
+saucisson ou rosette	1	0
+saumon	1	0
+saumon fumé	1	0
+saumon fumé beurre	1	0
+saupoudré de sucre	1	0
+sautée/poêlée	1	0
+sautée/poêlée sans matière grasse	1	0
+sautées/poêlées	1	0
+saveur citron ou orange	1	0
+selle crue	1	0
+semi-complètes	1	0
+semoule de manioc fermentée et séchée	1	0
+sifflet	1	0
+soja et légumes	1	0
+souple (à garnir) préemballée	1	0
+sous pression	1	0
+sous vide	1	0
+spécial pizzas…)	1	0
+spécial pâtes	1	0
+steak haché	1	0
+steak haché 10% MG cru	1	0
+steak haché 10% MG cuit	1	0
+steak haché 15% MG cuit	1	0
+steak haché 20% MG cuit	1	0
+steak haché 5% MG cru	1	0
+steak haché 5% MG cuit	1	0
+steak ou bifteck grillé/poêlé	1	0
+stick	1	0
+sucette	1	0
+sucres et autre(s) ingrédient(s))	1	0
+sucrée (aliment moyen)	1	0
+sur ganache	1	0
+sèche (aliment moyen)	1	0
+séchées	1	0
+tablette (aliment moyen)	1	0
+tartinade de fromage frais aux poivrons rouges	1	0
+tendre	1	0
+thon crudités	1	0
+thon maïs crudités	1	0
+tiges et feuilles	1	0
+tous parfums	1	0
+tout lieu de pêche	1	0
+tout parfum (aliment moyen)	1	0
+tout type de fruits autres que pomme seule	1	0
+tranche ou râpé saveur crabe	1	0
+travers braisé	1	0
+travers cru	1	0
+triple crème	1	0
+trois fromages	1	0
+truffe noire	1	0
+très faiblement minéralisée (Auzat	1	0
+très faiblement minéralisée (Italie)	1	0
+très faiblement minéralisée (Lacaune	1	0
+très faiblement minéralisée (Niederbronn	1	0
+très faiblement minéralisée (Treignac	1	0
+tuile	1	0
+"type ""crème de soja"""	1	0
+type batonnet	1	0
+type bolognaise	1	0
+type charcuterie en tranches	1	0
+type cordon bleu	1	0
+type gâteau creusois	1	0
+type langue de chat ou cigarette russe	1	0
+type milkshake	1	0
+type miroir	1	0
+type rouleau ou batonnet	1	0
+type saucisse sèche	1	0
+type tomme ou tome	1	0
+type tomme ou tome ou gouda de chèvre	1	0
+tête	1	0
+tête crue	1	0
+vanille	1	0
+vapeur	1	0
+verte	1	0
+verte ou immature	1	0
+viande (cuisse)	1	0
+viande bouillie/cuite à l'eau	1	0
+viande braisée	1	0
+viande cuite (aliment moyen)	1	0
+viande et peau bouillie/cuite à l'eau	1	0
+viande et peau crue	1	0
+viande et peau crues bio	1	0
+viande et peau crues label rouge	1	0
+viande et peau cuites	1	0
+viande et peau rôtie/cuite au four	1	0
+viandes... (aliment moyen)	1	0
+vierge	1	0
+vin blanc)	1	0
+volaille ou poisson	1	0
+vrille ou torsade	1	0
+zeste	1	0
+Éclair	1	1
+Édulcorant à base d'extrait de stévia	1	1
+Édulcorant à la saccharine	1	1
+Épeautre	1	1
+Éperlan	1	1
+Épinard à la crème	1	1
+Époisses	1	1
+à base de concentré (aliment moyen)	1	0
+à base de jus et purée de fruits	1	0
+à base de maïs	1	0
+à base de pomme de terre	1	0
+à base de riz et cacahuètes enrobées	1	0
+à base de viande et de frik	1	0
+à croûte fleurie	1	0
+à diluer	1	0
+à faible teneur en matière grasse	1	0
+à gros grain (type Italia ou Dattier)	1	0
+à l'ail	1	0
+à l'ancienne	1	0
+à l'aneth et au citron	1	0
+à l'huile (à la grecque)	1	0
+à l'huile d'arachide	1	0
+à l'huile et aux aromates	1	0
+à la catalane ou à l'escabèche (sauce tomate)	1	0
+à la noix de cajou	1	0
+à la romaine (beignet)	1	0
+à la viande/volaille/quenelle	1	0
+à partager	1	0
+à pâtisser	1	0
+à teneur réduite en lactose	1	0
+échine crue	1	0
+échine rôtie/cuite au four	1	0
+écrémé	1	0
+égoutté (aliment moyen)	1	0
+égouttée (aliment moyen)	1	0
+égouttés (aliment moyen)	1	0
+émondée	1	0
+épaisse ou semi-épaisse (aliment moyen)	1	0
+épaule braisée ou bouillie	1	0
+épaule cuite	1	0
+épaule grillée/poêlée	1	0
+épaule maigre crue	1	0
+épaule maigre rôtie/cuite au four	1	0
+épaule rôtie/cuite au four	1	0
+épluchée	1	0
