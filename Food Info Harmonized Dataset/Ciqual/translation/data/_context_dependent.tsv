@@ -45,3 +45,9 @@ réchauffer	22	加热（à réchauffer 需加热）
 (extra	18	括号残片：(extra vierge) 特级初榨，整段锁定
 (fromage	16	括号残片：(fromage …) 奶酪语境，按短语锁定
 noix	38	语境词：牛肉/小牛肉部位→坚果状肉块（块001）；扇贝/海扇贝→贝柱（块002）；坚果食用品种（noix de cajou 腰果、noix 核桃）→按果仁翻译。按主体语境翻译，不强行统一
+coque	18	语境词：Coque（鸟蛤，软体动物）；en coque（带壳，如奶酪外皮）；fruits à coque（坚果）。不锁定
+mûre	6	语境词：Mûre (de ronce) 黑莓；mûre（形容词）成熟的。不锁定
+doux	26	语境词：vin/cidre/maïs doux 甜的；beurre doux、matière grasse tartinable doux 无盐；hareng fumé doux 低盐淡熏；chorizo doux 温和。不锁定
+douce	7	语境词：douce 为 doux 的阴性形式，语义与处理同 doux。不锁定
+escalope	10	语境词：escalope 肉片（薄片）；escalope panée 肉排；escalope de jambon 火腿薄片。不锁定
+coulis	3	语境词：coulis de fruits 水果泥/浆果泥；coulis de tomates 番茄泥。不锁定

@@ -7,7 +7,7 @@ food_id	food_name_zh	quality_grade	note
 20009555	小米面粉	Q1	millet
 20009570	栗子面粉	Q1	châtaigne
 20009580	鹰嘴豆面粉	Q1	pois chiche
-20009610	硬质小麦粗粒粉，生的	Q1	semoule、blé dur
+20009610	硬粒小麦粗粒粉，生的	Q1	semoule、blé dur
 20009612	谷物和干豆类混合物，生的	Q1	légumes secs
 20009614	玉米糊或玉米粗粒粉，预煮，待烹制	Q2	Polenta、semoule；polenta无锁定词条
 20009615	玉米糊或玉米粗粒粉，熟制，无添加盐	Q2	Polenta、semoule
@@ -16,7 +16,7 @@ food_id	food_name_zh	quality_grade	note
 20009641	玉米麸皮	Q1	son
 20009643	米糠	Q1	son
 20009660	小麦胚芽	Q1	germe
-20009681	库斯库斯籽（预煮硬质小麦粗粒粉），待烹制	Q2	couscous、semoule、blé dur
+20009681	库斯库斯籽（预煮硬粒小麦粗粒粉），待烹制	Q2	couscous、semoule、blé dur
 20009683	粗粒粉或库斯库斯籽，熟制，无添加盐	Q2	couscous、semoule
 20009685	全麦粗粒粉或全麦库斯库斯籽，熟制，无添加盐	Q2	couscous、semoule
 20009686	半全麦粗粒粉或半全麦库斯库斯籽，熟制，无添加盐	Q2	couscous、semoule
@@ -71,7 +71,7 @@ food_id	food_name_zh	quality_grade	note
 20010028	贻贝，原味，罐藏的，沥干的	Q1	
 20010030	小龙虾，生的	Q1	
 20010031	小龙虾，熟制	Q1	
-20010033	野生虾，熟制	Q2	bouquet（虾的品种，未译）
+20010033	野生长臂虾，熟制	Q2	bouquet（长臂虾，Palaemon serratus）
 20010034	鸟蛤，熟制	Q2	Coque（鸟蛤）
 20010035	凹形牡蛎，生的	Q1	
 20010036	扁平牡蛎，生的	Q1	
@@ -164,11 +164,11 @@ food_id	food_name_zh	quality_grade	note
 20011068	迷迭香，新鲜的	Q1	Romarin
 20011069	鼠尾草，新鲜的	Q1	Sauge
 20011070	百里香，新鲜的	Q1	Thym
-20011073	番茄酱，低糖，预包装食品	Q1	Ketchup
+20011073	番茄酱，减糖，预包装食品	Q1	Ketchup
 20011074	姜，新鲜根茎	Q1	
 20011075	小豆蔻粉	Q1	Cardamome
 20011077	葫芦巴籽	Q2	Fenugrec
-20011079	蛋黄酱，脂肪含量降低或低脂，预包装食品	Q1	
+20011079	蛋黄酱，脂肪含量降低或减脂，预包装食品	Q1	
 20011080	新鲜芳香草本（平均值）	Q1	
 20011081	香料（平均值）	Q1	
 20011082	盐花，未加碘，未加氟	Q1	
@@ -194,7 +194,7 @@ food_id	food_name_zh	quality_grade	note
 20011105	荷兰酱，预包装食品	Q2	hollandaise
 20011107	番茄洋葱酱，预包装食品	Q1	
 20011108	油醋汁，橄榄油制（含油50%至75%），预包装食品	Q1	
-20011109	油醋汁，低脂（含油25%至50%），预包装食品	Q1	
+20011109	油醋汁，减脂（含油25%至50%），预包装食品	Q1	
 20011110	油醋汁（含油50%至75%），预包装食品	Q1	
 20011111	阿尔莫里卡酱，预包装食品	Q2	armoricaine（布列塔尼风味酱）
 20011112	哈里萨酱（辣椒酱），预包装食品	Q2	Harissa（北非辣酱）
@@ -237,7 +237,7 @@ food_id	food_name_zh	quality_grade	note
 20011192	蘑菇奶油酱，预包装食品	Q1	
 20011194	鱼露，预包装食品	Q2	nuoc mâm
 20011196	汉堡酱，预包装食品	Q1	burger
-20011198	生蔬菜酱或沙拉酱，低脂，预包装食品	Q1	crudités
+20011198	生蔬菜酱或沙拉酱，减脂，预包装食品	Q1	crudités
 20011199	大猎人酱，预包装食品	Q2	grand veneur
 20011202	印度酱，唐杜里式或提卡马萨拉式，预包装食品	Q2	tandoori、tikka masala
 20011203	烤肉串酱，预包装食品	Q1	kebab
@@ -346,10 +346,10 @@ food_id	food_name_zh	quality_grade	note
 20012305	再制奶酪，减脂	Q1	fondu再制
 20012306	白奶酪再制，份装（方形），未强化维生素	Q1	Fromage blanc白奶酪；fondu再制
 20012307	白奶酪再制，份装（方形或条状），强化维生素	Q1	Fromage blanc；fondu再制；bâtonnet条状
-20012311	卡芒贝尔奶酪霜	Q2	Camembert
+20012311	卡芒贝尔奶油奶酪（可涂抹）	Q2	Camembert
 20012325	康科约特奶酪（再制奶酪特色食品）	Q2	Cancoillotte（法国奶酪）
 20012342	新鲜奶酪或未熟成奶酪特色食品，大蒜和细香草，可涂抹，减脂	Q1	non affiné；fines herbes
-20012355	再制奶酪特色食品，白奶酪和核桃	Q1	fromage blanc白奶酪
+20012355	易融奶酪特色食品，白奶酪和核桃	Q1	fromage blanc白奶酪
 20012356	儿童零食，以再制奶酪和面包棒为基料	Q2	gressins（面包棒）
 20012500	罗克福奶酪（绵羊奶酪）	Q1	Roquefort
 20012519	蒙布里松福尔姆奶酪	Q2	Fourme de Montbrison（法国蓝纹奶酪）
@@ -461,14 +461,14 @@ food_id	food_name_zh	quality_grade	note
 20013041	青梅李（雷内克洛德李），去核，生的	Q2	Reine-Claude（李子品种）
 20013042	西梅，去核，干的	Q1	pruneau
 20013043	桃，果肉和皮，去核，生的	Q1	pêche
-20013044	白葡萄，大粒（意大利型或椰枣型），生的	Q2	Italia、Dattier（葡萄品种）
+20013044	白葡萄，大粒（意大利型或达蒂埃型），生的	Q2	Italia、Dattier（葡萄品种；Dattier 即达蒂埃）
 20013045	黑葡萄，生的	Q1	
 20013046	葡萄干	Q1	
 20013047	大黄，茎，生的	Q1	rhubarbe
 20013051	开胃什锦热带水果，干的	Q1	exotiques
 20013054	杨桃，果肉和皮，生的	Q2	Carambole（杨桃）
 20013055	西印度樱桃，果肉和皮，去核，生的	Q2	acérola
-20013056	番荔枝或糖苹果，果肉去皮，生的	Q2	Anone、chérimole
+20013056	番荔枝或秘鲁番荔枝，果肉去皮，生的	Q2	Anone、chérimole（秘鲁番荔枝）
 20013061	费约果，果肉去皮，生的	Q2	Feijoa（费约果）
 20013063	仙人掌果，果肉和皮，带籽，生的	Q1	figue de Barbarie
 20013066	柿子，果肉和皮，生的	Q1	kaki
@@ -492,7 +492,7 @@ food_id	food_name_zh	quality_grade	note
 20013125	柠檬，果皮，生的	Q1	zeste果皮
 20013126	接骨木，浆果，生的	Q2	sureau（接骨木）
 20013128	佛手瓜，生的	Q2	Chayote、christophine、chouchou（同物异名，已合并）
-20013129	果泥，各种水果，低糖，预包装食品，冷藏区	Q1	rayon frais冷藏区
+20013129	果泥，各种水果，减糖，预包装食品，冷藏区	Q1	rayon frais冷藏区
 20013131	黑橄榄，油浸（希腊式）	Q1	à la grecque希腊式
 20013132	蓝莓，冷冻的，生的	Q1	myrtille
 20013134	水果沙拉，生的	Q1	

@@ -2,6 +2,7 @@ en	zh	category	match_type	source
 Yaourt ou lait fermenté	酸奶或发酵乳	dairy	组合	_terms_head.tsv
 aliment moyen	（平均值）	class	短语	_terms_mod.tsv
 allégé en matière grasse	减脂	claim	短语	_terms_extra2.tsv
+allégé en sucres	减糖	claim	短语	_terms_extra8.tsv
 au four	烤箱烤制	preparation	短语	_terms_mod.tsv
 avec peau	带皮的	preparation	短语	_terms_mod.tsv
 base de	以…为基料	class	短语	_terms_mod.tsv
@@ -36,10 +37,12 @@ en conserve	罐装的	preparation	短语	_terms_mod.tsv
 faible teneur	低含量	claim	短语	_terms_mod.tsv
 faiblement minéralisée	低矿化度	claim	短语	_terms_mod.tsv
 fait maison	自制	claim	短语	_terms_mod.tsv
-ficelle picarde	皮卡第绳饼	prepared	短语	_terms_extra6.tsv
+ficelle picarde	皮卡第式薄饼卷	prepared	短语	_terms_extra6.tsv
 Fromage blanc	白奶酪	dairy	短语	_terms_head.tsv
 fruit à pain	面包果	ingredient	短语	_terms_extra4.tsv
+haricot beurre	黄荚四季豆（蜡豆）	vegetable	短语	_terms_extra8.tsv
 haricot flageolet	弗拉若莱豆	vegetable	短语	_terms_extra4.tsv
+haricot plat	扁平四季豆	vegetable	短语	_terms_extra8.tsv
 Haricot vert	四季豆	vegetable	短语	_terms_head.tsv
 huile de	…油	fat	短语	_terms_extra3.tsv
 kouign amann	布列塔尼黄油酥饼	dessert	短语	_terms_extra5.tsv
@@ -48,6 +51,7 @@ lait en poudre	奶粉	dairy	短语	_terms_extra3.tsv
 Lait fermenté	发酵乳	dairy	短语	_terms_head.tsv
 lait ribot	酪乳	dairy	短语	_terms_extra4.tsv
 lentilles corail	红扁豆	legume	短语	_terms_extra2.tsv
+loup de l'Atlantique	大西洋狼鱼	fish	短语	_terms_extra8.tsv
 légumes variés	什锦蔬菜	vegetable	短语	_terms_extra6.tsv
 Matière grasse	脂肪	fat	短语	_terms_head.tsv
 Maïs doux	甜玉米	cereal	短语	_terms_head.tsv
@@ -60,6 +64,7 @@ oeuf poché	水波蛋	egg	短语	_terms_extra4.tsv
 oeuf à la coque	半熟水煮蛋	egg	短语	_terms_extra4.tsv
 oeufs au lait	牛奶蛋羹	dessert	短语	_terms_extra4.tsv
 orge perlée	珍珠大麦	cereal	短语	_terms_extra2.tsv
+osso buco	炖小牛腱	prepared	短语	_terms_extra8.tsv
 pain de mie	吐司面包	bakery	短语	_terms_mod.tsv
 pain de mie complet	全麦吐司	bread	短语	_terms_extra5.tsv
 pain polaire	极地面包	bread	短语	_terms_extra5.tsv
@@ -89,7 +94,7 @@ quiche lorraine	洛林咸派	prepared	短语	_terms_extra5.tsv
 rayon ambiant	常温区	storage	短语	_terms_extra3.tsv
 rayon frais	冷藏区	storage	短语	_terms_extra3.tsv
 riche en sels minéraux	富含矿物质	claim	短语	_terms_mod.tsv
-Saint-Pierre	圣皮埃尔鱼	fish	短语	_terms_extra6.tsv
+Saint-Pierre	圣彼得鱼	fish	短语	_terms_extra6.tsv
 sans alcool	无酒精	claim	短语	_terms_mod.tsv
 sans gluten	无麸质	claim	短语	_terms_extra2.tsv
 sans peau	去皮的	preparation	短语	_terms_mod.tsv
@@ -104,7 +109,9 @@ sucres ajoutés	添加糖	sweetness	短语	_terms_mod.tsv
 tarte flambée	阿尔萨斯火焰薄饼	prepared	短语	_terms_extra5.tsv
 teneur en fruits	水果含量	claim	短语	_terms_mod.tsv
 teneur en matières grasses	脂肪含量	claim	短语	_terms_mod.tsv
-tielle sétoise	塞特海鲜派	prepared	短语	_terms_extra6.tsv
+thon albacore	黄鳍金枪鱼	fish	短语	_terms_extra8.tsv
+thon germon	长鳍金枪鱼	fish	短语	_terms_extra8.tsv
+tielle sétoise	塞特式章鱼番茄馅饼	prepared	短语	_terms_extra6.tsv
 tortilla espagnole	西班牙土豆蛋饼	egg	短语	_terms_extra5.tsv
 très faiblement minéralisée	极低矿化度	claim	短语	_terms_mod.tsv
 vierge extra	特级初榨	fat	短语	_terms_extra3.tsv
@@ -115,7 +122,8 @@ yaourt à la grecque	希腊酸奶	dairy	短语	_terms_extra4.tsv
 à diluer	需稀释	preparation	短语	_terms_mod.tsv
 à la vapeur	蒸制的	preparation	短语	_terms_mod.tsv
 à réchauffer	需加热	preparation	短语	_terms_mod.tsv
-à teneur réduite en sucres	低糖	claim	短语	_terms_extra3.tsv
+à teneur réduite en sel	减盐	claim	短语	_terms_extra8.tsv
+à teneur réduite en sucres	减糖	claim	短语	_terms_extra3.tsv
  Miniature	小包装	packaging	单词	_terms_mod.tsv
 Abricot	杏	fruit	单词	_terms_extra3.tsv
 agave	龙舌兰	ingredient	单词	_terms_extra7.tsv
@@ -124,10 +132,10 @@ ajouté	添加的	sweetness	单词	_terms_mod.tsv
 ajoutée	添加的	sweetness	单词	_terms_mod.tsv
 ajoutées	添加的	sweetness	单词	_terms_mod.tsv
 ajoutés	添加的	sweetness	单词	_terms_mod.tsv
-allégé	低脂的	claim	单词	_terms_mod.tsv
-allégée	低脂的	claim	单词	_terms_mod.tsv
-allégées	低脂的	claim	单词	_terms_mod.tsv
-allégés	低脂的	claim	单词	_terms_mod.tsv
+allégé	减脂	claim	单词	_terms_mod.tsv
+allégée	减脂	claim	单词	_terms_mod.tsv
+allégées	减脂	claim	单词	_terms_mod.tsv
+allégés	减脂	claim	单词	_terms_mod.tsv
 Amande	杏仁	nut	单词	_terms_head.tsv
 amer	苦味的	flavor	单词	_terms_mod.tsv
 Amidon	淀粉	cereal	单词	_terms_head.tsv
@@ -151,6 +159,7 @@ Autruche	鸵鸟	poultry	单词	_terms_extra7.tsv
 baba	朗姆酒巴巴蛋糕	dessert	单词	_terms_extra4.tsv
 Baguette	法棍	prepared	单词	_terms_head.tsv
 banane	香蕉	ingredient	单词	_terms_extra4.tsv
+bardière	背部肥膘	meat_cut	单词	_terms_extra8.tsv
 barre	条/棒	form	单词	_terms_mod.tsv
 baudroie	鮟鱇鱼	fish	单词	_terms_extra6.tsv
 bavarois	巴伐利亚奶油	dessert	单词	_terms_extra5.tsv
@@ -196,7 +205,7 @@ canelé	可露丽	dessert	单词	_terms_extra5.tsv
 Canneberge	蔓越莓	fruit	单词	_terms_extra3.tsv
 Caramel	焦糖	sweet	单词	_terms_head.tsv
 Carotte	胡萝卜	vegetable	单词	_terms_head.tsv
-carrelet	比目鱼	fish	单词	_terms_extra6.tsv
+carrelet	鲽鱼	fish	单词	_terms_extra6.tsv
 cassoulet	法式白豆炖肉	prepared	单词	_terms_extra5.tsv
 cervelas	塞尔维拉香肠	meat	单词	_terms_extra6.tsv
 Cervelle	脑	meat	单词	_terms_head.tsv
@@ -219,6 +228,7 @@ classique	经典的	claim	单词	_terms_mod.tsv
 coco	椰子	fruit	单词	_terms_extra1.tsv
 Coeur	心脏	meat	单词	_terms_head.tsv
 Cola	可乐	beverage	单词	_terms_head.tsv
+colin	青鳕	fish	单词	_terms_extra8.tsv
 collier	颈肉	meat_cut	单词	_terms_extra4.tsv
 complet	全麦的	claim	单词	_terms_mod.tsv
 complets	全麦的	claim	单词	_terms_mod.tsv
@@ -228,8 +238,6 @@ Compote	果泥	fruit	单词	_terms_extra3.tsv
 Concombre	黄瓜	vegetable	单词	_terms_head.tsv
 Confiture	果酱	sweet	单词	_terms_head.tsv
 coppa	科帕风干猪颈肉	meat	单词	_terms_extra6.tsv
-coque	带壳	form	单词	_terms_extra1.tsv
-coulis	浆果泥	fruit	单词	_terms_extra3.tsv
 Courgette	西葫芦	vegetable	单词	_terms_head.tsv
 court-bouillon	香料汤料	condiment	单词	_terms_extra2.tsv
 couscous	库斯库斯	cereal	单词	_terms_extra2.tsv
@@ -267,8 +275,6 @@ Dessert	甜点	sweet	单词	_terms_head.tsv
 dextrose	葡萄糖	ingredient	单词	_terms_extra7.tsv
 Dinde	火鸡肉	meat	单词	_terms_head.tsv
 donut	甜甜圈	dessert	单词	_terms_extra5.tsv
-douce	甜的	flavor	单词	_terms_mod.tsv
-doux	甜的	flavor	单词	_terms_mod.tsv
 dès	自	other	单词	_terms_extra1.tsv
 déjeuner	午餐	meal	单词	_terms_extra1.tsv
 déshydraté	脱水的	preparation	单词	_terms_mod.tsv
@@ -288,7 +294,6 @@ entier	全脂的/完整的	claim	单词	_terms_mod.tsv
 entiers	全脂的/完整的	claim	单词	_terms_mod.tsv
 entière	全脂的/完整的	claim	单词	_terms_mod.tsv
 entières	全脂的/完整的	claim	单词	_terms_mod.tsv
-escalope	肉排	meat_cut	单词	_terms_extra7.tsv
 faiblement	低程度地	claim	单词	_terms_mod.tsv
 Faisan	野鸡	poultry	单词	_terms_extra7.tsv
 Faisselle	费塞勒奶酪	cheese	单词	_terms_extra3.tsv
@@ -372,7 +377,7 @@ langoustine	海螯虾	fish	单词	_terms_extra2.tsv
 Langue	舌	meat	单词	_terms_head.tsv
 Lapin	兔肉	meat	单词	_terms_head.tsv
 lentille	扁豆	vegetable	单词	_terms_extra4.tsv
-limande-sole	龙利鱼	fish	单词	_terms_extra6.tsv
+limande-sole	鲽鳎	fish	单词	_terms_extra6.tsv
 Limonade	柠檬汽水	beverage	单词	_terms_head.tsv
 liégeois	列日式甜点	dessert	单词	_terms_extra4.tsv
 lotte	鮟鱇鱼	fish	单词	_terms_extra6.tsv
@@ -392,7 +397,7 @@ marshmallow	棉花糖	dessert	单词	_terms_extra6.tsv
 martinique	马提尼克	origin	单词	_terms_extra1.tsv
 Maïs	玉米	cereal	单词	_terms_head.tsv
 mer	海	origin	单词	_terms_extra1.tsv
-merguez	迈尔盖兹香肠	meat	单词	_terms_extra6.tsv
+merguez	梅尔盖兹香肠	meat	单词	_terms_extra6.tsv
 Merlan	牙鳕	fish	单词	_terms_head.tsv
 mie	面包芯	bakery	单词	_terms_extra1.tsv
 milanaise	米兰式	preparation	单词	_terms_extra7.tsv
@@ -415,7 +420,6 @@ multifruit	多种水果	fruit	单词	_terms_extra1.tsv
 myrtille	蓝莓	fruit	单词	_terms_extra7.tsv
 mélange	混合物	preparation	单词	_terms_mod.tsv
 mélasse	糖蜜	ingredient	单词	_terms_extra7.tsv
-Mûre	黑莓	fruit	单词	_terms_extra3.tsv
 nature	原味的	flavor	单词	_terms_mod.tsv
 Navet	芜菁	vegetable	单词	_terms_head.tsv
 Nectar	果味饮料	beverage	单词	_terms_head.tsv
@@ -452,10 +456,11 @@ Pizza	披萨	prepared	单词	_terms_head.tsv
 Plat	菜肴	prepared	单词	_terms_head.tsv
 plate	无气的	beverage	单词	_terms_mod.tsv
 plates	无气的	beverage	单词	_terms_mod.tsv
-plie	鲽鱼	fish	单词	_terms_extra6.tsv
+plie	欧洲鲽	fish	单词	_terms_extra6.tsv
 Poire	梨	fruit	单词	_terms_extra3.tsv
 Poireau	韭葱	vegetable	单词	_terms_head.tsv
 Pois	豌豆	vegetable	单词	_terms_head.tsv
+pois cassé	豌豆瓣	vegetable	单词	_terms_extra8.tsv
 pois cassés	干豌豆	vegetable	单词	_terms_extra6.tsv
 Poisson	鱼	fish	单词	_terms_head.tsv
 Poivre	胡椒	condiment	单词	_terms_head.tsv

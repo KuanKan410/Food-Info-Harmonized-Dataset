@@ -1,0 +1,201 @@
+mode	food_id	en_filter	zh_old	zh_new	grade	note	reason
+id	20013166		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019501		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019535		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019536		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019541		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019542		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019543		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019581		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019582		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019587		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019589		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019592		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019624		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019628		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019656		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019657		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019659		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019691		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019692		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019695		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019719		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019720		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20019727		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20020923		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20020926		水果味	含水果	keep	keep	aux fruits 表示含水果，非水果味（配料误译为风味）
+id	20023852		巧克力味	含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20023952		巧克力味	含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20024050		巧克力味	含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20024675		巧克力味	含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20031102		巧克力味	含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032008		巧克力味	含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032109		巧克力味	含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032112		巧克力味	含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032037		巧克力和焦糖味	含巧克力和焦糖	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032038		巧克力和焦糖味	含巧克力和焦糖	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032142		蜂蜜或焦糖味	含蜂蜜或焦糖	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032143		蜂蜜或焦糖味	含蜂蜜或焦糖	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032000		蜂蜜或焦糖味	含蜂蜜或焦糖	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032040		蜂蜜或焦糖味	含蜂蜜或焦糖	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20023951		水果味（蓝莓等）	含水果（蓝莓等）	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20024054		水果味	含水果	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20024656		蔓越莓和白巧克力味	含蔓越莓和白巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20024687		巧克力豆和椰子味	含巧克力豆和椰子	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20025187		蔬菜味	含蔬菜	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20025188		海鲜味	含海鲜	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20025189		奶酪味	含奶酪	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20025233		奶酪味（不含大豆）	含奶酪（不含大豆）	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20025234		蔬菜味（不含大豆）	含蔬菜（不含大豆）	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20026242		番茄味	含番茄	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20024615		杏仁味	含杏仁	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20019696		杏仁味	含杏仁	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20031101		水果味	含水果	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032033		水果或坚果味	含水果或坚果	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032034		水果或坚果味	含水果或坚果	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032108		水果味	含水果	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20032111		水果味	含水果	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20031100		牛奶味、巧克力味或无味	牛奶制，含巧克力或不含巧克力	keep	keep	au/aux/à la + 配料 表示含该配料，非风味
+id	20016400		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016404		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016410		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016412		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016414		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016415		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016588		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016589		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016590		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016591		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016592		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016595		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016596		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016599		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016601		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016603		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20016713		淡味	无盐	keep	keep	beurre/matière grasse tartinable 的 doux 指无盐（对立面 demi-sel 半盐），非淡味
+id	20025998		甜的	低盐淡熏	keep	keep	Hareng fumé, doux 指低盐淡熏，非甜的
+id	20004038		低脂（及类似品）	减脂（及类似品）	keep	keep	allégé en matière grasse 统一为「减脂」（GB 28050 区分低脂与减脂声称）
+id	20011079		脂肪含量降低或低脂	脂肪含量降低或减脂	keep	keep	allégé en matière grasse 统一为「减脂」（GB 28050 区分低脂与减脂声称）
+id	20011109		低脂（含油25%至50%）	减脂（含油25%至50%）	keep	keep	allégé en matière grasse 统一为「减脂」（GB 28050 区分低脂与减脂声称）
+id	20011198		低脂	减脂	keep	keep	allégé en matière grasse 统一为「减脂」（GB 28050 区分低脂与减脂声称）
+id	20016412		低脂（清淡或减脂）	减脂（清淡或脂肪含量降低）	keep	keep	allégé en matière grasse 统一为「减脂」（GB 28050 区分低脂与减脂声称）
+id	20016413		低脂与否	减脂与否	keep	keep	allégé en matière grasse 统一为「减脂」（GB 28050 区分低脂与减脂声称）
+id	20002064		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20011073		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20013129		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20013151		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20013199		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20018050		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20018064		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20018304		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20019500		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20024035		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20030887		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20030889		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20030995		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20030996		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20030997		低糖	减糖	keep	keep	allégé en sucres / à teneur réduite en sucres 为「减糖」（比较声称），非「低糖」
+id	20013152		低糖果泥	减糖果泥	keep	keep	compotes allégées en sucres 为减糖果泥
+id	20013207		低糖果泥	减糖果泥	keep	keep	compotes allégées en sucres 为减糖果泥
+id	20013213		低糖果泥	减糖果泥	keep	keep	compotes allégées en sucres 为减糖果泥
+id	20013185		低糖或非低糖	减糖或非减糖	keep	keep	allégée en sucres 为减糖
+id	20008212		低盐含量	减盐	keep	keep	à teneur réduite en sel 为「减盐」（比较声称），非「低盐」
+id	20024004		低钠或低盐含量	低钠或减盐	keep	keep	à teneur réduite en sel 为「减盐」（比较声称），非「低盐」
+id	20028723		低盐	减盐	keep	keep	à teneur réduite en sel 为「减盐」（比较声称），非「低盐」
+id	20028907		低盐	减盐	keep	keep	à teneur réduite en sel 为「减盐」（比较声称），非「低盐」
+id	20028965		低盐	减盐	keep	keep	à teneur réduite en sel 为「减盐」（比较声称），非「低盐」
+id	20030743		低盐	减盐	keep	keep	à teneur réduite en sel 为「减盐」（比较声称），非「低盐」
+id	20006250		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006251		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006252		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006253		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006254		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006255		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006256		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006257		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006535		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20006536		 MG	脂肪	keep	MG（matière grasse＝脂肪）	MG（matière grasse）应译为脂肪，避免中文误读为毫克
+id	20026019		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20026023		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20026026		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20026041		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20026093		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20026094		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20026230		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20027002		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20027030		烤制/烤箱烤制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20025213		烤制/烤箱熟制	烤制/熟制（烤箱）	keep	keep	rôtie/cuite au four 统一为「烤制/熟制（烤箱）」
+id	20006102		榛子状小腿肉	后腿外侧肉	keep	gîte à la noix（后腿外侧肉）	gîte à la noix 为牛后腿外侧肉，非榛子状小腿肉
+id	20006104		榛子状小腿肉	后腿外侧肉	keep	gîte à la noix（后腿外侧肉）	gîte à la noix 为牛后腿外侧肉，非榛子状小腿肉
+id	20006106		圆形小腿肉	后腿外侧圆肉	keep	rond de gîte（后腿外侧圆肉）	rond de gîte 为牛后腿外侧圆肉
+id	20006160		臀尖肉	后腿内侧肉	keep	tende de tranche（后腿内侧肉）	tende de tranche 为后腿内侧肉，非臀尖肉
+id	20006161		臀尖肉	后腿内侧肉	keep	tende de tranche（后腿内侧肉）	tende de tranche 为后腿内侧肉，非臀尖肉
+id	20006162		臀尖肉	后腿内侧肉	keep	tende de tranche（后腿内侧肉）	tende de tranche 为后腿内侧肉，非臀尖肉
+id	20006903		臀尖肉	后腿内侧肉	keep	tende de tranche（后腿内侧肉）	tende de tranche 为后腿内侧肉，非臀尖肉
+id	20006906		臀尖肉	后腿内侧肉	keep	tende de tranche（后腿内侧肉）	tende de tranche 为后腿内侧肉，非臀尖肉
+id	20006910		臀尖肉	后腿内侧肉	keep	tende de tranche（后腿内侧肉）	tende de tranche 为后腿内侧肉，非臀尖肉
+id	20006211		肋扇肉	西冷腹侧肉	keep	bavette d'aloyau（西冷腹侧肉）	bavette d'aloyau 为西冷腹侧肉，非肋扇肉
+id	20006212		肋扇肉	西冷腹侧肉	keep	bavette d'aloyau（西冷腹侧肉）	bavette d'aloyau 为西冷腹侧肉，非肋扇肉
+id	20020063		黄油豆	黄荚四季豆（蜡豆）	keep	haricot beurre（黄荚四季豆/蜡豆）	haricot beurre 为黄荚四季豆（蜡豆），非黄油豆；与利马豆无关
+id	20020195		黄油豆	黄荚四季豆（蜡豆）	keep	haricot beurre（黄荚四季豆/蜡豆）	haricot beurre 为黄荚四季豆（蜡豆），非黄油豆；与利马豆无关
+id	20020203		黄油豆	黄荚四季豆（蜡豆）	keep	haricot beurre（黄荚四季豆/蜡豆）	haricot beurre 为黄荚四季豆（蜡豆），非黄油豆；与利马豆无关
+id	20020318		黄油豆	黄荚四季豆（蜡豆）	keep	haricot beurre（黄荚四季豆/蜡豆）	haricot beurre 为黄荚四季豆（蜡豆），非黄油豆；与利马豆无关
+id	20020269		扁豆	扁平四季豆（罗马诺豆）	keep	haricot plat（扁平四季豆）	haricot plat 为扁平四季豆；中文「扁豆」通常指 lentille
+id	20026064		长鳍金枪鱼	黄鳍金枪鱼	keep	albacore（黄鳍金枪鱼）	法语 albacore 指黄鳍金枪鱼；长鳍金枪鱼是 germon
+id	20026181		长鳍金枪鱼	黄鳍金枪鱼	keep	albacore（黄鳍金枪鱼）	法语 albacore 指黄鳍金枪鱼；长鳍金枪鱼是 germon
+id	20026075		大西洋狼鲈	大西洋狼鱼	keep	loup de l'Atlantique（大西洋狼鱼）	Loup de l'Atlantique 为大西洋狼鱼（Anarhichas lupus），非狼鲈
+id	20028470		生腹部肉	生背部肥膘	keep	bardière（猪背部肥膘）	bardière 为猪背部肥膘，非腹部肉
+id	20025164		米兰式小牛肉骨髓	米兰式炖小牛腱	keep	keep	osso buco 为炖小牛腱，非小牛肉骨髓
+id	20025242		鳕鱼	青鳕	keep	colin（青鳕）	colin 为青鳕；鳕鱼对应 cabillaud
+id	20026129		黄鳕或鳕鱼	黄鳕或青鳕	keep	lieu jaune/colin（黄鳕/青鳕）	lieu jaune 为黄鳕，colin 为青鳕
+id	20026192		黄鳕或鳕鱼	黄鳕或青鳕	keep	lieu jaune/colin（黄鳕/青鳕）	lieu jaune 为黄鳕，colin 为青鳕
+id	20010033		野生虾	野生长臂虾	keep	bouquet（长臂虾，Palaemon serratus）	Crevette bouquet 为长臂虾（Palaemon serratus），物种限定词漏译
+id	20013056		番荔枝或糖苹果	番荔枝或秘鲁番荔枝	keep	Anone、chérimole（秘鲁番荔枝）	chérimole 为秘鲁番荔枝（Annona cherimola），非糖苹果
+id	20026084		欧鳎	鳞鲆	keep	Cardine franche（鳞鲆）	Cardine franche 为鳞鲆（megrim），非欧鳎
+id	20026171		湖鳟	北极红点鲑	keep	Omble chevalier（北极红点鲑）	Omble chevalier 为北极红点鲑，非湖鳟
+id	20026009		大西洋比目鱼或比目鱼	大西洋大比目鱼或大比目鱼	keep	flétan de l'Atlantique（大西洋大比目鱼）	flétan 为大比目鱼（halibut），非泛指比目鱼
+id	20026154		格陵兰比目鱼、黑比目鱼或比目鱼	格陵兰大比目鱼、黑大比目鱼或大比目鱼	keep	flétan du Groënland（格陵兰大比目鱼）	flétan 为大比目鱼（halibut），非泛指比目鱼
+id	20026247		格陵兰比目鱼、黑比目鱼或比目鱼	格陵兰大比目鱼、黑大比目鱼或大比目鱼	keep	flétan du Groënland（格陵兰大比目鱼）	flétan 为大比目鱼（halibut），非泛指比目鱼
+id	20026018		鮟鱇或雌鮟鱇	鮟鱇（lotte 为去头尾的商业名）	keep	keep	lotte 与 baudroie 同为鮟鱇，lotte 为去头尾的商业名
+id	20026081		鮟鱇或雌鮟鱇	鮟鱇（lotte 为去头尾的商业名）	keep	keep	lotte 与 baudroie 同为鮟鱇，lotte 为去头尾的商业名
+id	20026208		红鮟鱇或雌鮟鱇	红鮟鱇或鮟鱇	keep	keep	lotte 为鮟鱇的商业名，非「雌鮟鱇」
+id	20025124		蔬菜炖羊排	蔬菜炖羊肉	keep	keep	navarin d'agneau 为蔬菜炖羊肉，非羊排
+id	20015041		去壳的	去皮的	keep	keep	émondée 指去皮（blanched/peeled），非去壳
+id	20019801		低脂	脱脂	keep	keep	maigre 乳品语境为脱脂
+id	20013179		柚子（即葡萄柚）	西柚（又称柚子）	keep	keep	与 20013040 及术语 Pamplemousse→西柚 统一
+id	20013180		柚子（即葡萄柚）	西柚（又称柚子）	keep	keep	与 20013040 及术语 Pamplemousse→西柚 统一
+id	20013420		葡萄柚汁（当地品种）	西柚汁（当地品种）	keep	keep	pamplemousse 术语锁定为西柚
+id	20007739		糕点奶油夹心（“中国式”）	卡仕达奶油夹心（法式“chinois”蜗牛卷）	keep	keep	type chinois 为法式蜗牛卷，非中国式
+id	20004013		榛子马铃薯	榛子形马铃薯球	keep	keep	pomme de terre noisette 为榛子形马铃薯球
+id	20004035		榛子马铃薯	榛子形马铃薯球	keep	keep	pomme de terre noisette 为榛子形马铃薯球
+id	20004027		炒/煎/炸	炒/煎/煎黄	keep	keep	sautée/poêlée/rissolée 为炒/煎/煎黄，非炸
+id	20004036		炒/煎/炸	炒/煎/煎黄	keep	keep	sautée/poêlée/rissolée 为炒/煎/煎黄，非炸
+id	20004043		炒/煎/炸	炒/煎/煎黄	keep	keep	sautée/poêlée/rissolée 为炒/煎/煎黄，非炸
+id	20012311		卡芒贝尔奶酪霜	卡芒贝尔奶油奶酪（可涂抹）	keep	keep	Crème de camembert 为可涂抹的卡芒贝尔奶油奶酪
+id	20012355		再制奶酪特色食品	易融奶酪特色食品	keep	keep	fondante 指易融，非再制
+id	20013044		椰枣型	达蒂埃型	keep	Italia、Dattier（葡萄品种；Dattier 即达蒂埃）	Dattier 为葡萄品种 Dattier de Beyrouth，非椰枣
+id	20013419		moubin汁	黄酸枣（moubin）汁	keep	moubin＝Spondias mombin（黄酸枣）	moubin 为 Spondias mombin（黄酸枣），未译
+id	20018151		咖啡奶油	奶咖（café crème）	keep	keep	café crème 为奶咖，非咖啡奶油
+id	20019013		一段奶粉	一段婴儿配方乳	keep	keep	Lait 1er âge 为婴儿配方乳；奶粉与即饮型矛盾
+id	20019014		二段奶粉	二段婴儿配方乳	keep	keep	Lait 2e âge 为较大婴儿配方乳；奶粉与即饮型矛盾
+id	20019015		早产儿婴儿奶粉	早产儿婴儿配方乳	keep	keep	Lait infantile pour prématurés 为早产儿配方乳
+id	20024037		果泥或果酱馅	果糕或果泥馅	keep	keep	pâte ou purée de fruits 为果糕或果泥
+id	20024430		鸡蛋酥脆饼干，勺形（匙形）或手指饼干	勺形蛋糕饼干或手指饼干	keep	keep	oeufs à la cuillère 为勺形蛋糕饼干，oeufs 非「鸡蛋」误译
+id	20025225		炸鸡块	炸块	keep	keep	Nuggets 未限定禽肉，源文为小麦裹炸块
+id	20025226		炸鸡块	炸块	keep	keep	Nuggets 未限定禽肉，源文为大豆小麦裹炸块
+id	20025227		炸鸡块	炸块	keep	keep	Nuggets 未限定禽肉，源文为大豆小麦裹炸块
+id	20025513		普罗旺斯油浸面包三明治	尼斯油浸面包三明治	keep	keep	Pan bagnat 为尼斯特色，非普罗旺斯
+id	20025992		五味莓	五种胡椒粒混合香料	keep	cinq baies（五种胡椒粒混合香料）	cinq baies 为五种胡椒粒混合香料，非莓果
+id	20031036		杏仁糖衣	糖衣杏仁	keep	keep	Dragée amande 为糖衣杏仁
+id	20031104		低热量谷物棒	膳食型低热量谷物棒	keep	keep	diététique（膳食）漏译
+id	20038406		开食用	开胃用	keep	keep	pour apéritif 为开胃用
+id	20039218		牛奶粗粒粉	牛奶粗粒粉布丁	keep	keep	Semoule au lait 为牛奶粗粒粉布丁
+id	20031066		巧克力岩饼	巧克力岩状糖	keep	keep	Rocher chocolat 为巧克力岩状糖
+id	20006230		蔬菜炖牛肉	法式蔬菜牛肉汤	keep	keep	pot-au-feu 术语锁定为法式蔬菜牛肉汤
+id	20006231		蔬菜炖牛肉	法式蔬菜牛肉汤	keep	keep	pot-au-feu 术语锁定为法式蔬菜牛肉汤
+id	20009610		硬质小麦粗粒粉	硬粒小麦粗粒粉	keep	keep	blé dur 术语锁定为硬粒小麦
+id	20009681		预煮硬质小麦粗粒粉	预煮硬粒小麦粗粒粉	keep	keep	blé dur 术语锁定为硬粒小麦
+id	20022013		蛋，粉末	蛋粉	keep	keep	oeuf en poudre 术语锁定为蛋粉
+id	20020506		劈豌豆	豌豆瓣（去皮干豌豆）	keep	pois cassé（豌豆瓣/去皮干豌豆）	pois cassé 为豌豆瓣（去皮干豌豆），「劈豌豆」不可用
+id	20020515		劈豌豆	豌豆瓣（去皮干豌豆）	keep	pois cassé（豌豆瓣/去皮干豌豆）	pois cassé 为豌豆瓣（去皮干豌豆），「劈豌豆」不可用
+id	20028472			猪肉，绞肉，去肘、去骨、去皮、去脂，生的	keep	bateau（部位名未确认，保留原文含义）	note 中的源文拼写说明与本行译文无关，删除

@@ -1,7 +1,6 @@
 en	zh	category	match_type
 Nectarine	油桃	fruit	单词
 brugnon	黄肉桃	fruit	单词
-Mûre	黑莓	fruit	单词
 Compote	果泥	fruit	单词
 compote de pomme	苹果泥	fruit	短语
 rayon ambiant	常温区	storage	短语
@@ -35,9 +34,8 @@ Papaye	木瓜	fruit	单词
 Rhubarbe	大黄	fruit	单词
 vierge extra	特级初榨	fat	短语
 huile de	…油	fat	短语
-coulis	浆果泥	fruit	单词
 sans sucres ajoutés	无添加糖	claim	短语
-à teneur réduite en sucres	低糖	claim	短语
+à teneur réduite en sucres	减糖	claim	短语
 UHT	超高温灭菌	process	单词
 pasteurisé	巴氏杀菌	process	单词
 lait en poudre	奶粉	dairy	短语
