@@ -184,7 +184,35 @@ def main():
             print(f"  {en}\t({src})")
 
     # ---- write food table
-    rows = sorted(merged.items(), key=lambda kv: (MATCH_RANK.get(kv[1][2], 9), kv[0].lower()))
+    # Collapse case-only duplicates so one concept has one row: the lookup in the audit
+    # scripts is case-insensitive, and a second row can only introduce a conflicting
+    # wording (the AUSNUT `Cottage` -> 农家型（cottage） next to the UK override `cottage`
+    # -> 茅屋). Precedence: override_uk > curated parts > AUSNUT > USDA.
+    def rank(item):
+        src = item[1][3]
+        if src == "override_uk":
+            return 0
+        if src.startswith("_terms"):
+            return 1
+        return 2 if src == "AUSNUT" else 3
+
+    by_lower = {}
+    for en, v in merged.items():
+        by_lower.setdefault(en.lower(), []).append((en, v))
+    final = {}
+    collapsed = 0
+    for items in by_lower.values():
+        items.sort(key=rank)
+        final[items[0][0]] = items[0][1]
+        for en, v in items[1:]:
+            collapsed += 1
+            if v[0] != items[0][1][0]:
+                print(f"note: dropped case duplicate {en!r}={v[0]!r} ({v[3]}), "
+                      f"kept {items[0][0]!r}={items[0][1][0]!r} ({items[0][1][3]})")
+    if collapsed:
+        print(f"note: collapsed {collapsed} case-only duplicate entries")
+
+    rows = sorted(final.items(), key=lambda kv: (MATCH_RANK.get(kv[1][2], 9), kv[0].lower()))
     write_tsv(os.path.join(DATA, "terminology_food.tsv"),
               ["en", "zh", "category", "match_type", "source"],
               [(en, v[0], v[1], v[2], v[3]) for en, v in rows])
@@ -232,9 +260,9 @@ def main():
     write_tsv(os.path.join(DATA, "terminology_unit.tsv"), ["en", "zh"], unit_out)
 
     # ---- summary
-    by_src = collections.Counter(v[3] for v in merged.values())
-    by_mt = collections.Counter(v[2] for v in merged.values())
-    print(f"food terms: {len(merged)}  by source: {dict(by_src)}")
+    by_src = collections.Counter(v[3] for v in final.values())
+    by_mt = collections.Counter(v[2] for v in final.values())
+    print(f"food terms: {len(final)}  by source: {dict(by_src)}")
     print(f"match types: {dict(by_mt)}")
     print(f"overrides logged: {len(override_log)}")
     print(f"context-dependent words excluded: {len(excluded)}")

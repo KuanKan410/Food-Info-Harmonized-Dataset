@@ -3,9 +3,10 @@ Arrowroot	AUSNUT	竹芋	竹芋粉	curated part _terms_food.tsv
 Biscuits	USDA	比司吉	饼干	英式 biscuits 为饼干；USDA 比司吉 为美式
 Cheesecake	USDA	芝士蛋糕	奶酪蛋糕	USDA 芝士蛋糕；项目统一使用奶酪
 Crackers	USDA	饼干	脆饼干	curated part _terms_food.tsv
-Crumble	AUSNUT	酥皮水果烤盘	酥粒烤盘（crumble）	curated part _terms_food.tsv
+Crumble	AUSNUT	水果酥	酥粒烤盘（crumble）	curated part _terms_food.tsv
 Fudge	AUSNUT	软糖	乳脂软糖（fudge）	AUSNUT 软糖；与 chew sweets→软糖 区分
 Green beans	USDA	青豆	四季豆	USDA 青豆；与组合短语 Beans, green→四季豆 统一
+Honeydew	USDA	蜜露瓜	蜜瓜	curated part _terms_food.tsv
 Lentils	USDA	扁豆	小扁豆	与 AUSNUT lentil→小扁豆 统一
 Marrow	USDA	骨髓	菜瓜	CoFID marrow 为菜瓜（vegetable marrow）；USDA 骨髓 为美式
 Pasty	AUSNUT	康沃尔馅饼	馅饼（pasty）	AUSNUT 康沃尔馅饼；CoFID 另有 Cornish pasty 专指康沃尔馅饼
@@ -13,8 +14,7 @@ Peppers	USDA	辣椒	甜椒	CoFID 中 Peppers 指甜椒；辣椒由组合短语 P
 Potato chips	USDA	薯片	薯条	英式 chips 为薯条；USDA 薯片 为美式；与 AUSNUT chips→薯条 一致
 Potatoes	USDA	土豆	马铃薯	与 AUSNUT potato→马铃薯 统一，避免同库内 马铃薯/土豆 并存
 Rice	AUSNUT	米饭	米	AUSNUT Rice→米饭 为熟米饭；CoFID 头部 Rice 指生米，与 rice→米 统一
-Squash	AUSNUT	冬南瓜	南瓜	CoFID squash 为南瓜；AUSNUT 冬南瓜 为澳式
-Tart	AUSNUT	水果挞	挞	curated part _terms_food.tsv
+Squash	AUSNUT	西葫芦	南瓜	CoFID squash 为南瓜；AUSNUT 冬南瓜 为澳式
 Tortilla	USDA	玉米薄饼	薄饼（tortilla）	USDA 玉米薄饼；CoFID 中为小麦薄饼
 Trifle	AUSNUT	分层甜点	英式分层甜点（trifle）	curated part _terms_food.tsv
 baby	USDA	婴儿	嫩	curated part _terms_mod.tsv
@@ -33,9 +33,10 @@ fish	AUSNUT	鱼肉	鱼	curated part _terms_mod.tsv
 half	USDA	半个	半	USDA 半个；CoFID 中 half 用于 Cream, half（半脂）等组合短语
 lentil	AUSNUT	小扁豆	小扁豆	与 AUSNUT lentil→小扁豆 统一
 loaf	USDA	面包块	长条（loaf）	USDA 面包块；CoFID 中用于 Cake, loaf（长条蛋糕）
+made with water	AUSNUT	用水冲调	用水制作	curated part _terms_extra8.tsv
 meat	AUSNUT	肉类	肉	curated part _terms_mod.tsv
 mince	AUSNUT	绞肉	肉末	AUSNUT 绞肉；CoFID mince 为肉末
-minced	USDA	切碎	绞碎的	USDA 切碎
+minced	USDA	切碎	绞碎	USDA 切碎
 old	USDA	陈	老	curated part _terms_mod.tsv
 pink	USDA	粉色	粉红	USDA 粉色；CoFID 中用于 Salmon, pink
 scrambled	USDA	炒蛋的	炒蛋	USDA 炒蛋的；与 AUSNUT 炒蛋 一致

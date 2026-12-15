@@ -14,7 +14,7 @@
 
 ## 2. 术语层结构
 
-`data/terminology_food.tsv`（1,760 条，列 `en, zh, category, match_type, source`）由部件文件经
+`data/terminology_food.tsv`（2,086 条，列 `en, zh, category, match_type, source`）由部件文件经
 `build_terminology.py` 合并生成，优先级：
 
 ```
@@ -94,13 +94,40 @@ acid/Biotin/Vitamin K），`Chlorine, Cl` 两个兄弟库都没有，新增为 *
 （`ash`=灰分 / `bottle`=瓶 / `oyster`=牡蛎 / `West Indian`=西印度式）。回填由
 `backfill_extra4.py` 完成（11 行）。
 
+第 003 块派发前新增 `_terms_extra5.tsv`（98 条，1,760 → 1,859 条）：咖喱/印度与加勒比菜名、
+鱼种、称重短语与果汁；同时把 `Sugar apple` 由「番荔枝」改为「释迦果」，与 USDA 锁定的
+`sweetsop` 对齐，避免同一物种在四库合并时拆成两个中文名（`backfill_extra5.py`，2 行，
+含 AUSNUT/USDA 术语层更新后继承到的 `Watercress` → 西洋菜）。
+
+第 003 块完成后新增 `_terms_extra9.tsv`（3 条组合条目）：CoFID 的头部词 `Chilli` 指辣味炖菜
+而非辣椒，单词条目 `Chilli` → 辣椒保留给 `chilli pepper` 等语境（`backfill_extra9.py`，3 行）。
+
+第 004 块派发前新增 `_terms_extra6.tsv`（59 条，鱼种/海鲜菜名/熏制与称重/糖果饮料），
+第 005 块派发前新增 `_terms_extra7.tsv`（44 条，含 `Chicken breast/steak` → 鸡胸肉排，
+防止沿用「牛排」），第 006 块派发前新增 `_terms_extra8.tsv`（62 条，肉菜与快餐品牌）。
+
+第 004 块完成后新增 `_terms_extra10.tsv`（60 条，→ 2,086 条）：把跨两个源片段的短语
+（`Horlicks, powder`、`Ovaltine, powder`）补成组合条目以消除假违规，收敛头部词重复
+（`寿司，三文鱼握寿司` → `三文鱼握寿司`），锁定 `Curry paste` → 咖喱糊（与 `Sauce, curry` →
+咖喱酱区分），并为第 006 块预锁 `Bacon loin steaks` → 猪腰肉排、`Beef steak pudding`、
+`Steak and kidney pudding` 等物种敏感条目。回填见 `backfill_extra10_chunk004.py`（4 行）与
+`backfill_extra10.py`（2 行，`made with water` → 用水制作）。
+
 ## 7. 复现命令
 
 ```bash
 cd "Food Info Harmonized Dataset/CoFID/translation"
-python3 build_terminology.py     # 由部件文件重建术语层（含覆盖门禁）
-python3 chunk_foods.py           # 生成 chunks/foods_00N.tsv 与 MANIFEST.tsv
-python3 verify_chunks.py [NNN]   # 逐块结构校验（必须打印 chunks checked > 0）
+python3 build_terminology.py              # 由部件文件重建术语层（含覆盖门禁）
+python3 chunk_foods.py                    # 生成 chunks/foods_00N.tsv 与 MANIFEST.tsv
+python3 verify_chunks.py [NNN]            # 逐块结构校验（必须打印 chunks checked > 0）
+python3 check_terminology_compliance.py   # 最长匹配重放，报告丢失锁定译法的行
+python3 check_cross_chunk.py              # 跨块短语级分歧
+python3 merge_translations.py             # 生成 foods_zh.csv / food_nutrients_zh.csv
+python3 check_head_words.py               # 合并后头部词扫描
+python3 check_same_en.py                  # 同名英文必须对应唯一中文
+python3 run_tests.py                      # 不变量测试（无 pytest 时的 shim）
+python3 verify_reproducible.py            # 交付物必须能由块文件逐字节重建
 ```
 
-本环境无 Windows Python，命令通过 `wsl -e bash -lc '...'` 执行。
+本环境无 Windows Python，命令通过 `wsl -e bash -lc '...'` 执行；WSL 的 Python 也没有 pytest，
+所以不变量测试用 `run_tests.py` 跑。
