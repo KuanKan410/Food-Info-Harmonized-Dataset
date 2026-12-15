@@ -10,7 +10,7 @@
 | B plural variant | 0 | 0 | no |
 | C source duplicate | 2 | 4 | no |
 | Total | 2 | 4 | — |
-| Low grade (Q3) | — | 1 | targeted revision |
+| Low grade (Q3) | — | 0 | targeted revision |
 
 ## 2. A term collision
 
@@ -33,4 +33,3 @@
 
 | id | Translation | Source name | Note |
 | --- | --- | --- | --- |
-| 9011913 | 加杰拉拉（Gajjeralla） | Gajjeralla | Gajjeralla |

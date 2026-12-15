@@ -14,7 +14,7 @@
 
 ## 2. 术语层结构
 
-`data/terminology_food.tsv`（2,086 条，列 `en, zh, category, match_type, source`）由部件文件经
+`data/terminology_food.tsv`（2,042 条，列 `en, zh, category, match_type, source`）由部件文件经
 `build_terminology.py` 合并生成，优先级：
 
 ```
@@ -112,6 +112,19 @@ acid/Biotin/Vitamin K），`Chlorine, Cl` 两个兄弟库都没有，新增为 *
 咖喱酱区分），并为第 006 块预锁 `Bacon loin steaks` → 猪腰肉排、`Beef steak pudding`、
 `Steak and kidney pudding` 等物种敏感条目。回填见 `backfill_extra10_chunk004.py`（4 行）与
 `backfill_extra10.py`（2 行，`made with water` → 用水制作）。
+
+第 005 块完成后新增 `_terms_extra11.tsv`（4 条组合条目），并把 `_terms_mod.tsv` 的
+`chump chops` 由「臀肉排」改为「臀肉带骨排」，与 `chump steaks` 区分；回填 16 行
+（`backfill_extra11.py`）。
+
+第 006 块完成后的最终审计新增 `_terms_extra12.tsv`（`Bacon rashers, middle` → 中段培根片）、
+统一 `98-99% beef` → 牛肉含量 98-99%、`minced` → 绞碎、`Lamb stir-fried with vegetables` →
+羊肉与蔬菜同炒（`backfill_extra12.py`，8 行）；同时 `build_terminology.py` 在写表时按
+override_uk > 手工部件 > AUSNUT > USDA 折叠大小写重复（50 组，含 `Cottage` 取错值），术语表
+由 2,090 条收敛为 2,041 条。
+
+用户确认 `Gajjeralla` 为印度胡萝卜布丁（gajar halwa）后新增 `_terms_extra13.tsv`，
+回填 1 行并把该行由 Q3 改为 Q1（`backfill_extra13.py`），术语表 2,042 条，Q3 归零。
 
 ## 7. 复现命令
 
