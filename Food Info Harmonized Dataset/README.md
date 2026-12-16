@@ -1,8 +1,8 @@
 # Food Info Harmonized Food Composition Dataset (v1)
 
 A harmonized food-composition dataset that merges four national reference
-databases into a single common schema, with per-100 g nutrient values and source
-attribution. Published by Food Info (DCPNET LTD).
+databases into a single common schema, with per-100 g nutrient values and
+source attribution. Published by Food Info (DCPNET LTD).
 
 Most published food-composition tables are national and siloed, each with its own
 schema, nutrient vocabulary, units, and file format. This dataset's contribution is
@@ -27,8 +27,9 @@ Canada, Finland) are planned for later versions under the same concept DOI.
 
 Open Food Facts (ODbL share-alike) and FDC Branded (crowdsourced product labels)
 are intentionally excluded. Denmark's Frida, Canada's CNF and Finland's Fineli are
-held for a later version — Frida's permission does not clearly extend to third-party
-redistribution under CC-BY, and CNF/Fineli are not yet part of this release.
+held for a later version — Frida's permission does not clearly extend to
+third-party redistribution under CC-BY, and CNF/Fineli are not yet part of this
+release.
 
 ## What's in it
 
@@ -63,6 +64,9 @@ Each underlying value remains governed by its **source database's own licence**
 (table above). All source licences permit redistribution with attribution. Users
 must retain attribution to the original national databases, not only to Food Info.
 
+Full licence texts for each source database are in the `LICENSE` file within each
+database directory.
+
 ## How to cite
 
 > Carter, P. (2026). *Food Info Harmonized Food Composition Dataset
@@ -75,3 +79,24 @@ Please also cite the underlying national databases where appropriate for your wo
 
 Compiled from the Food Info database (https://food-info.org), which aggregates the
 above sources. Full source attribution and licences: https://food-info.org/data-sources
+
+---
+
+## Chinese Translation
+
+Each database directory contains a `translation/` subdirectory with Simplified
+Chinese translations of food names and nutrient names:
+
+- `foods_zh.csv` — Chinese food names (`food_name_zh`), quality grade, and notes
+- `food_nutrients_zh.csv` — Chinese nutrient names (`nutrient_name_zh`) and unit names (`unit_zh`)
+
+| Database | Translated foods | Translated nutrient values | Quality (Q1/Q2/Q3) |
+|---|---|---|---|
+| USDA | 13,658 | 1,010,670 | 87.0% / 13.0% / 0% |
+| AUSNUT | 3,735 | 134,460 | 94.2% / 5.8% / 0% |
+| Ciqual | 3,442 | 103,283 | 63.0% / 37.0% / 0% |
+| CoFID | 1,000 (partial) | 31,849 | — |
+
+The Chinese translations are released under the same CC-BY 4.0 licence as the
+harmonized compilation. Underlying data values remain governed by their source
+database's own licence.
