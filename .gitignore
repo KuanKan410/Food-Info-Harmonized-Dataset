@@ -14,3 +14,8 @@ desktop.ini
 # 编辑器
 .vscode/
 .idea/
+
+# TeleAgent / agent session artifacts
+.workbuddy/
+.qoder/
+output/
