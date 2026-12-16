@@ -1,0 +1,72 @@
+NOTICE — Legal Attribution and Licence Information
+===================================================
+
+This repository contains food composition data translated into Simplified
+Chinese from four national reference databases. Each underlying dataset
+remains governed by its source database's own licence. Users must comply
+with all applicable licence terms when redistributing or reusing this data.
+
+--------------------------------------------------------------------
+1. USDA FoodData Central (United States)
+--------------------------------------------------------------------
+Source: USDA FoodData Central (SR Legacy, Foundation, FNDDS)
+Publisher: U.S. Department of Agriculture, Agricultural Research Service
+Licence: Public Domain (U.S. Government work)
+Official source: https://fdc.nal.usda.gov
+Attribution: Not required, but appreciated:
+  "U.S. Department of Agriculture, Agricultural Research Service, FoodData Central."
+Full licence: see USDA/LICENSE
+
+--------------------------------------------------------------------
+2. AUSNUT (Australia)
+--------------------------------------------------------------------
+Source: AUSNUT 2011-13 food nutrient database
+Publisher: Food Standards Australia New Zealand (FSANZ)
+Licence: Creative Commons Attribution 3.0 Australia (CC BY 3.0 AU)
+Official source: https://www.foodstandards.gov.au/science/monitoringnutrients/ausnut
+Attribution (REQUIRED):
+  "Food Standards Australia New Zealand (FSANZ), AUSNUT 2011-13."
+Full licence: see AUSNUT/LICENSE
+
+--------------------------------------------------------------------
+3. Ciqual (France)
+--------------------------------------------------------------------
+Source: Ciqual French food composition table
+Publisher: ANSES, French Agency for Food, Environmental and Occupational Health & Safety
+Licence: Licence Ouverte 2.0 (Etalab Open Licence 2.0)
+Official source: https://ciqual.anses.fr
+Attribution (REQUIRED):
+  "ANSES, Ciqual French food composition table. Source and date of the version
+  must be mentioned on reuse."
+Full licence: see Ciqual/LICENSE
+
+--------------------------------------------------------------------
+4. CoFID (United Kingdom)
+--------------------------------------------------------------------
+Source: McCance & Widdowson's Composition of Foods Integrated Dataset (CoFID) 2021
+Publisher: Office for Health Improvement and Disparities (OHID), formerly Public Health England
+Licence: Open Government Licence v3.0
+Official source: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+Attribution (REQUIRED):
+  "Contains public sector information licensed under the Open Government Licence v3.0."
+Full licence: see CoFID/LICENSE
+
+--------------------------------------------------------------------
+Compilation and Translation
+--------------------------------------------------------------------
+The harmonized schema, nutrient mapping, and Chinese translations in this
+repository are released under Creative Commons Attribution 4.0 International
+(CC-BY 4.0). See https://creativecommons.org/licenses/by/4.0/
+
+Original dataset: Food Info Harmonized Food Composition Dataset (v1)
+DOI: https://doi.org/10.5281/zenodo.21527348
+Publisher: Food Info (DCPNET LTD), https://food-info.org
+
+--------------------------------------------------------------------
+DISCLAIMER
+--------------------------------------------------------------------
+This translation is provided "as is" without warranty of any kind. The
+translator is not affiliated with, endorsed by, or sponsored by any of the
+source database publishers. Users are solely responsible for ensuring
+compliance with all applicable licences and laws when using or redistributing
+this data.

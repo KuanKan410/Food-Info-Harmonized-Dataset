@@ -1,4 +1,4 @@
-# Food Info Harmonized Dataset
+# Food Info Harmonized Dataset — 中文翻译
 
 多国食品成分数据库中文翻译项目。原始数据集为 *Food Info Harmonized Food Composition
 Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21527348)），
@@ -18,42 +18,43 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 ## 目录结构
 
 ```
-Food Info Harmonized Dataset/
-├── README.md                    项目说明（英文，上游文档）
-├── DATA_DICTIONARY.md           字段说明
+/
+├── README.md              本文件
+├── DATA_DICTIONARY.md     字段说明
+├── NOTICE                 法律声明与许可汇总
 ├── USDA/
-│   ├── LICENSE                  Public Domain（美国政府作品）
-│   ├── SOURCE.md                来源与署名
-│   ├── foods.csv                原始数据
-│   ├── food_nutrients.csv       原始数据
+│   ├── LICENSE            Public Domain（美国政府作品）
+│   ├── SOURCE.md          来源与署名
+│   ├── foods.csv          原始数据
+│   ├── food_nutrients.csv 原始数据
 │   └── translation/
-│       ├── foods_zh.csv         中文翻译（13,658 行）
+│       ├── foods_zh.csv   中文翻译（13,658 行）
 │       └── food_nutrients_zh.csv 中文翻译（1,010,670 行）
 ├── AUSNUT/
-│   ├── LICENSE                  CC-BY 3.0 AU
+│   ├── LICENSE            CC-BY 3.0 AU
 │   ├── SOURCE.md
 │   ├── foods.csv
 │   ├── food_nutrients.csv
 │   └── translation/
-│       ├── foods_zh.csv         中文翻译（3,735 行）
+│       ├── foods_zh.csv   中文翻译（3,735 行）
 │       └── food_nutrients_zh.csv 中文翻译（134,460 行）
 ├── Ciqual/
-│   ├── LICENSE                  Licence Ouverte 2.0
+│   ├── LICENSE            Licence Ouverte 2.0
 │   ├── SOURCE.md
 │   ├── foods.csv
 │   ├── food_nutrients.csv
 │   └── translation/
-│       ├── foods_zh.csv         中文翻译（3,442 行）
+│       ├── foods_zh.csv   中文翻译（3,442 行）
 │       └── food_nutrients_zh.csv 中文翻译（103,283 行）
 ├── CoFID/
-│   ├── LICENSE                  Open Government Licence v3.0
+│   ├── LICENSE            Open Government Licence v3.0
 │   ├── SOURCE.md
 │   ├── foods.csv
 │   ├── food_nutrients.csv
 │   └── translation/
-│       ├── foods_zh.csv         中文翻译（部分，1,000 行）
+│       ├── foods_zh.csv   中文翻译（部分，1,000 行）
 │       └── food_nutrients_zh.csv 中文翻译（部分，31,849 行）
-└── GB/                          食品安全国家标准 PDF 参考文档
+└── GB/                    食品安全国家标准 PDF 参考文档
 ```
 
 ## 翻译方法
@@ -62,16 +63,25 @@ Food Info Harmonized Dataset/
 跨块短语审计 → 不变量测试。翻译仅改动 `food_name_zh`、`nutrient_name_zh`、`unit_zh`
 及 `quality_grade`/`note` 列，`food_id`、`amount_per_100g` 等元数据逐字节保留。
 
-## 许可
+## 许可与分发
 
-- 编译成果（结构、营养素映射、翻译）：CC-BY 4.0
-- 各源数据受各自原始许可约束（见各库 `LICENSE` 文件）：
-  - USDA：公有领域（美国政府作品）
-  - AUSNUT：CC-BY 3.0 AU
-  - Ciqual：Licence Ouverte 2.0
-  - CoFID：Open Government Licence v3.0
+本仓库的编译成果（schema、营养素映射、中文翻译）以 **CC-BY 4.0** 许可发布。
 
-使用时必须保留各源数据库的署名要求。
+各源数据受各自原始许可约束，分发时必须满足：
+
+| 源库 | 许可 | 署名要求 |
+|---|---|---|
+| USDA | 公有领域 | 无需（但建议标注） |
+| AUSNUT | CC-BY 3.0 AU | **必须**：FSANZ, AUSNUT 2011-13 |
+| Ciqual | Licence Ouverte 2.0 | **必须**：ANSES, Ciqual + 版本日期 |
+| CoFID | Open Government Licence v3.0 | **必须**：OGL v3.0 声明 |
+
+完整法律文本见各库 `LICENSE` 文件，汇总见 `NOTICE` 文件。
+
+分发时请保留：
+1. 各库 `LICENSE` 和 `SOURCE.md` 文件
+2. `NOTICE` 文件中的署名声明
+3. 数据文件中的来源标注
 
 ## 后续工作
 
