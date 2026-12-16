@@ -19,3 +19,10 @@ desktop.ini
 .workbuddy/
 .qoder/
 output/
+
+# 翻译过程文件（本地保留，不入库）
+**/translation/**/*.py
+**/translation/**/*.md
+**/translation/chunks/**
+**/translation/data/**
+**/translation/audit/**

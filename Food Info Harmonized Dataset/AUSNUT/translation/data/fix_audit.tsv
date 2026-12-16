@@ -1,8 +1,0 @@
-mode	food_id	en_filter	zh_old	zh_new	grade	note	reason
-sub		tart, 	水果挞	挞	keep	keep	Tart 指挞类西点，焦糖/巧克力/蛋奶糊/椰子款并非水果挞；术语层同步改为挞
-sub		crumble	酥皮水果烤盘	水果酥	keep	keep	Crumble 是水果酥（奶酥粒烤水果），「酥皮水果烤盘」为逐词直译
-sub		squash, button	冬南瓜	西葫芦	keep	keep	button/scallopini squash 属夏南瓜（西葫芦类），与本库 Zucchini 一致
-sub		rissole or patty	肉饼或肉排	饼或排	keep	keep	这两行是蔬菜/小扁豆制品，「肉饼」与原料矛盾
-sub		spirit, all types	烈酒（所有类型）	烈酒，所有类型	keep	keep	括号分段与全库逗号分段不一致（同 EN 另有一行用逗号）
-id	40009880			醋栗（加仑），新鲜	keep	keep	Currant, fresh 是鲜醋栗；无核小葡萄干仅对应 Currant, dried
-id	40007456			椒盐卷饼，加盐	keep	keep	Pretzel 通译椒盐卷饼，「脆饼」过宽
