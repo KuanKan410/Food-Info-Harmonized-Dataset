@@ -22,7 +22,7 @@ Coconut, desiccated	椰蓉	食品	组合
 Apple juice concentrate	苹果汁浓缩液	食品	短语
 Grapefruit juice	西柚汁	食品	短语
 Lime juice	青柠汁	食品	短语
-Passion fruit juice	西番莲汁	食品	短语
+Passion fruit juice	百香果汁	食品	短语
 Pineapple juice	菠萝汁	食品	短语
 Prune juice	西梅汁	食品	短语
 Pomegranate juice drink	石榴汁饮料	食品	短语
@@ -32,13 +32,13 @@ commerical	商业生产	描述	单词
 weighed with stone	连核称重	称重	短语
 weighed with pips	连籽称重	称重	短语
 weighed with core and stalk	连果心与果柄称重	称重	短语
-weighed with skin and top	连皮与蒂称重	称重	短语
+weighed with skin and top	连皮与冠芽称重	称重	短语
 Dosa	多萨饼（dosa）	食品	单词
 Pakora	帕科拉（pakora）	食品	单词
 Dal Dhokari	达尔多卡里（dal dhokari）	食品	短语
 Saag	萨格（saag）	食品	单词
 Methi aloo	葫芦巴叶马铃薯（methi aloo）	食品	短语
-bhindi subji	秋葵咖喱（bhindi subji）	食品	短语
+bhindi subji	秋葵（bhindi subji）	食品	短语
 Tori ki subji	丝瓜咖喱（tori ki subji）	食品	短语
 Tinda subji	印度圆瓜咖喱（tinda subji）	食品	短语
 Khadhi	卡迪（khadhi）	食品	单词
@@ -46,7 +46,7 @@ Khatiyu	卡蒂尤（khatiyu）	食品	单词
 Mchicha	姆奇查（mchicha）	食品	单词
 Coo-coo	库库（coo-coo）	食品	单词
 Cho cho fritters	佛手瓜煎饼（cho cho）	食品	短语
-Coco fritters	椰子煎饼	食品	短语
+Coco fritters	芋头煎饼（coco）	食品	短语
 Corn fritters	玉米煎饼	食品	短语
 Corn pudding	玉米布丁	食品	短语
 Callaloo and cho cho	卡拉卢与佛手瓜	食品	短语
@@ -61,7 +61,7 @@ dudhi	瓠瓜（dudhi）	食品	单词
 Bombay duck	孟买鸭鱼干（bombay duck）	食品	短语
 Bombay potato	孟买马铃薯	食品	短语
 Quorn korma	阔恩科尔马（Quorn korma）	食品	短语
-Laverbread	海藻面包（laverbread）	食品	单词
+Laverbread	威尔士海藻酱（laverbread）	食品	单词
 Garlic mushrooms	蒜香蘑菇	食品	短语
 Vegetable bake	蔬菜烘焙	食品	短语
 Vegeburger	蔬菜汉堡	食品	单词
@@ -69,9 +69,9 @@ Tempeh burgers	天贝汉堡	食品	短语
 Tofu burger	豆腐汉堡	食品	短语
 Tofu spread	豆腐涂抹酱	食品	短语
 Bean loaf	豆泥糕	食品	短语
-Red pea loaf	红豆糕	食品	短语
+Red pea loaf	红芸豆烤糕	食品	短语
 Potato cakes	马铃薯饼	食品	短语
-duchesse	公爵马铃薯（duchesse）	食品	单词
+duchesse	公爵夫人马铃薯（duchesse）	食品	单词
 chick pea dhal	鹰嘴豆达尔（dhal）	食品	短语
 Gujerati type	古吉拉特式	描述	短语
 Pakistani	巴基斯坦式	描述	单词

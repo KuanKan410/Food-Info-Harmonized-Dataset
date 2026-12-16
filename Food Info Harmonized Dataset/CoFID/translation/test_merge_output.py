@@ -24,7 +24,7 @@ GRADES = {"Q1", "Q2", "Q3"}
 
 # Frozen after the translation stage. Update only together with a full re-run, never to
 # make a failing run look clean.
-EXPECTED_GRADES = {"Q1": 2695, "Q2": 191}   # frozen from the six independently verified chunks (Q3 is now 0)
+EXPECTED_GRADES = {"Q1": 2693, "Q2": 193}   # frozen after the audit re-graded 9013315 (Patra leaves) and 9013588 (Matoki) to Q2 (Q3 is 0)
 
 
 def read(path: Path, enc: str = "utf-8"):

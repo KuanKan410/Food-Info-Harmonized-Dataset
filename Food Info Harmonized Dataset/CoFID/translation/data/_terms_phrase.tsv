@@ -27,7 +27,7 @@ Rice, red	红米	食品	组合
 Rice, wild	野米	食品	组合
 Bread, brown	黑面包	食品	组合
 Bread, white	白面包	食品	组合
-Flour, wheat, brown	全麦面粉	食品	组合
+Flour, wheat, brown	棕色面粉	食品	组合
 Salad, rice, brown	糙米沙拉	食品	组合
 Trout, brown	褐鳟	食品	组合
 Trout, rainbow	虹鳟	食品	组合
@@ -101,13 +101,13 @@ Potatoes, new	新马铃薯	食品	组合
 Carrots, old	老胡萝卜	食品	组合
 Carrots, young	嫩胡萝卜	食品	组合
 Spinach, baby	嫩菠菜	食品	组合
-Sweetcorn, baby	嫩玉米	食品	组合
+Sweetcorn, baby	玉米笋	食品	组合
 Cabbage, Chinese	大白菜	食品	组合
 Mushrooms, Chinese	中式蘑菇	食品	组合
 Salted fish, Chinese	中式咸鱼	食品	组合
 Bacon rashers, back	背部培根片	食品	组合
 Bacon rashers, streaky	腹肉培根片	食品	组合
-Pork, hand	猪前腿（手部）	部位	组合
+Pork, hand	猪前腿（hand）	部位	组合
 Ham, gammon joint	腌猪腿整块火腿	食品	组合
 Turkey, self-basting	自淋汁火鸡	食品	组合
 Chicken, light meat	鸡白肉	部位	组合
@@ -208,7 +208,7 @@ Curry, red kidney bean	红芸豆咖喱	食品	组合
 Bhaji, vegetable	蔬菜巴吉	食品	组合
 Bhaji, okra	秋葵巴吉	食品	组合
 Bhaji, karela	苦瓜巴吉	食品	组合
-Bhaji, green bean	菜豆巴吉	食品	组合
+Bhaji, green bean	四季豆巴吉	食品	组合
 Pilau, vegetable	蔬菜皮劳饭	食品	组合
 Pilau, egg and potato	蛋马铃薯皮劳饭	食品	组合
 Pilau, mushroom	蘑菇皮劳饭	食品	组合
@@ -220,15 +220,15 @@ Samosas, lamb	羊肉咖喱角	食品	组合
 Fish fingers, cod	鳕鱼鱼条	食品	组合
 Fish fingers, pollock	狭鳕鱼条	食品	组合
 Fish fingers, salmon	三文鱼鱼条	食品	组合
-Fishcakes, white fish	白鱼鱼饼	食品	组合
+Fishcakes, white fish	白肉鱼饼	食品	组合
 Fishcakes, salmon	三文鱼鱼饼	食品	组合
 Fishcakes, cod	鳕鱼鱼饼	食品	组合
 Haddock, in batter	裹面糊黑线鳕	食品	组合
 Cod, in batter	裹面糊鳕鱼	食品	组合
 Plaice, in breadcrumbs	裹面包屑欧鲽	食品	组合
-Whiting, in crumbs	裹碎屑牙鳕	食品	组合
-Scampi, coated in breadcrumbs	裹面包屑斯坎皮虾	食品	组合
-Scampi, in breadcrumbs	裹面包屑斯坎皮虾	食品	组合
+Whiting, in crumbs	裹面包屑牙鳕	食品	组合
+Scampi, coated in breadcrumbs	裹面包屑海螯虾（scampi）	食品	组合
+Scampi, in breadcrumbs	裹面包屑海螯虾（scampi）	食品	组合
 Suet, shredded	碎板油	食品	组合
 Suet, vegetable	植物板油	食品	组合
 Roe, cod, hard	硬鳕鱼籽	食品	组合
@@ -305,6 +305,6 @@ Cream, fresh, double	双倍鲜奶油	食品	组合
 Cream, fresh, whipping	搅打鲜奶油	食品	组合
 Cream, half	半脂奶油	食品	组合
 Shandy, 50% lager	香蒂啤酒（50% 拉格）	食品	组合
-Tea, Chinese, leaves	中式茶叶茶	食品	组合
+Tea, Chinese, leaves	中式散叶茶	食品	组合
 Nut, mushroom and rice roast	坚果蘑菇米饭烤糕	食品	组合
 Nuts, mixed	混合坚果	食品	组合
