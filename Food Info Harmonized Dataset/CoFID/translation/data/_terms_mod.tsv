@@ -66,11 +66,11 @@ made up with semi-skimmed milk	用半脱脂牛奶冲调	加工	短语
 made up with skimmed milk	用脱脂牛奶冲调	加工	短语
 made up with whole milk	用全脂牛奶冲调	加工	短语
 made up with water	用水冲调	加工	短语
-made up	冲调	加工	单词
+made up	冲调	加工	短语
 with whole milk	加全脂牛奶	配餐	短语
 with semi-skimmed milk	加半脱脂牛奶	配餐	短语
 with skimmed milk	加脱脂牛奶	配餐	短语
-with vegetable oil	用植物油	加工	短语
+with vegetable oil	加植物油	配餐	短语
 with butter	加黄油	配餐	短语
 with butter ghee	加酥油（ghee）	配餐	短语
 with rapeseed oil	加菜籽油	配餐	短语
@@ -91,7 +91,7 @@ with skin	带皮	部位	短语
 with added fibre	添加膳食纤维	营养	短语
 'with added fibre'	添加膳食纤维	营养	短语
 in batter	裹面糊	加工	短语
-in crumbs	裹碎屑	加工	短语
+in crumbs	裹面包屑	加工	短语
 in breadcrumbs	裹面包屑	加工	短语
 in flour	裹面粉	加工	短语
 in tomato sauce	番茄酱汁	加工	短语
@@ -129,7 +129,7 @@ baked without sugar	无糖烘烤	加工	短语
 baked with sugar	加糖烘烤	加工	短语
 coated in breadcrumbs	裹面包屑	加工	短语
 coated in batter	裹面糊	加工	短语
-coated in crumbs	裹碎屑	加工	短语
+coated in crumbs	裹面包屑	加工	短语
 not coated	未裹层	加工	短语
 not filled	无馅	加工	短语
 cream filled	奶油夹心	加工	短语
@@ -233,7 +233,7 @@ sponge	海绵蛋糕	食品	单词
 shortcrust	酥皮	食品	单词
 puff or shortcrust pastry	千层酥皮或酥皮	食品	短语
 flaky/puff	千层酥皮	食品	短语
-flaky	千层酥	食品	单词
+flaky	千层酥皮	食品	单词
 filo	薄酥皮（filo）	食品	单词
 choux	泡芙酥皮	食品	单词
 pastry top and bottom	上下酥皮	食品	短语
@@ -309,10 +309,10 @@ crackling	猪皮脆	部位	单词
 gammon joint	腌猪腿整块	部位	短语
 gammon rashers	腌猪腿片	部位	短语
 self-basting	自淋汁	加工	单词
-white fish	白鱼	食品	短语
+white fish	白肉鱼	食品	短语
 slices	切片	加工	单词
 fillets	鱼片	部位	单词
-oven ready	烤箱即食	加工	短语
+oven ready	烤箱用（免油炸）	加工	短语
 fine cut	细切	加工	短语
 straight cut	直切	加工	短语
 crinkle cut	波纹切	加工	短语
@@ -326,7 +326,7 @@ semi-dried	半干	加工	短语
 smoked (cold-smoked)	冷熏	加工	短语
 butter and salt added	加黄油和盐	加工	短语
 egg fried	蛋炒	加工	短语
-cheese topping	奶酪顶层	加工	短语
+cheese topping	奶酪顶料	加工	短语
 stuffed with vegetables	蔬菜馅	加工	短语
 stuffed with rice	米饭馅	加工	短语
 cream of	奶油	风味	短语

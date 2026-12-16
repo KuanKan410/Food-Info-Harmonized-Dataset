@@ -14,7 +14,7 @@
 
 ## 2. 术语层结构
 
-`data/terminology_food.tsv`（2,042 条，列 `en, zh, category, match_type, source`）由部件文件经
+`data/terminology_food.tsv`（2,069 条，列 `en, zh, category, match_type, source`）由部件文件经
 `build_terminology.py` 合并生成，优先级：
 
 ```
@@ -23,7 +23,7 @@ AUSNUT 继承 < USDA 继承 < 手工部件（_terms_food / _terms_mod / _terms_p
 ```
 
 - 手工部件之间同一 `en` 译法冲突 → 构建失败。
-- 手工部件覆盖继承条目 → 记入 `data/terminology_overrides.tsv`（46 条，含原因）。
+- 手工部件覆盖继承条目 → 记入 `data/terminology_overrides.tsv`（47 条，含原因）。
 - 覆盖门禁：出现次数 ≥2 的 964 个片段必须全部有条目，或在 `_context_dependent.tsv` 中显式排除。
 
 ### match_type
@@ -35,7 +35,7 @@ AUSNUT 继承 < USDA 继承 < 手工部件（_terms_food / _terms_mod / _terms_p
 | 单词 | 单个片段 | 单片段匹配 |
 
 组合层是 CoFID 特有的：源名是高度结构化的逗号片段串，逐段直译会产生「油，玉米」「豆类，绿豆」
-这类不可读结果，因此对 385 组常见搭配整体锁定译法。
+这类不可读结果，因此对 486 组常见搭配整体锁定译法。
 
 ## 3. 跨库继承与英式覆盖
 
@@ -66,7 +66,7 @@ acid/Biotin/Vitamin K），`Chlorine, Cl` 两个兄弟库都没有，新增为 *
 全部由组合短语覆盖，规则见 `data/_context_dependent.tsv`：
 
 - 牛奶→全脂；蛋→整只；豆类/扁豆→整粒；禽畜→整只/整鸡；柠檬→整果；`weighed whole`→整只称重
-- brown：糙米 / 黑面包 / 红糖 / 褐鳟 / 全麦面粉
+- brown：糙米 / 黑面包 / 红糖 / 褐鳟 / 棕色面粉 / 棕色恰巴提面粉（审计后由「全麦面粉」更正）
 - thick：鸡蛋粗面 / 浓稠奶昔；light：低脂淡炼乳；mature：成熟期母乳 / 成熟菠菜
 
 ## 5. 译文风格
@@ -126,11 +126,18 @@ override_uk > 手工部件 > AUSNUT > USDA 折叠大小写重复（50 组，含 
 用户确认 `Gajjeralla` 为印度胡萝卜布丁（gajar halwa）后新增 `_terms_extra13.tsv`，
 回填 1 行并把该行由 Q3 改为 Q1（`backfill_extra13.py`），术语表 2,042 条，Q3 归零。
 
+2026-12-16 独立语义审计后统一修复：新增 `_terms_extra14.tsv`（27 条组合/短语条目，2,042 →
+2,069 条，组合 486 / 短语 900 / 单词 682 / 审查锁定 1），修订 10 个现有部件文件共 74 处条目，
+同步 `_context_dependent.tsv` 的 brown 规则，并由 `backfill_audit.py` 回填 167 行（165 行改译文、
+2 行等级 Q1→Q2 并补 note、5 行 Q1 新增 note）；`test_merge_output.py` 的 `EXPECTED_GRADES`
+同步为 `{"Q1": 2693, "Q2": 193}`。审计与修复明细见 `audit/AUDIT_REPORT.md`。
+
 ## 7. 复现命令
 
 ```bash
 cd "Food Info Harmonized Dataset/CoFID/translation"
 python3 build_terminology.py              # 由部件文件重建术语层（含覆盖门禁）
+python3 backfill_audit.py                 # 独立审计修复回填 167 行到 chunks（幂等）
 python3 chunk_foods.py                    # 生成 chunks/foods_00N.tsv 与 MANIFEST.tsv
 python3 verify_chunks.py [NNN]            # 逐块结构校验（必须打印 chunks checked > 0）
 python3 check_terminology_compliance.py   # 最长匹配重放，报告丢失锁定译法的行
@@ -140,6 +147,7 @@ python3 check_head_words.py               # 合并后头部词扫描
 python3 check_same_en.py                  # 同名英文必须对应唯一中文
 python3 run_tests.py                      # 不变量测试（无 pytest 时的 shim）
 python3 verify_reproducible.py            # 交付物必须能由块文件逐字节重建
+python3 audit/check_audit_coverage.py     # 审计 findings 覆盖/格式与源校验和
 ```
 
 本环境无 Windows Python，命令通过 `wsl -e bash -lc '...'` 执行；WSL 的 Python 也没有 pytest，

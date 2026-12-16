@@ -22,7 +22,7 @@ conger	康吉鳗	食品	单词
 Whelks	峨螺	食品	单词
 Winkles	滨螺	食品	单词
 Roe	鱼籽	食品	单词
-Scampi	斯坎皮虾	食品	单词
+Scampi	海螯虾（scampi）	食品	单词
 Fish fingers	鱼条	食品	短语
 Fishcakes	鱼饼	食品	单词
 Red snapper	红笛鲷	食品	短语
@@ -45,8 +45,8 @@ Pastries	糕点	食品	单词
 Tarts	挞	食品	单词
 Tart	挞	食品	单词
 Flan	蛋奶派（flan）	食品	单词
-Flan case	蛋奶派皮	食品	短语
-Crumble	酥粒烤盘（crumble）	食品	单词
+Flan case	挞壳（flan case）	食品	短语
+Crumble	酥粒（crumble）	食品	单词
 Gateau	奶油蛋糕	食品	单词
 Flapjacks	燕麦方饼	食品	单词
 Oatcakes	燕麦饼	食品	单词
@@ -56,7 +56,7 @@ Welsh cheesecakes	威尔士奶酪蛋糕	食品	短语
 Scotch pancakes	苏格兰煎饼	食品	短语
 Doughnuts	甜甜圈	食品	单词
 Yorkshire pudding	约克郡布丁	食品	短语
-Toad in the hole	洞中蟾蜍	食品	短语
+Toad in the hole	面糊烤香肠（toad in the hole）	食品	短语
 Bubble and squeak	泡泡吱吱	食品	短语
 Welsh rarebit	威尔士干酪吐司	食品	短语
 Trifle	英式分层甜点（trifle）	食品	单词
@@ -86,7 +86,7 @@ Gravy instant granules	速溶肉汁颗粒	食品	短语
 Lime juice cordial	青柠汁浓缩饮料	食品	短语
 Fruit juice drink/squash	果汁饮料/浓缩果汁	食品	短语
 Fruit juice drink	果汁饮料	食品	短语
-Blackcurrant juice drink/squash	黑醋栗果汁饮料	食品	短语
+Blackcurrant juice drink/squash	黑醋栗果汁饮料/浓缩果汁	食品	短语
 High juice drink	高果汁饮料	食品	短语
 Barley water	大麦水	食品	短语
 Shandy	香蒂啤酒	食品	单词
@@ -120,7 +120,7 @@ Coq au vin	红酒炖鸡	食品	短语
 Chicken chasseur	猎人鸡	食品	短语
 Chicken fricassee	法式炖鸡	食品	短语
 Chicken in white sauce	白酱鸡	食品	短语
-chicken vindaloo	葡式辣鸡	食品	短语
+chicken vindaloo	鸡肉文达卢（vindaloo）	食品	短语
 Duck a l'orange	橙汁鸭	食品	短语
 Sweet and sour pork	糖醋猪肉	食品	短语
 Pork chops in mustard and cream	芥末奶油猪排	食品	短语
@@ -134,8 +134,8 @@ Fu-fu	富富（fufu）	食品	单词
 Pilau	皮劳饭	食品	单词
 Dahl	达尔豆糊	食品	单词
 dahl	达尔豆糊	食品	单词
-Rissoles	煎炸肉饼（rissole）	食品	单词
-Pakora/bhajia	帕科拉	食品	短语
+Rissoles	煎炸饼（rissole）	食品	单词
+Pakora/bhajia	帕科拉/巴吉（pakora/bhajia）	食品	短语
 Lasagne	千层面	食品	单词
 Gulab jamen/jambu	玫瑰甜球（gulab jamun）	食品	短语
 Quorn	阔恩（Quorn）	食品	单词
@@ -155,7 +155,7 @@ Waffles	华夫饼	食品	单词
 Stilton	斯蒂尔顿奶酪	食品	单词
 Cheddar type	切达型	食品	短语
 Desserts	甜点	食品	单词
-Nut cutlets	坚果炸排	食品	短语
+Nut cutlets	坚果排	食品	短语
 Nut croquettes	坚果炸丸	食品	短语
 Nut roast	坚果烤糕	食品	短语
 Lentil roast	小扁豆烤糕	食品	短语
@@ -168,7 +168,7 @@ Beanburger	豆堡	食品	单词
 Aubergine	茄子	食品	单词
 aubergine	茄子	食品	单词
 Courgette	西葫芦	食品	单词
-Gourd	瓠瓜	食品	单词
+Gourd	瓜类	食品	单词
 Sweetcorn	甜玉米	食品	单词
 Papaya	番木瓜	食品	单词
 Guava	番石榴	食品	单词
@@ -199,7 +199,7 @@ Cho cho	佛手瓜	食品	短语
 Curly kale	皱叶羽衣甘蓝	食品	短语
 Drumstick leaves	辣木叶	食品	短语
 Drumstick pods	辣木豆荚	食品	短语
-Gherkins	酸黄瓜	食品	单词
+Gherkins	小黄瓜	食品	单词
 Kohl rabi	球茎甘蓝	食品	短语
 Matoki	马托基芭蕉	食品	单词
 Mustard leaves	芥菜叶	食品	短语
@@ -232,7 +232,7 @@ red kidney	红芸豆	食品	短语
 red kidney bean	红芸豆	食品	短语
 blackeye	黑眼豆	食品	单词
 black-eye bean	黑眼豆	食品	短语
-green bean	菜豆	食品	短语
+green bean	四季豆	食品	短语
 runner	蔓生菜豆	食品	单词
 sugar-snap	甜脆豌豆	食品	短语
 mange-tout	荷兰豆	食品	短语

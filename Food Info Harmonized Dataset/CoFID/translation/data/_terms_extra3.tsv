@@ -1,5 +1,5 @@
 en	zh	category	match_type
-Beans, cluster	簇豆	食品	组合
+Beans, cluster	瓜尔豆	食品	组合
 Beans, papri	帕普里豆（papri）	食品	组合
 Beans, sword	刀豆	食品	组合
 Gourd, kantola	康托拉瓜（kantola）	食品	组合
@@ -7,7 +7,7 @@ Gourd, ridge	棱角丝瓜	食品	组合
 Gourd, tinda	印度圆瓜（tinda）	食品	组合
 Artichoke, Jerusalem	菊芋	食品	组合
 Radish, white/mooli	白萝卜	食品	组合
-Peas, marrowfat	髓粒豌豆（marrowfat）	食品	组合
+Peas, marrowfat	大粒豌豆（marrowfat）	食品	组合
 Peas, mushy	糊状豌豆	食品	组合
 Sweetcorn, kernels	甜玉米粒	食品	组合
 Potato chips, microwave	微波薯条	食品	组合
@@ -33,8 +33,8 @@ Pak choi	小白菜	食品	短语
 Sweetcorn kernels	甜玉米粒	食品	短语
 Tomato puree	番茄泥	食品	短语
 Potato products	马铃薯制品	食品	短语
-Potato wedges	马铃薯角	食品	短语
-potato wedges	马铃薯角	食品	短语
+Potato wedges	薯角	食品	短语
+potato wedges	薯角	食品	短语
 cannellini	白腰豆	食品	单词
 Houmous	鹰嘴豆泥	食品	单词
 Carrot juice	胡萝卜汁	食品	短语
@@ -52,7 +52,7 @@ whole green fruit	整青果	部位	短语
 shaped	成型	加工	单词
 microwave	微波	加工	单词
 mushy	糊状	描述	单词
-marrowfat	髓粒豌豆（marrowfat）	食品	单词
+marrowfat	大粒豌豆（marrowfat）	食品	单词
 stir-fry type	炒制型	描述	短语
 mixed flavours	混合口味	描述	短语
 no batter	无面糊	加工	短语
@@ -72,7 +72,7 @@ cooked in unsalted water	无盐水烹制	加工	短语
 stewed in unsalted water	无盐水炖煮	加工	短语
 baked in rapeseed oil	用菜籽油烘烤	加工	短语
 mashed with butter	加黄油捣碎	加工	短语
-mashed with reduced fat spread	加减脂涂抹脂捣碎	加工	短语
+mashed with reduced fat spread	加减脂涂抹酱捣碎	加工	短语
 `roast' in corn oil	用玉米油“烤”	加工	短语
 'on-the-cob'	带芯	部位	短语
 Allspice	多香果	香料	单词
@@ -113,7 +113,7 @@ Turmeric	姜黄	香料	单词
 Amla	余甘子	食品	单词
 Star fruit	杨桃	食品	短语
 Cashew fruit	腰果梨	食品	短语
-Currants	醋栗	食品	单词
+Currants	无核小葡萄干	食品	单词
 Custard apple/Bullock's heart	牛心果	食品	短语
 Sugar apple	释迦果	食品	短语
 Dried mixed fruit	混合果干	食品	短语

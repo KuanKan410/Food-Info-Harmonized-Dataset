@@ -2,7 +2,7 @@ en	zh	category	match_type
 belly joint	腹肉整块	部位	短语
 Liver sausage	肝肠	食品	短语
 Corned beef	咸牛肉	食品	短语
-Corned beef hash	咸牛肉薯泥	食品	短语
+Corned beef hash	咸牛肉炒土豆丁（hash）	食品	短语
 Faggots in gravy	肉丸配肉汁（faggots）	食品	短语
 Haggis	哈吉斯（haggis）	食品	单词
 Shish kebab	烤肉串（shish kebab）	食品	短语
@@ -12,33 +12,33 @@ Doner kebab in pitta bread with salad	皮塔饼土耳其烤肉配沙拉	食品	�
 chicken tikka masala	鸡肉蒂卡马萨拉	食品	短语
 Chicken satay	鸡肉沙爹	食品	短语
 Sweet and sour chicken	糖醋鸡	食品	短语
-Meat samosas	肉馅三角饺	食品	短语
+Meat samosas	肉馅咖喱角	食品	短语
 chicken balti	鸡肉巴尔蒂	食品	短语
 chicken korma	鸡肉科尔马	食品	短语
 chicken tandoori	坦都里鸡	食品	短语
 Biryani	印度香饭（biryani）	食品	单词
-Stir-fry beef with green peppers and blackbean sauce	青椒黑豆酱炒牛肉	食品	短语
+Stir-fry beef with green peppers and blackbean sauce	青椒豆豉酱炒牛肉	食品	短语
 Fajita	法希塔（fajita）	食品	单词
 Thai green	泰式青咖喱	食品	短语
 Pork pie	猪肉派	食品	短语
-flaky pastry	酥皮	食品	短语
+flaky pastry	千层酥皮	食品	短语
 puff pastry	千层酥皮	食品	短语
 Chicken/turkey pasties/slices	鸡/火鸡馅饼/切片	食品	短语
 Beef bourguignon	勃艮第炖牛肉	食品	短语
 Beef bourguignonne	勃艮第炖牛肉	食品	短语
 Beef Stroganoff	俄式牛肉（stroganoff）	食品	短语
 Beef Wellington	惠灵顿牛排	食品	短语
-Carbonnade of Beef	碳烤牛肉（carbonnade）	食品	短语
+Carbonnade of Beef	啤酒炖牛肉（carbonnade）	食品	短语
 Devilled kidneys	辣味腰花（devilled kidneys）	食品	短语
 Scotch eggs	苏格兰蛋	食品	短语
-Hot pot	火锅	食品	短语
+Hot pot	炖锅（hot pot）	食品	短语
 Duck with pineapple	菠萝鸭	食品	短语
 Pasta with meat and tomato sauce	肉酱番茄意面	食品	短语
-Meat spread	肉酱涂抹	食品	短语
+Meat spread	肉涂抹酱	食品	短语
 Salami snack	萨拉米零食	食品	短语
 Quarter Pounder with cheese	足尊牛肉堡配奶酪	食品	短语
 Big Mac	巨无霸	食品	短语
-Whopper	华堡	食品	单词
+Whopper	皇堡	食品	单词
 Cottage/Shepherd's	茅屋/牧羊人派	食品	短语
 62-85%	牛肉含量 62-85%	描述	短语
 62-85% beef	牛肉含量 62-85%	描述	短语
@@ -51,7 +51,7 @@ reheated with rice	配米饭重新加热	加工	短语
 stir-fried with rice and vegetables	配米饭与蔬菜炒制	加工	短语
 stir-fried with green peppers	配青椒炒制	加工	短语
 stir-fried with mushrooms and cashew nuts	配蘑菇与腰果炒制	加工	短语
-stir-fried with peppers in black bean sauce	配辣椒黑豆酱炒制	加工	短语
+stir-fried with peppers in black bean sauce	配甜椒豆豉酱炒制	加工	短语
 excluding fat and skin	去脂肪与皮	部位	短语
 including fat and skin	含脂肪与皮	部位	短语
 with spaghetti	配意面	配餐	短语

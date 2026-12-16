@@ -3,7 +3,7 @@ Arrowroot	AUSNUT	竹芋	竹芋粉	curated part _terms_food.tsv
 Biscuits	USDA	比司吉	饼干	英式 biscuits 为饼干；USDA 比司吉 为美式
 Cheesecake	USDA	芝士蛋糕	奶酪蛋糕	USDA 芝士蛋糕；项目统一使用奶酪
 Crackers	USDA	饼干	脆饼干	curated part _terms_food.tsv
-Crumble	AUSNUT	水果酥	酥粒烤盘（crumble）	curated part _terms_food.tsv
+Crumble	AUSNUT	水果酥	酥粒（crumble）	curated part _terms_food.tsv
 Fudge	AUSNUT	软糖	乳脂软糖（fudge）	AUSNUT 软糖；与 chew sweets→软糖 区分
 Green beans	USDA	青豆	四季豆	USDA 青豆；与组合短语 Beans, green→四季豆 统一
 Honeydew	USDA	蜜露瓜	蜜瓜	curated part _terms_food.tsv
