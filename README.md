@@ -11,9 +11,9 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 | USDA | 美国 | 13,658 | 13,658 | Q1=87.0% / Q2=13.0% / Q3=0% | ✅ 完成 |
 | AUSNUT | 澳大利亚 | 3,735 | 3,735 | Q1=94.2% / Q2=5.8% / Q3=0% | ✅ 完成 |
 | Ciqual | 法国 | 3,442 | 3,442 | Q1=63.0% / Q2=37.0% / Q3=0% | ✅ 完成 |
-| CoFID | 英国 | 2,886 | 1,000 | — | ⚠️ 部分（2/6 块） |
+| CoFID | 英国 | 2,886 | 2,886 | Q1=93.3% / Q2=6.7% / Q3=0% | ✅ 完成 |
 
-合计已翻译 22,835 条食物名，1,279,762 行营养值。
+合计已翻译 23,721 条食物名，1,343,962 行营养值。
 
 ## 目录结构
 
@@ -52,8 +52,8 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 │   ├── foods.csv
 │   ├── food_nutrients.csv
 │   └── translation/
-│       ├── foods_zh.csv   中文翻译（部分，1,000 行）
-│       └── food_nutrients_zh.csv 中文翻译（部分，31,849 行）
+│       ├── foods_zh.csv   中文翻译（2,886 行）
+│       └── food_nutrients_zh.csv 中文翻译（95,549 行）
 └── GB/                    食品安全国家标准 PDF 参考文档
 ```
 
@@ -85,6 +85,5 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 
 ## 后续工作
 
-1. 完成 CoFID 剩余 4 块翻译（块 003–006，共 1,886 条）。
-2. Ciqual 4 项待裁决：Q2 分级口径、营养素命名体系、Nectar 译法、巧克力/焦糖语境。
-3. 四库合并时统一澳式 vs 美式术语碰撞（Biscuit→饼干 vs 比司吉、Potato chips→薯条 vs 薯片）。
+1. Ciqual 4 项待裁决：Q2 分级口径、营养素命名体系、Nectar 译法、巧克力/焦糖语境。
+2. 四库合并时统一澳式 vs 美式术语碰撞（Biscuit→饼干 vs 比司吉、Potato chips→薯条 vs 薯片）。
