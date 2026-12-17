@@ -26,3 +26,4 @@ output/
 **/translation/chunks/**
 **/translation/data/**
 **/translation/audit/**
+**/audit/**
