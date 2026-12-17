@@ -27,7 +27,8 @@ Rural Development Administration, 2026. Korean Food Composition Database 10.4. h
 ## Metadata notes
 
 - `food_id = 8000000 + DB10.4 색인` (source `DB10.4 색인` column A, 1–3613,
-  non-consecutive; 3,366 unique values, last `8003270`).
+  non-consecutive; 3,366 unique values; last row `8003270`; max `food_id`
+  `8003613`).
 - `source_database=RDA (Korea)`, `countries=KR`, `name_language=ko`.
 - `food_category_id` and `publication_date` are empty (the source does not
   provide harmonized category IDs or a single publication date).
@@ -61,7 +62,7 @@ Rural Development Administration, 2026. Korean Food Composition Database 10.4. h
 - `SOURCE.md` - this attribution note.
 - `LICENSE` - licence and terms of use summary.
 
-## Provisional KR-only nutrient names
+## KR-only nutrient names
 
 The final dataset has 131 distinct (nutrient, unit) pairs: 114 use names
 shared with USDA, AUSNUT, Ciqual or CoFID, 7 reuse JP-only names, and 10 are

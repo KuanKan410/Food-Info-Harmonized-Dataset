@@ -27,3 +27,7 @@ output/
 **/translation/data/**
 **/translation/audit/**
 **/audit/**
+
+# Superpowers 生成的计划文档与本地会话产物（本地保留，不入库）
+docs/superpowers/
+.superpowers/
