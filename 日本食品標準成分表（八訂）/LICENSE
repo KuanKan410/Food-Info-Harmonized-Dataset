@@ -1,0 +1,42 @@
+# 日本食品標準成分表（八訂） — Licence / Terms of Use
+
+## Source
+
+- Dataset: 日本食品標準成分表2020年版（八訂）増補2023年
+  (Standard Tables of Food Composition in Japan 2020, 8th revised edition,
+  2023 supplement)
+- Publisher: 文部科学省 (Ministry of Education, Culture, Sports, Science and
+  Technology, MEXT)
+- Official source: https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html
+
+## Licence
+
+The source data is published by MEXT under the
+政府標準利用規約（第2.0版） (Government Standard Terms of Use, version 2.0).
+
+Under these terms the data may be used free of charge, including for
+commercial purposes and redistribution, provided that the required attribution
+below is given. The Government Standard Terms of Use (version 2.0) are
+compatible with Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Required attribution:
+
+> 文部科学省「日本食品標準成分表2020年版（八訂）増補2023年」
+
+## Compilation and translation in this repository
+
+The harmonized schema, nutrient mapping, and Chinese translations produced for
+this repository are released under Creative Commons Attribution 4.0
+International (CC-BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The underlying source values remain governed by the MEXT licence above.
+Nothing in this repository licence overrides or relaxes the source terms.
+
+## Official terms
+
+This file is a summary, not a substitute for the official terms. The official
+Japanese wording published by the Government of Japan prevails:
+- Government Standard Terms of Use (version 2.0):
+  https://www.digital.go.jp/resources/open_data
+- MEXT food composition tables page:
+  https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html
