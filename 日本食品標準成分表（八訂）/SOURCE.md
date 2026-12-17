@@ -68,7 +68,62 @@ not in `foods.csv`.
 
 ## Provisional JP-only nutrient names
 
-Systematic names introduced for JP-only nutrients (not shared with USDA,
-AUSNUT, Ciqual or CoFID) are provisional until merged into the upstream
-vocabulary. See `translation/audit/VOCAB_REVIEW.csv` (local) and
-`translation/audit/qa_report.md` §11 for the full list and review status.
+The final dataset has 171 distinct (nutrient, unit) pairs: 120 use names
+shared with USDA, AUSNUT, Ciqual or CoFID, and 51 are JP-only (22 confirmed
+standard chemical/nutrient names and 29 provisional names pending upstream
+vocabulary merge). Review details are in `translation/audit/VOCAB_REVIEW.csv`
+(local) and `translation/audit/qa_report.md` §11.
+
+| Nutrient name (EN) | Unit | Chinese name | Status |
+|---|---|---|---|
+| Acetic acid | MG | 乙酸 | confirmed |
+| Amino acids, aromatic, total | G | 芳香族氨基酸（总量） | provisional |
+| Amino acids, sulfur, total | G | 含硫氨基酸（总量） | provisional |
+| Amino acids, total | G | 氨基酸总量 | provisional |
+| Ammonia, residual | G | 残余氨 | provisional |
+| Ammonia | G | 氨 | provisional |
+| Caffeic acid | MG | 咖啡酸 | confirmed |
+| Carbohydrate, available, by difference | G | 可利用碳水化合物（差值法） | provisional |
+| Carbohydrate, available, by mass | G | 可利用碳水化合物（质量计） | provisional |
+| Carbohydrate, available, monosaccharide equivalents | G | 可利用碳水化合物（单糖当量） | provisional |
+| Carotene, beta equivalent | UG | β-胡萝卜素当量 | provisional |
+| Chlorogenic acid | MG | 绿原酸 | confirmed |
+| Chromium, Cr | UG | 铬（Cr） | confirmed |
+| Fatty acid, total | G | 脂肪酸总量 | provisional |
+| Fatty acid, unknown | G | 未知脂肪酸 | provisional |
+| Fatty acids, total n-3 polyunsaturated | G | 总n-3多不饱和脂肪酸 | provisional |
+| Fatty acids, total n-6 polyunsaturated | G | 总n-6多不饱和脂肪酸 | provisional |
+| Ferulic acid | MG | 阿魏酸 | confirmed |
+| Fiber, insoluble (AOAC 2011.25) | G | 不溶性膳食纤维（AOAC 2011.25） | provisional |
+| Formic acid | MG | 甲酸 | confirmed |
+| Fumaric acid | MG | 富马酸 | confirmed |
+| Gluconic acid | MG | 葡萄糖酸 | confirmed |
+| Glycolic acid | MG | 乙醇酸 | confirmed |
+| Lactic acid | MG | 乳酸 | confirmed |
+| MUFA 10:1 | G | 单不饱和脂肪酸 10:1 | provisional |
+| MUFA 18:1 n-7 c | G | 单不饱和脂肪酸 18:1 n-7 c | provisional |
+| Malonic acid | MG | 丙二酸 | confirmed |
+| Mannitol | G | 甘露糖醇 | confirmed |
+| Niacin equivalent | MG | 烟酸当量 | provisional |
+| Organic acids | G | 有机酸 | provisional |
+| Orotic acid | MG | 乳清酸 | confirmed |
+| PUFA 16:2 | G | 多不饱和脂肪酸 16:2 | provisional |
+| PUFA 16:3 | G | 多不饱和脂肪酸 16:3 | provisional |
+| PUFA 16:4 | G | 多不饱和脂肪酸 16:4 | provisional |
+| PUFA 20:4 n-3 | G | 多不饱和脂肪酸 20:4 n-3 | provisional |
+| PUFA 22:5 n-6 | G | 多不饱和脂肪酸 22:5 n-6 | provisional |
+| Propionic acid | MG | 丙酸 | confirmed |
+| Protein, from amino acid composition | G | 蛋白质（氨基酸组成） | provisional |
+| Pyroglutamic acid | MG | 焦谷氨酸 | confirmed |
+| SFA 15:0 anteiso | G | 饱和脂肪酸 15:0 反异 | provisional |
+| SFA 16:0 iso | G | 饱和脂肪酸 16:0 异 | provisional |
+| SFA 17:0 anteiso | G | 饱和脂肪酸 17:0 反异 | provisional |
+| Salicylic acid | MG | 水杨酸 | confirmed |
+| Salt equivalent | G | 食盐当量 | provisional |
+| Sorbitol | G | 山梨糖醇 | confirmed |
+| Succinic acid | MG | 琥珀酸 | confirmed |
+| Sugar alcohol | G | 糖醇 | provisional |
+| Tartaric acid | MG | 酒石酸 | confirmed |
+| Trehalose | G | 海藻糖 | confirmed |
+| alpha-Ketoglutaric acid | MG | α-酮戊二酸 | confirmed |
+| p-Coumaric acid | MG | 对香豆酸 | confirmed |
