@@ -1,0 +1,1654 @@
+﻿food_id,source_database,name_language,food_name_original,food_name_zh,quality_grade,note
+20001015,Ciqual (France),,Marsala,Marsala,Q2,Marsala（无通用中文名，保留原文）
+20001016,Ciqual (France),,Marsala aux oeufs,Marsala（加蛋）,Q2,Marsala
+20001017,Ciqual (France),,"Sangria, faite maison",Sangria，自制,Q2,Sangria（无通用中文名，保留原文）
+20001018,Ciqual (France),,"Kir (vin blanc, crème de cassis)",Kir（白葡萄酒、黑加仑利口酒）,Q2,Kir；cassis
+20001019,Ciqual (France),,"Kir royal (champagne, crème de cassis)",Kir royal（香槟、黑加仑利口酒）,Q2,Kir royal；cassis
+20001024,Ciqual (France),,Eau de vie type calvados,卡尔瓦多斯型白兰地,Q2,calvados
+20001033,Ciqual (France),,"Nuggets ou croquette panée de poulet (contenant du
+soja), préemballé",鸡块或裹面包屑炸丸子（含大豆），预包装食品,Q2,Nuggets、croquette
+20001034,Ciqual (France),,"Saucisse de volaille type knack (contenant du soja),
+préemballée",禽肉香肠，克纳克式（含大豆），预包装食品,Q2,knack
+20002024,Ciqual (France),,"Jus de fruit de la passion ou maracudja, frais",百香果或西番莲汁，新鲜,Q2,maracudja
+20002040,Ciqual (France),,"Jus de cerise des Antilles ou d'acérola, frais",西印度樱桃或针叶樱桃汁，新鲜,Q2,acérola
+20002365,Ciqual (France),,Nectar de fruit de la passion ou maracuja,百香果或西番莲果味饮料,Q2,maracuja
+20004000,Ciqual (France),,"Tapioca ou perles du Japon, cru",木薯粉或西米，生的,Q2,Tapioca、perles du Japon
+20004020,Ciqual (France),,"Pomme de terre dauphine, surgelée, à cuire",多菲内马铃薯，冷冻的，待烹制,Q2,dauphine
+20004021,Ciqual (France),,"Pomme de terre dauphine, surgelée, cuite",多菲内马铃薯，冷冻的，熟制,Q2,dauphine
+20004025,Ciqual (France),,"Potatoes ou wedges ou quartiers de pommes de terre
+épicés, surgelées, cuites",炸土豆或楔形薯块或香辣马铃薯块，冷冻的，熟制,Q2,Potatoes、wedges
+20004034,Ciqual (France),,"Pomme de terre duchesse, surgelée, cuite",公爵夫人马铃薯，冷冻的，熟制,Q2,duchesse
+20004039,Ciqual (France),,Rostis ou galette de pomme de terre,罗斯蒂或马铃薯薄饼,Q2,Rösti
+20004041,Ciqual (France),,"Aligot (purée de pomme de terre à la tomme fraîche),
+préemballé",阿利戈（加新鲜通姆奶酪的马铃薯泥），预包装食品,Q2,Aligot、tomme
+20004042,Ciqual (France),,"Pomme de terre duchesse, surgelée, à cuire",公爵夫人马铃薯，冷冻的，待烹制,Q2,duchesse
+20004051,Ciqual (France),,"Poêlée de pommes de terre à la sarladaise (graisse
+de canard, ail et persil), surgelée, à cuire",萨拉达式煎马铃薯（鸭油、大蒜和欧芹），冷冻的，待烹制,Q2,sarladaise
+20004052,Ciqual (France),,"Potatoes ou wedges ou quartiers de pommes de terre
+épicés, surgelées, à cuire",炸土豆或楔形薯块或香辣马铃薯块，冷冻的，待烹制,Q2,Potatoes、wedges
+20004053,Ciqual (France),,"Pomme de terre grenaille, préfrite, surgelée, à cuire",小粒马铃薯，预炸，冷冻的，待烹制,Q2,grenaille
+20005001,Ciqual (France),,"Bière ""coeur de marché"" (4-5° alcool)",啤酒“市场主流型”（4-5°酒精）,Q2,coeur de marché
+20005010,Ciqual (France),,"Bière ""spéciale"" (5-6° alcool)",啤酒“特制型”（5-6°酒精）,Q2,spéciale
+20005011,Ciqual (France),,"Bière ""de spécialités"" ou d'abbaye, régionales ou
+d'une brasserie (degré d'alcool variable)",啤酒“特色型”或修道院啤酒、地区啤酒或单一酿酒厂啤酒（酒精度可变）,Q2,abbaye、brasserie
+20005021,Ciqual (France),,Cidre bouché demi-sec,半干起泡苹果酒,Q2,bouché、demi-sec
+20005030,Ciqual (France),,"Bière sans alcool (<1,2° alcool) et sans sucres
+ajoutés, aromatisée ou non",无酒精啤酒（<1.2°酒精），无添加糖，加香料或未加,Q2,"原文小数逗号‘<1,2° alcool’改为<1.2°，以避开禁用ASCII逗号"
+20006003,Ciqual (France),,"Boeuf, basse-côte crue",牛肉，生下肋肉,Q2,basse-côte
+20006100,Ciqual (France),,"Boeuf, entrecôte, partie maigre grillée/poêlée",牛肉，肋眼，瘦肉部分烤制/煎制,Q2,entrecôte
+20006102,Ciqual (France),,"Boeuf, gîte à la noix cru",牛肉，后腿外侧肉，生的,Q2,gîte à la noix（后腿外侧肉）
+20006103,Ciqual (France),,"Boeuf, entrecôte crue",牛肉，生肋眼,Q2,entrecôte
+20006104,Ciqual (France),,"Boeuf, gîte à la noix cuit",牛肉，后腿外侧肉，熟制,Q2,gîte à la noix（后腿外侧肉）
+20006105,Ciqual (France),,"Boeuf, faux-filet rôti/cuit au four",牛肉，西冷，烤制/熟制（烤箱）,Q2,faux-filet
+20006106,Ciqual (France),,"Boeuf, rond de gîte cru",牛肉，后腿外侧圆肉，生的,Q2,rond de gîte（后腿外侧圆肉）
+20006110,Ciqual (France),,"Boeuf, faux-filet grillé/poêlé",牛肉，西冷，烤制/煎制,Q2,faux-filet
+20006111,Ciqual (France),,"Boeuf, faux-filet cru",牛肉，生西冷,Q2,faux-filet
+20006122,Ciqual (France),,"Boeuf, plat de côtes cru",牛肉，生肋排边肉,Q2,plat de côtes
+20006123,Ciqual (France),,"Boeuf, plat de côtes braisé ou bouilli/cuit à l'eau",牛肉，肋排边肉，炖制或煮制/熟制（水煮）,Q2,plat de côtes
+20006130,Ciqual (France),,"Boeuf, hampe crue",牛肉，生腹肉,Q2,hampe
+20006131,Ciqual (France),,"Boeuf, hampe grillée/poêlée",牛肉，腹肉，烤制/煎制,Q2,hampe
+20006160,Ciqual (France),,"Boeuf, tende de tranche crue",牛肉，生后腿内侧肉,Q2,tende de tranche（后腿内侧肉）
+20006161,Ciqual (France),,"Boeuf, tende de tranche grillée/poêlée",牛肉，后腿内侧肉，烤制/煎制,Q2,tende de tranche（后腿内侧肉）
+20006162,Ciqual (France),,"Boeuf, tende de tranche rôtie/cuite au four",牛肉，后腿内侧肉，烤制/熟制（烤箱）,Q2,tende de tranche（后腿内侧肉）
+20006202,Ciqual (France),,"Boeuf, boule de macreuse crue",牛肉，生肩胛球肉,Q2,boule de macreuse
+20006204,Ciqual (France),,"Boeuf, onglet cru",牛肉，生横膈膜肉,Q2,onglet
+20006205,Ciqual (France),,"Boeuf, onglet grillé/poêlé",牛肉，横膈膜肉，烤制/煎制,Q2,onglet
+20006206,Ciqual (France),,"Boeuf, rumsteck cru",牛肉，生后腿肉,Q2,rumsteck
+20006207,Ciqual (France),,"Boeuf, rumsteck grillé/poêlé",牛肉，后腿肉，烤制/煎制,Q2,rumsteck
+20006208,Ciqual (France),,"Boeuf, boule de macreuse grillée/poêlée",牛肉，肩胛球肉，烤制/煎制,Q2,boule de macreuse
+20006210,Ciqual (France),,"Boeuf, rosbif rôti/cuit au four",牛肉，罗士比夫式，烤制/熟制（烤箱）,Q2,rosbif
+20006211,Ciqual (France),,"Boeuf, bavette d'aloyau grillée/poêlée",牛肉，西冷腹侧肉，烤制/煎制,Q2,bavette d'aloyau（西冷腹侧肉）
+20006212,Ciqual (France),,"Boeuf, bavette d'aloyau crue",牛肉，生西冷腹侧肉,Q2,bavette d'aloyau（西冷腹侧肉）
+20006214,Ciqual (France),,"Boeuf, boule de macreuse rôtie/cuite au four",牛肉，肩胛球肉，烤制/熟制（烤箱）,Q2,boule de macreuse
+20006230,Ciqual (France),,"Boeuf, à bourguignon ou pot-au-feu, cuit",牛肉，勃艮第式或法式蔬菜牛肉汤，熟制,Q2,bourguignon、pot-au-feu
+20006231,Ciqual (France),,"Boeuf, à bourguignon ou pot-au-feu, cru",牛肉，勃艮第式或法式蔬菜牛肉汤，生的,Q2,bourguignon、pot-au-feu
+20006270,Ciqual (France),,"Boeuf, paleron cru",牛肉，生肩胛肉,Q2,paleron
+20006271,Ciqual (France),,"Boeuf, paleron, braisé ou bouilli/cuit à l'eau",牛肉，肩胛肉，炖制或煮制/熟制（水煮）,Q2,paleron
+20006512,Ciqual (France),,"Veau, carré grillé/poêlé",小牛肉，整扇肋排，烤制/煎制,Q2,carré
+20006513,Ciqual (France),,"Veau, carré cru",小牛肉，生整扇肋排,Q2,carré
+20006522,Ciqual (France),,"Veau, noix,crue",小牛肉，生坚果状肉块,Q2,"noix为小牛肉部位名；原文‘noix,crue’缺空格"
+20006523,Ciqual (France),,"Veau, noix grillée/poêlée",小牛肉，坚果状肉块，烤制/煎制,Q2,noix（部位名）
+20006524,Ciqual (France),,"Veau, noix rôtie/cuite au four",小牛肉，坚果状肉块，烤制/熟制（烤箱）,Q2,noix（部位名）
+20006550,Ciqual (France),,"Veau, rôti cru",小牛肉，生烤肉块,Q2,rôti
+20006551,Ciqual (France),,"Veau, rôti cuit",小牛肉，熟烤肉块,Q2,rôti
+20006903,Ciqual (France),,"Cheval, tende de tranche crue",马肉，生后腿内侧肉,Q2,tende de tranche（后腿内侧肉）
+20006904,Ciqual (France),,"Cheval, faux-filet cru",马肉，生西冷,Q2,faux-filet
+20006905,Ciqual (France),,"Cheval, entrecôte crue",马肉，生肋眼,Q2,entrecôte
+20006906,Ciqual (France),,"Cheval, tende de tranche grillée/poêlée",马肉，后腿内侧肉，烤制/煎制,Q2,tende de tranche（后腿内侧肉）
+20006907,Ciqual (France),,"Cheval, faux-filet grillé/poêlé",马肉，西冷，烤制/煎制,Q2,faux-filet
+20006908,Ciqual (France),,"Cheval, entrecôte grillée/poêlée",马肉，肋眼，烤制/煎制,Q2,entrecôte
+20006909,Ciqual (France),,"Cheval, faux-filet rôti/cuit au four",马肉，西冷，烤制/熟制（烤箱）,Q2,faux-filet
+20006910,Ciqual (France),,"Cheval, tende de tranche rôtie/cuite au four",马肉，后腿内侧肉，烤制/熟制（烤箱）,Q2,tende de tranche（后腿内侧肉）
+20007010,Ciqual (France),,Pain bis (à la farine T80 ou T110),中灰面包（用T80或T110面粉）,Q2,pain bis
+20007114,Ciqual (France),,"Pain azyme, préemballé",无酵饼（马扎），预包装食品,Q2,azyme
+20007256,Ciqual (France),,"Muffin anglais complet, petit pain spécial, préemballé",全麦英式玛芬，特制小面包，预包装食品,Q2,Muffin
+20007257,Ciqual (France),,"Muffin anglais, petit pain spécial, préemballé",英式玛芬，特制小面包，预包装食品,Q2,Muffin
+20007263,Ciqual (France),,"Bretzel, pain frais",椒盐卷饼，新鲜面包,Q2,Bretzel
+20007407,Ciqual (France),,Petit pain grillé suédois au froment,瑞典式小麦烤小面包,Q2,suédois
+20007409,Ciqual (France),,Petit pain grillé suédois aux céréales et graines,瑞典式谷物和籽类烤小面包,Q2,suédois
+20007419,Ciqual (France),,"Petit pain grillé suédois au blé complet, sans sucres
+ajoutés",瑞典式全麦烤小面包，无添加糖,Q2,suédois
+20007420,Ciqual (France),,Petit pain grillé suédois au blé complet,瑞典式全麦烤小面包,Q2,suédois
+20007421,Ciqual (France),,Petit pain grillé suédois aux fruits,瑞典式水果烤小面包,Q2,suédois
+20007422,Ciqual (France),,Petit pain grillé suédois brioché,瑞典式布里欧修烤小面包,Q2,suédois
+20007431,Ciqual (France),,"Croûton, à tartiner, préemballé",面包丁，可涂抹，预包装食品,Q2,Croûton
+20007432,Ciqual (France),,"Croûton nature, préemballé",原味面包丁，预包装食品,Q2,Croûton
+20007719,Ciqual (France),,"Panettone (brioche italienne aux raisins secs et
+écorces d'orange confite), préemballée",潘娜托尼（意大利葡萄干和糖渍橙皮布里欧修面包），预包装食品,Q2,Panettone、écorces
+20007739,Ciqual (France),,"Brioche fourrée crème pâtissière (type ""chinois""),
+préemballée",布里欧修面包，卡仕达奶油夹心（法式“chinois”蜗牛卷），预包装食品,Q2,crème pâtissière
+20007744,Ciqual (France),,"Couronne des rois (brioche) aux fruits confits,
+préemballée",国王冠面包（布里欧修），糖渍水果，预包装食品,Q2,Couronne des rois
+20007745,Ciqual (France),,"Brioche pur beurre (ex : gâche vendéenne) nature,
+préemballée",纯黄油布里欧修面包（如：旺代式加什面包），原味，预包装食品,Q2,gâche vendéenne
+20007812,Ciqual (France),,"Fougasse, garnie",福加斯面包，加配料,Q2,Fougasse
+20008000,Ciqual (France),,Rillettes traditionnelles de porc,传统猪肉里耶特（肉酱）,Q2,Rillettes
+20008001,Ciqual (France),,Rillettes pur porc,纯猪肉里耶特,Q2,Rillettes
+20008002,Ciqual (France),,Rillettes supérieures de porc,特级猪肉里耶特,Q2,Rillettes
+20008010,Ciqual (France),,Rillettes de Tours (porc),图尔猪肉里耶特,Q2,Rillettes、Tours
+20008015,Ciqual (France),,Rillettes du Mans (porc),勒芒猪肉里耶特,Q2,Rillettes、Mans
+20008025,Ciqual (France),,Rillettes pur oie,纯鹅肉里耶特,Q2,Rillettes
+20008026,Ciqual (France),,Rillettes de canard,鸭肉里耶特,Q2,Rillettes
+20008030,Ciqual (France),,Rillettes d'oie,鹅肉里耶特,Q2,Rillettes
+20008040,Ciqual (France),,Rillettes de poulet,鸡肉里耶特,Q2,Rillettes
+20008059,Ciqual (France),,"Rillettes de crabe, préemballées",蟹肉里耶特，预包装食品,Q2,Rillettes、crabe
+20008080,Ciqual (France),,"Rillettes de poisson, préemballées",鱼肉里耶特，预包装食品,Q2,Rillettes
+20008081,Ciqual (France),,"Rillettes de saumon, préemballées",三文鱼里耶特，预包装食品,Q2,Rillettes
+20008082,Ciqual (France),,"Rillettes de thon, préemballées",金枪鱼里耶特，预包装食品,Q2,Rillettes
+20008083,Ciqual (France),,"Rillettes de maquereau, préemballées",鲭鱼里耶特，预包装食品,Q2,Rillettes
+20008111,Ciqual (France),,"Canard, magret fumé",鸭肉，烟熏鸭胸,Q2,magret
+20008211,Ciqual (France),,Pâté ou terrine de campagne,乡村肉酱或陶罐肉冻,Q2,terrine
+20008212,Ciqual (France),,"Pâté ou terrine de campagne, à teneur réduite en sel",乡村肉酱或陶罐肉冻，减盐,Q2,terrine
+20008214,Ciqual (France),,Pâté breton,布列塔尼肉酱,Q2,breton
+20008232,Ciqual (France),,Terrine de canard,鸭肉陶罐冻,Q2,terrine
+20008242,Ciqual (France),,Terrine de lapin,兔肉陶罐冻,Q2,terrine
+20008245,Ciqual (France),,Pâté de gibier,野味肉酱,Q2,gibier
+20008250,Ciqual (France),,Pâté ou terrine aux champignons (forestier),蘑菇肉酱或陶罐冻（森林式）,Q2,terrine、forestier
+20008290,Ciqual (France),,"Tarama, au saumon fumé, préemballé",塔拉马（烟熏三文鱼），预包装食品,Q2,Tarama
+20008291,Ciqual (France),,"Terrine de poisson, préemballée",鱼肉陶罐冻，预包装食品,Q2,terrine
+20008292,Ciqual (France),,"Terrine de fruits de mer (par ex. de Saint-Jacques),
+avec ou sans poisson, préemballée",海鲜陶罐冻（如扇贝），含或不含鱼肉，预包装食品,Q2,terrine、Saint-Jacques
+20008293,Ciqual (France),,"Tarama, aux oeufs de cabillaud, préemballé",塔拉马（鳕鱼籽），预包装食品,Q2,Tarama
+20008296,Ciqual (France),,"Terrine ou mousse de légumes, premballée",蔬菜陶罐冻或慕斯，预包装食品,Q2,terrine、mousse；原文‘premballée’为拼写错误
+20008312,Ciqual (France),,Mousse de foie de porc supérieure ou crème de foie,特级猪肝慕斯或肝奶油,Q2,Mousse
+20008350,Ciqual (France),,Galantine,加兰丁肉冻,Q2,Galantine
+20008391,Ciqual (France),,Pâté en croûte,酥皮肉酱,Q2,croûte
+20008395,Ciqual (France),,Jambon en croûte,酥皮火腿,Q2,croûte
+20008400,Ciqual (France),,Fromage de tête,猪头肉冻,Q2,fromage de tête为肉冻，非奶酪
+20008406,Ciqual (France),,"Salade de museau de porc, avec sauce, préemballée",猪嘴肉沙拉，配酱汁，预包装食品,Q2,museau
+20008407,Ciqual (France),,"Salade de cervelas, avec sauce, préemballée",塞尔维拉香肠沙拉，配酱汁，预包装食品,Q2,cervelas
+20008429,Ciqual (France),,Jambon persillé en gelée,欧芹火腿冻,Q2,persillé、gelée
+20008450,Ciqual (France),,Museau de boeuf,牛嘴肉,Q2,museau
+20008500,Ciqual (France),,Andouille,昂杜耶香肠,Q2,Andouille
+20008504,Ciqual (France),,"Andouille, réchauffée à la poêle",昂杜耶香肠，煎制加热,Q2,Andouille
+20008550,Ciqual (France),,"Andouillette, à cuire",小昂杜耶香肠，待烹制,Q2,Andouillette
+20008551,Ciqual (France),,"Andouillette, grillée/poêlée",小昂杜耶香肠，烤制/煎制,Q2,Andouillette
+20008552,Ciqual (France),,"Andouillette de Troyes, à cuire",特鲁瓦小昂杜耶香肠，待烹制,Q2,Andouillette、Troyes
+20008601,Ciqual (France),,"Tripes à la mode de Caen (estomac et pied de boeuf,
+carottes…), préemballées",卡昂式牛肚（牛胃和牛脚、胡萝卜…），预包装食品,Q2,Tripes、Caen
+20008612,Ciqual (France),,"Tripes à la tomate ou à la provençale, préemballées",番茄牛肚或普罗旺斯式牛肚，预包装食品,Q2,Tripes、provençale
+20008742,Ciqual (France),,"Boudin antillais, à cuire",安的列斯血肠，待烹制,Q2,Boudin、antillais
+20008803,Ciqual (France),,"Boudin blanc truffé, à cuire",松露白肉肠，待烹制,Q2,Boudin、truffé
+20008903,Ciqual (France),,"Quenelle de veau en sauce, appertisée",小牛肉丸，带酱汁，罐藏,Q2,Quenelle
+20008910,Ciqual (France),,"Quenelle de volaille, à cuire",禽肉丸，待烹制,Q2,Quenelle
+20008912,Ciqual (France),,"Quenelle de volaille en sauce, appertisée",禽肉丸，带酱汁，罐藏,Q2,Quenelle
+20008932,Ciqual (France),,"Quenelle de poisson en sauce, appertisée",鱼肉丸，带酱汁，罐藏,Q2,Quenelle
+20008933,Ciqual (France),,"Quenelle de poisson, à cuire",鱼肉丸，待烹制,Q2,Quenelle
+20008937,Ciqual (France),,"Quenelle nature, à cuire",原味肉丸，待烹制,Q2,Quenelle
+20009001,Ciqual (France),,"Épeautre, cru",斯佩耳特小麦，生的,Q2,Épeautre
+20009003,Ciqual (France),,"Blé de Khorasan, cru",科拉桑小麦，生的,Q2,Khorasan
+20009101,Ciqual (France),,"Riz blanc étuvé, cru",蒸谷白米，生的,Q2,étuvé
+20009105,Ciqual (France),,"Riz blanc étuvé, cuit, sans sel ajouté",蒸谷白米，熟制，无添加盐,Q2,étuvé
+20009321,Ciqual (France),,"Orge perlée, crue",珍珠大麦，生的,Q2,Orge perlée
+20009322,Ciqual (France),,"Orge perlée, bouilli/cuite à l'eau, sans sel ajouté",珍珠大麦，煮制/熟制（水煮），无添加盐,Q2,Orge perlée
+20009345,Ciqual (France),,"Amarante, crue",苋米，生的,Q2,Amarante
+20009480,Ciqual (France),,Farine d'épeautre (grand épeautre),斯佩耳特小麦面粉（大斯佩耳特麦）,Q2,épeautre
+20009614,Ciqual (France),,"Polenta ou semoule de maïs, précuite, à cuire",玉米糊或玉米粗粒粉，预煮，待烹制,Q2,Polenta、semoule；polenta无锁定词条
+20009615,Ciqual (France),,"Polenta ou semoule de maïs, cuite, sans sel ajouté",玉米糊或玉米粗粒粉，熟制，无添加盐,Q2,Polenta、semoule
+20009681,Ciqual (France),,"Graine de couscous (semoule de blé dur précuite), à
+cuire",库斯库斯籽（预煮硬粒小麦粗粒粉），待烹制,Q2,couscous、semoule、blé dur
+20009683,Ciqual (France),,"Semoule ou graine de couscous, cuite, sans sel ajouté",粗粒粉或库斯库斯籽，熟制，无添加盐,Q2,couscous、semoule
+20009685,Ciqual (France),,"Semoule ou graine de couscous complète, cuite, sans
+sel ajouté",全麦粗粒粉或全麦库斯库斯籽，熟制，无添加盐,Q2,couscous、semoule
+20009686,Ciqual (France),,"Semoule ou graine de couscous semi-complète, cuite,
+sans sel ajouté",半全麦粗粒粉或半全麦库斯库斯籽，熟制，无添加盐,Q2,couscous、semoule
+20009690,Ciqual (France),,"Boulgour de blé, cru",小麦碎粒（布格麦），生的,Q2,Boulgour
+20009691,Ciqual (France),,"Boulgour de blé, cuit, sans sel ajouté",小麦碎粒（布格麦），熟制，无添加盐,Q2,Boulgour
+20009876,Ciqual (France),,"Pâtes sèches, sans gluten (à base de lentilles corail),
+cuites, sans sel ajouté",干意面，无麸质（以红扁豆为基料），熟制，无添加盐,Q2,gluten、lentilles corail
+20010000,Ciqual (France),,"Bigorneau, cuit",滨螺，熟制,Q2,Bigorneau（海螺类，无通用中文名）
+20010001,Ciqual (France),,"Calmar ou calamar ou encornet, cru",鱿鱼，生的,Q2,calamar、encornet与calmar同义，已合并
+20010002,Ciqual (France),,"Calmar ou calamar ou encornet, à la romaine
+(beignet), préemballé",鱿鱼，罗马式（炸制），预包装食品,Q2,calamar、encornet；à la romaine
+20010012,Ciqual (France),,"Langoustine, panée, frite",海螯虾，裹面包屑，油炸,Q2,Langoustine（海螯虾，无通用中文名）
+20010015,Ciqual (France),,"Langouste, crue",岩龙虾，生的,Q2,Langouste（岩龙虾）
+20010017,Ciqual (France),,"Clam, praire ou palourde, cru",蛤、帘蛤或蛤蜊，生的,Q2,praire、palourde
+20010019,Ciqual (France),,"Bulot ou buccin, cru",峨螺或蛾螺，生的,Q2,Bulot、buccin
+20010020,Ciqual (France),,"Bulot ou buccin, cuit",峨螺或蛾螺，熟制,Q2,Bulot、buccin
+20010022,Ciqual (France),,"Langouste, bouillie/cuite à l'eau",岩龙虾，煮制/熟制（水煮）,Q2,Langouste
+20010024,Ciqual (France),,"Langoustine, crue",海螯虾，生的,Q2,Langoustine
+20010025,Ciqual (France),,"Crabe ou tourteau, bouilli/cuit à l'eau",蟹或面包蟹，煮制/熟制（水煮）,Q2,tourteau（面包蟹）
+20010027,Ciqual (France),,"Clam, praire ou palourde, bouilli/cuit à l'eau",蛤、帘蛤或蛤蜊，煮制/熟制（水煮）,Q2,praire、palourde
+20010033,Ciqual (France),,"Crevette bouquet, sauvage, cuite",野生长臂虾，熟制,Q2,bouquet（长臂虾，Palaemon serratus）
+20010034,Ciqual (France),,"Coque, cuite",鸟蛤，熟制,Q2,Coque（鸟蛤）
+20010037,Ciqual (France),,"Calmar ou calamar ou encornet, bouilli/cuit à l'eau",鱿鱼，煮制/熟制（水煮）,Q2,calamar、encornet
+20010041,Ciqual (France),,"Ormeau, cru",鲍鱼，生的,Q2,Ormeau（鲍鱼）
+20010044,Ciqual (France),,"Langoustine, bouillie/cuite à l'eau",海螯虾，煮制/熟制（水煮）,Q2,Langoustine
+20010048,Ciqual (France),,"Pecten d'Amérique ou peigne du Canada, noix, crue",美洲海扇贝或加拿大扇贝，贝柱，生的,Q2,Pecten、peigne
+20010049,Ciqual (France),,"Pétoncle ou peigne du Pérou, noix, crue",秘鲁扇贝，贝柱，生的,Q2,Pétoncle、peigne
+20010064,Ciqual (France),,"Crevette tropicale (rose), cuite (Penaeus brasiliensis)",热带虾（粉红），熟制（Penaeus brasiliensis）,Q2,Penaeus brasiliensis（拉丁学名保留）
+20010074,Ciqual (France),,"Bigorneau, cru",滨螺，生的,Q2,Bigorneau
+20010081,Ciqual (France),,"Moules à la sauce catalane ou escabèche (tomate),
+appertisée, égouttée",贻贝，加泰罗尼亚酱或腌渍（番茄），罐藏的，沥干的,Q2,escabèche（腌渍）
+20010082,Ciqual (France),,"Moules marinières (oignons et vin blanc),
+préemballées",水手式贻贝（洋葱和白葡萄酒），预包装食品,Q2,marinières（水手式）
+20010084,Ciqual (France),,"Calmar ou calamar ou encornet, frit ou poêlé avec
+matière grasse",鱿鱼，炸制或煎制（加脂肪）,Q2,calamar、encornet
+20010999,Ciqual (France),,"Cerfeuil, séché",细叶芹，干燥的,Q2,Cerfeuil（细叶芹）
+20011002,Ciqual (France),,"Cerfeuil, frais",细叶芹，新鲜的,Q2,Cerfeuil
+20011003,Ciqual (France),,"Ciboule ou ciboulette, fraîche",葱或北葱，新鲜的,Q2,Ciboule、ciboulette
+20011004,Ciqual (France),,"Cornichon, au vinaigre",酸黄瓜，醋渍,Q2,Cornichon（酸黄瓜）
+20011016,Ciqual (France),,"Raifort, frais",辣根，新鲜的,Q2,Raifort（辣根）
+20011021,Ciqual (France),,Moutarde à l'ancienne,古法芥末（粗粒）,Q2,à l'ancienne
+20011040,Ciqual (France),,"Câpres, au vinaigre",刺山柑，醋渍,Q2,Câpres（刺山柑）
+20011043,Ciqual (France),,"Tapenade, préemballée",塔帕纳德橄榄酱，预包装食品,Q2,Tapenade（橄榄酱）
+20011051,Ciqual (France),,"Sauce tartare, préemballée",塔塔酱，预包装食品,Q2,tartare
+20011056,Ciqual (France),,"Quatre épices, poudre",四香粉,Q2,Quatre épices
+20011062,Ciqual (France),,"Sarriette, séchée",夏香薄荷，干燥的,Q2,Sarriette（风轮菜属香草）
+20011064,Ciqual (France),,"Carvi, graine",葛缕子籽,Q2,Carvi
+20011077,Ciqual (France),,"Fenugrec, graine",葫芦巴籽,Q2,Fenugrec
+20011086,Ciqual (France),,"Spiruline (Spirulina sp.), séchée ou déshydratée",螺旋藻（Spirulina sp.），干燥或脱水的,Q2,Spirulina sp.拉丁学名保留
+20011095,Ciqual (France),,"Ciboulette, séchée",北葱，干燥的,Q2,Ciboulette（北葱/虾夷葱）
+20011097,Ciqual (France),,"Cornichon, aigre-doux",酸黄瓜，酸甜,Q2,Cornichon
+20011101,Ciqual (France),,"Sauce béchamel, préemballée",白汁酱，预包装食品,Q2,béchamel（白汁/贝夏梅尔酱）
+20011102,Ciqual (France),,"Sauce béarnaise, préemballée",班尼士酱，预包装食品,Q2,béarnaise
+20011105,Ciqual (France),,"Sauce hollandaise, préemballée",荷兰酱，预包装食品,Q2,hollandaise
+20011111,Ciqual (France),,"Sauce armoricaine, préemballée",阿尔莫里卡酱，预包装食品,Q2,armoricaine（布列塔尼风味酱）
+20011112,Ciqual (France),,"Harissa (sauce au piment), préemballée",哈里萨酱（辣椒酱），预包装食品,Q2,Harissa（北非辣酱）
+20011114,Ciqual (France),,"Sauce tomate à la viande ou sauce bolognaise,
+préemballée",番茄肉酱或博洛尼亚酱，预包装食品,Q2,bolognaise
+20011120,Ciqual (France),,"Sauce bourguignonne, préemballée",勃艮第酱，预包装食品,Q2,bourguignonne
+20011121,Ciqual (France),,"Sauce madère, préemballée",马德拉酱，预包装食品,Q2,madère
+20011128,Ciqual (France),,"Sauce carbonara, préemballée",卡邦尼酱，预包装食品,Q2,carbonara
+20011129,Ciqual (France),,"Sauce chasseur, préemballée",猎人酱，预包装食品,Q2,chasseur
+20011140,Ciqual (France),,"Sauce au beurre blanc, préemballée",白黄油酱，预包装食品,Q2,beurre blanc
+20011143,Ciqual (France),,"Sauce béchamel au beurre, faite maison",黄油白汁酱，自制,Q2,béchamel
+20011167,Ciqual (France),,"Sauce américaine, préemballée",美式酱，预包装食品,Q2,américaine
+20011168,Ciqual (France),,"Sauce aïoli, préemballée",蒜香蛋黄酱，预包装食品,Q2,aïoli
+20011170,Ciqual (France),,"Sauce basquaise ou sauce aux poivrons, préemballée",巴斯克酱或甜椒酱，预包装食品,Q2,basquaise
+20011172,Ciqual (France),,"Court-bouillon pour poissons, déshydraté",煮鱼香料汤料，脱水的,Q2,court-bouillon
+20011175,Ciqual (France),,"Gelée au madère, déshydratée",马德拉酒冻，脱水的,Q2,madère
+20011176,Ciqual (France),,Gelée au madère,马德拉酒冻,Q2,madère
+20011179,Ciqual (France),,"Sauce pesto, préemballée",青酱，预包装食品,Q2,pesto（罗勒青酱）
+20011191,Ciqual (France),,"Sauce au roquefort, préemballée",罗克福奶酪酱，预包装食品,Q2,Roquefort（罗克福蓝纹奶酪）
+20011194,Ciqual (France),,"Sauce nuoc mâm ou sauce au poisson, préemballée",鱼露，预包装食品,Q2,nuoc mâm
+20011199,Ciqual (France),,"Sauce grand veneur, préemballée",大猎人酱，预包装食品,Q2,grand veneur
+20011202,Ciqual (France),,"Sauce indienne type tandoori ou tikka masala,
+préemballée",印度酱，唐杜里式或提卡马萨拉式，预包装食品,Q2,tandoori、tikka masala
+20011205,Ciqual (France),,"Sauce rouille, préemballée",鲁耶酱（蒜香辣酱），预包装食品,Q2,rouille（普罗旺斯蒜香辣酱）
+20011210,Ciqual (France),,"Sauce pesto rosso, préemballée",红青酱，预包装食品,Q2,pesto rosso（红香蒜酱）
+20011215,Ciqual (France),,Caviar de tomates,番茄鱼子酱,Q2,Caviar de tomates（番茄鱼子，非真鱼子）
+20011217,Ciqual (France),,"Sauce pour nems à base de nuoc-mam dilué,
+préemballée",春卷蘸酱，以稀释鱼露为基料，预包装食品,Q2,nems、nuoc-mam
+20011219,Ciqual (France),,"Sauce végétale type bolognaise, aux protéines de
+soja, préemballée",植物酱，博洛尼亚式，含大豆蛋白，预包装食品,Q2,bolognaise
+20011222,Ciqual (France),,"Ktipiti, tartinade de fromage frais aux poivrons rouges,
+préemballé",Ktipiti，红甜椒新鲜奶酪涂抹酱，预包装食品,Q2,Ktipiti（希腊特色菜，无通用中文名，保留原文）
+20011243,Ciqual (France),,"Sauce andalouse, préemballée",安达卢西亚酱，预包装食品,Q2,andalouse
+20011246,Ciqual (France),,"Sauce samouraï, préemballée",武士酱，预包装食品,Q2,samouraï
+20011302,Ciqual (France),,"Sauce à l'oseille, préemballée",酸模酱，预包装食品,Q2,oseille（酸模）
+20011303,Ciqual (France),,"Fumet de poisson, prêt à consommer, préemballé",鱼高汤，即食，预包装食品,Q2,fumet de poisson
+20012001,Ciqual (France),,"Camembert, sans précision sur le type de lait
+(pasteurisé ou cru)",卡芒贝尔奶酪，乳类型未具体说明（巴氏杀菌或生乳）,Q2,Camembert；pasteurisé、cru
+20012006,Ciqual (France),,Camembert au lait cru ou thermisé,卡芒贝尔奶酪，生乳或热化乳制,Q2,Camembert、thermisé
+20012007,Ciqual (France),,Camembert au lait pasteurisé,卡芒贝尔奶酪，巴氏杀菌乳制,Q2,Camembert
+20012010,Ciqual (France),,Coulommiers,库洛米耶奶酪,Q2,Coulommiers（法国奶酪，无通用中文名）
+20012025,Ciqual (France),,Carré de l'Est,东部方奶酪,Q2,Carré de l'Est（法国奶酪）
+20012028,Ciqual (France),,Chaource,绍尔斯奶酪,Q2,Chaource（法国奶酪）
+20012029,Ciqual (France),,"Maroilles, laitier",马鲁瓦耶奶酪，乳品厂制,Q2,Maroilles、laitier
+20012030,Ciqual (France),,"Maroilles, fermier",马鲁瓦耶奶酪，农场制,Q2,Maroilles、fermier
+20012031,Ciqual (France),,Neufchâtel,纳沙泰尔奶酪,Q2,Neufchâtel（法国奶酪）
+20012036,Ciqual (France),,"Maroilles, sans précision",马鲁瓦耶奶酪，未具体说明,Q2,Maroilles
+20012037,Ciqual (France),,Livarot,利瓦罗奶酪,Q2,Livarot（法国奶酪）
+20012038,Ciqual (France),,Époisses,埃普瓦斯奶酪,Q2,Époisses（法国奶酪）
+20012039,Ciqual (France),,Munster,芒斯特奶酪,Q2,Munster（法国奶酪）
+20012040,Ciqual (France),,Langres,朗格勒奶酪,Q2,Langres（法国奶酪）
+20012042,Ciqual (France),,Pont l'Évêque,蓬莱韦克奶酪,Q2,Pont l'Évêque（法国奶酪）
+20012045,Ciqual (France),,Reblochon,雷布洛雄奶酪,Q2,Reblochon（法国奶酪）
+20012049,Ciqual (France),,Saint-Marcellin,圣马塞兰奶酪,Q2,Saint-Marcellin（法国奶酪）
+20012051,Ciqual (France),,"Mont d'or ou vacherin du Haut-Doubs (produit en
+France) ou vacherin-Mont d'Or (produit en Suisse)",蒙多尔奶酪或上杜省瓦什兰奶酪（法国产）或瓦什兰-蒙多尔奶酪（瑞士产）,Q2,Mont d'or、vacherin du Haut-Doubs、vacherin-Mont d'Or
+20012052,Ciqual (France),,Saint-Félicien,圣费利西安奶酪,Q2,Saint-Félicien（法国奶酪）
+20012053,Ciqual (France),,Fromage pour tartiflette (pâte molle et croûte mixte),塔蒂弗莱特用奶酪（软质混合皮）,Q2,tartiflette（法式焗菜）
+20012059,Ciqual (France),,"Brocciu ou brucciu corse, fromage à base de
+lactosérum de brebis et/ou de chèvre non affiné",科西嘉布罗丘奶酪，以绵羊和/或山羊乳清为基料的未熟成奶酪,Q2,Brocciu、brucciu、lactosérum；non affiné未熟成
+20012064,Ciqual (France),,Boulette d'Avesne,阿韦讷奶酪球,Q2,Boulette d'Avesne（法国奶酪）
+20012071,Ciqual (France),,Brousse (fromage de brebis frais au lactosérum),布鲁斯奶酪（绵羊乳清制新鲜奶酪）,Q2,Brousse、lactosérum
+20012072,Ciqual (France),,Burrata,布拉塔奶酪,Q2,Burrata（意大利奶酪）
+20012099,Ciqual (France),,Emmental de Savoie ou emmenthal de Savoie,萨瓦艾曼塔奶酪,Q2,Emmental、emmenthal（同义变体，已合并）
+20012105,Ciqual (France),,Beaufort,博福尔奶酪,Q2,Beaufort（法国奶酪）
+20012109,Ciqual (France),,Cantal jeune,康塔尔奶酪，年轻,Q2,Cantal、jeune
+20012110,Ciqual (France),,Comté,孔泰奶酪,Q2,Comté（法国奶酪）
+20012112,Ciqual (France),,Abondance,阿邦当斯奶酪,Q2,Abondance（法国奶酪）
+20012113,Ciqual (France),,Gruyère IGP France,格鲁耶尔奶酪，法国IGP,Q2,Gruyère、IGP（地理标志保护）
+20012114,Ciqual (France),,"Gruyère, sans précision (origine France ou Suisse)",格鲁耶尔奶酪，未具体说明（法国或瑞士产）,Q2,Gruyère
+20012115,Ciqual (France),,Emmental ou emmenthal,艾曼塔奶酪,Q2,Emmental、emmenthal（同义变体，已合并）
+20012116,Ciqual (France),,"Fromage à pâte pressée cuite type emmental ou
+emmenthal, allégé en matière grasse",奶酪，压榨熟制艾曼塔型，减脂,Q2,emmenthal
+20012118,Ciqual (France),,"Emmental ou emmenthal, râpé",艾曼塔奶酪，磨碎,Q2,Emmental、emmenthal
+20012119,Ciqual (France),,Ossau-Iraty (fromage de brebis),奥索-伊拉蒂奶酪（绵羊奶酪）,Q2,Ossau-Iraty（法国奶酪）
+20012121,Ciqual (France),,Fontina,丰蒂娜奶酪,Q2,Fontina（意大利奶酪）
+20012122,Ciqual (France),,Pecorino (fromage de brebis),佩科里诺奶酪（绵羊奶酪）,Q2,Pecorino（意大利奶酪）
+20012123,Ciqual (France),,Grana Padano,格拉纳帕达诺奶酪,Q2,Grana Padano（意大利奶酪）
+20012311,Ciqual (France),,Crème de camembert,卡芒贝尔奶油奶酪（可涂抹）,Q2,Camembert
+20012325,Ciqual (France),,Cancoillotte (spécialité fromagère fondue),康科约特奶酪（再制奶酪特色食品）,Q2,Cancoillotte（法国奶酪）
+20012356,Ciqual (France),,"Snack pour enfants à base de fromage fondu et de
+gressins",儿童零食，以再制奶酪和面包棒为基料,Q2,gressins（面包棒）
+20012519,Ciqual (France),,Fourme de Montbrison,蒙布里松福尔姆奶酪,Q2,Fourme de Montbrison（法国蓝纹奶酪）
+20012522,Ciqual (France),,Fourme d'Ambert,昂贝尔福尔姆奶酪,Q2,Fourme d'Ambert（法国蓝纹奶酪）
+20012523,Ciqual (France),,Fromage bleu des Causses,科斯蓝纹奶酪,Q2,bleu des Causses
+20012526,Ciqual (France),,"Bleu de Gex ou fromage bleu du Haut-Jura ou bleu de
+Septmoncel",热克斯蓝纹奶酪或上汝拉蓝纹奶酪或塞普蒙塞尔蓝纹奶酪,Q2,Bleu de Gex、Haut-Jura、Septmoncel
+20012705,Ciqual (France),,"Fromage à pâte pressée non cuite type maasdam,
+allégé en matière grasse",奶酪，压榨未熟制马斯丹型，减脂,Q2,maasdam（荷兰奶酪）
+20012716,Ciqual (France),,Provolone,普罗沃洛内奶酪,Q2,Provolone（意大利奶酪）
+20012722,Ciqual (France),,Cantal entre-deux,康塔尔奶酪，中等熟成,Q2,Cantal、entre-deux
+20012724,Ciqual (France),,Cantal,康塔尔奶酪,Q2,Cantal（法国奶酪）
+20012725,Ciqual (France),,Salers,萨莱奶酪,Q2,Salers（法国奶酪）
+20012729,Ciqual (France),,Edam,艾达姆奶酪,Q2,Edam（荷兰奶酪）
+20012735,Ciqual (France),,Mimolette jeune (moins de 6 mois d'affinage),米莫莱特奶酪，年轻（熟成少于6个月）,Q2,Mimolette、affinage熟成
+20012737,Ciqual (France),,Mimolette demi-vieille (6 mois d'affinage minimum),米莫莱特奶酪，半陈（熟成至少6个月）,Q2,Mimolette、affinage
+20012738,Ciqual (France),,Mimolette vieille (12 mois d'affinage minimum),米莫莱特奶酪，陈年（熟成至少12个月）,Q2,Mimolette、affinage
+20012740,Ciqual (France),,"Mimolette, sans précision",米莫莱特奶酪，未具体说明,Q2,Mimolette
+20012741,Ciqual (France),,"Fromage à pâte pressée non cuite type maasdam,
+non allégé en matière grasse",奶酪，压榨未熟制马斯丹型，未减脂,Q2,maasdam
+20012742,Ciqual (France),,Mimolette extra-vieille (18 mois d'affinage minimum),米莫莱特奶酪，特陈（熟成至少18个月）,Q2,Mimolette、affinage
+20012743,Ciqual (France),,Morbier,莫尔比耶奶酪,Q2,Morbier（法国奶酪）
+20012747,Ciqual (France),,"Fromage de brebis à pâte pressée non cuite des
+Pyrénées, type tomme ou tome",比利牛斯绵羊奶酪，压榨未熟制，通姆式,Q2,tomme、tome（同义变体，已合并）
+20012748,Ciqual (France),,"Saint-Nectaire, laitier",圣内克泰尔奶酪，乳品厂制,Q2,Saint-Nectaire、laitier
+20012749,Ciqual (France),,Raclette (fromage),拉克莱特奶酪,Q2,Raclette
+20012751,Ciqual (France),,"Saint-Nectaire, fermier",圣内克泰尔奶酪，农场制,Q2,Saint-Nectaire、fermier
+20012752,Ciqual (France),,"Saint-Nectaire, sans précision",圣内克泰尔奶酪，未具体说明,Q2,Saint-Nectaire
+20012755,Ciqual (France),,"Saint-Paulin (fromage à pâte pressée non cuite
+demi-ferme)",圣保罗奶酪（压榨未熟制半硬质奶酪）,Q2,Saint-Paulin、demi-ferme半硬质
+20012758,Ciqual (France),,Tomme ou tome de vache,牛奶通姆奶酪,Q2,Tomme、tome（同义变体，已合并）
+20012760,Ciqual (France),,"Tomme ou tome, allégée en matière grasse",通姆奶酪，减脂,Q2,Tomme、tome
+20012761,Ciqual (France),,Asiago,阿夏戈奶酪,Q2,Asiago（意大利奶酪）
+20012763,Ciqual (France),,Tome des Bauges,博日山通姆奶酪,Q2,Tome des Bauges（法国奶酪）
+20012764,Ciqual (France),,Tête de moine,僧侣头奶酪,Q2,Tête de moine（瑞士奶酪）
+20012765,Ciqual (France),,Raclette (fromage) fumée,拉克莱特奶酪，烟熏,Q2,Raclette
+20012766,Ciqual (France),,"Raclette (fromage), au poivre",拉克莱特奶酪，加胡椒,Q2,Raclette
+20012771,Ciqual (France),,Tomme ou tome de Savoie,萨瓦通姆奶酪,Q2,Tomme、tome
+20012773,Ciqual (France),,Tomme ou tome des Pyrénées,比利牛斯通姆奶酪,Q2,Tomme、tome
+20012776,Ciqual (France),,Raclette de Savoie (fromage),萨瓦拉克莱特奶酪,Q2,Raclette de Savoie
+20012807,Ciqual (France),,Sainte-Maure de Touraine (fromage de chèvre),图赖讷圣莫尔奶酪（山羊奶酪）,Q2,Sainte-Maure de Touraine（法国奶酪）
+20012820,Ciqual (France),,"Fromage de chèvre à pâte molle et croûte fleurie (type
+camembert, cabécou)",奶酪，软质花皮（卡芒贝尔型、卡贝库型），山羊奶制,Q2,cabécou（山羊奶酪）
+20012830,Ciqual (France),,Chabichou (fromage de chèvre),沙比舒奶酪（山羊奶酪）,Q2,Chabichou（法国奶酪）
+20012831,Ciqual (France),,Pélardon (fromage de chèvre),佩拉尔东奶酪（山羊奶酪）,Q2,Pélardon（法国奶酪）
+20012833,Ciqual (France),,"Crottin de chèvre, sans précision sur le type de lait -
+pasteurisé ou cru -",羊粪形山羊奶酪，乳类型未具体说明—巴氏杀菌或生乳—,Q2,crottin；pasteurisé、cru
+20012834,Ciqual (France),,Crottin de Chavignol (fromage de chèvre),沙维尼奥羊粪形奶酪（山羊奶酪）,Q2,Crottin de Chavignol（法国奶酪）
+20012836,Ciqual (France),,Picodon (fromage de chèvre),皮科东奶酪（山羊奶酪）,Q2,Picodon（法国奶酪）
+20012839,Ciqual (France),,Pouligny Saint-Pierre (fromage de chèvre),普利尼圣皮埃尔奶酪（山羊奶酪）,Q2,Pouligny Saint-Pierre（法国奶酪）
+20012842,Ciqual (France),,Sainte-Maure (fromage de chèvre),圣莫尔奶酪（山羊奶酪）,Q2,Sainte-Maure（法国奶酪）
+20012845,Ciqual (France),,Selles-sur-Cher (fromage de chèvre),谢尔河畔塞勒奶酪（山羊奶酪）,Q2,Selles-sur-Cher（法国奶酪）
+20012846,Ciqual (France),,Chevrot (fromage de chèvre),绍夫罗奶酪（山羊奶酪）,Q2,Chevrot（法国奶酪）
+20012847,Ciqual (France),,Rocamadour (fromage de chèvre),罗卡马杜尔奶酪（山羊奶酪）,Q2,Rocamadour（法国奶酪）
+20012848,Ciqual (France),,Valençay (fromage de chèvre),瓦朗塞奶酪（山羊奶酪）,Q2,Valençay（法国奶酪）
+20012850,Ciqual (France),,"Fromage de chèvre à pâte pressée non cuite, type
+tomme ou tome ou gouda de chèvre",山羊奶酪，压榨未熟制，通姆式或山羊高达式,Q2,tomme、tome、gouda
+20013010,Ciqual (France),,"Coing, cru",榅桲，生的,Q2,Coing（榅桲）
+20013020,Ciqual (France),,"Groseille à maquereau, crue",鹅莓，生的,Q2,groseille à maquereau（醋栗的一种）
+20013027,Ciqual (France),,"Prune mirabelle, sans noyau, crue",米拉贝尔李，去核，生的,Q2,mirabelle（李子品种）
+20013041,Ciqual (France),,"Prune Reine-Claude, sans noyau, crue",青梅李（雷内克洛德李），去核，生的,Q2,Reine-Claude（李子品种）
+20013044,Ciqual (France),,"Raisin blanc, à gros grain (type Italia ou Dattier), cru",白葡萄，大粒（意大利型或达蒂埃型），生的,Q2,Italia、Dattier（葡萄品种；Dattier 即达蒂埃）
+20013054,Ciqual (France),,"Carambole, chair et peau, crue",杨桃，果肉和皮，生的,Q2,Carambole（杨桃）
+20013055,Ciqual (France),,"Cerise acérola, chair et peau, sans noyau, crue",西印度樱桃，果肉和皮，去核，生的,Q2,acérola
+20013056,Ciqual (France),,"Anone ou chérimole, chair sans peau, crue",番荔枝或秘鲁番荔枝，果肉去皮，生的,Q2,Anone、chérimole（秘鲁番荔枝）
+20013061,Ciqual (France),,"Feijoa, chair sans peau, crue",费约果，果肉去皮，生的,Q2,Feijoa（费约果）
+20013101,Ciqual (France),,"Raisin Chasselas, cru",莎斯拉葡萄，生的,Q2,Chasselas（葡萄品种）
+20013110,Ciqual (France),,"Griotte, crue",酸樱桃，生的,Q2,Griotte（酸樱桃）
+20013121,Ciqual (France),,"Pomme Granny Smith, chair sans peau, crue",澳洲青苹（Granny Smith），果肉去皮，生的,Q2,Granny Smith（苹果品种，无通用中文名）
+20013122,Ciqual (France),,"Pomme Granny Smith, chair et peau, crue",澳洲青苹（Granny Smith），果肉和皮，生的,Q2,Granny Smith
+20013126,Ciqual (France),,"Sureau, baie, crue",接骨木，浆果，生的,Q2,sureau（接骨木）
+20013128,Ciqual (France),,"Chayote ou christophine ou chouchou, crue",佛手瓜，生的,Q2,Chayote、christophine、chouchou（同物异名，已合并）
+20013148,Ciqual (France),,"Nectarine ou brugnon, jaune, chair et peau, sans
+noyau, crue",油桃或黄肉桃，黄色，果肉和皮，去核，生的,Q2,brugnon（黄肉桃/油桃类）
+20013149,Ciqual (France),,"Nectarine ou brugnon, blanche, chair et peau, sans
+noyau, crue",油桃或黄肉桃，白肉，果肉和皮，去核，生的,Q2,brugnon（黄肉桃）
+20013150,Ciqual (France),,"Mûre (de ronce), surgelée, crue",黑莓（悬钩子），冷冻的，生的,Q2,mûre de ronce黑莓
+20013177,Ciqual (France),,"Chayote ou christophine ou chouchou, bouillie/cuite à
+l'eau",佛手瓜，煮制/熟制（水煮）,Q2,Chayote、christophine、chouchou同物异名，已合并
+20013179,Ciqual (France),,"Pomelo (dit Pamplemousse) jaune, chair sans peau,
+sans pépins, cru",西柚（又称柚子），黄色，果肉去皮，无籽，生的,Q2,Pamplemousse葡萄柚
+20013180,Ciqual (France),,"Pomelo (dit Pamplemousse) rose, chair sans peau,
+sans pépins, cru",西柚（又称柚子），粉色，果肉去皮，无籽，生的,Q2,Pamplemousse葡萄柚
+20013188,Ciqual (France),,"Poire Conférence, chair sans peau, crue",梨（Conférence品种），果肉去皮，生的,Q2,Conférence（梨品种，无通用中文名）
+20013189,Ciqual (France),,"Poire Williams, chair sans peau, crue",威廉姆斯梨，果肉去皮，生的,Q2,Williams（梨品种，威廉姆斯梨/巴梨）
+20013190,Ciqual (France),,"Pomme Chantecler, chair sans peau, crue",苹果（Chantecler品种），果肉去皮，生的,Q2,Chantecler（苹果品种，无通用中文名）
+20013192,Ciqual (France),,"Pomme Pink lady, chair sans peau, crue",苹果（Pink Lady品种），果肉去皮，生的,Q2,Pink Lady（粉红女士苹果，品种名保留）
+20013200,Ciqual (France),,"Mangue José, chair sans peau, sans noyau, crue,
+prélevée à La Réunion (Mangifera indica L.)",芒果（José品种），果肉去皮，去核，生的，采自留尼汪（Mangifera indica L.）,Q2,José（芒果品种）；Mangifera indica L.为学名
+20013201,Ciqual (France),,"Ananas Victoria ou Queen Victoria, chair sans peau,
+crue, prélevé à La Réunion",菠萝（Victoria或Queen Victoria品种），果肉去皮，生的，采自留尼汪,Q2,Victoria、Queen Victoria（菠萝品种，无通用中文名）
+20013202,Ciqual (France),,"Papaye Colombo (fruit mûr), chair sans peau, sans
+pépins, crue, prélevée à La Réunion (Carica papaya
+L.)",木瓜（Colombo品种，成熟果实），果肉去皮，无籽，生的，采自留尼汪（Carica papaya L.）,Q2,Colombo（木瓜品种）；Carica papaya L.为学名
+20013399,Ciqual (France),,"Nectarine ou brugnon, chair et peau, sans noyau, crue
+(aliment moyen)",油桃或黄肉桃，果肉和皮，去核，生的（平均值）,Q2,brugnon（黄肉桃）
+20013400,Ciqual (France),,"Abricot pays, chair et peau, sans noyau, au sirop,
+appertisé, non égoutté, prélevé à la Martinique",本地杏，果肉和皮，去核，糖浆浸，罐藏的，未沥干，采自马提尼克,Q2,Abricot pays（马提尼克本地杏）
+20013401,Ciqual (France),,"Abricot pays, chair et peau, sans noyau, cru, prélevé à
+la Martinique",本地杏，果肉和皮，去核，生的，采自马提尼克,Q2,Abricot pays（马提尼克本地杏）
+20013406,Ciqual (France),,"Chips d'abricot pays, prélevé à la Martinique",本地杏脆片，采自马提尼克,Q2,Abricot pays（马提尼克本地杏）
+20013410,Ciqual (France),,"Jus de citron punch (variété petit calibre), pur jus,
+prélevé à la Martinique",柠檬汁（Punch小果品种），纯果汁，采自马提尼克,Q2,citron punch（小果柠檬品种）
+20013412,Ciqual (France),,"Jus de corossol, prélevé à la Martinique",刺果番荔枝汁，采自马提尼克,Q2,corossol（刺果番荔枝）
+20013418,Ciqual (France),,"Jus de mandarine macaque, pur jus filtré, prélevée à
+la Martinique",猕猴橘汁，纯果汁，过滤，采自马提尼克,Q2,mandarine macaque（当地橘品种）
+20013419,Ciqual (France),,"Jus de moubin, pur jus, prélevé à la Martinique",黄酸枣（moubin）汁，纯果汁，采自马提尼克,Q2,moubin＝Spondias mombin（黄酸枣）
+20013421,Ciqual (France),,"Jus de prune de cythère verte ""géante"" (variété
+locale), fruit mûr, pur jus filtré, prélevée à la Martinique","绿色西印度李汁（""巨型""当地品种），成熟果实，纯果汁，过滤，采自马提尼克",Q2,prune de cythère（西印度李）；源文件含转义引号
+20013422,Ciqual (France),,"Jus de prune de cythère verte ""géante"" (variété
+locale), fruit vert, pur jus filtré, prélevée à la Martinique","绿色西印度李汁（""巨型""当地品种），青果，纯果汁，过滤，采自马提尼克",Q2,prune de cythère（西印度李）；源文件含转义引号
+20013423,Ciqual (France),,"Jus de prune de cythère verte ""naine"" (variété
+hybride), fruit mûr, pur jus filtré, prélevée à la
+Martinique","绿色西印度李汁（""矮生""杂交品种），成熟果实，纯果汁，过滤，采自马提尼克",Q2,prune de cythère（西印度李）；源文件含转义引号
+20013424,Ciqual (France),,"Jus de prune de cythère verte ""naine"" (variété
+hybride), fruit vert, pur jus filtré, prélevée à la
+Martinique","绿色西印度李汁（""矮生""杂交品种），青果，纯果汁，过滤，采自马提尼克",Q2,prune de cythère（西印度李）；源文件含转义引号
+20013426,Ciqual (France),,"Mango bassignac, chair sans peau, sans noyau, cru,
+prélevé à la Martinique",芒果（Bassignac品种），果肉去皮，去核，生的，采自马提尼克,Q2,Bassignac（芒果品种）；源文拼写Mango
+20013427,Ciqual (France),,"Mangue moussache, chair sans peau, sans noyau,
+crue, prélevé à la Martinique",芒果（Moussache品种），果肉去皮，去核，生的，采自马提尼克,Q2,Moussache（芒果品种）
+20013428,Ciqual (France),,"Mangue julie, chair sans peau, sans noyau, crue,
+prélevée à la Martinique",芒果（Julie品种），果肉去皮，去核，生的，采自马提尼克,Q2,Julie（芒果品种）
+20013437,Ciqual (France),,"Pomme liane, chair sans peau, avec pépins, crue,
+prélevée à la Martinique",藤苹果，果肉去皮，带籽，生的，采自马提尼克,Q2,pomme liane（藤苹果，当地品种）
+20013438,Ciqual (France),,"Prune de cythère, chair et peau, avec pépins, mûre,
+crue, prélevée à la Martinique",西印度李，果肉和皮，带籽，成熟，生的，采自马提尼克,Q2,prune de cythère（西印度李）
+20013439,Ciqual (France),,"Prune de cythère, chair et peau, avec pépins, verte ou
+immature, crue, prélevée à la Martinique",西印度李，果肉和皮，带籽，青色或未成熟，生的，采自马提尼克,Q2,prune de cythère（西印度李）
+20013523,Ciqual (France),,"Datte du désert, chair et peau, sans noyau, crue",沙漠枣，果肉和皮，去核，生的,Q2,datte du désert（沙漠枣）
+20013547,Ciqual (France),,"Kaki de brousse, fruit, cru",灌木柿，果实，生的,Q2,kaki de brousse（灌木柿）
+20013614,Ciqual (France),,"Pamplemousse chinois, chair sans peau, sans pépins,
+cru",中国柚，果肉去皮，无籽，生的,Q2,pamplemousse chinois（中国柚）
+20013621,Ciqual (France),,"Raisin noir Muscat, cru",黑麝香葡萄，生的,Q2,Muscat（麝香葡萄品种）
+20015058,Ciqual (France),,Cacahuète caramélisée ou chouchou,焦糖花生或chouchou,Q2,chouchou（零食名，无通用中文名；与佛手瓜同名词但此处指花生零食）
+20017800,Ciqual (France),,Huile de cameline,亚麻荠油,Q2,cameline（亚麻荠）
+20018039,Ciqual (France),,"Diabolo (limonade et sirop), sucré",Diabolo（柠檬汽水加糖浆），加糖的,Q2,Diabolo（法国饮料，柠檬汽水加糖浆）
+20019411,Ciqual (France),,"Crème d'Isigny, >= 35% MG",伊西尼奶油，脂肪≥35%,Q2,Crème d'Isigny（伊西尼，法国产地名）
+20019572,Ciqual (France),,"Fromage frais type petit suisse, aromatisé chocolat,
+sucré",小瑞士奶酪型新鲜奶酪，巧克力味，加糖的,Q2,petit suisse（小瑞士奶酪）
+20019591,Ciqual (France),,"Mozzarella au lait de bufflonne ou buflesse (""di
+bufala"")","马苏里拉奶酪，水牛乳制（""di bufala""）",Q2,buflesse为bufflonne拼写变体；di bufala为意大利语水牛乳；源文件含转义引号
+20019638,Ciqual (France),,Faisselle au coulis de fruits,费塞勒奶酪，水果泥,Q2,Faisselle（法国新鲜奶酪，无通用中文名）
+20019639,Ciqual (France),,"Faisselle, 0% MG",费塞勒奶酪，0%脂肪,Q2,Faisselle（法国新鲜奶酪，无通用中文名）
+20019641,Ciqual (France),,"Faisselle, 6% MG environ",费塞勒奶酪，约6%脂肪,Q2,Faisselle（法国新鲜奶酪，无通用中文名）
+20019663,Ciqual (France),,"Fromage frais type petit suisse, nature, 0% MG",小瑞士奶酪型新鲜奶酪，原味，0%脂肪,Q2,petit suisse（小瑞士奶酪）
+20019664,Ciqual (France),,"Fromage frais type petit suisse, nature, 4% MG
+environ",小瑞士奶酪型新鲜奶酪，原味，约4%脂肪,Q2,petit suisse（小瑞士奶酪）
+20019666,Ciqual (France),,"Fromage frais type petit suisse, nature, 10% MG
+environ",小瑞士奶酪型新鲜奶酪，原味，约10%脂肪,Q2,petit suisse（小瑞士奶酪）
+20019674,Ciqual (France),,"Flan aux oeufs, rayon frais",鸡蛋布丁，冷藏区,Q2,flan（法式蛋奶布丁）
+20019678,Ciqual (France),,"Lait emprésuré aromatisé, rayon frais",凝乳酶凝乳，加香料，冷藏区,Q2,emprésuré（加凝乳酶凝固的）
+20019679,Ciqual (France),,"Lait gélifié aromatisé, nappé caramel, rayon frais",凝胶乳，加香料，淋焦糖，冷藏区,Q2,lait gélifié（凝胶乳）；nappé caramel（淋焦糖）
+20019680,Ciqual (France),,"Lait gélifié aromatisé, rayon frais",凝胶乳，加香料，冷藏区,Q2,lait gélifié（凝胶乳）
+20019681,Ciqual (France),,"Liégeois ou viennois (chocolat, café, caramel ou
+vanille), rayon frais",列日式或维也纳式甜点（巧克力、咖啡、焦糖或香草），冷藏区,Q2,liégeois列日式、viennois维也纳式，均为加奶油甜品
+20019684,Ciqual (France),,"Oeufs au lait, rayon frais",牛奶蛋羹，冷藏区,Q2,oeufs au lait（法式牛奶蛋羹/蛋奶布丁）
+20019688,Ciqual (France),,"Baba au rhum, rayon frais",朗姆酒巴巴蛋糕，冷藏区,Q2,baba（法式朗姆酒渍蛋糕）
+20019719,Ciqual (France),,"Fromage frais type petit suisse, aux fruits, 2-3% MG,
+sucré",小瑞士奶酪型新鲜奶酪，含水果，2-3%脂肪，加糖的,Q2,petit suisse（小瑞士奶酪）
+20019720,Ciqual (France),,"Fromage frais type petit suisse, aux fruits, 2-3% MG,
+sucré, enrichi en vitamine D",小瑞士奶酪型新鲜奶酪，含水果，2-3%脂肪，加糖的，强化维生素D,Q2,petit suisse（小瑞士奶酪）
+20019721,Ciqual (France),,"Fromage frais type petit suisse, aromatisé, 2-3% MG,
+sucré",小瑞士奶酪型新鲜奶酪，加香料，2-3%脂肪，加糖的,Q2,petit suisse（小瑞士奶酪）
+20019722,Ciqual (France),,"Fromage frais type petit suisse, aromatisé, 2-3% MG,
+sucré, enrichi en vitamine D",小瑞士奶酪型新鲜奶酪，加香料，2-3%脂肪，加糖的，强化维生素D,Q2,petit suisse（小瑞士奶酪）
+20019801,Ciqual (France),,"Lait fermenté à boire ou lait ribot, nature, maigre",饮用型发酵乳或酪乳，原味，脱脂,Q2,lait ribot（法国酪乳）
+20019805,Ciqual (France),,"Lait fermenté à boire ou lait ribot, nature, au lait entier",饮用型发酵乳或酪乳，原味，全脂乳制,Q2,lait ribot（法国酪乳）
+20019852,Ciqual (France),,"Mousse à la crème de marrons, rayon frais",栗子奶油慕斯，冷藏区,Q2,crème de marrons（糖渍栗子酱）
+20019863,Ciqual (France),,"Tzatziki à base de yaourt, préemballé",希腊酸奶黄瓜酱，以酸奶为基料，预包装食品,Q2,tzatziki（希腊酸奶黄瓜酱）
+20019864,Ciqual (France),,"Tzatziki à base de fromage frais, préemballé",希腊酸奶黄瓜酱，以新鲜奶酪为基料，预包装食品,Q2,tzatziki（希腊酸奶黄瓜酱）
+20019865,Ciqual (France),,Kéfir de lait,开菲尔发酵乳,Q2,kéfir（开菲尔，发酵乳饮品）
+20020003,Ciqual (France),,"Betterave rouge, cuite",红甜菜，熟的,Q2,betterave rouge（红甜菜）
+20020004,Ciqual (France),,"Bette ou blette, côte (sans feuille), crue",莙荙菜，叶柄（无叶），生的,Q2,bette/blette（莙荙菜/甜菜叶）
+20020005,Ciqual (France),,"Bette ou blette, côte (sans feuille), cuite",莙荙菜，叶柄（无叶），熟的,Q2,bette/blette（莙荙菜/甜菜叶）
+20020012,Ciqual (France),,"Salade ou chicorée frisée, crue",生菜或皱叶菊苣，生的,Q2,salade在此指生菜；chicorée frisée（皱叶菊苣）
+20020022,Ciqual (France),,"Cresson de fontaine, cru",水田芥，生的,Q2,cresson de fontaine（水田芥/西洋菜）
+20020023,Ciqual (France),,"Céleri branche, cru",芹菜茎，生的,Q2,céleri branche（芹菜茎）
+20020025,Ciqual (France),,"Céleri-rave, cuit",根芹，熟的,Q2,céleri-rave（根芹）
+20020026,Ciqual (France),,"Endive, crue",菊苣，生的,Q2,endive（菊苣/苦苣）
+20020029,Ciqual (France),,"Graine germée de haricot mungo ou pousse de ""soja"",
+appertisée, égouttée","绿豆芽或""大豆""芽，罐藏的，沥干的",Q2,源文件含转义引号；haricot mungo（绿豆）
+20020031,Ciqual (France),,"Laitue, crue",生菜，生的,Q2,laitue（生菜）
+20020038,Ciqual (France),,"Pissenlit, cru",蒲公英，生的,Q2,pissenlit（蒲公英）
+20020044,Ciqual (France),,"Potiron, cru",南瓜，生的,Q2,potiron（南瓜）
+20020045,Ciqual (France),,"Radis rouge, cru",红皮萝卜，生的,Q2,radis rouge（红皮萝卜）
+20020049,Ciqual (France),,"Maïs doux, en épis, cuit",甜玉米，整穗，熟的,Q2,en épis（整穗/玉米棒）
+20020050,Ciqual (France),,"Topinambour, cuit",菊芋，熟的,Q2,topinambour（菊芋/洋姜）
+20020051,Ciqual (France),,"Macédoine de légumes, appertisée, égouttée",什锦蔬菜，罐藏的，沥干的,Q2,macédoine de légumes（什锦蔬菜丁）
+20020054,Ciqual (France),,"Cardon, cru",刺菜蓟，生的,Q2,cardon（刺菜蓟）
+20020055,Ciqual (France),,"Céleri-rave, cru",根芹，生的,Q2,céleri-rave（根芹）
+20020056,Ciqual (France),,"Champignon de Paris ou champignon de couche, cru",巴黎蘑菇或双孢蘑菇，生的,Q2,champignon de Paris/couche（双孢蘑菇）
+20020063,Ciqual (France),,"Haricot beurre, appertisé, égoutté",黄荚四季豆（蜡豆），罐藏的，沥干的,Q2,haricot beurre（黄荚四季豆/蜡豆）
+20020065,Ciqual (France),,"Chou-rave, cru",苤蓝，生的,Q2,chou-rave（苤蓝/球茎甘蓝）
+20020076,Ciqual (France),,"Asperge, appertisée, égouttée",芦笋，罐藏的，沥干的,Q2,asperge（芦笋）
+20020078,Ciqual (France),,"Céleri branche, appertisé, égoutté",芹菜茎，罐藏的，沥干的,Q2,céleri branche（芹菜茎）
+20020079,Ciqual (France),,"Champignon de Paris ou champignon de couche,
+appertisé, égoutté",巴黎蘑菇或双孢蘑菇，罐藏的，沥干的,Q2,champignon de Paris/couche（双孢蘑菇）
+20020089,Ciqual (France),,"Radis noir, cru",黑萝卜，生的,Q2,radis noir（黑萝卜）
+20020090,Ciqual (France),,"Scarole, crue",宽叶菊苣，生的,Q2,scarole（宽叶菊苣）
+20020091,Ciqual (France),,"Betterave rouge, crue",红甜菜，生的,Q2,betterave rouge（红甜菜）
+20020094,Ciqual (France),,"Chou-rave, bouilli/cuit à l'eau",苤蓝，煮制/熟制（水煮）,Q2,chou-rave（苤蓝）
+20020096,Ciqual (France),,"Potiron, cuit",南瓜，熟的,Q2,potiron（南瓜）
+20020097,Ciqual (France),,"Échalote, crue",红葱头，生的,Q2,échalote（红葱头/小洋葱）
+20020099,Ciqual (France),,"Mâche, crue",野苣，生的,Q2,mâche（野苣/羊莴苣）
+20020102,Ciqual (France),,"Champignon de Paris ou champignon de couche,
+bouilli/cuit à l'eau",巴黎蘑菇或双孢蘑菇，煮制/熟制（水煮）,Q2,champignon de Paris/couche（双孢蘑菇）
+20020103,Ciqual (France),,"Champignon, chanterelle ou girolle, crue",蘑菇，鸡油菌，生的,Q2,chanterelle/girolle（鸡油菌）
+20020105,Ciqual (France),,"Champignon, morille, crue",蘑菇，羊肚菌，生的,Q2,morille（羊肚菌）
+20020106,Ciqual (France),,"Champignon, truffe noire, crue",蘑菇，黑松露，生的,Q2,truffe noire（黑松露）
+20020108,Ciqual (France),,"Maïs doux, en épis, surgelé, cru",甜玉米，整穗，冷冻的，生的,Q2,en épis（整穗）
+20020111,Ciqual (France),,"Oseille, crue",酸模，生的,Q2,oseille（酸模）
+20020114,Ciqual (France),,"Champignon, pleurote, crue",蘑菇，平菇，生的,Q2,pleurote（平菇/蚝菇）
+20020123,Ciqual (France),,"Batavia, crue",巴达维亚生菜，生的,Q2,batavia（一种结球生菜）
+20020125,Ciqual (France),,"Champignon de Paris ou champignon de couche,
+sauté/poêlé, sans matière grasse",巴黎蘑菇或双孢蘑菇，炒制/煎制，无脂肪,Q2,sauté/poêlé（炒制/煎制）
+20020127,Ciqual (France),,"Pourpier, feuille, cru",马齿苋，叶，生的,Q2,pourpier（马齿苋）
+20020128,Ciqual (France),,"Courge musquée, chair sans peau, crue",麝香南瓜，果肉去皮，生的,Q2,courge musquée（麝香南瓜）
+20020134,Ciqual (France),,"Courge hokkaïdo, chair sans peau, crue",北海道南瓜，果肉去皮，生的,Q2,hokkaïdo（北海道）
+20020135,Ciqual (France),,"Fondue de poireau, préemballée",烩韭葱，预包装食品,Q2,fondue de poireau（烩韭葱）
+20020136,Ciqual (France),,"Courge melonnette, chair sans peau, crue",甜瓜南瓜，果肉去皮，生的,Q2,courge melonnette（甜瓜南瓜）
+20020138,Ciqual (France),,"Courge butternut (doubeurre), chair sans peau, crue",奶油南瓜（doubeurre），果肉去皮，生的,Q2,doubeurre为法语品种名，保留
+20020139,Ciqual (France),,"Courge, crue",南瓜，生的,Q2,courge泛指南瓜类
+20020141,Ciqual (France),,"Courge butternut (doubeurre), chair sans peau,
+bouillie/cuite à l'eau",奶油南瓜（doubeurre），果肉去皮，煮制/熟制（水煮）,Q2,doubeurre为法语品种名，保留
+20020143,Ciqual (France),,"Courge spaghetti, chair sans peau, cuite",意大利面南瓜，果肉去皮，熟的,Q2,courge spaghetti（意大利面南瓜）
+20020145,Ciqual (France),,"Courge spaghetti, chair sans peau, crue",意大利面南瓜，果肉去皮，生的,Q2,courge spaghetti（意大利面南瓜）
+20020151,Ciqual (France),,"Piment, cru",辣椒，生的,Q2,piment（辣椒）
+20020156,Ciqual (France),,"Artichaut, fond, appertisé, égoutté",朝鲜蓟底，罐藏的，沥干的,Q2,fond（朝鲜蓟底/花托）
+20020158,Ciqual (France),,"Tétragone cornue, cuite",新西兰菠菜，熟的,Q2,tétragone cornue（新西兰菠菜/番杏）
+20020159,Ciqual (France),,"Champignon, oronge vraie, crue",蘑菇，橙盖鹅膏，生的,Q2,oronge vraie（橙盖鹅膏）
+20020160,Ciqual (France),,"Champignon, cèpe, cru",蘑菇，牛肝菌，生的,Q2,cèpe（牛肝菌）
+20020161,Ciqual (France),,"Champignon, rosé des prés, cru",蘑菇，田野蘑菇，生的,Q2,rosé des prés（田野蘑菇）
+20020162,Ciqual (France),,"Chicorée rouge, crue",红菊苣，生的,Q2,chicorée rouge（红菊苣）
+20020163,Ciqual (France),,"Chicorée verte, crue",绿菊苣，生的,Q2,chicorée verte（绿菊苣）
+20020165,Ciqual (France),,"Rutabaga, cuit",芜菁甘蓝，熟的,Q2,rutabaga（芜菁甘蓝/瑞典萝卜）
+20020166,Ciqual (France),,"Citrouille, chair sans peau, crue",南瓜，果肉去皮，生的,Q2,citrouille（南瓜）
+20020167,Ciqual (France),,"Chou chinois pé-tsaï, cru",大白菜，生的,Q2,pé-tsaï（大白菜）
+20020171,Ciqual (France),,"Laitue romaine, crue",罗马生菜，生的,Q2,laitue romaine（罗马生菜）
+20020172,Ciqual (France),,"Tomate cerise, crue",樱桃番茄，生的,Q2,tomate cerise（樱桃番茄/圣女果）
+20020173,Ciqual (France),,"Pois mange-tout ou pois gourmand, cru",荷兰豆或甜豌豆，生的,Q2,pois mange-tout/gourmand（荷兰豆/甜豌豆）
+20020181,Ciqual (France),,"Panais, cru",欧防风，生的,Q2,panais（欧防风）
+20020183,Ciqual (France),,"Graine germée de haricot mungo ou pousse de ""soja"",
+crue","绿豆芽或""大豆""芽，生的",Q2,源文件含转义引号；haricot mungo（绿豆）
+20020188,Ciqual (France),,"Bambou, pousses, appertisées, égouttées",竹笋，罐藏的，沥干的,Q2,"bambou, pousses（竹笋）"
+20020192,Ciqual (France),,"Tomate côtelée ou coeur de boeuf, crue",棱纹番茄或牛心番茄，生的,Q2,coeur de boeuf（牛心番茄）
+20020195,Ciqual (France),,"Haricot beurre, cru",黄荚四季豆（蜡豆），生的,Q2,haricot beurre（黄荚四季豆/蜡豆）
+20020196,Ciqual (France),,"Topinambour, cru",菊芋，生的,Q2,topinambour（菊芋）
+20020197,Ciqual (France),,"Salsifis noir, ou scorsonère d'Espagne, cru",黑婆罗门参或西班牙黑婆罗门参，生的,Q2,scorsonère d'Espagne（西班牙黑婆罗门参）
+20020198,Ciqual (France),,"Bambou, pousse, crue",竹笋，生的,Q2,"bambou, pousse（竹笋）"
+20020199,Ciqual (France),,"Cresson alénois, cru",独行菜，生的,Q2,cresson alénois（独行菜/水芹）
+20020200,Ciqual (France),,"Laitue iceberg, crue",冰山生菜，生的,Q2,laitue iceberg（冰山生菜）
+20020201,Ciqual (France),,"Rutabaga, cru",芜菁甘蓝，生的,Q2,rutabaga（芜菁甘蓝）
+20020202,Ciqual (France),,"Champignon noir, séché",黑蘑菇，干燥的,Q2,champignon noir（黑蘑菇）
+20020203,Ciqual (France),,"Haricot beurre, surgelé, cru",黄荚四季豆（蜡豆），冷冻的，生的,Q2,haricot beurre（黄荚四季豆/蜡豆）
+20020211,Ciqual (France),,"Champignon, lentin comestible ou shiitaké, séché",蘑菇，香菇，干燥的,Q2,lentin comestible/shiitaké（香菇）
+20020212,Ciqual (France),,"Champignon, lentin comestible ou shiitaké, cuit",蘑菇，香菇，熟的,Q2,lentin comestible/shiitaké（香菇）
+20020216,Ciqual (France),,"Pois mange-tout ou pois gourmand, bouilli/cuit à l'eau",荷兰豆或甜豌豆，煮制/熟制（水煮）,Q2,pois mange-tout/gourmand（荷兰豆/甜豌豆）
+20020217,Ciqual (France),,"Roquette, crue",芝麻菜，生的,Q2,roquette（芝麻菜）
+20020218,Ciqual (France),,"Chou frisé, cru",羽衣甘蓝，生的,Q2,chou frisé（羽衣甘蓝）
+20020219,Ciqual (France),,"Chou frisé, cuit",羽衣甘蓝，熟的,Q2,chou frisé（羽衣甘蓝）
+20020221,Ciqual (France),,"Chou chinois pé-tsaï, sauté/poêlé",大白菜，炒制/煎制,Q2,pé-tsaï（大白菜）；sauté/poêlé（炒制/煎制）
+20020228,Ciqual (France),,"Champignon de Paris ou champignon de couche,
+surgelé, cru",巴黎蘑菇或双孢蘑菇，冷冻的，生的,Q2,champignon de Paris/couche（双孢蘑菇）
+20020231,Ciqual (France),,"Crosne, surgelé, cru",草石蚕，冷冻的，生的,Q2,crosne（草石蚕/甘露子）
+20020232,Ciqual (France),,"Artichaut, fond, surgelé, cru",朝鲜蓟底，冷冻的，生的,Q2,fond（朝鲜蓟底）
+20020240,Ciqual (France),,"Piperade basquaise, préemballée",巴斯克炖菜，预包装食品,Q2,piperade basquaise（巴斯克甜椒炖菜）
+20020241,Ciqual (France),,"Cardon, cuit",刺菜蓟，熟的,Q2,cardon（刺菜蓟）
+20020243,Ciqual (France),,"Pois mange-tout ou pois gourmands, cuits",荷兰豆或甜豌豆，熟的,Q2,pois mange-tout/gourmand（荷兰豆/甜豌豆）
+20020255,Ciqual (France),,"Échalote, cuite",红葱头，熟的,Q2,échalote（红葱头）
+20020262,Ciqual (France),,"Poêlée de légumes assaisonnés sans champignon,
+surgelée, crue",调味炒蔬菜，不含蘑菇，冷冻的，生的,Q2,poêlée（煎炒蔬菜）
+20020265,Ciqual (France),,"Julienne ou brunoise de légumes, surgelée, crue",蔬菜丝或蔬菜丁，冷冻的，生的,Q2,julienne（切丝）、brunoise（切丁）
+20020266,Ciqual (France),,"Légumes pour ratatouille, surgelés",普罗旺斯炖菜用蔬菜，冷冻的,Q2,ratatouille（普罗旺斯杂菜炖）
+20020267,Ciqual (France),,"Printanière ou jardinière de légumes, surgelée, crue
+(petits pois, pommes de terre, haricots verts, carottes,
+oignon)",春季什锦蔬菜或田园什锦蔬菜，冷冻的，生的（青豌豆、马铃薯、四季豆、胡萝卜、洋葱）,Q2,printanière/jardinière（春季/田园什锦蔬菜）
+20020269,Ciqual (France),,"Haricot plat, cru",扁平四季豆（罗马诺豆），生的,Q2,haricot plat（扁平四季豆）
+20020271,Ciqual (France),,"Macédoine de légumes, précuite, à finir de cuire,
+surgelée",什锦蔬菜，预熟，需继续烹制，冷冻的,Q2,macédoine de légumes（什锦蔬菜丁）
+20020272,Ciqual (France),,"Mesclun ou salade, mélange de jeunes pousses",嫩叶混合沙拉菜，嫩芽混合物,Q2,mesclun（混合嫩叶沙拉菜）
+20020273,Ciqual (France),,"Poêlée de légumes assaisonnés à l'asiatiques ou wok
+de légumes, surgelée, crue",亚洲风味调味炒蔬菜或蔬菜锅，冷冻的，生的,Q2,à l'asiatiques（亚洲风味）；wok（炒锅）
+20020274,Ciqual (France),,"Poêlée de légumes assaisonnés grillée, méridionale
+ou méditerranéenne, surgelée, crue",烤制调味炒蔬菜，南方风味或地中海风味，冷冻的，生的,Q2,méridionale（法国南方风味）
+20020277,Ciqual (France),,"Asperge blanche, bouillie/cuite à l'eau",白芦笋，煮制/熟制（水煮）,Q2,asperge（芦笋）
+20020278,Ciqual (France),,"Céleri-rave, purée",根芹泥,Q2,céleri-rave（根芹）
+20020279,Ciqual (France),,"Asperge, verte, crue",芦笋，绿色，生的,Q2,asperge（芦笋）
+20020280,Ciqual (France),,"Chou romanesco ou brocoli à pomme, cru",罗马花椰菜或球花西兰花，生的,Q2,chou romanesco（罗马花椰菜）
+20020282,Ciqual (France),,"Asperge, blanche ou violette, pelée, crue",芦笋，白色或紫色，去皮的，生的,Q2,asperge（芦笋）
+20020283,Ciqual (France),,"Salicorne (Salicornia sp.), crue",海蓬子（Salicornia sp.），生的,Q2,salicorne（海蓬子）；学名保留
+20020288,Ciqual (France),,"Salade sucrine, crue",小生菜，生的,Q2,sucrine（一种小型结球生菜）
+20020290,Ciqual (France),,"Chou romanesco ou brocoli à pomme, cuit",罗马花椰菜或球花西兰花，熟的,Q2,chou romanesco（罗马花椰菜）
+20020291,Ciqual (France),,"Potimarron, chair sans peau, cuit à l'étouffée",板栗南瓜，果肉去皮，焖制,Q2,cuit à l'étouffée（焖制）
+20020292,Ciqual (France),,"Courge butternut (doubeurre), chair sans peau, cuite",奶油南瓜（doubeurre），果肉去皮，熟的,Q2,doubeurre为法语品种名，保留
+20020293,Ciqual (France),,"Haricot coco, bouilli/cuit à l'eau",科科豆，煮制/熟制（水煮）,Q2,haricot coco（科科豆/白腰豆）
+20020295,Ciqual (France),,"Salade feuille de chêne, crue",橡叶生菜，生的,Q2,feuille de chêne（橡叶生菜）
+20020296,Ciqual (France),,"Brèdes chou de Chine ou bok choy ou pak choï, tiges
+et feuilles, cuites à la vapeur, prélevées à La Réunion
+(Brassica rapa subsp. Chinensis)",小白菜，茎和叶，蒸制，采自留尼汪（Brassica rapa subsp. Chinensis）,Q2,bok choy/pak choï（小白菜）；La Réunion（留尼汪）；学名保留
+20020297,Ciqual (France),,"Chayote ou christophine ou chouchou, chair sans
+peau, sans noyau, cuite à la vapeur, prélevée à La
+Réunion (Sechium edule)",佛手瓜，果肉去皮，无核，蒸制，采自留尼汪（Sechium edule）,Q2,chayote/christophine/chouchou同物异名，已合并；学名保留
+20020299,Ciqual (France),,"Asperge verte, bouillie/cuite à l'eau",绿芦笋，煮制/熟制（水煮）,Q2,asperge（芦笋）
+20020301,Ciqual (France),,"Bette ou blette, côte et feuille, bouillie/cuite à l'eau",莙荙菜，叶柄和叶，煮制/熟制（水煮）,Q2,bette/blette（莙荙菜）
+20020302,Ciqual (France),,"Brocoli, bouilli/cuit à l'eau, croquant",西兰花，煮制/熟制（水煮），脆嫩,Q2,croquant（脆嫩）
+20020303,Ciqual (France),,"Brocoli, bouilli/cuit à l'eau, fondant",西兰花，煮制/熟制（水煮），软嫩,Q2,fondant（软嫩/入口即化）
+20020305,Ciqual (France),,"Carotte, bouillie/cuite à l'eau, croquante",胡萝卜，煮制/熟制（水煮），脆嫩,Q2,croquante（脆嫩）
+20020306,Ciqual (France),,"Carotte, bouillie/cuite à l'eau, fondante",胡萝卜，煮制/熟制（水煮），软嫩,Q2,fondante（软嫩）
+20020310,Ciqual (France),,"Chou rouge, cuit à l'étouffée",红卷心菜，焖制,Q2,cuit à l'étouffée（焖制）
+20020314,Ciqual (France),,"Céleri branche, cuit à l'étouffée",芹菜茎，焖制,Q2,cuit à l'étouffée（焖制）
+20020315,Ciqual (France),,"Céleri rave, bouilli/cuit à l'eau",根芹，煮制/熟制（水煮）,Q2,céleri rave（根芹）
+20020316,Ciqual (France),,"Endive, rôtie/cuite au four",菊苣，烤制/熟制（烤箱）,Q2,endive（菊苣）
+20020317,Ciqual (France),,"Fenouil, cuit à l'étouffée",茴香，焖制,Q2,cuit à l'étouffée（焖制）
+20020318,Ciqual (France),,"Haricot beurre, bouilli/cuit à l'eau",黄荚四季豆（蜡豆），煮制/熟制（水煮）,Q2,haricot beurre（黄荚四季豆/蜡豆）
+20020323,Ciqual (France),,"Oignon nouveau ou oignon frais ou cébette,
+sauté/poêlé sans matière grasse",新洋葱或鲜洋葱或小葱，炒制/煎制，无脂肪,Q2,cébette（小葱）
+20020325,Ciqual (France),,"Panais, cuit à l'étouffée",欧防风，焖制,Q2,panais（欧防风）
+20020332,Ciqual (France),,"Potiron, rôti/cuit au four",南瓜，烤制/熟制（烤箱）,Q2,potiron（南瓜）
+20020335,Ciqual (France),,"Échalote, sautée/poêlée sans matière grasse",红葱头，炒制/煎制，无脂肪,Q2,échalote（红葱头）
+20020337,Ciqual (France),,"Saucisse végétale au tofu (convient aux véganes ou
+végétaliens), préemballée",豆腐素香肠（适合纯素食者），预包装食品,Q2,végane/végétalien（纯素食者）
+20020338,Ciqual (France),,"Quenelle au tofu (ne convient pas aux véganes ou
+végétaliens), préemballée",豆腐丸子（不适合纯素食者），预包装食品,Q2,quenelle（法式丸子）
+20020339,Ciqual (France),,"Chou chinois pak choï ou pak choy (feuilles vertes
+ressemblant à des blettes), cuit",小白菜（绿叶似甜菜叶），熟的,Q2,pak choï/pak choy拼写变体，已合并
+20020340,Ciqual (France),,"Chou chinois pak choï ou pak choy (feuilles vertes
+ressemblant à des blettes), cru",小白菜（绿叶似甜菜叶），生的,Q2,pak choï/pak choy拼写变体，已合并
+20020343,Ciqual (France),,"Tomate marmande, crue",马尔芒德番茄，生的,Q2,marmande（马尔芒德番茄品种）
+20020344,Ciqual (France),,"Tomate noire de Crimée, crue",黑克里米亚番茄，生的,Q2,noire de Crimée（黑克里米亚番茄品种）
+20020346,Ciqual (France),,"Chou kale, cru",羽衣甘蓝，生的,Q2,chou kale（羽衣甘蓝）
+20020347,Ciqual (France),,"Moringa, gousse, cru",辣木，豆荚，生的,Q2,moringa（辣木）
+20020348,Ciqual (France),,"Moringa, feuille, cru",辣木，叶，生的,Q2,moringa（辣木）
+20020349,Ciqual (France),,"Asperge, bouillie/cuite à l'eau (aliment moyen)",芦笋，煮制/熟制（水煮）（平均值）,Q2,asperge（芦笋）
+20020354,Ciqual (France),,"Céleri branche, cuit (aliment moyen)",芹菜茎，熟的（平均值）,Q2,céleri branche（芹菜茎）
+20020498,Ciqual (France),,"Poêlée de légumes assaisonnés aux champignons
+(""champêtre""), surgelée","加蘑菇的调味炒蔬菜（""乡村式""），冷冻的",Q2,源文件含转义引号；champêtre（乡村式）
+20020506,Ciqual (France),,"Pois cassé, bouilli/cuit à l'eau",豌豆瓣（去皮干豌豆），煮制/熟制（水煮）,Q2,pois cassé（豌豆瓣/去皮干豌豆）
+20020508,Ciqual (France),,"Haricot flageolet, appertisé, égoutté",弗拉若莱豆，罐藏的，沥干的,Q2,haricot flageolet（弗拉若莱豆/菜豆）
+20020513,Ciqual (France),,"Haricot flageolet, bouilli/cuit à l'eau",弗拉若莱豆，煮制/熟制（水煮）,Q2,haricot flageolet（弗拉若莱豆）
+20020515,Ciqual (France),,"Pois cassé, sec",豌豆瓣（去皮干豌豆），干的,Q2,pois cassé（豌豆瓣/去皮干豌豆）
+20020517,Ciqual (France),,"Fève à écosser, fraîche, crue",需剥壳蚕豆，新鲜的，生的,Q2,à écosser（需剥壳）
+20020527,Ciqual (France),,"Pois d'Angole vert, frais, cru",木豆，绿色，新鲜的，生的,Q2,pois d'Angole（木豆/安哥拉豌豆）
+20020529,Ciqual (France),,"Haricot de Lima ou pois savon ou pois du Cap ou pois
+souche, cru",利马豆或肥皂豆或开普豆或苏什豆，生的,Q2,haricot de Lima/pois savon/pois du Cap/pois souche为同物异名
+20020530,Ciqual (France),,"Haricot mungo, sec",绿豆，干的,Q2,haricot mungo（绿豆）
+20020531,Ciqual (France),,"Haricot mungo, frais, bouilli/cuit à l'eau",绿豆，新鲜的，煮制/熟制（水煮）,Q2,haricot mungo（绿豆）
+20020534,Ciqual (France),,"Lupin, graine, sec",羽扇豆，籽，干的,Q2,lupin（羽扇豆）
+20020537,Ciqual (France),,"Haricot flageolet, frais, surgelé, cru",弗拉若莱豆，新鲜的，冷冻的，生的,Q2,haricot flageolet（弗拉若莱豆）
+20020539,Ciqual (France),,"Haricot flageolet, vert, sec",弗拉若莱豆，绿色，干的,Q2,haricot flageolet（弗拉若莱豆）
+20020540,Ciqual (France),,"Haricot flageolet, vert, bouilli/cuit à l'eau",弗拉若莱豆，绿色，煮制/熟制（水煮）,Q2,haricot flageolet（弗拉若莱豆）
+20020584,Ciqual (France),,"Tomate grappe, crue",串收番茄，生的,Q2,tomate grappe（串收番茄）
+20020586,Ciqual (France),,"Lentille blonde, sèche",金扁豆，干的,Q2,lentille blonde（金扁豆/黄扁豆）
+20020588,Ciqual (France),,"Lentille blonde, bouillie/cuite à l'eau",金扁豆，煮制/熟制（水煮）,Q2,lentille blonde（金扁豆）
+20020590,Ciqual (France),,"Crosne, cuit",草石蚕，熟的,Q2,crosne（草石蚕/甘露子）
+20020801,Ciqual (France),,"Chips de chair de giraumon (variété locale), prélevé à
+la Martinique",西印度南瓜果肉脆片（当地品种），采自马提尼克,Q2,giraumon（西印度南瓜/马提尼克南瓜）
+20020802,Ciqual (France),,"Chips de chair de giraumon (variété phoenix), prélevé
+à la Martinique",西印度南瓜果肉脆片（phoenix品种），采自马提尼克,Q2,giraumon（西印度南瓜）；phoenix品种名保留
+20020803,Ciqual (France),,"Chou dur ou chou caraïbe ou macabo, pulpe, cuit à la
+vapeur, prélevé à la Martinique",芋头，果肉，蒸制，采自马提尼克,Q2,chou dur/chou caraïbe/macabo同物异名（芋头），已合并
+20020804,Ciqual (France),,"Chayote ou christophine ou chouchou à peau blanche,
+chair sans peau, sans noyau, cuite à la vapeur,
+prélevée à la Martinique",白果皮佛手瓜，果肉去皮，无核，蒸制，采自马提尼克,Q2,chayote/christophine/chouchou同物异名，已合并
+20020805,Ciqual (France),,"Chayote ou christophine ou chouchou à peau verte,
+chair sans peau, sans noyau, cuite à la vapeur,
+prélevée à la Martinique",绿果皮佛手瓜，果肉去皮，无核，蒸制，采自马提尼克,Q2,chayote/christophine/chouchou同物异名，已合并
+20020810,Ciqual (France),,"Cresson, feuille, cru, prélevé à la Martinique",水田芥，叶，生的，采自马提尼克,Q2,cresson（水田芥/西洋菜）
+20020811,Ciqual (France),,"Dachine, pulpe, cuit à la vapeur, prélevé à la
+Martinique",芋头，果肉，蒸制，采自马提尼克,Q2,dachine（芋头）
+20020813,Ciqual (France),,"Fruit à pain, chair sans peau, cuit à la vapeur, prélevé
+à la Martinique",面包果，果肉去皮，蒸制，采自马提尼克,Q2,fruit à pain（面包果）
+20020814,Ciqual (France),,"Giraumon (variété locale), chair sans peau, cuit à la
+vapeur, prélevé à la Martinique",西印度南瓜（当地品种），果肉去皮，蒸制，采自马提尼克,Q2,giraumon（西印度南瓜）
+20020815,Ciqual (France),,"Giraumon (variété locale), chair sans peau, cuit à la
+vapeur, surgelé, prélevé à la Martinique",西印度南瓜（当地品种），果肉去皮，蒸制，冷冻的，采自马提尼克,Q2,giraumon（西印度南瓜）
+20020816,Ciqual (France),,"Giraumon (variété locale), chair sans peau, râpé, cru,
+prélevé à la Martinique",西印度南瓜（当地品种），果肉去皮，磨碎的，生的，采自马提尼克,Q2,giraumon（西印度南瓜）
+20020817,Ciqual (France),,"Giraumon (variété phoenix), chair sans peau, cuit à la
+vapeur, prélevé à la Martinique",西印度南瓜（phoenix品种），果肉去皮，蒸制，采自马提尼克,Q2,giraumon（西印度南瓜）；phoenix品种名保留
+20020818,Ciqual (France),,"Giraumon (variété phoenix), chair sans peau, râpé,
+cru, prélevé à la Martinique",西印度南瓜（phoenix品种），果肉去皮，磨碎的，生的，采自马提尼克,Q2,giraumon（西印度南瓜）；phoenix品种名保留
+20020819,Ciqual (France),,"Giraumon (variété phoenix), chair sans peau, surgelé,
+cuit à la vapeur, prélevé à la Martinique",西印度南瓜（phoenix品种），果肉去皮，冷冻的，蒸制，采自马提尼克,Q2,giraumon（西印度南瓜）；phoenix品种名保留
+20020822,Ciqual (France),,"Gombo, sans pédoncule, blanchi, surgelé, prélevé à la
+Martinique",秋葵，去梗，焯水，冷冻的，采自马提尼克,Q2,blanchi（焯水）
+20020823,Ciqual (France),,"Igname cousse-couche, pulpe, cuit à la vapeur,
+prélevé à la Martinique",山药（cousse-couche品种），果肉，蒸制，采自马提尼克,Q2,igname（山药）；cousse-couche品种名保留
+20020824,Ciqual (France),,"Igname jaune, pulpe, cuit à la vapeur, prélevé à la
+Martinique",黄山药，果肉，蒸制，采自马提尼克,Q2,igname（山药）
+20020825,Ciqual (France),,"Igname saint martin, pulpe, cuit à la vapeur, prélevé à
+la Martinique",圣马丁山药，果肉，蒸制，采自马提尼克,Q2,saint martin为山药品种名，非地名
+20020826,Ciqual (France),,"Topinambour, pulpe, cuit à la vapeur, prélevé à la
+Martinique",菊芋，果肉，蒸制，采自马提尼克,Q2,topinambour（菊芋）
+20020827,Ciqual (France),,"Kamanioc, pulpe, cuit à la vapeur, prélevé à la
+Martinique",木薯，果肉，蒸制，采自马提尼克,Q2,kamanioc（木薯，马提尼克用语）
+20020831,Ciqual (France),,"Patate douce, pulpe, blanchie, surgelée, prélevée à la
+Martinique",红薯，果肉，焯水，冷冻的，采自马提尼克,Q2,blanchie（焯水）
+20020833,Ciqual (France),,"Pois d'Angole, entier, cuit à la vapeur, prélevé à la
+Martinique",木豆，完整的，蒸制，采自马提尼克,Q2,pois d'Angole（木豆）
+20020903,Ciqual (France),,Isolat de soja,大豆分离蛋白,Q2,isolat de soja（大豆分离蛋白）
+20020906,Ciqual (France),,"Tofu soyeux, préemballé",嫩豆腐，预包装食品,Q2,tofu soyeux（嫩豆腐/绢豆腐）
+20020914,Ciqual (France),,Galette ou pavé au soja,大豆薄饼或大豆块,Q2,pavé（块状）
+20020915,Ciqual (France),,Farine de soja complète,全粒大豆粉,Q2,complète在此指全粒大豆
+20020917,Ciqual (France),,Tempeh,天贝,Q2,tempeh（天贝/丹贝）
+20020922,Ciqual (France),,"Dessert végétal sans soja (amande, avoine, chanvre,
+coco, riz), aromatisé, sucré, non enrichi, rayon frais",无大豆植物基甜点（杏仁、燕麦、火麻仁、椰子、大米），加香料，加糖的，未强化，冷藏区,Q2,chanvre（火麻仁/大麻籽）
+20020927,Ciqual (France),,"Dessert végétal sans soja (amande, avoine, chanvre,
+coco, riz), nature, sans sucres ajoutés, non enrichi,
+rayon frais",无大豆植物基甜点（杏仁、燕麦、火麻仁、椰子、大米），原味，无添加糖，未强化，冷藏区,Q2,chanvre（火麻仁/大麻籽）
+20020982,Ciqual (France),,"Spiruline (algue), fraîche, crue",螺旋藻（藻类），新鲜的，生的,Q2,spiruline（螺旋藻）
+20020983,Ciqual (France),,"Criste marine, fraîche, crue",海茴香，新鲜的，生的,Q2,criste marine（海茴香）
+20020985,Ciqual (France),,"Laitue de mer (Ulva sp.), séchée ou déshydratée",海莴苣（Ulva sp.），干燥的或脱水的,Q2,学名保留
+20020986,Ciqual (France),,"Kombu royal (Saccharina latissima), séché ou
+déshydraté",王海带（Saccharina latissima），干燥的或脱水的,Q2,学名保留
+20020987,Ciqual (France),,"Nori (Porphyra sp., Pyropia), séchée ou déshydratée",海苔（Porphyra sp.，Pyropia），干燥的或脱水的,Q2,源学名逗号改全角；学名保留
+20020988,Ciqual (France),,"Dulse (Palmaria palmata), séchée ou déshydratée",红皮藻（Palmaria palmata），干燥的或脱水的,Q2,dulse（红皮藻）；学名保留
+20020989,Ciqual (France),,"Maërl ou lithothamne (Lithothamnion), séché ou
+déshydraté",红藻石或石灰藻（Lithothamnion），干燥的或脱水的,Q2,maërl/lithothamne（红藻石/石灰藻）；学名保留
+20020990,Ciqual (France),,"Kombu ou kombu japonais (Saccharina japonica),
+séché ou déshydraté",海带或日本海带（Saccharina japonica），干燥的或脱水的,Q2,kombu（海带）；学名保留
+20020991,Ciqual (France),,"Kombu breton (Laminaria digitata), séché ou
+déshydraté",布列塔尼海带（Laminaria digitata），干燥的或脱水的,Q2,学名保留
+20020992,Ciqual (France),,"Haricot de mer (Himanthalia elongata), séchée ou
+déshydratée",海豆（Himanthalia elongata），干燥的或脱水的,Q2,haricot de mer（海豆）；学名保留
+20020993,Ciqual (France),,"Gracilaire ou ogonori (Gracilaria verrucosa), séchée
+ou déshydratée",龙须菜或ogonori（Gracilaria verrucosa），干燥的或脱水的,Q2,ogonori无通用中文名，保留；学名保留
+20020994,Ciqual (France),,"Fucus vésiculeux (Fucus serratus ou Fucus
+vesiculosus), séché ou déshydraté",囊泡墨角藻（Fucus serratus或Fucus vesiculosus），干燥的或脱水的,Q2,学名保留
+20020995,Ciqual (France),,"Ao-nori (Ulva sp., ex Enteromorpha sp.), séchée ou
+déshydratée",青海苔（Ulva sp.，原Enteromorpha sp.），干燥的或脱水的,Q2,ex（原属名）；源学名逗号改全角
+20020996,Ciqual (France),,"Lichen de mer ou pioca ou goémon rouge (Chondrus
+crispus), séché ou déshydraté",角叉菜或pioca或红海藻（Chondrus crispus），干燥的或脱水的,Q2,pioca无通用中文名，保留；学名保留
+20020997,Ciqual (France),,"Chlorelle (chlorella), séchée ou déshydratée",小球藻（chlorella），干燥的或脱水的,Q2,chlorelle（小球藻）
+20020998,Ciqual (France),,"Ascophylle noueux ou goémon noir (Ascophyllum
+nodosum), séché ou déshydraté",结节藻或黑海藻（Ascophyllum nodosum），干燥的或脱水的,Q2,ascophylle noueux（结节藻）；学名保留
+20020999,Ciqual (France),,"Wakamé atlantique (Alaria esculenta), séché ou
+déshydraté",大西洋翅藻（Alaria esculenta），干燥的或脱水的,Q2,wakamé（翅藻/裙带菜属）；学名保留
+20021003,Ciqual (France),,"Mouton, épaule crue",绵羊肩肉，生的,Q2,épaule（肩肉）
+20021006,Ciqual (France),,"Mouton, gigot cru",绵羊腿肉，生的,Q2,gigot（羊腿肉）
+20021007,Ciqual (France),,"Mouton, gigot rôti/cuit au four",绵羊腿肉，烤制/熟制（烤箱）,Q2,gigot（羊腿肉）
+20021500,Ciqual (France),,"Agneau, côtelette crue",羊排，生的,Q2,côtelette（肉排）
+20021501,Ciqual (France),,"Agneau, côtelette grillée/poêlée",羊排，烤制/煎制,Q2,côtelette（肉排）
+20021502,Ciqual (France),,"Agneau, gigot cru",羊腿肉，生的,Q2,gigot（羊腿肉）
+20021503,Ciqual (France),,"Agneau, gigot rôti/cuit au four",羊腿肉，烤制/熟制（烤箱）,Q2,gigot（羊腿肉）
+20021504,Ciqual (France),,"Agneau, épaule crue",羊肩肉，生的,Q2,épaule（肩肉）
+20021505,Ciqual (France),,"Agneau, épaule maigre crue",瘦羊肩肉，生的,Q2,épaule maigre（瘦肩肉）
+20021506,Ciqual (France),,"Agneau, épaule rôtie/cuite au four",羊肩肉，烤制/熟制（烤箱）,Q2,épaule（肩肉）
+20021507,Ciqual (France),,"Agneau, épaule maigre rôtie/cuite au four",瘦羊肩肉，烤制/熟制（烤箱）,Q2,épaule maigre（瘦肩肉）
+20021508,Ciqual (France),,"Agneau, collier braisé ou bouilli",羊颈肉，炖制或煮制,Q2,collier（颈肉）；braisé（炖制）
+20021509,Ciqual (France),,"Agneau, côte filet grillée/poêlée",羊肋柳，烤制/煎制,Q2,côte filet（肋柳）
+20021512,Ciqual (France),,"Agneau, côte première grillée/poêlée",羊上等肋排，烤制/煎制,Q2,côte première（上等肋排）
+20021513,Ciqual (France),,"Agneau, selle, partie maigre rôtie/cuite au four",羊腰肉，瘦肉部分，烤制/熟制（烤箱）,Q2,selle（腰肉/鞍肉）
+20021514,Ciqual (France),,"Agneau, collier cru",羊颈肉，生的,Q2,collier（颈肉）
+20021515,Ciqual (France),,"Agneau, selle crue",羊腰肉，生的,Q2,selle（腰肉/鞍肉）
+20021516,Ciqual (France),,"Agneau, côte filet crue",羊肋柳，生的,Q2,côte filet（肋柳）
+20021517,Ciqual (France),,"Agneau, côte première crue",羊上等肋排，生的,Q2,côte première（上等肋排）
+20021518,Ciqual (France),,"Agneau, gigot grillé/poêlé",羊腿肉，烤制/煎制,Q2,gigot（羊腿肉）
+20021519,Ciqual (France),,"Agneau, gigot braisé",羊腿肉，炖制,Q2,gigot（羊腿肉）；braisé（炖制）
+20021520,Ciqual (France),,"Agneau, selle, partie maigre grillée/poêlée",羊腰肉，瘦肉部分，烤制/煎制,Q2,selle（腰肉/鞍肉）
+20021521,Ciqual (France),,"Agneau, côte ou côtelette, crue (aliment moyen)",羊肋排或羊排，生的（平均值）,Q2,côte/côtelette（肋排/肉排）
+20021522,Ciqual (France),,"Agneau, côte ou côtelette, cuite (aliment moyen)",羊肋排或羊排，熟的（平均值）,Q2,côte/côtelette（肋排/肉排）
+20021524,Ciqual (France),,"Agneau, côte ou côtelette, grillée/poêlée (aliment
+moyen)",羊肋排或羊排，烤制/煎制（平均值）,Q2,côte/côtelette（肋排/肉排）
+20021525,Ciqual (France),,"Agneau, côte découverte crue",羊露肋肉，生的,Q2,côte découverte（露肋肉）
+20021800,Ciqual (France),,"Chevreau, viande crue",山羊羔肉，生的,Q2,chevreau（山羊羔）
+20021801,Ciqual (France),,"Chevreau, viande cuite",山羊羔肉，熟的,Q2,chevreau（山羊羔）
+20022050,Ciqual (France),,"Oeuf de caille, cru",鹌鹑蛋，生的,Q2,caille（鹌鹑）
+20022060,Ciqual (France),,"Oeuf de cane, cru",鸭蛋，生的,Q2,cane（母鸭）
+20022500,Ciqual (France),,"Omelette nature, faite maison",煎蛋卷，原味，自制,Q2,omelette（煎蛋卷）
+20022502,Ciqual (France),,"Oeuf brouillé, avec matière grasse",炒蛋，含脂肪,Q2,brouillé（炒制）
+20022510,Ciqual (France),,"Tortilla espagnole aux oignons (omelette aux pommes
+de terre et oignons), préemballée",西班牙土豆蛋饼（马铃薯洋葱煎蛋卷），预包装食品,Q2,Tortilla espagnole（西班牙土豆蛋饼）；aux oignons与括号内容重复已合并
+20023001,Ciqual (France),,"Cheesecake, préemballé",芝士蛋糕，预包装食品,Q2,cheesecake（芝士蛋糕）
+20023005,Ciqual (France),,"Gâteau Paris-Brest (pâte à choux crème mousseline
+praliné)",巴黎布雷斯特蛋糕（泡芙面糊、慕斯琳奶油、果仁糖）,Q2,Paris-Brest（巴黎布雷斯特，法式泡芙甜点）；crème mousseline（慕斯琳奶油）
+20023006,Ciqual (France),,"Forêt noire, pâtisserie type génoise au chocolat et
+crème multi-couches, avec ou sans cerises",黑森林蛋糕，巧克力海绵蛋糕型多层奶油糕点，含或不含樱桃,Q2,Forêt noire（黑森林蛋糕）
+20023007,Ciqual (France),,"Gâteau mousse de fruits sur génoise, type miroir,
+bavarois",水果慕斯蛋糕，海绵蛋糕底，镜面式，巴伐利亚奶油,Q2,bavarois（巴伐利亚奶油）
+20023008,Ciqual (France),,Entremets type Opéra,歌剧院式甜点,Q2,Opéra（歌剧院蛋糕，法式经典甜点）
+20023009,Ciqual (France),,Fraisier ou framboisier,草莓蛋糕或覆盆子蛋糕,Q2,fraisier（草莓蛋糕）；framboisier（覆盆子蛋糕）
+20023021,Ciqual (France),,"Baba au rhum, artisanal",朗姆酒巴巴蛋糕，手工制作,Q2,baba（法式朗姆酒渍蛋糕）
+20023022,Ciqual (France),,Canelé,可露丽,Q2,Canelé（可露丽，法式焦糖布丁蛋糕）
+20023023,Ciqual (France),,"Kouign amann, préemballé",布列塔尼黄油酥饼，预包装食品,Q2,Kouign amann（布列塔尼黄油酥饼）
+20023030,Ciqual (France),,Bûche de Noël pâtissière,圣诞原木蛋糕,Q2,Bûche de Noël（圣诞原木蛋糕）
+20023033,Ciqual (France),,"Rocher coco ou congolais (petit gâteau à la noix de
+coco), préemballé",椰子岩蛋糕或刚果椰蓉小蛋糕（椰子小蛋糕），预包装食品,Q2,rocher coco（椰子岩蛋糕）；congolais（刚果椰蓉蛋糕）
+20023050,Ciqual (France),,Biscuit de Savoie,萨瓦海绵蛋糕,Q2,Biscuit de Savoie（萨瓦海绵蛋糕）
+20023080,Ciqual (France),,"Quatre-quarts (beurre, oeufs, sucre, farine), artisanal",磅蛋糕（黄油、鸡蛋、糖、面粉），手工制作,Q2,Quatre-quarts（法式磅蛋糕，四种原料各四分之一）
+20023081,Ciqual (France),,"Quatre-quarts (beurre, oeufs, sucre, farine),
+préemballé",磅蛋糕（黄油、鸡蛋、糖、面粉），预包装食品,Q2,Quatre-quarts（法式磅蛋糕，四种原料各四分之一）
+20023120,Ciqual (France),,"Gâteau breton fourré à la crème de pruneaux,
+préemballé",布列塔尼蛋糕，西梅奶油夹心，预包装食品,Q2,Gâteau breton（布列塔尼蛋糕）；pruneaux（西梅干）
+20023121,Ciqual (France),,Far breton aux pruneaux,布列塔尼西梅布丁蛋糕,Q2,Far breton（布列塔尼西梅布丁蛋糕）
+20023122,Ciqual (France),,"Kouign Amann, artisanal",布列塔尼黄油酥饼，手工制作,Q2,Kouign Amann（布列塔尼黄油酥饼）
+20023200,Ciqual (France),,"Pain d'épices, préemballé",法式香料蜂蜜蛋糕，预包装食品,Q2,Pain d'épices（法式香料蜂蜜蛋糕/姜饼）
+20023220,Ciqual (France),,"Pain d'épices fourré aux fruits ou nonnette,
+préemballé",法式香料蜂蜜蛋糕，水果夹心或农妮特小蛋糕，预包装食品,Q2,nonnette（果酱夹心小香料蛋糕）
+20023300,Ciqual (France),,"Baklava ou baklawa (pâtisserie orientale aux amandes
+et sirop)",巴克拉瓦（东方杏仁糖浆糕点）,Q2,Baklava/baklawa（巴克拉瓦）
+20023301,Ciqual (France),,"Corne de gazelle (pâtisserie orientale aux amandes
+en forme de croissant recouverte de sucre glace)",羚羊角点心（东方杏仁糕点，牛角形，裹糖粉）,Q2,Corne de gazelle（羚羊角点心，北非杏仁糕点）
+20023430,Ciqual (France),,"Feuille de brick ou khatfa, préemballée, cuite à sec
+sans matière grasse",布里克薄面皮或哈特法薄面皮，预包装食品，干烤，无脂肪,Q2,brick/khatfa（北非薄面皮）
+20023445,Ciqual (France),,"Pâte phyllo ou pâte filo, crue",菲洛薄面皮，生的,Q2,phyllo/filo（菲洛薄面皮）
+20023455,Ciqual (France),,"Chou à la crème, sans précision (chantilly ou
+pâtissière)",奶油泡芙，未具体说明（打发奶油或卡仕达奶油）,Q2,crème pâtissière（卡仕达奶油）
+20023456,Ciqual (France),,"Chou à la crème chantilly, Saint-honoré",打发奶油泡芙，圣奥诺雷,Q2,Saint-honoré（圣奥诺雷奶油泡芙甜点）
+20023457,Ciqual (France),,Chou à la crème pâtissière,卡仕达奶油泡芙,Q2,crème pâtissière（卡仕达奶油）
+20023467,Ciqual (France),,Chouquette,糖粒小泡芙,Q2,chouquette（糖粒小泡芙）
+20023474,Ciqual (France),,"Profiteroles (crème pâtissière et sauce chocolat),
+rayon frais",泡芙（卡仕达奶油和巧克力酱），冷藏区,Q2,profiterole（奶油泡芙）；crème pâtissière（卡仕达奶油）
+20023477,Ciqual (France),,Éclair,闪电泡芙,Q2,éclair（闪电泡芙）
+20023479,Ciqual (France),,Tarte aux fruits et crème pâtissière,水果卡仕达奶油挞,Q2,crème pâtissière（卡仕达奶油）
+20023481,Ciqual (France),,"Tarte normande aux pommes (garniture farine, oeufs,
+crème, sucre, calvados), artisanale",诺曼底苹果挞（馅料：面粉、鸡蛋、奶油、糖、苹果白兰地），手工制作,Q2,calvados（苹果白兰地）
+20023493,Ciqual (France),,"Crumble aux pommes, préemballé",苹果酥粒甜点，预包装食品,Q2,crumble（酥粒甜点）
+20023496,Ciqual (France),,Tarte tatin aux pommes,塔坦翻转苹果挞,Q2,Tarte tatin（翻转苹果挞）
+20023525,Ciqual (France),,Flan pâtissier aux oeufs ou à la parisienne,法式鸡蛋布丁或巴黎式布丁,Q2,flan pâtissier（法式糕点布丁）；parisienne（巴黎式）
+20023531,Ciqual (France),,Charlotte aux fruits,水果夏洛特蛋糕,Q2,charlotte（夏洛特蛋糕）
+20023680,Ciqual (France),,"Galette des rois feuilletée, fourrée à la pomme",国王饼，千层酥皮，苹果馅,Q2,Galette des rois（国王饼）
+20023684,Ciqual (France),,"Galette des rois feuilletée, fourrée frangipane, et
+Pithiviers",国王饼，千层酥皮，杏仁奶油馅，以及皮蒂维耶蛋糕,Q2,frangipane（杏仁奶油）；Pithiviers（皮蒂维耶蛋糕）
+20023802,Ciqual (France),,Gâteau basque à la crème pâtissière,巴斯克蛋糕，卡仕达奶油馅,Q2,crème pâtissière（卡仕达奶油）
+20023805,Ciqual (France),,Blinis,布利尼小薄饼,Q2,blinis（俄式小薄饼）
+20023827,Ciqual (France),,"Pancake (petite crêpe épaisse), sucrée, préemballée",松饼（厚式小可丽饼），加糖的，预包装食品,Q2,pancake（美式松饼）
+20023828,Ciqual (France),,"Pancake (petite crêpe épaisse), fourrée à la pâte à
+tartiner chocolat noisette, préemballée",松饼（厚式小可丽饼），榛子巧克力涂抹酱馅，预包装食品,Q2,pancake（美式松饼）
+20023849,Ciqual (France),,"Gaufre fine fourrée au miel, au caramel ou à la
+vergeoise, préemballée",薄华夫饼，蜂蜜、焦糖或红糖馅，预包装食品,Q2,vergeoise（红糖）
+20023880,Ciqual (France),,"Beignet ou donut rond moelleux, sans fourrage,
+saupoudré de sucre",圆形松软炸面圈或甜甜圈，无夹心，撒糖,Q2,beignet/donut（炸面圈/甜甜圈）
+20023881,Ciqual (France),,"Beignet ou donut fourré aux fruits (fourrage type
+confiture), préemballé",炸面圈或甜甜圈，水果馅（果酱型），预包装食品,Q2,beignet/donut（炸面圈/甜甜圈）
+20023885,Ciqual (France),,"Beignet ou donut fourré ou nappé goût chocolat ou
+chocolat noisette, préemballé",炸面圈或甜甜圈，巧克力或榛子巧克力味夹心或淋面，预包装食品,Q2,beignet/donut（炸面圈/甜甜圈）
+20023938,Ciqual (France),,"Gâteau moelleux aux fruits à coque, type gâteau
+creusois, préemballé",坚果松软蛋糕，克勒兹式蛋糕，预包装食品,Q2,gâteau creusois（法国克勒兹坚果蛋糕）
+20023951,Ciqual (France),,"Muffin, aux fruits (myrtilles et autres), préemballé",玛芬，含水果（蓝莓等），预包装食品,Q2,muffin（玛芬）
+20023952,Ciqual (France),,"Muffin, au chocolat, préemballé",玛芬，含巧克力，预包装食品,Q2,muffin（玛芬）
+20024009,Ciqual (France),,Spéculoos,斯佩库鲁斯饼干,Q2,spéculoos（比利时香料饼干）
+20024051,Ciqual (France),,"Biscuit (génoise), nappé de chocolat, type barquette",海绵蛋糕饼干，巧克力淋面，小船型,Q2,génoise（海绵蛋糕）；barquette（小船型）
+20024056,Ciqual (France),,Florentin (biscuit sec au chocolat et aux amandes),佛罗伦萨饼干（巧克力和杏仁酥脆饼干）,Q2,Florentin（佛罗伦萨杏仁巧克力饼干）
+20024057,Ciqual (France),,"Biscuit sec, sablé, fourré aux fruits type lunette de
+Romans",酥脆饼干，甜酥型，水果馅，罗芒眼镜饼干型,Q2,lunette de Romans（罗芒眼镜饼干）
+20024300,Ciqual (France),,"Gaufrette (éventail, cigarette…), sans fourrage",华夫脆饼（扇形、烟卷形等），无夹心,Q2,gaufrette（华夫脆饼）
+20024311,Ciqual (France),,Gaufrette fourrée et/ou enrobée de chocolat,华夫脆饼，巧克力夹心和/或巧克力裹面,Q2,gaufrette（华夫脆饼）
+20024312,Ciqual (France),,"Gaufrette fourrée, aux fruits à coque (noisette,
+amande, praliné, etc.), avec ou sans chocolat",华夫脆饼，坚果仁馅（榛子、杏仁、果仁糖等），含或不含巧克力,Q2,gaufrette（华夫脆饼）；praliné（果仁糖）
+20024313,Ciqual (France),,"Gaufrette, fourrée vanille",华夫脆饼，香草馅,Q2,gaufrette（华夫脆饼）
+20024320,Ciqual (France),,"Gaufrette fourrée, aux fruits",华夫脆饼，水果馅,Q2,gaufrette（华夫脆饼）
+20024370,Ciqual (France),,Crêpe dentelle nature,蕾丝可丽饼，原味,Q2,crêpe dentelle（蕾丝薄脆可丽饼）
+20024371,Ciqual (France),,"Crêpe dentelle, nappée de chocolat",蕾丝可丽饼，巧克力淋面,Q2,crêpe dentelle（蕾丝薄脆可丽饼）
+20024430,Ciqual (France),,Biscuit sec aux oeufs à la cuillère (cuiller) ou boudoir,勺形蛋糕饼干或手指饼干,Q2,boudoir（法式手指饼干）；cuiller为cuillère异体拼写
+20024441,Ciqual (France),,"Biscuit sec, type langue de chat ou cigarette russe",酥脆饼干，猫舌饼干型或俄式烟卷饼干型,Q2,langue de chat（猫舌饼干）；cigarette russe（俄式烟卷饼干）
+20024614,Ciqual (France),,Biscuit sec croquant aux amandes (ex. canistrelli),杏仁酥脆饼干（如卡尼斯特雷利饼干）,Q2,canistrelli（科西嘉杏仁饼干）
+20024630,Ciqual (France),,"Madeleine, pur beurre, préemballée",玛德琳蛋糕，纯黄油，预包装食品,Q2,madeleine（玛德琳蛋糕）
+20024631,Ciqual (France),,"Madeleine au chocolat (nappage, pépites ou
+fourrage…), préemballée",巧克力玛德琳蛋糕（淋面、巧克力豆或夹心等），预包装食品,Q2,madeleine（玛德琳蛋糕）
+20024632,Ciqual (France),,"Madeleine ordinaire, préemballée",普通玛德琳蛋糕，预包装食品,Q2,madeleine（玛德琳蛋糕）
+20024658,Ciqual (France),,"Biscuit sec feuilleté, type palmier ou autres, nappé de
+chocolat",千层酥脆饼干，蝴蝶酥型等，巧克力淋面,Q2,palmier（蝴蝶酥）
+20024659,Ciqual (France),,"Biscuit sec feuilleté, type palmier ou autres,
+préemballé",千层酥脆饼干，蝴蝶酥型等，预包装食品,Q2,palmier（蝴蝶酥）
+20024660,Ciqual (France),,"Biscuit sec feuilleté, type palmier ou autres, artisanal",千层酥脆饼干，蝴蝶酥型等，手工制作,Q2,palmier（蝴蝶酥）
+20024664,Ciqual (France),,"Gâteau aux amandes type financier, préemballé",杏仁蛋糕，费南雪型，预包装食品,Q2,financier（费南雪金砖蛋糕）
+20024666,Ciqual (France),,Mille-feuille,千层酥,Q2,mille-feuille（法式千层酥/拿破仑蛋糕）
+20024678,Ciqual (France),,"Biscuit (génoise), nappé aux fruits, type barquette",海绵蛋糕饼干，水果淋面，小船型,Q2,génoise（海绵蛋糕）；barquette（小船型）
+20024686,Ciqual (France),,"Biscuit (génoise), fourré aux fruits (ex : orange,
+cerise…), nappé de chocolat",海绵蛋糕饼干，水果馅（如：橙子、樱桃等），巧克力淋面,Q2,génoise（海绵蛋糕）
+20025001,Ciqual (France),,"Blanquette de veau, préemballée",白汁炖小牛肉，预包装食品,Q2,blanquette（白汁炖菜）
+20025002,Ciqual (France),,"Cassoulet, appertisé",法式白豆炖肉，罐藏,Q2,cassoulet（法式白豆炖肉）
+20025003,Ciqual (France),,"Choucroute garnie, préemballée",阿尔萨斯酸菜配肉，预包装食品,Q2,choucroute garnie（阿尔萨斯酸菜配肉）
+20025009,Ciqual (France),,"Hachis parmentier à la viande, préemballé",法式土豆泥肉馅砂锅，预包装食品,Q2,hachis parmentier（法式土豆泥肉馅砂锅）
+20025013,Ciqual (France),,"Pot-au-feu, préemballé",法式蔬菜牛肉汤，预包装食品,Q2,pot-au-feu（法式蔬菜牛肉汤）
+20025018,Ciqual (France),,"Ratatouille cuisinée, préemballée",普罗旺斯炖蔬菜，预包装食品,Q2,ratatouille（普罗旺斯炖蔬菜）
+20025031,Ciqual (France),,"Paëlla, préemballée",西班牙海鲜饭，预包装食品,Q2,paëlla（西班牙海鲜饭）
+20025033,Ciqual (France),,"Boeuf bourguignon, préemballé",勃艮第炖牛肉，预包装食品,Q2,bourguignon（勃艮第式）
+20025037,Ciqual (France),,"Gratin ou cassolette de poisson et / ou fruits de mer,
+préemballé, cru",焗鱼或海鲜小砂锅，鱼和/或海鲜，预包装食品，生的,Q2,cassolette（小砂锅菜）
+20025038,Ciqual (France),,"Gratin ou cassolette de poisson et / ou fruits de mer,
+préemballé, cuit",焗鱼或海鲜小砂锅，鱼和/或海鲜，预包装食品，熟制,Q2,cassolette（小砂锅菜）
+20025043,Ciqual (France),,"Couscous à la viande ou au poulet, allégé en matière
+grasse, préemballé,",肉类或鸡肉库斯库斯，减脂，预包装食品,Q2,原文件名末尾多余逗号
+20025056,Ciqual (France),,"Gratin dauphinois, préemballé",多菲内奶油焗土豆，预包装食品,Q2,gratin dauphinois（多菲内奶油焗土豆）
+20025071,Ciqual (France),,Potée auvergnate (chou et porc),奥弗涅炖菜（卷心菜和猪肉）,Q2,potée auvergnate（奥弗涅炖菜）
+20025077,Ciqual (France),,"Saumon sauce à l'oseille, préemballé",三文鱼配酸模酱，预包装食品,Q2,oseille（酸模）
+20025081,Ciqual (France),,"Lasagnes ou canellonis à la viande (bolognaise),
+préemballés",肉酱千层面或意式千层面卷（博洛尼亚肉酱），预包装食品,Q2,canellonis为cannellonis异体拼写
+20025086,Ciqual (France),,"Poisson blanc à la bordelaise (chapelure, huile…),
+préemballé",白肉鱼波尔多式（面包屑、油等），预包装食品,Q2,bordelaise（波尔多式）
+20025089,Ciqual (France),,"Cordon bleu de volaille, préemballé",蓝带禽肉排，预包装食品,Q2,cordon bleu（蓝带火腿奶酪裹炸肉排）
+20025098,Ciqual (France),,"Cassoulet au porc, appertisé",白豆炖猪肉，罐藏,Q2,cassoulet（法式白豆炖肉）
+20025099,Ciqual (France),,"Cassoulet au canard ou oie, appertisé",白豆炖鸭肉或鹅肉，罐藏,Q2,cassoulet（法式白豆炖肉）
+20025108,Ciqual (France),,"Samossa ou samoussa ou brick garni, préemballé,
+cuit",萨莫萨或馅料布里克饼，预包装食品，熟制,Q2,samossa/samoussa（萨莫萨炸饺）；brick（北非薄饼）
+20025111,Ciqual (France),,"Chili con carne, préemballé",墨西哥辣肉酱，预包装食品,Q2,chili con carne（墨西哥辣肉酱）
+20025121,Ciqual (France),,Coq au vin,红酒炖鸡,Q2,coq au vin（法式红酒炖鸡）
+20025123,Ciqual (France),,"Moussaka, préemballée",希腊穆萨卡焗菜，预包装食品,Q2,moussaka（希腊茄子肉酱焗菜）
+20025124,Ciqual (France),,Navarin d'agneau aux légumes,蔬菜炖羊肉,Q2,navarin（法式炖羊肉）
+20025125,Ciqual (France),,Paupiette de veau,小牛肉卷,Q2,paupiette（肉卷）
+20025126,Ciqual (France),,Paupiette de volaille,禽肉卷,Q2,paupiette（肉卷）
+20025128,Ciqual (France),,"Poisson blanc à la provençale ou niçoise (sauce
+tomate), préemballé",普罗旺斯式或尼斯式白肉鱼（番茄酱），预包装食品,Q2,provençale（普罗旺斯式）；niçoise（尼斯式）
+20025137,Ciqual (France),,"Tartiflette (pommes de terre, reblochon, lardons…),
+préemballée",塔蒂弗莱特（马铃薯、勒布洛雄奶酪、培根丁等），预包装食品,Q2,tartiflette（法式奶酪焗土豆）；reblochon（勒布洛雄奶酪）
+20025140,Ciqual (France),,"Poisson blanc à la florentine (sauce aux épinards),
+préemballé",佛罗伦萨式白肉鱼（菠菜酱），预包装食品,Q2,florentine（佛罗伦萨式，配菠菜）
+20025143,Ciqual (France),,"Poisson blanc à la parisienne (sauce aux
+champignons), préemballé",巴黎式白肉鱼（蘑菇酱），预包装食品,Q2,parisienne（巴黎式）
+20025146,Ciqual (France),,"Poisson blanc sauce oseille, préemballé",白肉鱼配酸模酱，预包装食品,Q2,oseille（酸模）
+20025149,Ciqual (France),,"Pâtes fraîches farcies (ex : raviolis, tortellinis, ravioles
+du Dauphiné), au fromage, préemballées, cuites",新鲜夹馅意面（如：意式饺子、意式小饺、多菲内小饺），奶酪馅，预包装食品，熟制,Q2,tortellinis（意式小饺）；ravioles du Dauphiné（多菲内小饺）
+20025154,Ciqual (France),,"Gratin de poisson et purée ou brandade aux pommes
+de terre ou parmentier de poisson, préemballé",焗鱼配土豆泥，或盐鳕鱼土豆泥，或鱼肉土豆泥馅饼，预包装食品,Q2,brandade（盐鳕鱼土豆泥）；parmentier（土豆泥馅饼）
+20025155,Ciqual (France),,"Pâtes fraîches farcies (ex : raviolis, tortellinis), au
+fromage et aux légumes, préemballées, cuites",新鲜夹馅意面（如：意式饺子、意式小饺），奶酪和蔬菜馅，预包装食品，熟制,Q2,tortellinis（意式小饺）
+20025159,Ciqual (France),,"Tajine de mouton, préemballé",塔吉锅炖羊肉，预包装食品,Q2,tajine（塔吉锅炖菜）
+20025164,Ciqual (France),,"Osso buco de veau à la milanaise (jarret de porc ,
+légumes, vin blanc)",米兰式炖小牛腱（猪肘、蔬菜、白葡萄酒）,Q2,osso buco（意式炖牛腱）；原文porc与légumes间逗号前有多余空格
+20025169,Ciqual (France),,"Spécialité chinoise type bouchée à la vapeur,
+préemballée, cuite",中式特色蒸制小点心，预包装食品，熟制,Q2,bouchée à la vapeur（蒸制小点心/小笼包）
+20025175,Ciqual (France),,"Meloukhia, plat à base de boeuf et corète, fait maison",埃及锦葵炖牛肉，以牛肉和锦葵为基料的菜肴，自制,Q2,meloukhia（埃及锦葵叶菜）；corète（锦葵）
+20025181,Ciqual (France),,"Pâtes fraîches farcies (ex : raviolis, tortellinis, ravioles
+du Dauphiné), au fromage, préemballées, crues",新鲜夹馅意面（如：意式饺子、意式小饺、多菲内小饺），奶酪馅，预包装食品，生的,Q2,tortellinis（意式小饺）；ravioles du Dauphiné（多菲内小饺）
+20025182,Ciqual (France),,"Pâtes fraîches farcies (ex : raviolis, tortellinis), au
+fromage et aux légumes, préemballées, crues",新鲜夹馅意面（如：意式饺子、意式小饺），奶酪和蔬菜馅，预包装食品，生的,Q2,tortellinis（意式小饺）
+20025186,Ciqual (France),,"Boulettes au porc et au boeuf (à la suédoise),
+préemballées, crues",猪肉牛肉丸（瑞典式），预包装食品，生的,Q2,à la suédoise（瑞典式）
+20025190,Ciqual (France),,"Poulet basquaise, préemballé",巴斯克式鸡肉，预包装食品,Q2,basquaise（巴斯克式，配番茄甜椒）
+20025193,Ciqual (France),,"Pâtes fraîches farcies (ex : raviolis, tortellinis), aux
+légumes, préemballées, cuites",新鲜夹馅意面（如：意式饺子、意式小饺），蔬菜馅，预包装食品，熟制,Q2,tortellinis（意式小饺）
+20025194,Ciqual (France),,"Boulettes au boeuf et à l'agneau (type kefta),
+préemballées, crues",牛羊肉丸（凯夫塔式），预包装食品，生的,Q2,kefta（北非香料肉丸）
+20025195,Ciqual (France),,"Parmentier de canard, préemballé, à cuire",鸭肉土豆泥馅饼，预包装食品，待烹制,Q2,parmentier（土豆泥馅饼）
+20025196,Ciqual (France),,"Riste d'aubergines (aubergines, tomates, oignons),
+préemballée",普罗旺斯炖茄子（茄子、番茄、洋葱），预包装食品,Q2,riste（普罗旺斯炖菜）
+20025200,Ciqual (France),,"Palette à la diable, préemballée",魔鬼式烤猪肩，预包装食品,Q2,palette（猪肩肉）；à la diable（魔鬼式）
+20025201,Ciqual (France),,"Langue de boeuf sauce madère, préemballée",牛舌配马德拉酱，预包装食品,Q2,madère（马德拉酒）
+20025203,Ciqual (France),,"Pâtes fraîches farcies (ex : raviolis, tortellinis), aux
+légumes, préemballées, crues",新鲜夹馅意面（如：意式饺子、意式小饺），蔬菜馅，预包装食品，生的,Q2,tortellinis（意式小饺）
+20025204,Ciqual (France),,"Tajine de poulet, préemballé",塔吉锅炖鸡肉，预包装食品,Q2,tajine（塔吉锅炖菜）
+20025213,Ciqual (France),,"Paupiette de veau, préemballée, rôtie/cuite au four",小牛肉卷，预包装食品，烤制/熟制（烤箱）,Q2,paupiette（肉卷）
+20025216,Ciqual (France),,"Pâtes fraîches farcies (ex : raviolis, tortellinis), cuites
+(aliment moyen)",新鲜夹馅意面（如：意式饺子、意式小饺），熟制（平均值）,Q2,tortellinis（意式小饺）
+20025217,Ciqual (France),,"Feuille de vigne farcie au riz ou dolmas, égouttée,
+préemballée",葡萄叶卷米饭或多尔玛，沥干，预包装食品,Q2,dolmas（希腊式葡萄叶卷）
+20025221,Ciqual (France),,"Boulettes au boeuf et à l'agneau (type kefta),
+préemballées, cuites",牛羊肉丸（凯夫塔式），预包装食品，熟制,Q2,kefta（北非香料肉丸）
+20025222,Ciqual (France),,"Boulettes au porc et au boeuf (à la suédoise),
+préemballées, cuites",猪肉牛肉丸（瑞典式），预包装食品，熟制,Q2,à la suédoise（瑞典式）
+20025230,Ciqual (France),,"Pané soja, blé et fromage, type cordon bleu,
+préemballé",大豆小麦奶酪裹炸食品，蓝带式，预包装食品,Q2,cordon bleu（蓝带式）
+20025232,Ciqual (France),,"Saucisse végétale au blé ou seitan, préemballé",小麦素香肠或面筋素肉，预包装食品,Q2,seitan（小麦面筋素肉）
+20025242,Ciqual (France),,"Paëlla (poulet fruit de mer, chorizo, colin), fait maison",西班牙海鲜饭（鸡肉、海鲜、西班牙辣香肠、青鳕），自制,Q2,colin（青鳕）
+20025400,Ciqual (France),,"Croque-monsieur, jambon, fromage et beurre, fait
+maison",法式烤三明治，火腿、奶酪和黄油，自制,Q2,croque-monsieur（法式火腿奶酪烤三明治）
+20025404,Ciqual (France),,"Pizza au fromage ou pizza margherita, préemballée",奶酪披萨或玛格丽特披萨，预包装食品,Q2,margherita（玛格丽特披萨）
+20025405,Ciqual (France),,"Quiche lorraine, préemballée",洛林咸派，预包装食品,Q2,quiche lorraine（洛林咸蛋奶派）
+20025409,Ciqual (France),,"Crêpe ou galette béchamel et jambon, préemballée",可丽饼或薄饼，白汁和火腿，预包装食品,Q2,béchamel（白汁/贝夏梅尔酱）
+20025410,Ciqual (France),,"Crêpe ou galette béchamel, jambon et fromage,
+préemballée",可丽饼或薄饼，白汁、火腿和奶酪，预包装食品,Q2,béchamel（白汁/贝夏梅尔酱）
+20025411,Ciqual (France),,"Crêpe ou galette béchamel et champignon,
+préemballée, surgelée",可丽饼或薄饼，白汁和蘑菇，预包装食品，冷冻的,Q2,béchamel（白汁/贝夏梅尔酱）
+20025412,Ciqual (France),,"Bouchée à la reine, à la viande/volaille/quenelle",女王酥皮小盅，肉类/禽肉/肉丸馅,Q2,bouchée à la reine（奶油炖肉酥皮小盅）；quenelle（肉丸）
+20025428,Ciqual (France),,"Sandwich grec ou kebab, pita, crudités",希腊式三明治或烤肉卷，皮塔饼，生蔬菜,Q2,kebab（烤肉卷）；pita（皮塔饼）
+20025429,Ciqual (France),,"Sandwich grec ou kebab, baguette, crudités",希腊式三明治或烤肉卷，法棍，生蔬菜,Q2,kebab（烤肉卷）
+20025433,Ciqual (France),,"Accra de poisson, préemballé",炸鱼丸，预包装食品,Q2,accra（西非炸面糊丸子）
+20025434,Ciqual (France),,"Sandwich panini, jambon cru mozzarella, tomates",三明治，帕尼尼面包，生火腿、马苏里拉奶酪、番茄,Q2,panini（帕尼尼）；mozzarella（马苏里拉奶酪）
+20025437,Ciqual (France),,Gougère,奶酪泡芙,Q2,gougère（法国奶酪泡芙）
+20025438,Ciqual (France),,"Samoussa ou samossa ou brick garni, fait maison,
+cuit",萨莫萨或馅料布里克饼，自制，熟制,Q2,samoussa/samossa（萨莫萨炸饺）；brick（北非薄饼）
+20025454,Ciqual (France),,"Tarte à la provençale, préemballée",普罗旺斯式挞，预包装食品,Q2,provençale（普罗旺斯式）
+20025459,Ciqual (France),,Burritos au boeuf,牛肉墨西哥卷饼,Q2,burrito（墨西哥卷饼）
+20025460,Ciqual (France),,"Fajita au poulet, préparé maison avec un kit",鸡肉法吉塔，用套装自制,Q2,fajita（墨西哥铁板卷饼）
+20025462,Ciqual (France),,"Pizza au chorizo ou salami, préemballée",西班牙辣香肠披萨或萨拉米披萨，预包装食品,Q2,chorizo（西班牙辣香肠）
+20025472,Ciqual (France),,"Pizza aux légumes ou pizza 4 saisons, préemballée",蔬菜披萨或四季披萨，预包装食品,Q2,4 saisons（四季披萨，数字按菜名译出）
+20025485,Ciqual (France),,"Sandwich baguette, jambon emmental, préemballé",三明治，法棍，火腿、埃曼塔奶酪，预包装食品,Q2,emmental（埃曼塔奶酪）
+20025501,Ciqual (France),,"Sandwich panini, trois fromages",三明治，帕尼尼面包，三种奶酪,Q2,panini（帕尼尼）
+20025503,Ciqual (France),,"Bouchée à la reine, au poisson et fruits de mer, faite
+maison",女王酥皮小盅，鱼和海鲜馅，自制,Q2,bouchée à la reine（奶油炖肉酥皮小盅）
+20025509,Ciqual (France),,"Préparation à base de fromage(s) pour fondue
+savoyarde, préemballée",萨瓦式奶酪火锅用奶酪基料，预包装食品,Q2,fondue savoyarde（萨瓦式奶酪火锅）
+20025510,Ciqual (France),,"Gnocchi à la pomme de terre, cuit",马铃薯意式面疙瘩，熟制,Q2,gnocchi（意式面疙瘩）
+20025513,Ciqual (France),,Pan bagnat,尼斯油浸面包三明治,Q2,pan bagnat（尼斯油浸面包三明治）
+20025518,Ciqual (France),,"Sandwich baguette, camembert beurre, fait maison",三明治，法棍，卡芒贝尔奶酪、黄油，自制,Q2,camembert（卡芒贝尔奶酪）
+20025521,Ciqual (France),,"Sandwich baguette, jambon emmental beurre",三明治，法棍，火腿、埃曼塔奶酪、黄油,Q2,emmental（埃曼塔奶酪）
+20025524,Ciqual (France),,"Tomate à la provençale, fait maison",普罗旺斯式番茄，自制,Q2,provençale（普罗旺斯式）
+20025528,Ciqual (France),,"Pissaladière, préemballée",尼斯洋葱挞，预包装食品,Q2,pissaladière（尼斯洋葱鳀鱼挞）
+20025535,Ciqual (France),,"Sandwich baguette, merguez ketchup moutarde",三明治，法棍，梅尔盖兹香肠、番茄酱、芥末,Q2,merguez（北非辣香肠）
+20025537,Ciqual (France),,"Carpaccio de saumon avec marinade, fait maison",三文鱼卡帕乔，配腌料，自制,Q2,carpaccio（生鱼薄片）
+20025538,Ciqual (France),,"Carpaccio de boeuf, avec marinade (huile, herbes,
+fromage), fait maison",牛肉卡帕乔，配腌料（油、香草、奶酪），自制,Q2,carpaccio（生肉薄片）
+20025542,Ciqual (France),,"Croque-madame, fait maison",法式女士烤三明治，自制,Q2,croque-madame（加煎蛋的法式火腿奶酪烤三明治）
+20025547,Ciqual (France),,"Croque-monsieur, préemballé",法式火腿奶酪烤三明治，预包装食品,Q2,croque-monsieur（法式火腿奶酪烤三明治）
+20025548,Ciqual (France),,"Pizza jambon fromage champignons ou pizza royale,
+reine ou regina, préemballée",火腿奶酪蘑菇披萨或皇家披萨、王后披萨，预包装食品,Q2,regina（意大利语王后）
+20025549,Ciqual (France),,"Crêpe ou galette béchamel et fromage, préemballée",可丽饼或薄饼，白汁和奶酪，预包装食品,Q2,béchamel（白汁/贝夏梅尔酱）
+20025550,Ciqual (France),,"Flammenkueche ou tarte flambée aux lardons,
+préemballée",阿尔萨斯火焰薄饼，培根丁馅，预包装食品,Q2,Flammenkueche/tarte flambée（阿尔萨斯火焰薄饼）
+20025552,Ciqual (France),,"Crêpe ou galette béchamel, jambon et fromage et
+champignon, préemballée",可丽饼或薄饼，白汁、火腿、奶酪和蘑菇，预包装食品,Q2,béchamel（白汁/贝夏梅尔酱）
+20025557,Ciqual (France),,"Brick à l'oeuf, fait maison, cuit",鸡蛋布里克饼，自制，熟制,Q2,brick（北非薄饼）
+20025558,Ciqual (France),,"Samossa ou samoussa ou brick au boeuf, fait maison,
+cuit",萨莫萨或牛肉布里克饼，自制，熟制,Q2,samoussa/samossa（萨莫萨炸饺）；brick（北非薄饼）
+20025559,Ciqual (France),,"Brick à la pomme de terre, fait maison, cuit",马铃薯布里克饼，自制，熟制,Q2,brick（北非薄饼）
+20025560,Ciqual (France),,"Tourte au riesling (porc, riesling, champignons),
+préemballée",雷司令猪肉派（猪肉、雷司令葡萄酒、蘑菇），预包装食品,Q2,riesling（雷司令白葡萄酒）
+20025564,Ciqual (France),,"Tarte aux noix de Saint-Jacques, préemballée",扇贝贝柱挞，预包装食品,Q2,noix de Saint-Jacques（扇贝贝柱）
+20025565,Ciqual (France),,Yakitori (brochettes japonaises grillées en sauce),日式烤鸡串（日式酱汁烤串）,Q2,yakitori（日式照烧烤鸡串）
+20025568,Ciqual (France),,"Pastilla au poulet, préemballée",鸡肉巴斯蒂拉馅饼，预包装食品,Q2,pastilla（摩洛哥杏仁酥皮馅饼）
+20025571,Ciqual (France),,"Falafel ou boulette de pois-chiche et/ou fève, vente à
+emporter",法拉费或鹰嘴豆和/或蚕豆丸，外带,Q2,falafel（法拉费炸豆丸）
+20025572,Ciqual (France),,"Crêpe ou galette aux noix de Saint-Jacques,
+préemballée",扇贝贝柱可丽饼或薄饼，预包装食品,Q2,noix de Saint-Jacques（扇贝贝柱）
+20025580,Ciqual (France),,"Bouchée à la reine, garnie (aliment moyen)",女王酥皮小盅，加馅（平均值）,Q2,bouchée à la reine（奶油炖肉酥皮小盅）
+20025581,Ciqual (France),,"Crêpe ou galette béchamel et champignon,
+préemballée, cuite",可丽饼或薄饼，白汁和蘑菇，预包装食品，熟制,Q2,béchamel（白汁/贝夏梅尔酱）
+20025582,Ciqual (France),,"Nem ou pâté impérial, au poulet, préemballé, cuit",春卷或小春卷，鸡肉馅，预包装食品，熟制,Q2,pâté impérial（小春卷）
+20025583,Ciqual (France),,"Nem ou pâté impérial, au porc, préemballé, cuit",春卷或小春卷，猪肉馅，预包装食品，熟制,Q2,pâté impérial（小春卷）
+20025584,Ciqual (France),,"Nem ou pâté impérial, aux crevettes et/ou au crabe,
+préemballé, cuit",春卷或小春卷，虾肉和/或蟹肉馅，预包装食品，熟制,Q2,pâté impérial（小春卷）
+20025587,Ciqual (France),,"Parmentier de canard, préemballé, cuit",鸭肉土豆泥馅饼，预包装食品，熟制,Q2,parmentier（土豆泥馅饼）
+20025588,Ciqual (France),,"Gratin de légumes en sauce blanche type béchamel,
+préemballé, cuit",焗蔬菜，白汁型酱汁，预包装食品，熟制,Q2,béchamel（白汁/贝夏梅尔酱）
+20025590,Ciqual (France),,"Falafel ou boulette de pois-chiche et/ou fève,
+préemballé",法拉费或鹰嘴豆和/或蚕豆丸，预包装食品,Q2,falafel（法拉费炸豆丸）
+20025592,Ciqual (France),,"Galette ou pavé au blé (seitan) et légumes,
+préemballé",小麦面筋素肉（赛坦）蔬菜饼或方块饼，预包装食品,Q2,seitan（小麦面筋素肉）
+20025598,Ciqual (France),,"Seitan, préemballé",小麦面筋素肉（赛坦），预包装食品,Q2,seitan（小麦面筋素肉）
+20025600,Ciqual (France),,"Salade de céleri rémoulade, préemballée",雷莫拉德酱芹菜沙拉，预包装食品,Q2,rémoulade（雷莫拉德酱）
+20025605,Ciqual (France),,"Champignons à la grecque, préemballés",希腊式蘑菇，预包装食品,Q2,à la grecque（希腊式，油醋炖菜）
+20025608,Ciqual (France),,"Taboulé ou salade de semoule aux légumes,
+préemballé",塔布勒沙拉或粗粒粉蔬菜沙拉，预包装食品,Q2,taboulé（中东碎麦沙拉）
+20025609,Ciqual (France),,"Salade de pomme de terre à la piémontaise,
+préemballée",皮埃蒙特式土豆沙拉，预包装食品,Q2,piémontaise（皮埃蒙特式）
+20025623,Ciqual (France),,"Tarte au maroilles ou flamiche au maroilles,
+préemballée",马鲁瓦莱奶酪挞或马鲁瓦莱奶酪派，预包装食品,Q2,maroilles（法国马鲁瓦莱奶酪）；flamiche（北方奶酪派）
+20025624,Ciqual (France),,"Caviar d'aubergine, préemballé",茄子酱（素鱼子酱），预包装食品,Q2,caviar d'aubergine（茄子酱）
+20025626,Ciqual (France),,"Macédoine de légumes en salade, avec sauce,
+préemballée",什锦蔬菜丁沙拉，配酱汁，预包装食品,Q2,macédoine（什锦蔬菜丁）
+20025634,Ciqual (France),,"Sandwich baguette, jambon emmental, vente à
+emporter",三明治，法棍，火腿、埃曼塔奶酪，外带,Q2,emmental（埃曼塔奶酪）
+20025640,Ciqual (France),,"Sandwich baguette, camembert beurre, vente à
+emporter",三明治，法棍，卡芒贝尔奶酪、黄油，外带,Q2,camembert（卡芒贝尔奶酪）
+20025641,Ciqual (France),,"Sandwich pain de mie complet, saucisson ou rosette,
+préemballé",三明治，全麦吐司面包，干香肠或罗塞特香肠，预包装食品,Q2,rosette（法国罗塞特香肠）
+20025642,Ciqual (France),,"Salade de céleri et carotte rémoulade, préemballée",雷莫拉德酱芹菜胡萝卜沙拉，预包装食品,Q2,rémoulade（雷莫拉德酱）
+20025659,Ciqual (France),,"Sandwich pain polaire, poulet crudités, préemballé",三明治，极地面包，鸡肉、生蔬菜，预包装食品,Q2,pain polaire（极地谷物面包）
+20025660,Ciqual (France),,"Sandwich pain polaire, saumon, préemballé",三明治，极地面包，三文鱼，预包装食品,Q2,pain polaire（极地谷物面包）
+20025661,Ciqual (France),,"Sandwich pain polaire, jambon fromage, préemballé",三明治，极地面包，火腿、奶酪，预包装食品,Q2,pain polaire（极地谷物面包）
+20025674,Ciqual (France),,"Nem ou pâté impérial, préemballé, cuit (aliment
+moyen)",春卷或帝国肉馅卷，预包装食品，熟制（平均值）,Q2,pâté impérial（帝国肉馅卷，越式春卷别名）
+20025909,Ciqual (France),,"Bouillon de viande et légumes type pot-au-feu, prêt à
+consommer",肉和蔬菜高汤，法式蔬菜牛肉汤型，即食,Q2,pot-au-feu（法式蔬菜牛肉汤）
+20025915,Ciqual (France),,"Soupe chorba frik, à base de viande et de frik",舒尔巴碎麦汤，以肉和熏青麦为基料,Q2,chorba frik（北非熏麦肉汤）；frik（熏制青麦）
+20025916,Ciqual (France),,"Soupe minestrone, préemballée à réchauffer",意式蔬菜汤，预包装食品，需加热,Q2,minestrone（意式蔬菜汤）
+20025917,Ciqual (France),,"Soupe au pistou, déshydratée reconstituée",普罗旺斯青酱汤，脱水复原,Q2,pistou（普罗旺斯罗勒青酱）
+20025953,Ciqual (France),,"Soupe au pistou, préemballée à réchauffer",普罗旺斯青酱汤，预包装食品，需加热,Q2,pistou（普罗旺斯罗勒青酱）
+20025956,Ciqual (France),,"Soupe minestrone, déshydratée reconstituée",意式蔬菜汤，脱水复原,Q2,minestrone（意式蔬菜汤）
+20025957,Ciqual (France),,"Soupe au cresson, déshydratée reconstituée",水田芥汤，脱水复原,Q2,cresson（水田芥，又称西洋菜）
+20025958,Ciqual (France),,"Soupe au cresson, préemballée à réchauffer",水田芥汤，预包装食品，需加热,Q2,cresson（水田芥，又称西洋菜）
+20025967,Ciqual (France),,"Soupe froide type gaspacho ou gazpacho,
+préemballée",冷汤，西班牙冷汤型，预包装食品,Q2,gaspacho/gazpacho（西班牙冷汤，原文两种拼法）
+20025970,Ciqual (France),,"Bouillon de viande et légumes type pot-au-feu, non
+dégraissé, déshydraté",肉和蔬菜高汤，法式蔬菜牛肉汤型，未减脂，脱水的,Q2,pot-au-feu（法式蔬菜牛肉汤）
+20025971,Ciqual (France),,"Bouillon de viande et légumes type pot-au-feu,
+dégraissé, déshydraté",肉和蔬菜高汤，法式蔬菜牛肉汤型，减脂，脱水的,Q2,pot-au-feu（法式蔬菜牛肉汤）
+20025990,Ciqual (France),,"Mahi-mahi, chair, cuit",鲯鳅，鱼肉，熟制,Q2,Mahi-mahi（鲯鳅）
+20025991,Ciqual (France),,"Mahi-mahi, chair, cru",鲯鳅，鱼肉，生的,Q2,Mahi-mahi（鲯鳅）
+20025992,Ciqual (France),,"Saumon fumé, aux cinq baies",烟熏三文鱼，五种胡椒粒混合香料,Q2,cinq baies（五种胡椒粒混合香料）
+20025999,Ciqual (France),,"Anchois, filets, roulés aux câpres, salés, à l'huile,
+semi-conserve, égouttés",凤尾鱼，鱼柳，刺山柑卷，盐渍，油浸，半罐藏，沥干,Q2,câpres（刺山柑）
+20026001,Ciqual (France),,"Bar rayé ou bar d'Amérique, cru",条纹鲈或美洲鲈，生的,Q2,bar rayé/bar d'Amérique（条纹鲈/美洲鲈）
+20026002,Ciqual (France),,"Carrelet ou plie ou plie commune, pané, frit",鲽鱼或欧洲鲽，裹面包屑，油炸,Q2,carrelet/plie（鲽鱼/欧洲鲽）
+20026003,Ciqual (France),,"Carrelet ou plie ou plie commune, cuit à la vapeur",鲽鱼或欧洲鲽，蒸制,Q2,carrelet/plie（鲽鱼/欧洲鲽）
+20026004,Ciqual (France),,"Oeufs de lompe ou oeufs de lump, semi-conserve",圆鳍鱼籽或圆鳍鱼卵，半罐藏,Q2,oeufs de lompe/lump（圆鳍鱼籽）
+20026006,Ciqual (France),,"Lieu ou colin d'Alaska, cru",青鳕或阿拉斯加狭鳕，生的,Q2,lieu/colins d'Alaska（青鳕/阿拉斯加狭鳕）
+20026009,Ciqual (France),,"Flétan de l'Atlantique ou flétan, cru",大西洋大比目鱼或大比目鱼，生的,Q2,flétan de l'Atlantique（大西洋大比目鱼）
+20026010,Ciqual (France),,"Hareng mariné ou rollmops, préemballé",腌渍鲱鱼或鲱鱼卷，预包装食品,Q2,rollmops（鲱鱼卷）
+20026016,Ciqual (France),,"Limande-sole, panée, frite",鲽鳎，裹面包屑，油炸,Q2,limande-sole（鲽鳎）
+20026017,Ciqual (France),,"Limande-sole, cuite à la vapeur",鲽鳎，蒸制,Q2,limande-sole（鲽鳎）
+20026018,Ciqual (France),,"Lotte ou baudroie, crue",鮟鱇（lotte 为去头尾的商业名），生的,Q2,lotte/baudroie（鮟鱇）
+20026028,Ciqual (France),,"Nuggets ou croquette panée de poisson, préemballé",鱼块或裹面包屑炸鱼饼，预包装食品,Q2,Nuggets、croquette
+20026033,Ciqual (France),,"Roussette ou petite roussette ou saumonette, cuite",角鲨、小角鲨或鲨鱼条，熟制,Q2,roussette/saumonette（角鲨类）
+20026055,Ciqual (France),,"Carrelet ou plie ou plie commune, cru",鲽鱼或欧洲鲽，生的,Q2,carrelet/plie（鲽鱼/欧洲鲽）
+20026063,Ciqual (France),,"Rascasse ou rascasse de profondeur, crue",鲉鱼或深海鲉，生的,Q2,rascasse（鲉鱼）
+20026068,Ciqual (France),,"Thon listao ou bonite à ventre rayé, cru",鲣鱼或条纹鲣，生的,Q2,listao/bonite à ventre rayé（鲣鱼）
+20026074,Ciqual (France),,"Roussette ou petite roussette ou saumonette, crue",角鲨、小角鲨或鲨鱼条，生的,Q2,roussette/saumonette（角鲨类）
+20026075,Ciqual (France),,"Loup de l'Atlantique, cru",大西洋狼鱼，生的,Q2,loup de l'Atlantique（大西洋狼鱼）
+20026076,Ciqual (France),,"Thon germon ou thon blanc, cru",长鳍金枪鱼或白金枪鱼，生的,Q2,germon/thon blanc（长鳍金枪鱼/白金枪鱼）
+20026077,Ciqual (France),,"Thon germon ou thon blanc, cuit à la vapeur sous
+pression",长鳍金枪鱼或白金枪鱼，高压蒸制,Q2,germon/thon blanc（长鳍金枪鱼/白金枪鱼）
+20026080,Ciqual (France),,"Dorade royale ou daurade ou vraie daurade, sauvage,
+crue",金头鲷或真鲷，野生，生的,Q2,dorade royale/daurade（金头鲷）
+20026081,Ciqual (France),,"Lotte ou baudroie, grillée/poêlée",鮟鱇（lotte 为去头尾的商业名），烤制/煎制,Q2,lotte/baudroie（鮟鱇）
+20026084,Ciqual (France),,"Cardine franche, crue",鳞鲆，生的,Q2,Cardine franche（鳞鲆）
+20026085,Ciqual (France),,"Rouget-barbet de roche, cru",岩礁红鲻，生的,Q2,rouget-barbet de roche（岩礁红鲻）
+20026088,Ciqual (France),,"Dorade royale ou daurade ou vraie daurade, élevage,
+crue",金头鲷或真鲷，养殖，生的,Q2,dorade royale/daurade（金头鲷）
+20026090,Ciqual (France),,Haddock (fumé) ou églefin fumé,黑线鳕（烟熏）或烟熏黑线鳕,Q2,Haddock（黑线鳕）
+20026099,Ciqual (France),,"Dorade grise ou daurade grise, ou griset, crue",灰鲷或灰鲷鱼，生的,Q2,dorade grise/griset（灰鲷）
+20026100,Ciqual (France),,"Bogue, crue",海鲷，生的,Q2,Bogue（海鲷）
+20026101,Ciqual (France),,"Bonite ou bonite à dos rayé, crue",鲣鱼或背纹鲣，生的,Q2,bonite à dos rayé（背纹鲣）
+20026102,Ciqual (France),,"Maquereau espagnol ou maquereau blanc ou billard,
+cru",西班牙鲭或白鲭，生的,Q2,maquereau espagnol/billard（西班牙鲭）
+20026103,Ciqual (France),,"Denté ou denté commun, cru",齿鲷，生的,Q2,Denté（齿鲷）
+20026104,Ciqual (France),,"Saint-Pierre, cru",圣彼得鱼，生的,Q2,Saint-Pierre（圣彼得鱼，又称鲀鲷）
+20026106,Ciqual (France),,"Grondin, cru",鲂鮄，生的,Q2,Grondin（鲂鮄）
+20026107,Ciqual (France),,"Corb, cru",石首鱼，生的,Q2,Corb（石首鱼）
+20026108,Ciqual (France),,"Capelan, cru",毛鳞鱼，生的,Q2,Capelan（毛鳞鱼）
+20026109,Ciqual (France),,"Dorade rose ou daurade rose ou pageot rose, crue",红鲷或粉鲷，生的,Q2,dorade rose/pageot rose（粉鲷）
+20026110,Ciqual (France),,"Rouget-barbet de roche, vapeur",岩礁红鲻，蒸制,Q2,rouget-barbet de roche（岩礁红鲻）
+20026111,Ciqual (France),,"Saupe, crue",斑鲷，生的,Q2,Saupe（斑鲷）
+20026125,Ciqual (France),,"Cabillaud ou morue du Pacifique, cru",鳕鱼或太平洋鳕鱼，生的,Q2,morue du Pacifique（太平洋鳕鱼）
+20026127,Ciqual (France),,"Congre ou congre commun, cru",康吉鳗，生的,Q2,Congre（康吉鳗）
+20026128,Ciqual (France),,"Grenadier (de roche), cru",鼠尾鳕，生的,Q2,Grenadier（鼠尾鳕）
+20026129,Ciqual (France),,"Lieu jaune ou colin, cru",黄鳕或青鳕，生的,Q2,lieu jaune/colin（黄鳕/青鳕）
+20026130,Ciqual (France),,"Julienne ou lingue, crue",长鳕，生的,Q2,Julienne/lingue（长鳕类）
+20026133,Ciqual (France),,"Tacaud, cru",短鳕，生的,Q2,Tacaud（短鳕）
+20026135,Ciqual (France),,"Limande-sole, crue",鲽鳎，生的,Q2,limande-sole（鲽鳎）
+20026146,Ciqual (France),,"Vivaneau, cru",红鲷，生的,Q2,Vivaneau（红鲷）
+20026147,Ciqual (France),,"Vivaneau, cuit",红鲷，熟制,Q2,Vivaneau（红鲷）
+20026148,Ciqual (France),,"Rascasse ou rascasse de profondeur, cuite à la
+vapeur",鲉鱼或深海鲉，蒸制,Q2,rascasse（鲉鱼）
+20026152,Ciqual (France),,"Lieu ou colin d'Alaska, fumé",青鳕或阿拉斯加狭鳕，烟熏,Q2,lieu/colins d'Alaska（青鳕/阿拉斯加狭鳕）
+20026154,Ciqual (France),,"Flétan du Groënland ou flétan noir ou flétan commun,
+cru",格陵兰大比目鱼、黑大比目鱼或大比目鱼，生的,Q2,flétan du Groënland（格陵兰大比目鱼）
+20026157,Ciqual (France),,"Carangue, cru",鲹鱼，生的,Q2,Carangue（鲹鱼）
+20026159,Ciqual (France),,"Coulirou, cru",库利鲁鱼，生的,Q2,Coulirou（鱼种未确认，保留原文）
+20026166,Ciqual (France),,"Orphie commune, crue",针鱼，生的,Q2,Orphie commune（针鱼）
+20026168,Ciqual (France),,"Lompe, crue",圆鳍鱼，生的,Q2,Lompe（圆鳍鱼）
+20026170,Ciqual (France),,"Brème, cru",欧鳊，生的,Q2,Brème（欧鳊）
+20026171,Ciqual (France),,"Omble chevalier, cru",北极红点鲑，生的,Q2,Omble chevalier（北极红点鲑）
+20026172,Ciqual (France),,"Loup tacheté, cru",斑鲈，生的,Q2,loup tacheté（斑鲈）
+20026173,Ciqual (France),,"Sprat, cru",黍鲱，生的,Q2,Sprat（黍鲱）
+20026175,Ciqual (France),,"Corégone lavaret ou lavaret, cru",白鲑或湖白鲑，生的,Q2,corégone lavaret/lavaret（白鲑）
+20026179,Ciqual (France),,"Thon germon ou thon blanc, à l'huile d'olive, appertisé,
+égoutté",长鳍金枪鱼或白金枪鱼，橄榄油浸，罐藏，沥干,Q2,germon/thon blanc（长鳍金枪鱼/白金枪鱼）
+20026192,Ciqual (France),,"Lieu jaune ou colin, cuit",黄鳕或青鳕，熟制,Q2,lieu jaune/colin（黄鳕/青鳕）
+20026194,Ciqual (France),,"Lingue bleue, crue",蓝长鳕，生的,Q2,Lingue bleue（蓝长鳕）
+20026200,Ciqual (France),,"Sole tropicale ou sole-langue, crue",热带鳎或舌鳎，生的,Q2,sole-langue（舌鳎）
+20026205,Ciqual (France),,"Bar commun ou loup (Méditerranée), sauvage, cru",鲈鱼或海鲈（地中海），野生，生的,Q2,bar commun/loup（鲈鱼/海鲈）
+20026206,Ciqual (France),,"Bar commun ou loup (Méditerranée), élevage, cru",鲈鱼或海鲈（地中海），养殖，生的,Q2,bar commun/loup（鲈鱼/海鲈）
+20026208,Ciqual (France),,"Baudroie rousse ou Lotte, crue",红鮟鱇或鮟鱇，生的,Q2,baudroie rousse（红鮟鱇）
+20026210,Ciqual (France),,"Sébaste du nord ou grand sébaste, ou dorade
+sébaste, ou daurade sébaste, crue",北方平鲉或大平鲉，或红鲉，生的,Q2,sébaste（平鲉/红鲉）
+20026213,Ciqual (France),,"Hoki, tout lieu de pêche, cru",长尾鳕，各捕捞海域，生的,Q2,Hoki（长尾鳕）
+20026214,Ciqual (France),,"Hoki de Nouvelle-Zélande, cru",新西兰长尾鳕，生的,Q2,Hoki（长尾鳕）
+20026219,Ciqual (France),,"Grondin perlon, cru",红鲂鮄，生的,Q2,Grondin perlon（红鲂鮄）
+20026222,Ciqual (France),,"Dorade grise ou daurade grise ou griset, rôtie/cuite au
+four",灰鲷或灰鲷鱼，烤制/熟制（烤箱）,Q2,dorade grise/griset（灰鲷）
+20026223,Ciqual (France),,"Saumon argenté du Pacifique (coho), cru",太平洋银鲑（科霍鲑），生的,Q2,coho（科霍鲑）
+20026233,Ciqual (France),,"Merlu blanc du Cap, surgelé, cru",南非无须鳕，冷冻的，生的,Q2,merlu blanc du Cap（南非无须鳕）
+20026234,Ciqual (France),,"Julienne ou lingue, cuite",长鳕，熟制,Q2,Julienne/lingue（长鳕类）
+20026240,Ciqual (France),,"Joëls (petits poissons entiers) pour friture, crus",若埃尔鱼（小型整鱼，供油炸），生的,Q2,Joëls（小型整鱼，保留原文）
+20026241,Ciqual (France),,"Empereur, filet, sans peau, cru",皇帝鲷，鱼柳，去皮，生的,Q2,Empereur（皇帝鲷）
+20026243,Ciqual (France),,"Thon, à la catalane ou à l'escabèche (sauce tomate),
+appertisé",金枪鱼，加泰罗尼亚式或腌渍（番茄酱汁），罐藏,Q2,escabèche（腌渍）
+20026244,Ciqual (France),,"Rouget-barbet, filet avec peau, surgelé, cru
+(Thaïlande,Vietnam, Sénégal…)",红鲻，鱼柳，带皮，冷冻的，生的（泰国、越南、塞内加尔…）,Q2,原文产地括号逗号为半角，已按语义译为中文顿号
+20026247,Ciqual (France),,"Flétan du Groënland ou flétan noir ou flétan commun,
+cuit à la vapeur",格陵兰大比目鱼、黑大比目鱼或大比目鱼，蒸制,Q2,flétan du Groënland（格陵兰大比目鱼）
+20026256,Ciqual (France),,"Ficelle picarde, préemballée",皮卡第式薄饼卷（火腿蘑菇奶油馅），预包装食品,Q2,Ficelle picarde（皮卡第式薄饼卷）
+20026259,Ciqual (France),,"Salade de chou et carotte ou coleslaw, avec sauce,
+préemballée",卷心菜胡萝卜沙拉或凉拌卷心菜，配酱汁，预包装食品,Q2,coleslaw（凉拌卷心菜）
+20026264,Ciqual (France),,"Gnocchi à la pomme de terre, à cuire",马铃薯意式面疙瘩，待烹制,Q2,gnocchi（意式面疙瘩）
+20026265,Ciqual (France),,"Gnocchi à la semoule, à cuire",粗粒粉意式面疙瘩，待烹制,Q2,gnocchi（意式面疙瘩）
+20026268,Ciqual (France),,"Tielle sétoise, préemballée",塞特式章鱼番茄馅饼，预包装食品,Q2,tielle sétoise（塞特式章鱼番茄馅饼）
+20026269,Ciqual (France),,"Taboulé ou salade de semoule au poulet, préemballé",塔布勒沙拉或鸡肉粗粒粉沙拉，预包装食品,Q2,taboulé（中东碎麦沙拉）
+20026271,Ciqual (France),,"Pizza kebab, préemballée",烤肉披萨，预包装食品,Q2,kebab（土耳其烤肉）
+20026273,Ciqual (France),,"Pizza type raclette ou tartiflette, préemballée",拉克莱特奶酪式披萨或塔蒂弗莱特披萨，预包装食品,Q2,raclette（拉克莱特奶酪）；tartiflette（塔蒂弗莱特）
+20026274,Ciqual (France),,"Pizza au speck ou jambon cru, préemballée",斯佩克烟熏火腿披萨或生火腿披萨，预包装食品,Q2,speck（斯佩克烟熏火腿）
+20026277,Ciqual (France),,"Salade Alaska au surimi, ananas, carottes, avec
+sauce, préemballée",阿拉斯加鱼糜沙拉，菠萝、胡萝卜，配酱汁，预包装食品,Q2,Salade Alaska（阿拉斯加沙拉，商品名）
+20026692,Ciqual (France),,"Anchois, filets, marinés à l'orientale (huile, piments…),
+semi-conserve, égouttés",凤尾鱼，鱼柳，东方风味腌渍（油、辣椒…），半罐藏，沥干,Q2,à l'orientale（东方风味）
+20026998,Ciqual (France),,"Truite saumonée, sautée/poêlée",鲑鳟，炒制/煎制,Q2,truite saumonée（鲑鳟）
+20027005,Ciqual (France),,"Perche ou perche européenne, rôtie/cuite au four",河鲈或欧洲河鲈，烤制/熟制（烤箱）,Q2,perche européenne（欧洲河鲈）
+20027007,Ciqual (France),,"Truite ou truite fario, cuite à la vapeur",鳟鱼或褐鳟，蒸制,Q2,truite fario（褐鳟）
+20027008,Ciqual (France),,"Truite ou truite fario, élevage, crue",鳟鱼或褐鳟，养殖，生的,Q2,truite fario（褐鳟）
+20027010,Ciqual (France),,"Perche ou perche européenne, crue",河鲈或欧洲河鲈，生的,Q2,perche européenne（欧洲河鲈）
+20027012,Ciqual (France),,"Esturgeon d’Europe occidentale, cru",西欧鲟鱼，生的,Q2,Esturgeon d'Europe occidentale（西欧鲟鱼）；原文使用弯引号’
+20027017,Ciqual (France),,"Pangas, poisson-chat, machoiron, cru",巴沙鱼、鲶鱼或线尾鲶，生的,Q2,machoiron（线尾鲶）
+20027018,Ciqual (France),,"Pangas, poisson-chat, machoiron, cuit",巴沙鱼、鲶鱼或线尾鲶，熟制,Q2,machoiron（线尾鲶）
+20027021,Ciqual (France),,"Truite saumonée, crue",鲑鳟，生的,Q2,truite saumonée（鲑鳟）
+20027031,Ciqual (France),,"Dorade royale ou daurade ou vraie daurade,
+rôtie/cuite au four",金头鲷或真鲷，烤制/熟制（烤箱）,Q2,dorade royale/daurade（金头鲷）
+20028009,Ciqual (France),,"Porc, palette crue",猪肉，生肩胛肉,Q2,palette（肩胛肉）
+20028102,Ciqual (France),,"Porc, rouelle de jambon crue",猪肉，生火腿圆片,Q2,rouelle（火腿圆片）
+20028103,Ciqual (France),,"Porc, rouelle de jambon cuite",猪肉，熟火腿圆片,Q2,rouelle（火腿圆片）
+20028104,Ciqual (France),,"Porc, carré cru",猪肉，生肋排块,Q2,carré（猪肋排整块）
+20028105,Ciqual (France),,"Porc, carré cuit",猪肉，熟肋排块,Q2,carré（猪肋排整块）
+20028302,Ciqual (France),,"Porc, échine crue",猪肉，生肩背肉,Q2,échine（猪肩背肉）
+20028400,Ciqual (France),,"Porc, travers cru",猪肉，生肋腹肉,Q2,travers（猪肋腹肉）
+20028401,Ciqual (France),,"Porc, travers braisé",猪肉，炖肋腹肉,Q2,travers（猪肋腹肉）
+20028451,Ciqual (France),,"Porc, échine rôtie/cuite au four",猪肉，烤制肩背肉,Q2,échine（猪肩背肉）
+20028460,Ciqual (France),,"Porc, escalope de jambon crue",猪肉，生火腿薄片,Q2,escalope de jambon（火腿薄片）
+20028461,Ciqual (France),,"Porc, escalope de jambon cuite",猪肉，熟火腿薄片,Q2,escalope de jambon（火腿薄片）
+20028470,Ciqual (France),,"Porc, bardière découennée crue",猪肉，生背部肥膘，去皮,Q2,bardière（猪背部肥膘）
+20028472,Ciqual (France),,"Porc, hachage sans jarret, sans bateau, découenné,
+dégraissé, désossé, cru",猪肉，绞肉，去肘、去骨、去皮、去脂，生的,Q2,bateau（部位名未确认，保留原文含义）
+20028473,Ciqual (France),,"Porc, jambon sans jarret, sans bateau, découenné,
+dégraissé, désossé, cru",猪肉，火腿，去肘、去骨、去皮、去脂，生的,Q2,bateau（部位名未确认，保留原文含义）
+20028474,Ciqual (France),,"Porc, jambonneau arrière, découenné, dégraisssé,
+désossé, cru",猪肉，后腿肘，去皮、去脂、去骨，生的,Q2,原文dégraisssé多一个s
+20028477,Ciqual (France),,"Porc, palette, découennée, dégraissée, désossée,
+crue",猪肉，肩胛肉，去皮、去脂、去骨，生的,Q2,palette（肩胛肉）
+20028479,Ciqual (France),,"Porc, poitrine cutter, sans mouille, crue",猪肉，斩拌用胸肉，无添加水，生的,Q2,poitrine cutter（斩拌用猪胸肉）；sans mouille（无添加水）
+20028480,Ciqual (France),,"Porc, rôti filet avec chaînette, cru",猪肉，里脊烤肉带筋膜，生的,Q2,chaînette（筋膜）
+20028503,Ciqual (France),,Bresaola,布瑞萨拉风干牛肉,Q2,Bresaola（布瑞萨拉风干牛肉）
+20028811,Ciqual (France),,Jambon de Bayonne,巴约讷火腿,Q2,Jambon de Bayonne（巴约讷火腿）
+20028844,Ciqual (France),,Jambon sec de Parme,帕尔马干火腿,Q2,Jambon sec de Parme（帕尔马干火腿）
+20028845,Ciqual (France),,Jambon sec Serrano,塞拉诺干火腿,Q2,Jambon sec Serrano（塞拉诺干火腿）
+20028850,Ciqual (France),,Coppa,科帕风干猪颈肉,Q2,Coppa（科帕风干猪颈肉）
+20028858,Ciqual (France),,Pancetta ou poitrine roulée sèche,意式腌猪腹肉或干卷猪胸肉,Q2,Pancetta（意式腌猪腹肉）
+20028860,Ciqual (France),,Viande des Grisons,格劳宾登风干牛肉,Q2,Viande des Grisons（格劳宾登风干牛肉）
+20028925,Ciqual (France),,"Jambon cuit, de Paris, découenné dégraissé",巴黎熟火腿，去皮去脂,Q2,Jambon de Paris（巴黎熟火腿）
+20030005,Ciqual (France),,Chipolata cuite,熟小香肠,Q2,Chipolata（小香肠）
+20030011,Ciqual (France),,Saucisse de Toulouse cuite,熟图卢兹香肠,Q2,Saucisse de Toulouse（图卢兹香肠）
+20030104,Ciqual (France),,Saucisse de Morteau,莫尔托香肠,Q2,Saucisse de Morteau（莫尔托香肠）
+20030105,Ciqual (France),,"Saucisse de Montbéliard, à cuire",蒙贝利亚尔香肠，待烹制,Q2,Saucisse de Montbéliard（蒙贝利亚尔香肠）
+20030108,Ciqual (France),,Saucisse de Morteau bouillie/cuite à l'eau,莫尔托香肠，煮制/熟制（水煮）,Q2,Saucisse de Morteau（莫尔托香肠）
+20030110,Ciqual (France),,Saucisse de Toulouse crue,生图卢兹香肠,Q2,Saucisse de Toulouse（图卢兹香肠）
+20030115,Ciqual (France),,Chipolata crue,生小香肠,Q2,Chipolata（小香肠）
+20030125,Ciqual (France),,Saucisse alsacienne fumée ou gendarme,阿尔萨斯烟熏香肠或宪兵香肠,Q2,gendarme（宪兵香肠）
+20030131,Ciqual (France),,Saucisse de volaille type knack,克纳克型禽肉香肠,Q2,knack（克纳克香肠）
+20030134,Ciqual (France),,Saucisse de Francfort,法兰克福香肠,Q2,Saucisse de Francfort（法兰克福香肠）
+20030150,Ciqual (France),,Merguez crue,生梅尔盖兹香肠,Q2,Merguez（梅尔盖兹香肠）
+20030152,Ciqual (France),,"Merguez, pur boeuf, crue",梅尔盖兹香肠，纯牛肉，生的,Q2,Merguez（梅尔盖兹香肠）
+20030153,Ciqual (France),,"Merguez, boeuf et porc, crue",梅尔盖兹香肠，牛肉和猪肉，生的,Q2,Merguez（梅尔盖兹香肠）
+20030155,Ciqual (France),,"Merguez, boeuf et mouton, cuite",梅尔盖兹香肠，牛肉和羊肉，熟制,Q2,Merguez（梅尔盖兹香肠）
+20030156,Ciqual (France),,"Merguez, boeuf et mouton, crue",梅尔盖兹香肠，牛肉和羊肉，生的,Q2,Merguez（梅尔盖兹香肠）
+20030304,Ciqual (France),,Rosette ou fuseau,罗塞特香肠或纺锤香肠,Q2,Rosette/fuseau（罗塞特香肠/纺锤香肠）
+20030730,Ciqual (France),,Cervelas,塞尔维拉香肠,Q2,Cervelas（塞尔维拉香肠）
+20030731,Ciqual (France),,Cervelas obernois,上阿尔萨斯塞尔维拉香肠,Q2,cervelas obernois（上阿尔萨斯塞尔维拉香肠）
+20030732,Ciqual (France),,"Cervelas à l'ail, pur porc",大蒜塞尔维拉香肠，纯猪肉,Q2,Cervelas（塞尔维拉香肠）
+20030742,Ciqual (France),,"Saucisse de Strasbourg ou knack, à cuire",斯特拉斯堡香肠或克纳克香肠，待烹制,Q2,knack（克纳克香肠）
+20030743,Ciqual (France),,"Saucisse de Strasbourg ou knack, à teneur réduite en
+sel, à cuire",斯特拉斯堡香肠或克纳克香肠，减盐，待烹制,Q2,knack（克纳克香肠）
+20030789,Ciqual (France),,Mortadelle,摩泰台拉香肚,Q2,Mortadelle（摩泰台拉香肚）
+20030790,Ciqual (France),,"Mortadelle, pur porc",摩泰台拉香肚，纯猪肉,Q2,Mortadelle（摩泰台拉香肚）
+20030791,Ciqual (France),,"Mortadelle, porc et boeuf",摩泰台拉香肚，猪肉和牛肉,Q2,Mortadelle（摩泰台拉香肚）
+20030797,Ciqual (France),,Mortadelle pistachée pur porc,开心果摩泰台拉香肚，纯猪肉,Q2,Mortadelle（摩泰台拉香肚）
+20030801,Ciqual (France),,Saucisson de cheval type cervelas,马肉香肠，塞尔维拉型,Q2,cervelas（塞尔维拉香肠）
+20031014,Ciqual (France),,Pâte de fruits,水果软糖,Q2,pâte de fruits（水果软糖）
+20031023,Ciqual (France),,Marron glacé,糖渍栗子,Q2,marron glacé（糖渍栗子）
+20031040,Ciqual (France),,Confiture de lait,奶酱,Q2,confiture de lait（奶酱，牛奶果酱）
+20031053,Ciqual (France),,"Confiture de prune, par ex. mirabelle, quetsche,
+reine-claude (extra ou classique)",李子果酱，如黄香李、欧洲李、青梅李（特级或经典）,Q2,mirabelle/quetsche/reine-claude（黄香李/欧洲李/青梅李）
+20031062,Ciqual (France),,Confiture de framboise (extra ou classique),树莓果酱（特级或经典）,Q2,framboise（树莓）
+20031063,Ciqual (France),,"Bouchée chocolat fourrage fruits à coques et/ou
+praliné",一口巧克力，坚果和/或果仁糖夹心,Q2,bouchée（一口食）；fruits à coque（坚果）
+20031064,Ciqual (France),,Édulcorant à la saccharine,糖精甜味剂,Q2,saccharine（糖精）
+20031066,Ciqual (France),,Rocher chocolat fourré praliné,巧克力岩状糖，果仁糖夹心,Q2,rocher（岩饼造型）
+20031067,Ciqual (France),,Mélasse de canne,甘蔗糖蜜,Q2,mélasse（糖蜜）
+20031068,Ciqual (France),,Confiture de myrtille (extra ou classique),蓝莓果酱（特级或经典）,Q2,myrtille（蓝莓）
+20031069,Ciqual (France),,"Chocolat noir aux fruits (orange, framboise, poire),
+tablette",黑巧克力，含水果（橙子、树莓、梨），排块,Q2,framboise（树莓）；orange（橙子）
+20031070,Ciqual (France),,"Chocolat noir aux fruits secs (noisettes, amandes,
+raisins, praline), tablette",黑巧克力，含干果（榛子、杏仁、葡萄干、果仁糖），排块,Q2,raisins（葡萄干）；praline/praliné同物异名
+20031072,Ciqual (France),,Chocolat noir fourrage confiseur à la menthe,黑巧克力，糖果夹心，薄荷味,Q2,confiseur（糖果）；menthe（薄荷）
+20031073,Ciqual (France),,"Gâteau moelleux fourré au chocolat et au lait, enrobé
+de chocolat, préemballé, rayon frais",松软夹心蛋糕，巧克力和牛奶馅，裹巧克力，预包装食品，冷藏区,Q2,enrobé（裹）
+20031074,Ciqual (France),,"Chocolat noir 70 % de cacao environ, de dégustation,
+tablette",黑巧克力，约70%可可，品鉴型，排块,Q2,cacao（可可）；dégustation（品鉴）
+20031076,Ciqual (France),,"Edulcorant à base de sucre et aspartame (petits
+morceaux)",甜味剂，以糖和阿斯巴甜为基料（小块）,Q2,aspartame（阿斯巴甜）
+20031077,Ciqual (France),,Fructose,果糖,Q2,fructose（果糖）
+20031082,Ciqual (France),,"Préparation de fruits divers (en taux de sucres :
+confitures allégées en sucres < préparations de fruits
+< confitures)",什锦水果制品（含糖量：减糖果酱<水果制品<果酱）,Q2,taux de sucres（含糖量）
+20031085,Ciqual (France),,"Chocolat noir 40% de cacao et plus, à pâtisser,
+tablette",黑巧克力，可可含量40%及以上，烘焙用，排块,Q2,à pâtisser（烘焙用）
+20031087,Ciqual (France),,Édulcorant à base d'extrait de stévia,甜味剂，以甜叶菊提取物为基料,Q2,stévia（甜叶菊）
+20031089,Ciqual (France),,Sirop d'agave,龙舌兰糖浆,Q2,agave（龙舌兰）
+20031091,Ciqual (France),,"Bouchée/bonbon au chocolat fourrage gaufrettes ou
+biscuit",一口巧克力糖，华夫脆饼或饼干夹心,Q2,bouchée（一口食）
+20031092,Ciqual (France),,Calisson d'Aix en Provence,普罗旺斯艾克斯卡利松糖,Q2,Calisson（卡利松，杏仁蜜饯糖）；Aix en Provence（普罗旺斯艾克斯）
+20031095,Ciqual (France),,Gelée de groseille (extra ou classique),醋栗果冻（特级或经典）,Q2,groseille（醋栗）
+20031098,Ciqual (France),,Barre chocolat au lait avec nougat,牛奶巧克力棒，含牛轧糖,Q2,nougat（牛轧糖）
+20031100,Ciqual (France),,"Barre céréalière pour petit déjeuner au lait, au
+chocolat ou non, enrichie en vitamines et minéraux",早餐谷物棒，牛奶制，含巧克力或不含巧克力，强化维生素和矿物质,Q2,"“au lait, au chocolat ou non”按语义处理"
+20031101,Ciqual (France),,"Barre céréalière ""équilibre"" aux fruits, enrichie en
+vitamines et minéraux",谷物棒，“均衡”型，含水果，强化维生素和矿物质,Q2,équilibre（均衡，系列名）；源文件含转义引号
+20031102,Ciqual (France),,"Barre céréalière ""équilibre"" au chocolat, enrichie en
+vitamines et minéraux",谷物棒，“均衡”型，含巧克力，强化维生素和矿物质,Q2,équilibre（均衡，系列名）；源文件含转义引号
+20031104,Ciqual (France),,Barre céréalière diététique hypocalorique,膳食型低热量谷物棒,Q2,hypocalorique（低热量）；diététique（膳食）
+20031108,Ciqual (France),,Gelée royale,蜂王浆,Q2,Gelée royale（蜂王浆）
+20031112,Ciqual (France),,"Bonbon gélifié à la réglisse, type rouleau ou batonnet",甘草凝胶糖，卷状或棒状,Q2,réglisse（甘草）；batonnet（棒状）
+20031124,Ciqual (France),,"Bonbon dur type collier, sifflet, sucette, pastille, au
+dextrose",硬糖，项链形、哨子形、棒棒糖形、含片形，葡萄糖制,Q2,dextrose（葡萄糖）；collier/sifflet（糖果造型）
+20031125,Ciqual (France),,"Pastille rafraîchissante, sans sucres",清凉含片，无糖,Q2,pastille（含片）
+20031126,Ciqual (France),,"Pastille rafraîchissante, sucrée",清凉含片，加糖,Q2,pastille（含片）
+20031127,Ciqual (France),,Nougat tendre,软质牛轧糖,Q2,nougat（牛轧糖）
+20031129,Ciqual (France),,"Préparation aux fruits divers (35% de fruits min,
+sucres et autre(s) ingrédient(s))",什锦水果制品（水果含量至少35%，糖和其他成分）,Q2,“autre(s) ingrédient(s)”原文单复数标记
+20032004,Ciqual (France),,Muesli (aliment moyen),穆斯利（平均值）,Q2,Muesli（穆斯利）
+20032108,Ciqual (France),,"Muesli croustillant aux fruits, avec ou sans fruits à
+coque et/ou graines, non enrichi en vitamines et
+minéraux",脆穆斯利，含水果，含或不含坚果和/或籽，未强化维生素和矿物质,Q2,Muesli（穆斯利）
+20032109,Ciqual (France),,"Muesli croustillant au chocolat, non enrichi en
+vitamines et minéraux",脆穆斯利，含巧克力，未强化维生素和矿物质,Q2,Muesli（穆斯利）
+20032110,Ciqual (France),,"Muesli floconneux aux fruits, fruits à coque et/ou
+graines, enrichi en vitamines et minéraux",片状穆斯利，水果、坚果和/或籽，强化维生素和矿物质,Q2,Muesli（穆斯利）；floconneux（片状）
+20032111,Ciqual (France),,"Muesli croustillant aux fruits, avec ou sans fruits à
+coque et/ou graines, enrichi en vitamines et minéraux",脆穆斯利，含水果，含或不含坚果和/或籽，强化维生素和矿物质,Q2,Muesli（穆斯利）
+20032112,Ciqual (France),,"Muesli croustillant au chocolat, enrichi en vitamines et
+minéraux",脆穆斯利，含巧克力，强化维生素和矿物质,Q2,Muesli（穆斯利）
+20032113,Ciqual (France),,"Muesli floconneux aux fruits, fruits à coque et/ou
+graines, sans sucres ajoutés, non enrichi",片状穆斯利，水果、坚果和/或籽，无添加糖，未强化,Q2,Muesli（穆斯利）；floconneux（片状）
+20032130,Ciqual (France),,Blé khorasan complet soufflé,全麦科拉桑膨化小麦,Q2,khorasan（科拉桑小麦）
+20032138,Ciqual (France),,"Muesli floconneux aux fruits, fruits à coque et/ou
+graines, non enrichi en vitamines et minéraux",片状穆斯利，水果、坚果和/或籽，未强化维生素和矿物质,Q2,Muesli（穆斯利）；floconneux（片状）
+20032139,Ciqual (France),,"Muesli enrichi en vitamines et minéraux (aliment
+moyen)",穆斯利，强化维生素和矿物质（平均值）,Q2,Muesli（穆斯利）
+20032141,Ciqual (France),,"Muesli non enrichi en vitamines et minéraux (aliment
+moyen)",穆斯利，未强化维生素和矿物质（平均值）,Q2,Muesli（穆斯利）
+20032144,Ciqual (France),,"Muesli croustillant aux fruits à coque et/ou graines
+uniquement, enrichi en vitamines et minéraux",脆穆斯利，仅坚果和/或籽，强化维生素和矿物质,Q2,Muesli（穆斯利）
+20032145,Ciqual (France),,"Muesli croustillant aux fruits à coque et/ou graines
+uniquement, non enrichi en vitamines et minéraux",脆穆斯利，仅坚果和/或籽，未强化维生素和矿物质,Q2,Muesli（穆斯利）
+20034000,Ciqual (France),,"Lapin, viande braisée",兔肉，炖制,Q2,braisé（炖制）
+20034500,Ciqual (France),,"Grenouille, cuisse, crue",蛙腿，生的,Q2,Grenouille（蛙）
+20034501,Ciqual (France),,"Grenouille, cuisse, grillée/poêlée",蛙腿，烤制/煎制,Q2,Grenouille（蛙）
+20036000,Ciqual (France),,"Poule, viande et peau crues",母鸡肉和皮，生的,Q2,Poule（母鸡）
+20036001,Ciqual (France),,"Poule, viande crue",母鸡肉，生的,Q2,Poule（母鸡）
+20036007,Ciqual (France),,"Poulet blanc, viande et peau crues",白羽鸡肉和皮，生的,Q2,Poulet blanc（白羽鸡）
+20036008,Ciqual (France),,"Poulet fermier, viande et peau crues",农场鸡肉和皮，生的,Q2,fermier（农场的）
+20036014,Ciqual (France),,"Poule, cuisse crue",母鸡肉，大腿，生的,Q2,Poule（母鸡）
+20036019,Ciqual (France),,"Poulet, haut de cuisse, viande crue",鸡肉，上腿肉，生的,Q2,haut de cuisse（上腿肉）
+20036020,Ciqual (France),,"Poulet éviscéré sans abats, cru",鸡，去内脏，生的,Q2,éviscéré sans abats（去内脏、不含内脏）
+20036022,Ciqual (France),,"Poulet, pilon cru",鸡肉，腿节，生的,Q2,pilon（腿节）
+20036023,Ciqual (France),,"Poulet, aile, viande et peau crues",鸡肉，翅，肉和皮，生的,Q2,aile（翅）
+20036027,Ciqual (France),,"Nuggets ou croquette panée de poulet, préemballé",鸡块或裹面包屑鸡肉丸，预包装食品,Q2,Nuggets（鸡块）；croquette（炸肉丸）
+20036029,Ciqual (France),,"Poulet, poitrine, viande et peau crues",鸡肉，胸，肉和皮，生的,Q2,poitrine（胸）
+20036032,Ciqual (France),,"Poulet, poitrine, viande et peau rôties/cuites au four",鸡肉，胸，肉和皮，烤制/熟制（烤箱）,Q2,poitrine（胸）
+20036033,Ciqual (France),,"Poulet, aile, viande et peau rôties/cuites au four",鸡肉，翅，肉和皮，烤制/熟制（烤箱）,Q2,aile（翅）
+20036035,Ciqual (France),,"Poulet, manchons marinés, préemballés, rôtis/cuits au
+four",鸡肉，翅节，腌制，预包装食品，烤制/熟制（烤箱）,Q2,manchons（翅节）；marinés（腌制）
+20036036,Ciqual (France),,"Escalope panée, viennoise ou milanaise, poulet, cuite",裹面包屑鸡排，维也纳式或米兰式，熟的,Q2,escalope（肉排）；milanaise（米兰式）
+20036037,Ciqual (France),,"Poulet, cuisse, viande et peau crues bio",鸡肉，大腿肉和皮，生的，有机,Q2,bio（有机）
+20036038,Ciqual (France),,"Poulet, cuisse, viande et peau crues label rouge",鸡肉，大腿肉和皮，生的，红标,Q2,label rouge（法国红标认证）
+20036039,Ciqual (France),,"Poulet, filet sans peau cru, bio",鸡肉里脊，去皮，生的，有机,Q2,bio（有机）
+20036040,Ciqual (France),,"Poulet, filet sans peau cru, label rouge",鸡肉里脊，去皮，生的，红标,Q2,label rouge（法国红标认证）
+20036041,Ciqual (France),,"Poulet, filet sans peau grillé/poêlé, bio",鸡肉里脊，去皮，烤制/煎制，有机,Q2,bio（有机）
+20036050,Ciqual (France),,"Chapon, viande et peau crues",阉鸡肉和皮，生的,Q2,Chapon（阉鸡）
+20036051,Ciqual (France),,"Chapon, viande et peau rôties/cuites au four",阉鸡肉和皮，烤制/熟制（烤箱）,Q2,Chapon（阉鸡）
+20036100,Ciqual (France),,"Caille, viande et peau crues",鹌鹑肉和皮，生的,Q2,Caille（鹌鹑）
+20036101,Ciqual (France),,"Caille, viande crue",鹌鹑肉，生的,Q2,Caille（鹌鹑）
+20036102,Ciqual (France),,"Caille, viande et peau cuites",鹌鹑肉和皮，熟的,Q2,Caille（鹌鹑）
+20036205,Ciqual (France),,"Canard, magret grillé/poêlé",鸭肉，鸭胸，烤制/煎制,Q2,magret（鸭胸）
+20036206,Ciqual (France),,"Canard, magret cru",鸭肉，鸭胸，生的,Q2,magret（鸭胸）
+20036304,Ciqual (France),,"Dinde, escalope crue",火鸡肉，肉排，生的,Q2,escalope（肉排）
+20036306,Ciqual (France),,"Dinde, escalope grillée/poêlée",火鸡肉，肉排，烤制/煎制,Q2,escalope（肉排）
+20036308,Ciqual (France),,"Dinde, escalope rôtie/cuite au four",火鸡肉，肉排，烤制/熟制（烤箱）,Q2,escalope（肉排）
+20036310,Ciqual (France),,"Dinde, aile crue",火鸡肉，翅，生的,Q2,aile（翅）
+20036311,Ciqual (France),,"Dinde, haut de cuisse cru",火鸡肉，上腿，生的,Q2,haut de cuisse（上腿）
+20036318,Ciqual (France),,"Escalope panée, viennoise ou milanaise, dinde, cuite",裹面包屑火鸡肉排，维也纳式或米兰式，熟的,Q2,escalope（肉排）；milanaise（米兰式）
+20036401,Ciqual (France),,"Faisan, viande crue",野鸡肉，生的,Q2,Faisan（野鸡）
+20036402,Ciqual (France),,"Faisan, viande rôtie/cuite au four",野鸡肉，烤制/熟制（烤箱）,Q2,Faisan（野鸡）
+20036403,Ciqual (France),,"Faisan, viande et peau crues",野鸡肉和皮，生的,Q2,Faisan（野鸡）
+20036600,Ciqual (France),,"Pigeon, viande crue",鸽肉，生的,Q2,Pigeon（鸽）
+20036602,Ciqual (France),,"Pigeon, viande rôtie/cuite au four",鸽肉，烤制/熟制（烤箱）,Q2,Pigeon（鸽）
+20036603,Ciqual (France),,"Gibier à plumes, viande, cuit (aliment moyen)",飞禽野味，熟的（平均值）,Q2,gibier à plumes（飞禽野味）
+20036700,Ciqual (France),,"Pintade, viande crue",珍珠鸡肉，生的,Q2,Pintade（珍珠鸡）
+20036702,Ciqual (France),,"Pintade, poitrine crue",珍珠鸡肉，胸，生的,Q2,Pintade（珍珠鸡）；poitrine（胸）
+20036703,Ciqual (France),,"Pintade, cuisse crue",珍珠鸡肉，大腿，生的,Q2,Pintade（珍珠鸡）
+20036800,Ciqual (France),,"Autruche, viande crue",鸵鸟肉，生的,Q2,Autruche（鸵鸟）
+20036801,Ciqual (France),,"Autruche, viande cuite",鸵鸟肉，熟的,Q2,Autruche（鸵鸟）
+20038104,Ciqual (France),,"Chips, beignet ou pétale à la crevette",薯片、炸面圈或虾味脆片,Q2,pétale（花瓣状脆片）
+20038105,Ciqual (France),,"Chips de maïs ou tortilla chips, aromatisé",玉米片或墨西哥玉米片，加香料的,Q2,tortilla chips（墨西哥玉米片）
+20038106,Ciqual (France),,"Biscuit ou cracker apéritif, soufflé, goût pomme de
+terre",开胃饼干或苏打饼干，膨松，马铃薯味,Q2,goût（味）
+20038107,Ciqual (France),,"Biscuit ou cracker apéritif, mini bretzel ou sticks",开胃饼干或苏打饼干，迷你椒盐卷饼或棒状,Q2,bretzel（椒盐卷饼）
+20038109,Ciqual (France),,"Biscuit apéritif, mini-chou fourré, préemballé",开胃饼干，夹心小泡芙，预包装食品,Q2,chou（泡芙，此处非卷心菜）
+20038405,Ciqual (France),,"Biscuit ou cracker apéritif, tuile, à base de pomme de
+terre",开胃饼干或苏打饼干，瓦片形，以马铃薯为基料,Q2,tuile（瓦片形）
+20038406,Ciqual (France),,"Cacahuète enrobée d'un biscuit salé ou aromatisé,
+pour apéritif",花生，裹咸味或加香料饼干，开胃用,Q2,enrobée（裹）
+20038407,Ciqual (France),,"Biscuit ou cracker apéritif, feuilleté (flûtes, torsades,
+palmiers…), sans fromage",开胃饼干或苏打饼干，千层酥皮（长棍形、螺旋形、蝴蝶酥…），不含奶酪,Q2,flûtes/torsades（长棍形/螺旋形）
+20038410,Ciqual (France),,"Biscuit ou cracker apéritif, feuilleté (flûtes, torsades,
+palmiers…), au fromage",开胃饼干或苏打饼干，千层酥皮（长棍形、螺旋形、蝴蝶酥…），奶酪味,Q2,flûtes/torsades（长棍形/螺旋形）
+20038411,Ciqual (France),,"Biscuit ou cracker apéritif, à base de blé, assortiment",开胃饼干或苏打饼干，以小麦为基料，什锦,Q2,assortiment（什锦）
+20038414,Ciqual (France),,"Gressin, au sésame",面包棒，芝麻,Q2,Gressin（面包棒）；sésame（芝麻）
+20038415,Ciqual (France),,"Gressin, au sésame, allégé en matière grasse",面包棒，芝麻，减脂,Q2,Gressin（面包棒）；sésame（芝麻）
+20038416,Ciqual (France),,"Biscuit ou cracker apéritif, à base de riz et cacahuètes
+enrobées, mélange japonais",开胃饼干或苏打饼干，以大米和裹衣花生为基料，日式混合,Q2,enrobées（裹衣）
+20038417,Ciqual (France),,"Chips de maïs ou tortilla chips, nature",玉米片或墨西哥玉米片，原味,Q2,tortilla chips（墨西哥玉米片）
+20038419,Ciqual (France),,"Biscuit ou cracker apéritif, soufflé, goût bacon",开胃饼干或苏打饼干，膨松，培根味,Q2,bacon（培根）
+20038500,Ciqual (France),,"Croûton, à l'ail, aux fines herbes ou aux oignons,
+préemballé",面包丁，大蒜、香草或洋葱味，预包装食品,Q2,Croûton（面包丁）；fines herbes（香草）
+20038501,Ciqual (France),,"Croûton, au fromage, préemballé",面包丁，奶酪味，预包装食品,Q2,Croûton（面包丁）
+20039001,Ciqual (France),,"Milkshake, de restauration rapide",奶昔，快餐式,Q2,Milkshake（奶昔）
+20039206,Ciqual (France),,"Mousse au chocolat (base laitière), rayon frais",巧克力慕斯（乳基），冷藏区,Q2,Mousse（慕斯）
+20039209,Ciqual (France),,"Crème caramel, rayon frais",焦糖奶冻，冷藏区,Q2,crème caramel（焦糖奶冻，区别于crème brûlée焦糖布丁）
+20039210,Ciqual (France),,"Mousse au chocolat traditionnelle, rayon frais",传统巧克力慕斯，冷藏区,Q2,Mousse（慕斯）
+20039211,Ciqual (France),,"Crème aux oeufs (petit pot de crème chocolat, vanille,
+etc.), rayon frais",蛋奶布丁（小罐巧克力、香草等奶油布丁），冷藏区,Q2,petit pot（小罐）
+20039212,Ciqual (France),,"Riz au lait vanille, cannelle ou nature, rayon frais",米布丁，香草、肉桂或原味，冷藏区,Q2,cannelle（肉桂）
+20039215,Ciqual (France),,"Ile flottante, rayon frais",漂浮岛甜点，冷藏区,Q2,Île flottante（漂浮岛，蛋白霜奶油甜点）
+20039216,Ciqual (France),,"Clafoutis aux fruits, rayon frais",水果克拉芙提，冷藏区,Q2,Clafoutis（克拉芙提，法式水果烘焙甜点）
+20039233,Ciqual (France),,"Fondant au chocolat noir et crème anglaise, rayon
+frais",黑巧克力融心蛋糕和英式蛋奶酱，冷藏区,Q2,fondant（融心）；crème anglaise（英式蛋奶酱）
+20039234,Ciqual (France),,"Gâteau au chocolat, coeur fondant, rayon frais",巧克力蛋糕，流心，冷藏区,Q2,coeur fondant（流心）
+20039235,Ciqual (France),,"Mousse liégeoise (chocolat, café, caramel ou vanille),
+rayon frais",列日式慕斯（巧克力、咖啡、焦糖或香草），冷藏区,Q2,Mousse（慕斯）
+20039236,Ciqual (France),,Pain perdu,法式吐司,Q2,Pain perdu（法式吐司）
+20039248,Ciqual (France),,"Mousse au chocolat végétale, rayon frais",植物基巧克力慕斯，冷藏区,Q2,Mousse（慕斯）
+20039249,Ciqual (France),,"Mousse aux fruits, au fromage frais, 0% MG, sucrée,
+avec édulcorants, enrichie en calcium, rayon frais",水果慕斯，新鲜奶酪，0%脂肪，加糖，含甜味剂，强化钙，冷藏区,Q2,calcium（钙）
+20039250,Ciqual (France),,"Mousse aux fruits, au fromage frais, sucrée, rayon
+frais",水果慕斯，新鲜奶酪，加糖，冷藏区,Q2,Mousse（慕斯）
+20039252,Ciqual (France),,"Riz au lait, rhum raisins, rayon frais",米布丁，朗姆酒葡萄干，冷藏区,Q2,rhum（朗姆酒）
+20039253,Ciqual (France),,"Mousse au chocolat ou café, sur ganache, rayon frais",巧克力或咖啡慕斯，甘纳许底，冷藏区,Q2,ganache（甘纳许）
+20039254,Ciqual (France),,"Crème dessert au chocolat et billes de céréales
+chocolatées, rayon frais",巧克力布丁型乳甜点，含巧克力谷物球，冷藏区,Q2,billes（球）
+20039400,Ciqual (France),,"Lait de poule, sans alcool",蛋奶酒，无酒精,Q2,Lait de poule（蛋奶酒）
+20039401,Ciqual (France),,Pêche melba,蜜桃梅尔巴甜点,Q2,Pêche Melba（蜜桃梅尔巴，经典冰淇淋甜点）
+20039500,Ciqual (France),,"Glace à l'eau ou sorbet ou crème glacée, tout parfum
+(aliment moyen)",水冰或雪葩或冰淇淋，各种口味（平均值）,Q2,parfum（口味）
+20039502,Ciqual (France),,Dessert glacé type mystère ou vacherin,冷冻甜点，神秘型或瓦谢兰型,Q2,mystère（神秘型冰淇淋蛋糕）；vacherin（瓦谢兰蛋白霜冰淇淋蛋糕）
+20039503,Ciqual (France),,"Glace ou crème glacée, bâtonnet enrobage chocolat",冰淇淋，巧克力涂层冰棒,Q2,bâtonnet（冰棒）
+20039509,Ciqual (France),,"Glace ou crème glacée, cône (taille standard)",冰淇淋，蛋筒（标准尺寸）,Q2,cône（蛋筒）
+20039512,Ciqual (France),,Dessert glacé type sundae,冷冻甜点，圣代型,Q2,sundae（圣代）
+20039515,Ciqual (France),,"Glace ou crème glacée, en bac",冰淇淋，盒装,Q2,bac（盒）
+20039516,Ciqual (France),,"Dessert glacé feuilleté, à partager",千层冷冻甜点，分享装,Q2,à partager（分享装）
+20039518,Ciqual (France),,Omelette norvégienne,挪威火焰冰淇淋,Q2,Omelette norvégienne（挪威火焰冰淇淋，即烤阿拉斯加）
+20039519,Ciqual (France),,Poire belle Hélène,美女海伦梨甜点,Q2,Poire belle Hélène（美女海伦梨，经典梨子冰淇淋甜点）
+20039520,Ciqual (France),,"Glace ou crème glacée, gourmande, en bac",冰淇淋，浓郁型，盒装,Q2,gourmande（浓郁型）；bac（盒）
+20039521,Ciqual (France),,"Glace ou crème glacée, gourmande, en pot",冰淇淋，浓郁型，杯装,Q2,gourmande（浓郁型）
+20039522,Ciqual (France),,"Glace ou crème glacée, mini cône",冰淇淋，迷你蛋筒,Q2,cône（蛋筒）
+20039524,Ciqual (France),,"Sorbet, en bac",雪葩，盒装,Q2,bac（盒）
+20039527,Ciqual (France),,"Glace ou crème glacée, bac ou pot (aliment moyen)",冰淇淋，盒装或杯装（平均值）,Q2,bac/pot（盒/杯）
+20039528,Ciqual (France),,"Sorbet, cône",雪葩，蛋筒,Q2,cône（蛋筒）
+20039529,Ciqual (France),,Nougat glacé,冷冻牛轧糖,Q2,nougat（牛轧糖）
+20039530,Ciqual (France),,Citron givré ou orange givrée (sorbet),霜冻柠檬或霜冻橙（雪葩）,Q2,givré（霜冻）
+20039531,Ciqual (France),,"Glace ou crème glacée, petit pot enfant",冰淇淋，儿童小杯,Q2,enfant（儿童）
+20039532,Ciqual (France),,Coupe glacée type café ou chocolat liégeois,冰淇淋杯，咖啡或列日巧克力型,Q2,coupe（杯）
+20039534,Ciqual (France),,"Coupe glacée parfum pêche Melba ou poire
+Belle-Hélène",冰淇淋杯，蜜桃梅尔巴或美女海伦梨口味,Q2,Pêche Melba、Poire Belle-Hélène（甜点名）
+20039535,Ciqual (France),,"Glace ou crème glacée, bâtonnet enrobage fruits",冰淇淋，水果涂层冰棒,Q2,bâtonnet（冰棒）
+20039700,Ciqual (France),,"Crème anglaise, préemballée",英式蛋奶酱，预包装食品,Q2,crème anglaise（英式蛋奶酱）
+20039710,Ciqual (France),,"Crème pâtissière instantanée, reconstituée",速溶卡仕达奶油，复原的,Q2,instantanée（速溶）
+20040004,Ciqual (France),,"Cervelle, porc, braisée",脑，猪肉，炖制,Q2,braisée（炖制）
+20040104,Ciqual (France),,"Foie, génisse, cru",肝脏，小母牛肉，生的,Q2,génisse（小母牛）
+20040105,Ciqual (France),,"Foie, génisse, cuit",肝脏，小母牛肉，熟的,Q2,génisse（小母牛）
+20040305,Ciqual (France),,"Ris, veau, braisé ou grillé/poêlé",胸腺，小牛肉，炖制或烤制/煎制,Q2,braisé（炖制）
+20040406,Ciqual (France),,"Rognon, agneau, braisé",肾脏，羊肉，炖制,Q2,braisé（炖制）
+20040408,Ciqual (France),,"Rognon, veau, braisé ou grillé/poêlé",肾脏，小牛肉，炖制或烤制/煎制,Q2,braisé（炖制）
+20040502,Ciqual (France),,"Tripes, boeuf, crues",牛肚，牛肉，生的,Q2,Tripes（牛肚）
+20040600,Ciqual (France),,"Sang, boeuf, cru",血，牛肉，生的,Q2,Sang（血）
+20040601,Ciqual (France),,"Abat, cuit (aliment moyen)",内脏，熟的（平均值）,Q2,Abat（内脏）
+20040700,Ciqual (France),,"Gésier, poulet, cru",鸡胗，鸡肉，生的,Q2,Gésier（胗）
+20040701,Ciqual (France),,"Gésier, canard, confit, appertisé",鸭胗，鸭肉，油封，罐藏的,Q2,Gésier（胗）；confit（油封）
+20042000,Ciqual (France),,"Substitut de repas hypocalorique, crème dessert",低热量代餐，布丁型乳甜点,Q2,hypocalorique（低热量）
+20042003,Ciqual (France),,"Substitut de repas hypocalorique, prêt à boire",低热量代餐，即饮型,Q2,hypocalorique（低热量）
+20042004,Ciqual (France),,"Substitut de repas hypocalorique, poudre reconstituée
+avec lait écrémé",低热量代餐，脱脂乳复原粉末,Q2,hypocalorique（低热量）
+20042005,Ciqual (France),,"Substitut de repas hypocalorique, poudre reconstituée
+avec lait écrémé, type milkshake",低热量代餐，脱脂乳复原粉末，奶昔型,Q2,hypocalorique（低热量）
+20042200,Ciqual (France),,Lécithine de soja,大豆卵磷脂,Q2,lécithine（卵磷脂）
+20042501,Ciqual (France),,Poudre cacaotée pour bébé,婴幼儿可可粉,Q2,cacaotée（可可味）
+20042603,Ciqual (France),,"Plat légumes, avec féculent et viande/poisson, dès 6/8
+mois",婴幼儿蔬菜菜肴，含淀粉类食物和肉/鱼，自6/8个月起,Q2,féculent（淀粉类食物）
+20042604,Ciqual (France),,"Plat légumes, avec féculent et viande/poisson, dès
+8/12 mois",婴幼儿蔬菜菜肴，含淀粉类食物和肉/鱼，自8/12个月起,Q2,féculent（淀粉类食物）
+20042605,Ciqual (France),,"Plat légumes, avec féculent et viande/poisson, dès 12
+mois",婴幼儿蔬菜菜肴，含淀粉类食物和肉/鱼，自12个月起,Q2,féculent（淀粉类食物）
+20042606,Ciqual (France),,"Plat légumes, avec féculent et viande/poisson, dès 18
+mois",婴幼儿蔬菜菜肴，含淀粉类食物和肉/鱼，自18个月起,Q2,féculent（淀粉类食物）
+20051500,Ciqual (France),,"Meloukhia, feuilles de corète séchées, en poudre",埃及锦葵，干锦葵叶，粉末,Q2,Meloukhia（埃及锦葵）；corète（锦葵）
+20051502,Ciqual (France),,"Meloukhia, sauce, artisanale",埃及锦葵酱汁，手工制作,Q2,Meloukhia（埃及锦葵）；artisanale（手工）
+20051510,Ciqual (France),,"Frik (blé dur immature concassé), cru",熏青麦（未成熟硬粒小麦破碎），生的,Q2,immature（未成熟）；concassé（破碎）
+20051511,Ciqual (France),,"Frik (blé dur immature concassé), cuit, sans sel ajouté",熏青麦（未成熟硬粒小麦破碎），熟的，无添加盐,Q2,immature（未成熟）；concassé（破碎）
+20051550,Ciqual (France),,"Feuille de brick ou khatfa, préemballée",布里克薄面皮或哈特法薄面皮，预包装食品,Q2,brick（布里克）；khatfa（哈特法）
+20053100,Ciqual (France),,"Banane plantain, crue",大蕉，生的,Q2,plantain（大蕉）
+20053101,Ciqual (France),,"Banane plantain, cuite",大蕉，熟的,Q2,plantain（大蕉）
+20053200,Ciqual (France),,"Taro, tubercule, cru",芋头，块茎，生的,Q2,Taro（芋头）；tubercule（块茎）
+20053201,Ciqual (France),,"Taro, tubercule, cuit",芋头，块茎，熟的,Q2,Taro（芋头）；tubercule（块茎）
+20054031,Ciqual (France),,"Manioc, racine crue",木薯，生块根,Q2,racine（根）
+20054034,Ciqual (France),,"Manioc, racine cuite",木薯，熟块根,Q2,racine（根）
+20054035,Ciqual (France),,"Gari, semoule de manioc fermentée et séchée",加里，发酵干燥木薯粗粒粉,Q2,Gari（加里，西非木薯食品）
+20076000,Ciqual (France),,"Eau minérale Abatilles, embouteillée, plate, faiblement
+minéralisée (Arcachon, 33)",矿泉水，Abatilles，瓶装的，无气，低矿化度（阿卡雄，33）,Q2,Abatilles（品牌名保留原文）
+20076001,Ciqual (France),,"Eau minérale Aix-les-Bains, embouteillée, plate,
+faiblement minéralisée (Aix-les-Bains, 73)",矿泉水，Aix-les-Bains，瓶装的，无气，低矿化度（艾克斯莱班，73）,Q2,Aix-les-Bains（品牌名保留原文）
+20076002,Ciqual (France),,"Eau minérale Aizac, embouteillée, gazeuse,
+faiblement minéralisée (Aizac, 07)",矿泉水，Aizac，瓶装的，含气，低矿化度（艾扎克，07）,Q2,Aizac（品牌名保留原文）
+20076004,Ciqual (France),,"Eau minérale Amanda, embouteillée, plate, riche en
+sels minéraux (St-Amand, 59)",矿泉水，Amanda，瓶装的，无气，富含矿物质（圣阿芒，59）,Q2,Amanda（品牌名保留原文）
+20076006,Ciqual (France),,"Eau minérale Arcens, embouteillée, gazeuse,
+moyennement minéralisée (Arcens, 07)",矿泉水，Arcens，瓶装的，含气，中等矿化度（阿尔桑，07）,Q2,Arcens（品牌名保留原文）
+20076007,Ciqual (France),,"Eau minérale Ardesy, embouteillée, gazeuse, riche en
+sels minéraux (Ardes, 63)",矿泉水，Ardesy，瓶装的，含气，富含矿物质（阿尔德，63）,Q2,Ardesy（品牌名保留原文）
+20076010,Ciqual (France),,"Eau minérale Celtic, embouteillée, gazeuse ou plate,
+très faiblement minéralisée (Niederbronn, 67)",矿泉水，Celtic，瓶装的，含气或无气，极低矿化度（尼德布龙，67）,Q2,Celtic（品牌名保留原文）
+20076011,Ciqual (France),,"Eau minérale Chambon, embouteillée, plate,
+faiblement minéralisée (Chambon, 45)",矿泉水，Chambon，瓶装的，无气，低矿化度（尚邦，45）,Q2,Chambon（品牌名保留原文）
+20076012,Ciqual (France),,"Eau minérale Chantemerle, embouteillée, plate,
+faiblement minéralisée (Le Pestrin, 07)",矿泉水，Chantemerle，瓶装的，无气，低矿化度（勒佩斯特兰，07）,Q2,Chantemerle（品牌名保留原文）
+20076013,Ciqual (France),,"Eau minérale Chateauneuf, embouteillée, gazeuse,
+riche en sels minéraux (Chateauneuf, 63)",矿泉水，Chateauneuf，瓶装的，含气，富含矿物质（沙托纳夫，63）,Q2,Chateauneuf（品牌名保留原文）
+20076014,Ciqual (France),,"Eau minérale Chateldon, embouteillée, gazeuse, riche
+en sels minéraux (Chateldon, 63)",矿泉水，Chateldon，瓶装的，含气，富含矿物质（沙特尔东，63）,Q2,Chateldon（品牌名保留原文）
+20076015,Ciqual (France),,"Eau minérale Clos de l'Abbaye, embouteillée, plate,
+moyennement minéralisée (St-Amand, 59)",矿泉水，Clos de l'Abbaye，瓶装的，无气，中等矿化度（圣阿芒，59）,Q2,Clos de l'Abbaye（品牌名保留原文）
+20076016,Ciqual (France),,"Eau minérale Contrex, embouteillée, plate, riche en
+sels minéraux (Contrexéville, 88)",矿泉水，Contrex，瓶装的，无气，富含矿物质（孔特雷克塞维尔，88）,Q2,Contrex（品牌名保留原文）
+20076017,Ciqual (France),,"Eau minérale Dax, embouteillée, plate, moyennement
+minéralisée (Dax, 40)",矿泉水，Dax，瓶装的，无气，中等矿化度（达克斯，40）,Q2,Dax（品牌名保留原文）
+20076018,Ciqual (France),,"Eau minérale Didier, embouteillée, gazeuse, riche en
+sels minéraux (Martinique)",矿泉水，Didier，瓶装的，含气，富含矿物质（马提尼克）,Q2,Didier（品牌名保留原文）
+20076019,Ciqual (France),,"Eau minérale Didier, embouteillée, plate, riche en sels
+minéraux (Martinique)",矿泉水，Didier，瓶装的，无气，富含矿物质（马提尼克）,Q2,Didier（品牌名保留原文）
+20076020,Ciqual (France),,"Eau minérale Evian, embouteillée, plate, faiblement
+minéralisée (Evian, 74)",矿泉水，Evian，瓶装的，无气，低矿化度（埃维昂，74）,Q2,Evian（品牌名保留原文）
+20076022,Ciqual (France),,"Eau minérale Hépar, embouteillée, plate, riche en sels
+minéraux (Vittel, 88)",矿泉水，Hépar，瓶装的，无气，富含矿物质（维特尔，88）,Q2,Hépar（品牌名保留原文）
+20076023,Ciqual (France),,"Eau minérale Hydroxydase, embouteillée, gazeuse,
+riche en sels minéraux (Le Breuil sur Couze, 63)",矿泉水，Hydroxydase，瓶装的，含气，富含矿物质（库兹河畔勒布勒伊，63）,Q2,Hydroxydase（品牌名保留原文）
+20076024,Ciqual (France),,"Eau minérale Vernière, embouteillée, gazeuse,
+moyennement minéralisée (Les Aires, 34)",矿泉水，Vernière，瓶装的，含气，中等矿化度（莱艾尔，34）,Q2,Vernière（品牌名保留原文）
+20076025,Ciqual (France),,"Eau minérale Luchon, embouteillée, plate, faiblement
+minéralisée (Luchon, 31)",矿泉水，Luchon，瓶装的，无气，低矿化度（吕雄，31）,Q2,Luchon（品牌名保留原文）
+20076027,Ciqual (France),,"Eau minérale Mont-Roucous, embouteillée, plate, très
+faiblement minéralisée (Lacaune, 81)",矿泉水，Mont-Roucous，瓶装的，无气，极低矿化度（拉科讷，81）,Q2,Mont-Roucous（品牌名保留原文）
+20076029,Ciqual (France),,"Eau minérale Orée du bois, embouteillée, plate,
+moyennement minéralisée (St-Amand, 59)",矿泉水，Orée du bois，瓶装的，无气，中等矿化度（圣阿芒，59）,Q2,Orée du bois（品牌名保留原文）
+20076030,Ciqual (France),,"Eau minérale Orezza, embouteillée, gazeuse,
+moyennement minéralisée (Rapaggio, 20B)",矿泉水，Orezza，瓶装的，含气，中等矿化度（拉帕焦，20B）,Q2,Orezza（品牌名保留原文）
+20076031,Ciqual (France),,"Eau minérale Parot, embouteillée, gazeuse,
+moyennement minéralisée (St-Romain-le-Puy, 42)",矿泉水，Parot，瓶装的，含气，中等矿化度（圣罗曼勒皮，42）,Q2,Parot（品牌名保留原文）
+20076032,Ciqual (France),,"Eau minérale Plancoet, embouteillée, gazeuse ou
+plate, faiblement minéralisée (Plancoet, 22)",矿泉水，Plancoet，瓶装的，含气或无气，低矿化度（普朗科埃特，22）,Q2,Plancoet（品牌名保留原文）
+20076033,Ciqual (France),,"Eau minérale Propiac, embouteillée, plate, riche en
+sels minéraux (Propiac, 26)",矿泉水，Propiac，瓶装的，无气，富含矿物质（普罗皮亚克，26）,Q2,Propiac（品牌名保留原文）
+20076034,Ciqual (France),,"Eau minérale Puits St-Georges, embouteillée,
+gazeuse, moyennement minéralisée
+(St-Romain-le-Puy, 42)",矿泉水，Puits St-Georges，瓶装的，含气，中等矿化度（圣罗曼勒皮，42）,Q2,Puits St-Georges（品牌名保留原文）
+20076035,Ciqual (France),,"Eau minérale Quézac, embouteillée, gazeuse,
+moyennement minéralisée (Quézac, 48)",矿泉水，Quézac，瓶装的，含气，中等矿化度（凯扎克，48）,Q2,Quézac（品牌名保留原文）
+20076036,Ciqual (France),,"Eau minérale Reine des basaltes, embouteillée,
+gazeuse, moyennement minéralisée (Asperjoc, 07)",矿泉水，Reine des basaltes，瓶装的，含气，中等矿化度（阿斯佩若克，07）,Q2,Reine des basaltes（品牌名保留原文）
+20076037,Ciqual (France),,"Eau minérale Rozana, embouteillée, gazeuse, riche
+en sels minéraux (Beauregard, 63)",矿泉水，Rozana，瓶装的，含气，富含矿物质（博雷加尔，63）,Q2,Rozana（品牌名保留原文）
+20076038,Ciqual (France),,"Eau minérale Sail-les-Bains, embouteillée, plate,
+faiblement minéralisée (Sail-les-Bains, 42)",矿泉水，Sail-les-Bains，瓶装的，无气，低矿化度（萨伊莱班，42）,Q2,Sail-les-Bains（品牌名保留原文）
+20076039,Ciqual (France),,"Eau minérale Salvetat, embouteillée, gazeuse,
+moyennement minéralisée (La Salvetat, 34)",矿泉水，Salvetat，瓶装的，含气，中等矿化度（拉萨尔韦塔，34）,Q2,Salvetat（品牌名保留原文）
+20076043,Ciqual (France),,"Eau minérale St-Amand, embouteillée, gazeuse ou
+plate, moyennement minéralisée (St-Amand, 59)",矿泉水，St-Amand，瓶装的，含气或无气，中等矿化度（圣阿芒，59）,Q2,St-Amand（品牌名保留原文）
+20076044,Ciqual (France),,"Eau minérale St-Antonin, embouteillée, plate, riche en
+sels minéraux (St-Antonin-Noble-Val, 82)",矿泉水，St-Antonin，瓶装的，无气，富含矿物质（圣安东尼奥布瓦勒，82）,Q2,St-Antonin（品牌名保留原文）
+20076046,Ciqual (France),,"Eau minérale St-Diéry, embouteillée, gazeuse, riche
+en sels minéraux (St-Diéry, 63)",矿泉水，St-Diéry，瓶装的，含气，富含矿物质（圣迪耶里，63）,Q2,St-Diéry（品牌名保留原文）
+20076047,Ciqual (France),,"Eau minérale Ste-Marguerite, embouteillée, gazeuse,
+moyennement minéralisée (St-Maurice, 63)",矿泉水，Ste-Marguerite，瓶装的，含气，中等矿化度（圣莫里斯，63）,Q2,Ste-Marguerite（品牌名保留原文）
+20076049,Ciqual (France),,"Eau minérale St-Yorre, embouteillée, gazeuse, riche
+en sels minéraux (Saint-Yorre, 03)",矿泉水，St-Yorre，瓶装的，含气，富含矿物质（圣约尔，03）,Q2,St-Yorre（品牌名保留原文）
+20076050,Ciqual (France),,"Eau minérale Thonon, embouteillée, plate, faiblement
+minéralisée (Thonon, 74)",矿泉水，Thonon，瓶装的，无气，低矿化度（托农，74）,Q2,Thonon（品牌名保留原文）
+20076052,Ciqual (France),,"Eau minérale Vals-Vivaraise, embouteillée, gazeuse,
+moyennement minéralisée (Vals, 07)",矿泉水，Vals-Vivaraise，瓶装的，含气，中等矿化度（瓦尔，07）,Q2,Vals-Vivaraise（品牌名保留原文）
+20076053,Ciqual (France),,"Eau minérale Ventadour, embouteillée, gazeuse,
+faiblement minéralisée (Le Pestrin, 07)",矿泉水，Ventadour，瓶装的，含气，低矿化度（勒佩斯特兰，07）,Q2,Ventadour（品牌名保留原文）
+20076054,Ciqual (France),,"Eau minérale Vernet, embouteillée, gazeuse,
+faiblement minéralisée (Prades, 07)",矿泉水，Vernet，瓶装的，含气，低矿化度（普拉德，07）,Q2,Vernet（品牌名保留原文）
+20076055,Ciqual (France),,"Eau minérale Vichy Célestins, embouteillée, gazeuse,
+riche en sels minéraux (Saint-Yorre, 03)",矿泉水，Vichy Célestins，瓶装的，含气，富含矿物质（圣约尔，03）,Q2,Vichy Célestins（品牌名保留原文）
+20076056,Ciqual (France),,"Eau minérale Vittel, embouteillée, plate,
+moyennement minéralisée (Vittel, 88)",矿泉水，Vittel，瓶装的，无气，中等矿化度（维特尔，88）,Q2,Vittel（品牌名保留原文）
+20076057,Ciqual (France),,"Eau minérale Volvic, embouteillée, plate, faiblement
+minéralisée (Volvic, 63)",矿泉水，Volvic，瓶装的，无气，低矿化度（沃尔维克，63）,Q2,Volvic（品牌名保留原文）
+20076058,Ciqual (France),,"Eau minérale Volvic active, embouteillée, gazeuse,
+faiblement minéralisée (Volvic, 63)",矿泉水，Volvic active，瓶装的，含气，低矿化度（沃尔维克，63）,Q2,Volvic active（品牌名保留原文）
+20076059,Ciqual (France),,"Eau minérale Wattwiller, embouteillée, gazeuse ou
+plate, faiblement minéraliséee (Wattwiller, 68)",矿泉水，Wattwiller，瓶装的，含气或无气，低矿化度（瓦特维莱尔，68）,Q2,Wattwiller（品牌名保留原文）；原文minéraliséee拼写多一个e
+20076060,Ciqual (France),,"Eau minérale Perrier, embouteillée, gazeuse,
+faiblement minéralisée (Vergèse, 30)",矿泉水，Perrier，瓶装的，含气，低矿化度（韦尔热兹，30）,Q2,Perrier（品牌名保留原文）
+20076061,Ciqual (France),,"Eau minérale Badoit, embouteillée, gazeuse,
+moyennement minéralisée (St-Galmier, 42)",矿泉水，Badoit，瓶装的，含气，中等矿化度（圣加尔米耶，42）,Q2,Badoit（品牌名保留原文）
+20076062,Ciqual (France),,"Eau minérale Avra, embouteillée, plate, faiblement
+minéralisée (Grèce)",矿泉水，Avra，瓶装的，无气，低矿化度（希腊）,Q2,Avra（品牌名保留原文）
+20076063,Ciqual (France),,"Eau minérale Beckerich, embouteillée, plate,
+faiblement minéralisée (Luxembourg)",矿泉水，Beckerich，瓶装的，无气，低矿化度（卢森堡）,Q2,Beckerich（品牌名保留原文）
+20076065,Ciqual (France),,"Eau minérale Chaudfontaine, embouteillée, plate,
+faiblement minéralisée (Belgique)",矿泉水，Chaudfontaine，瓶装的，无气，低矿化度（比利时）,Q2,Chaudfontaine（品牌名保留原文）
+20076066,Ciqual (France),,"Eau minérale Christinen Brunnen, embouteillée, plate,
+moyennement minéralisée (Allemagne)",矿泉水，Christinen Brunnen，瓶装的，无气，中等矿化度（德国）,Q2,Christinen Brunnen（品牌名保留原文）
+20076067,Ciqual (France),,"Eau minérale Courmayeur, embouteillée, plate, riche
+en sels minéraux (Italie)",矿泉水，Courmayeur，瓶装的，无气，富含矿物质（意大利）,Q2,Courmayeur（品牌名保留原文）
+20076069,Ciqual (France),,"Eau minérale Levissima, embouteillée, plate,
+faiblement minéralisée (Italie)",矿泉水，Levissima，瓶装的，无气，低矿化度（意大利）,Q2,Levissima（品牌名保留原文）
+20076070,Ciqual (France),,"Eau minérale Luso, embouteillée, plate, très
+faiblement minéralisée (Portugal)",矿泉水，Luso，瓶装的，无气，极低矿化度（葡萄牙）,Q2,Luso（品牌名保留原文）
+20076071,Ciqual (France),,"Eau minérale Néro, embouteillée, plate, faiblement
+minéralisée (Grèce)",矿泉水，Néro，瓶装的，无气，低矿化度（希腊）,Q2,Néro（品牌名保留原文）
+20076072,Ciqual (France),,"Eau minérale Penacova, embouteillée, plate, très
+faiblement minéralisée (Portugal)",矿泉水，Penacova，瓶装的，无气，极低矿化度（葡萄牙）,Q2,Penacova（品牌名保留原文）
+20076074,Ciqual (France),,"Eau minérale San Bernardo, embouteillée, gazeuse
+ou plate, très faiblement minéralisée (Italie)",矿泉水，San Bernardo，瓶装的，含气或无气，极低矿化度（意大利）,Q2,San Bernardo（品牌名保留原文）
+20076075,Ciqual (France),,"Eau minérale San Pellegrino, embouteillée, gazeuse,
+moyennement minéralisée (Italie)",矿泉水，San Pellegrino，瓶装的，含气，中等矿化度（意大利）,Q2,San Pellegrino（品牌名保留原文）
+20076076,Ciqual (France),,"Eau minérale Spa-Reine, embouteillée, gazeuse ou
+plate, moyennement minéralisée (Belgique)",矿泉水，Spa-Reine，瓶装的，含气或无气，中等矿化度（比利时）,Q2,Spa-Reine（品牌名保留原文）
+20076078,Ciqual (France),,"Eau minérale Valvert, embouteillée, plate, faiblement
+minéralisée (Belgique)",矿泉水，Valvert，瓶装的，无气，低矿化度（比利时）,Q2,Valvert（品牌名保留原文）
+20076079,Ciqual (France),,"Eau minérale Appollinaris, embouteillée, plate, riche
+en sels minéraux (Allemagne)",矿泉水，Appollinaris，瓶装的，无气，富含矿物质（德国）,Q2,Appollinaris（品牌名保留原文）
+20076081,Ciqual (France),,"Eau minérale Biovive, embouteillée, plate, faiblement
+minéralisée (Dax, 40)",矿泉水，Biovive，瓶装的，无气，低矿化度（达克斯，40）,Q2,Biovive（品牌名保留原文）
+20076082,Ciqual (France),,"Eau minérale La Cairolle, embouteillée, plate, riche en
+sels minéraux (Les Aires, 34)",矿泉水，La Cairolle，瓶装的，无气，富含矿物质（莱艾尔，34）,Q2,La Cairolle（品牌名保留原文）
+20076083,Ciqual (France),,"Eau minérale Cilaos, embouteillée, gazeuse, riche en
+sels minéraux (Cilaos, 974)",矿泉水，Cilaos，瓶装的，含气，富含矿物质（西拉奥斯，974）,Q2,Cilaos（品牌名保留原文）
+20076085,Ciqual (France),,"Eau minérale La Française, embouteillée, plate, riche
+en sels minéraux (Propiac, 26)",矿泉水，La Française，瓶装的，无气，富含矿物质（普罗皮亚克，26）,Q2,La Française（品牌名保留原文）
+20076086,Ciqual (France),,"Eau minérale Montcalm, embouteillée, plate, très
+faiblement minéralisée (Auzat, 09)",矿泉水，Montcalm，瓶装的，无气，极低矿化度（奥扎，09）,Q2,Montcalm（品牌名保留原文）
+20076087,Ciqual (France),,"Eau minérale Montclar, embouteillée, plate, faiblement
+minéralisée (Montclar, 04)",矿泉水，Montclar，瓶装的，无气，低矿化度（蒙克拉尔，04）,Q2,Montclar（品牌名保留原文）
+20076088,Ciqual (France),,"Eau minérale Nessel, embouteillée, gazeuse,
+moyennement minéralisée (Soultzmatt, 68)",矿泉水，Nessel，瓶装的，含气，中等矿化度（苏尔茨马特，68）,Q2,Nessel（品牌名保留原文）
+20076089,Ciqual (France),,"Eau minérale Ogeu, embouteillée, gazeuse,
+faiblement minéralisée (Ogeu-les-Bains, 64)",矿泉水，Ogeu，瓶装的，含气，低矿化度（奥热莱班，64）,Q2,Ogeu（品牌名保留原文）
+20076090,Ciqual (France),,"Eau minérale Ogeu, embouteillée, plate, faiblement
+minéralisée (Ogeu-les-Bains, 64)",矿泉水，Ogeu，瓶装的，无气，低矿化度（奥热莱班，64）,Q2,Ogeu（品牌名保留原文）
+20076091,Ciqual (France),,"Eau minérale Prince Noir, embouteillée, plate, riche en
+sels minéraux (St-Antonin-Noble-Val, 82)",矿泉水，Prince Noir，瓶装的，无气，富含矿物质（圣安东尼奥布瓦勒，82）,Q2,Prince Noir（品牌名保留原文）
+20076092,Ciqual (France),,"Eau minérale St-Alban, embouteillée, gazeuse,
+moyennement minéralisée (St-Alban, 42)",矿泉水，St-Alban，瓶装的，含气，中等矿化度（圣阿尔班，42）,Q2,St-Alban（品牌名保留原文）
+20076093,Ciqual (France),,"Eau minérale St-Géron, embouteillée, gazeuse,
+moyennement minéralisée (St-Géron, 43)",矿泉水，St-Géron，瓶装的，含气，中等矿化度（圣热龙，43）,Q2,St-Géron（品牌名保留原文）
+20076094,Ciqual (France),,"Eau minérale St-Michel-de-Mourcairol, embouteillée,
+gazeuse, moyennement minéralisée (Les Aires, 34)",矿泉水，St-Michel-de-Mourcairol，瓶装的，含气，中等矿化度（莱艾尔，34）,Q2,St-Michel-de-Mourcairol（品牌名保留原文）
+20076095,Ciqual (France),,"Eau minérale Treignac, embouteillée, plate, très
+faiblement minéralisée (Treignac, 19)",矿泉水，Treignac，瓶装的，无气，极低矿化度（特雷尼亚克，19）,Q2,Treignac（品牌名保留原文）
+20076096,Ciqual (France),,"Eau minérale Vals, embouteillée, gazeuse,
+moyennement minéralisée (Vals-les-Bains, 07)",矿泉水，Vals，瓶装的，含气，中等矿化度（瓦尔莱班，07）,Q2,Vals（品牌名保留原文）
+20076097,Ciqual (France),,"Eau minérale Vauban, embouteillée, plate,
+moyennement minéralisée (St-Amand-les-Eaux, 59)",矿泉水，Vauban，瓶装的，无气，中等矿化度（圣阿芒莱索，59）,Q2,Vauban（品牌名保留原文）
+20076101,Ciqual (France),,"Eau minérale Mont-Blanc, embouteillée, plate,
+faiblement minéralisée (Italie)",矿泉水，Mont-Blanc，瓶装的，无气，低矿化度（意大利）,Q2,Mont-Blanc（品牌名保留原文）
+20076102,Ciqual (France),,"Eau minérale Eden (La Goa), embouteillée, plate,
+faiblement minéralisée (Suisse)",矿泉水，Eden（La Goa），瓶装的，无气，低矿化度（瑞士）,Q2,Eden (La Goa)（品牌名保留原文）；括号内La Goa为水源地
+20076103,Ciqual (France),,"Eau minérale Velleminfroy, embouteillée, gazeuse ou
+plate, riche en sels minéraux (Chatenois, 70)",矿泉水，Velleminfroy，瓶装的，含气或无气，富含矿物质（沙特努瓦，70）,Q2,Velleminfroy（品牌名保留原文）

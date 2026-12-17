@@ -1,4 +1,4 @@
-# Food Info Harmonized Dataset — 中文翻译
+# 开放食物成分数据集 · 中文版
 
 多国食品成分数据库中文翻译项目。原始数据集为 *Food Info Harmonized Food Composition
 Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21527348)），
@@ -33,7 +33,8 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 │   ├── food_nutrients.csv 原始数据
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（13,658 行）
-│       └── food_nutrients_zh.csv 中文翻译（1,010,670 行）
+│       ├── food_nutrients_zh.csv 中文翻译（1,010,670 行）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 1,775 / Q3 0 条）
 ├── AUSNUT/
 │   ├── LICENSE            CC-BY 3.0 AU
 │   ├── SOURCE.md
@@ -41,7 +42,8 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 │   ├── food_nutrients.csv
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（3,735 行）
-│       └── food_nutrients_zh.csv 中文翻译（134,460 行）
+│       ├── food_nutrients_zh.csv 中文翻译（134,460 行）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 217 / Q3 0 条）
 ├── Ciqual/
 │   ├── LICENSE            Licence Ouverte 2.0
 │   ├── SOURCE.md
@@ -49,7 +51,8 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 │   ├── food_nutrients.csv
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（3,442 行）
-│       └── food_nutrients_zh.csv 中文翻译（103,283 行）
+│       ├── food_nutrients_zh.csv 中文翻译（103,283 行）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 1,274 / Q3 0 条）
 ├── CoFID/
 │   ├── LICENSE            Open Government Licence v3.0
 │   ├── SOURCE.md
@@ -57,7 +60,8 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 │   ├── food_nutrients.csv
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（2,886 行）
-│       └── food_nutrients_zh.csv 中文翻译（95,549 行）
+│       ├── food_nutrients_zh.csv 中文翻译（95,549 行）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 193 / Q3 0 条）
 ├── 日本食品標準成分表（八訂）/
 │   ├── LICENSE            政府標準利用規約（第2.0版）
 │   ├── SOURCE.md          来源与署名
@@ -65,7 +69,8 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 │   ├── food_nutrients.csv 原始数据（本表 + 5 张成分表）
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（2,538 行）
-│       └── food_nutrients_zh.csv 中文翻译（253,360 行）
+│       ├── food_nutrients_zh.csv 中文翻译（253,360 行）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 38 / Q3 0 条）
 ├── 국가표준식품성분표（10.4）/
 │   ├── LICENSE            공공누리 제1유형（KOGL Type 1）
 │   ├── SOURCE.md          来源与署名
@@ -73,7 +78,8 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 │   ├── food_nutrients.csv 原始数据（131 个营养列）
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（3,366 行）
-│       └── food_nutrients_zh.csv 中文翻译（307,785 行）
+│       ├── food_nutrients_zh.csv 中文翻译（307,785 行）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 691 / Q3 0 条）
 └── GB/                    食品安全国家标准 PDF 参考文档
 ```
 
@@ -91,6 +97,23 @@ Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、
 已修订 3 组译名同名冲突：猪/羊「ロース」统一译「外脊」（与「ヒレ」里脊区分），にんじん「根 皮」译「根皮」（与「皮つき」带皮区分）；修订后 `food_name_zh` 无同名冲突。
 
 韩国食品标准成分表（10.4）沿用同一流程：3,366 条按 7 块（481×6 + 480）串行翻译后合并；`food_id` 规则为 `8000000 + DB10.4 색인`（`source_database=RDA (Korea)`、`countries=KR`、`name_language=ko`）；术语锁定「생것→生的、말린것→干制、삶은것→水煮、데친것→焯水、구운것→烤制、찐것→蒸制、볶은것→炒制、튀긴것→油炸」及 등심→外脊 / 안심→里脊 等部位词，跨块短语审计一致；Q2 691 条复核全部维持 Q2（韩国品种名、肉类细分部位、无通行中文名的鱼类与地方食品等保留原文并附依据）；合并后 `food_name_zh` 同名冲突 0。营养素表基于主表 `국가표준식품성분 Database 10.4` 的 131 个营养列（列 5–135，`폐기율` 列 136 排除；`식염상당량` 列为 `Salt equivalent||G`），映射到共享词表：114 对共享、7 对复用 JP-only、10 对 KR-only（5 confirmed / 5 provisional），共 307,785 行、131 个 (营养素, 单位) 组合；括号推定值保留数值、`Tr`/`(Tr)` 按 0、`-` 缺失不输出、`(6,229)` 千分位去逗号、浮点噪声规范化；氨基酸与个别脂肪酸按 `mg→g`（÷1000）精确换算，单位仅用 G/MG/UG/KCAL；`nutrient_count` 已回填（6–131，均值 91.44）。
+
+## Q2 / Q3 复核清单
+
+每个库的 `translation/Q2_Q3_REVIEW.csv` 列出该库所有 `Q2` 与 `Q3` 级别的食物名条目，字段为：
+`food_id, source_database, name_language, food_name_original, food_name_zh, quality_grade, note`
+（现行翻译 = `food_name_zh`，原名 = `food_name_original`，注释 = `note`；UTF-8 BOM + CRLF）。
+当前所有库的 Q3 均为 0，因此清单实际只包含 Q2 条目；Q2 合计 4,188 条。
+
+| 数据库 | Q1 | Q2 | Q3 | 清单文件 |
+|---|---:|---:|---:|---|
+| USDA | 11,883 | 1,775 | 0 | [USDA/translation/Q2_Q3_REVIEW.csv](USDA/translation/Q2_Q3_REVIEW.csv) |
+| AUSNUT | 3,518 | 217 | 0 | [AUSNUT/translation/Q2_Q3_REVIEW.csv](AUSNUT/translation/Q2_Q3_REVIEW.csv) |
+| Ciqual | 2,168 | 1,274 | 0 | [Ciqual/translation/Q2_Q3_REVIEW.csv](Ciqual/translation/Q2_Q3_REVIEW.csv) |
+| CoFID | 2,693 | 193 | 0 | [CoFID/translation/Q2_Q3_REVIEW.csv](CoFID/translation/Q2_Q3_REVIEW.csv) |
+| 日本食品標準成分表（八訂） | 2,500 | 38 | 0 | [日本食品標準成分表（八訂）/translation/Q2_Q3_REVIEW.csv](<日本食品標準成分表（八訂）/translation/Q2_Q3_REVIEW.csv>) |
+| 국가표준식품성분표（10.4） | 2,675 | 691 | 0 | [국가표준식품성분표（10.4）/translation/Q2_Q3_REVIEW.csv](<국가표준식품성분표（10.4）/translation/Q2_Q3_REVIEW.csv>) |
+| **合计** | **25,437** | **4,188** | **0** | — |
 
 ## 许可与分发
 
