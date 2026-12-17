@@ -55,10 +55,12 @@ Included component tables (per 100 g of edible portion), joined on 食品番号:
 
 Not included, because they are not per 100 g of edible portion:
 
-- `_05` アミノ酸組成表 (per g nitrogen) and `_06` (per g protein), `_07`
-  (per g protein) — not comparable to per-100 g amounts.
-- `_10` 脂肪酸組成表 (per 100 g lipid) and `_11` (per g total fatty acids)
-  — fatty-acid composition profiles, not per-100 g amounts.
+- `_05` アミノ酸成分表 第2表 (per 1 g reference nitrogen), `_06` 第3表
+  (per 1 g protein, amino acid composition) and `_07` 第4表 (per 1 g protein,
+  reference-nitrogen basis) — not comparable to per-100 g amounts.
+- `_10` 脂肪酸成分表 第2表 (fatty-acid composition per 100 g fatty acids) and
+  `_11` 第3表 (composition per 1 g lipid) — composition profiles, not per-100 g
+  amounts of the food.
 
 Component-table columns that duplicate a main-table nutrient (`WATER`,
 `PROTCAA`, `PROT-`, `FATNLEA`, `FAT-`, `CHOAVLM`, `CHOAVL`, `FIBTG`, `OA`)
