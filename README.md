@@ -2,7 +2,8 @@
 
 多国食品成分数据库中文翻译项目。原始数据集为 *Food Info Harmonized Food Composition
 Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21527348)），
-将四个国家的官方食品成分数据库统一为同一 schema，并翻译为简体中文。
+将四个国家的官方食品成分数据库统一为同一 schema，并翻译为简体中文；另收录
+**日本食品標準成分表（八訂）** 的食物名及营养素中文翻译。
 
 ## 翻译状态
 
@@ -12,8 +13,10 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 | AUSNUT | 澳大利亚 | 3,735 | 3,735 | Q1=94.2% / Q2=5.8% / Q3=0% | ✅ 完成 |
 | Ciqual | 法国 | 3,442 | 3,442 | Q1=63.0% / Q2=37.0% / Q3=0% | ✅ 完成 |
 | CoFID | 英国 | 2,886 | 2,886 | Q1=93.3% / Q2=6.7% / Q3=0% | ✅ 完成 |
+| 日本食品標準成分表（八訂） | 日本 | 2,538 | 2,538 | Q1=98.3% / Q2=1.7% / Q3=0% | ✅ 完成（本表） |
 
-合计已翻译 23,721 条食物名，1,343,962 行营养值。
+合计已翻译 26,259 条食物名，1,459,823 行营养值。
+日本库 `foods.csv` 的 `food_category_id`、`publication_date` 留空；`nutrient_count` 已按 `food_nutrients.csv` 回填。
 
 ## 目录结构
 
@@ -54,6 +57,12 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（2,886 行）
 │       └── food_nutrients_zh.csv 中文翻译（95,549 行）
+├── 日本食品標準成分表（八訂）/
+│   ├── foods.csv          原始数据（本表）
+│   ├── food_nutrients.csv 原始数据（本表）
+│   └── translation/
+│       ├── foods_zh.csv   中文翻译（2,538 行）
+│       └── food_nutrients_zh.csv 中文翻译（115,861 行）
 └── GB/                    食品安全国家标准 PDF 参考文档
 ```
 
@@ -62,6 +71,13 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 术语层锁定 → 切块（500 条/块）→ 子 agent 逐块翻译 → 合并 → 重复名三分类复核 →
 跨块短语审计 → 不变量测试。翻译仅改动 `food_name_zh`、`nutrient_name_zh`、`unit_zh`
 及 `quality_grade`/`note` 列，`food_id`、`amount_per_100g` 等元数据逐字节保留。
+
+日本食品標準成分表（八訂）沿用同样流程完成食物名翻译：2,538 条按 6 块（每块 423 条）切块翻译后合并；
+`food_id` 规则为 `7000000 + 食品番号`（`source_database=MEXT (Japan)`、`countries=JP`、`name_language=ja`）；
+跨块短语审计已检查「生 / ゆで / 焼き」等状态词译法（主译法分别为 生的 / 水煮 / 烤制）。
+Q2 43 条中包括 11 条暂无通行中文名、保留原文或采用描述性译法的日本地方食品，以及 3 条原表含 `カラダ` 的疑似笔误条目，待人工复核；本地审计文件不入库（`.gitignore`）。
+营养素表取自源表 `表全体` 的 53 个营养成分列（不含 `REFUSE`），其中 43 个映射到 FIHD 既有词汇、10 个为 JP 新增词汇；括号推定值保留数值、`Tr` 按 0、`-` / `*` 记为缺失；详见 `translation/audit/qa_report.md`。
+已修订 3 组译名同名冲突：猪/羊「ロース」统一译「外脊」（与「ヒレ」里脊区分），にんじん「根 皮」译「根皮」（与「皮つき」带皮区分）；修订后 `food_name_zh` 无同名冲突。
 
 ## 许可与分发
 
@@ -75,8 +91,9 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 | AUSNUT | CC-BY 3.0 AU | **必须**：FSANZ, AUSNUT 2011-13 |
 | Ciqual | Licence Ouverte 2.0 | **必须**：ANSES, Ciqual + 版本日期 |
 | CoFID | Open Government Licence v3.0 | **必须**：OGL v3.0 声明 |
+| 日本食品標準成分表（八訂） | 政府標準利用規約（第2.0版，CC BY 4.0 兼容） | **必须**：文部科学省「日本食品標準成分表2020年版（八訂）増補2023年」 |
 
-完整法律文本见各库 `LICENSE` 文件，汇总见 `NOTICE` 文件。
+完整法律文本见各库 `LICENSE` 文件，汇总见 `NOTICE` 文件（已含日本 MEXT 章节；日本库的 `LICENSE` / `SOURCE.md` 待补）。
 
 分发时请保留：
 1. 各库 `LICENSE` 和 `SOURCE.md` 文件
@@ -87,3 +104,4 @@ Dataset (v1)*（DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21
 
 1. Ciqual 4 项待裁决：Q2 分级口径、营养素命名体系、Nectar 译法、巧克力/焦糖语境。
 2. 四库合并时统一澳式 vs 美式术语碰撞（Biscuit→饼干 vs 比司吉、Potato chips→薯条 vs 薯片）。
+3. 日本（八訂）：补 `SOURCE.md` / `LICENSE`；氨基酸 / 脂肪酸 / 炭水化物成分表按食品番号 join；复核 Q2 43 条与 10 个 JP 新增营养素词汇。

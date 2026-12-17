@@ -7,9 +7,9 @@ The dataset is two linked CSV files, joined on `food_id`.
 | Column | Type | Description |
 |---|---|---|
 | `food_id` | integer | Stable Food Info identifier. Primary key; the join key to `food_nutrients.csv`. |
-| `source_database` | text | The national database this food comes from: `USDA FoodData Central`, `CoFID (UK)`, `Ciqual (France)`, or `AUSNUT (Australia)`. |
+| `source_database` | text | The national database this food comes from: `USDA FoodData Central`, `CoFID (UK)`, `Ciqual (France)`, `AUSNUT (Australia)`, or `MEXT (Japan)`. |
 | `countries` | text | ISO 3166-1 alpha-2 country code(s) the food is relevant to, semicolon-separated (reference foods carry one, e.g. `GB`). |
-| `name_language` | text | ISO 639-1 language of `food_name` (`en`, `fr`). Reference sources are deterministic (USDA/CoFID/AUSNUT = `en`, Ciqual = `fr`). |
+| `name_language` | text | ISO 639-1 language of `food_name` (`en`, `fr`, `ja`). Reference sources are deterministic (USDA/CoFID/AUSNUT = `en`, Ciqual = `fr`, MEXT = `ja`). |
 | `food_name` | text | The food description as published by the source database, verbatim. |
 | `food_category_id` | integer | Food Info food-category identifier (nullable). |
 | `nutrient_count` | integer | Number of nutrients with a non-null value for this food (all rows here are >= 8, the "complete label" threshold). |
@@ -32,3 +32,5 @@ Long format. To build a wide table (one row per food, one column per nutrient), 
 - **Nutrient coverage varies by source.** Every food carries the core macros; micronutrient coverage is denser in USDA/CoFID than in some others. Absence of a `(food_id, nutrient_name)` row means the source database did not report that nutrient for that food — treat as missing, not zero.
 - **Nutrient naming is harmonized across sources** to a common vocabulary; the original per-source nutrient identifiers are not carried in this release.
 - **Excluded from this dataset:** Open Food Facts (ODbL share-alike, incompatible with CC-BY redistribution) and FDC Branded (crowdsourced product labels, out of scope for a reference dataset).
+- **Japanese source (`日本食品標準成分表（八訂）`, `MEXT (Japan)`):** currently the main table only (本表; 53 nutrient columns, `REFUSE` excluded). `food_category_id` and `publication_date` are empty. Ten JP-only nutrient names (`Protein, from amino acid composition`, the three available-carbohydrate variants, `Sugar alcohol`, `Organic acids`, `Chromium, Cr`, `Carotene, beta equivalent`, `Niacin equivalent`, `Salt equivalent`) are provisional until they are merged into the shared vocabulary. The amino-acid, fatty-acid and carbohydrate component tables are not joined yet.
+- **Translation files (`translation/foods_zh.csv`, `translation/food_nutrients_zh.csv`):** add the Chinese names (`food_name_zh`, `nutrient_name_zh`, `unit_zh`) and translation QA columns (`quality_grade`, `note`). The source-language name column is `food_name_<lang>` (e.g. `food_name_ja` for the Japanese source) alongside `food_id` and the metadata columns.

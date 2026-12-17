@@ -2,7 +2,8 @@ NOTICE — Legal Attribution and Licence Information
 ===================================================
 
 This repository contains food composition data translated into Simplified
-Chinese from four national reference databases. Each underlying dataset
+Chinese from four national reference databases and from the Japanese
+Standard Tables of Food Composition (MEXT). Each underlying dataset
 remains governed by its source database's own licence. Users must comply
 with all applicable licence terms when redistributing or reusing this data.
 
@@ -50,6 +51,21 @@ Official source: https://www.gov.uk/government/publications/composition-of-foods
 Attribution (REQUIRED):
   "Contains public sector information licensed under the Open Government Licence v3.0."
 Full licence: see CoFID/LICENSE
+
+--------------------------------------------------------------------
+5. 日本食品標準成分表（八訂） (Japan)
+--------------------------------------------------------------------
+Source: 日本食品標準成分表2020年版（八訂）増補2023年
+        (Standard Tables of Food Composition in Japan 2020, 8th revised edition,
+        2023 supplement; main table 本表)
+Publisher: 文部科学省 (Ministry of Education, Culture, Sports, Science and
+        Technology, MEXT)
+Licence: 政府標準利用規約（第2.0版） (Government Standard Terms of Use,
+        version 2.0; CC BY 4.0 compatible)
+Official source: https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html
+Attribution (REQUIRED):
+  "文部科学省「日本食品標準成分表2020年版（八訂）増補2023年」"
+Full licence: see 日本食品標準成分表（八訂）/LICENSE (to be added)
 
 --------------------------------------------------------------------
 Compilation and Translation
