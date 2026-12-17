@@ -1,0 +1,43 @@
+# 국가표준식품성분표（10.4） — Licence / Terms of Use
+
+## Source
+
+- Dataset: 국가표준식품성분 DB 10.4 (National Standard Food Composition Database 10.4; 3,366 foods)
+- Publisher: 농촌진흥청 (Rural Development Administration, RDA) / 국립식량과학원 (NICS)
+- Official source: https://www.nics.go.kr/food/kfi/fct/fctIntro/list?menuId=PS03562
+  (former https://koreanfood.rda.go.kr)
+- 10.4 announcement: https://www.nics.go.kr/food/kfi/notice/view?bbsSnn=41 (2026-04-28)
+
+## Licence
+
+The Excel database (국가표준식품성분 DB 10.4) is published under
+공공누리 제1유형 (KOGL Type 1, 출처표시): it may be used free of charge,
+including for commercial and non-commercial purposes and redistribution,
+provided that the required attribution below is given.
+
+This does **not** include the paper book / PDF edition of
+국가표준식품성분표, which is distributed under 공공누리 제2유형 (KOGL Type 2,
+출처표시 + 상업적이용금지 / attribution required, commercial use prohibited)
+and is not included in this repository.
+
+Required attribution:
+
+> 농촌진흥청, 2026. 국가표준식품성분 DB 10.4. https://koreanfood.rda.go.kr
+>
+> Rural Development Administration, 2026. Korean Food Composition Database 10.4. https://koreanfood.rda.go.kr
+
+## Compilation and translation in this repository
+
+The harmonized schema, nutrient mapping, and Chinese translations produced
+for this repository are released under Creative Commons Attribution 4.0
+International (CC-BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The underlying source values remain governed by the RDA licence above.
+Nothing in this repository licence overrides or relaxes the source terms.
+
+## Official terms
+
+This file is a summary, not a substitute for the official notice. The
+official announcement published by RDA (농촌진흥청) prevails:
+- https://www.nics.go.kr/food/kfi/notice/view?bbsSnn=41
+- https://www.nics.go.kr/food/kfi/fct/fctIntro/list?menuId=PS03562

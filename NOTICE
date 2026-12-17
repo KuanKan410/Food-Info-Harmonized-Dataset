@@ -2,10 +2,11 @@ NOTICE — Legal Attribution and Licence Information
 ===================================================
 
 This repository contains food composition data translated into Simplified
-Chinese from four national reference databases and from the Japanese
-Standard Tables of Food Composition (MEXT). Each underlying dataset
-remains governed by its source database's own licence. Users must comply
-with all applicable licence terms when redistributing or reusing this data.
+Chinese from four national reference databases, from the Japanese Standard
+Tables of Food Composition (MEXT), and from the Korean Food Composition
+Database 10.4 (RDA). Each underlying dataset remains governed by its source
+database's own licence. Users must comply with all applicable licence terms
+when redistributing or reusing this data.
 
 --------------------------------------------------------------------
 1. USDA FoodData Central (United States)
@@ -66,6 +67,25 @@ Official source: https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html
 Attribution (REQUIRED):
   "文部科学省「日本食品標準成分表2020年版（八訂）増補2023年」"
 Full licence: see 日本食品標準成分表（八訂）/LICENSE
+
+--------------------------------------------------------------------
+6. 국가표준식품성분 DB 10.4 (Republic of Korea)
+--------------------------------------------------------------------
+Source: 국가표준식품성분 DB 10.4 (Korean Food Composition Database 10.4;
+        3,366 foods; Excel database edition)
+Publisher: 농촌진흥청 (Rural Development Administration, RDA) /
+        국립식량과학원 (NICS)
+Licence: 공공누리 제1유형 (KOGL Type 1, 출처표시) — free commercial and
+        non-commercial use with attribution
+Official source: https://www.nics.go.kr/food/kfi/fct/fctIntro/list?menuId=PS03562
+        (also https://koreanfood.rda.go.kr)
+Attribution (REQUIRED):
+  "농촌진흥청, 2026. 국가표준식품성분 DB 10.4. https://koreanfood.rda.go.kr"
+  "Rural Development Administration, 2026. Korean Food Composition Database 10.4. https://koreanfood.rda.go.kr"
+Note: the paper/PDF edition of 국가표준식품성분표 is published under
+        공공누리 제2유형 (KOGL Type 2, no commercial use) and is not included
+        in this repository.
+Full licence: see 국가표준식품성분표（10.4）/LICENSE
 
 --------------------------------------------------------------------
 Compilation and Translation
