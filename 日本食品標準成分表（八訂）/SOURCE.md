@@ -68,9 +68,9 @@ not in `foods.csv`.
 
 ## Provisional JP-only nutrient names
 
-The final dataset has 171 distinct (nutrient, unit) pairs: 120 use names
-shared with USDA, AUSNUT, Ciqual or CoFID, and 51 are JP-only (22 confirmed
-standard chemical/nutrient names and 29 provisional names pending upstream
+The final dataset has 171 distinct (nutrient, unit) pairs: 119 use names
+shared with USDA, AUSNUT, Ciqual or CoFID, and 52 are JP-only (22 confirmed
+standard chemical/nutrient names and 30 provisional names pending upstream
 vocabulary merge). Review details are in `translation/audit/VOCAB_REVIEW.csv`
 (local) and `translation/audit/qa_report.md` §11.
 
@@ -95,6 +95,7 @@ vocabulary merge). Review details are in `translation/audit/VOCAB_REVIEW.csv`
 | Fatty acids, total n-6 polyunsaturated | G | 总n-6多不饱和脂肪酸 | provisional |
 | Ferulic acid | MG | 阿魏酸 | confirmed |
 | Fiber, insoluble (AOAC 2011.25) | G | 不溶性膳食纤维（AOAC 2011.25） | provisional |
+| Fiber, soluble, high molecular weight (AOAC 2011.25) | G | 高分子量水溶性膳食纤维（AOAC 2011.25） | provisional |
 | Formic acid | MG | 甲酸 | confirmed |
 | Fumaric acid | MG | 富马酸 | confirmed |
 | Gluconic acid | MG | 葡萄糖酸 | confirmed |

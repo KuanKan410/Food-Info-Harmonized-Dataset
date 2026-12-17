@@ -691,7 +691,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001006,"Fiber, soluble",G,4.3
 7001006,"Fiber, insoluble",G,3.6
 7001006,Low Molecular Weight Dietary Fiber (LMWDF),G,2.4
-7001006,High Molecular Weight Dietary Fiber (HMWDF),G,4.3
+7001006,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,4.3
 7001006,"Fiber, insoluble (AOAC 2011.25)",G,5.5
 7001006,Resistant starch,G,0.4
 7001006,Total dietary fiber (AOAC 2011.25),G,12.2
@@ -818,7 +818,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001170,Lactose,G,0
 7001170,Trehalose,G,0
 7001170,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7001170,High Molecular Weight Dietary Fiber (HMWDF),G,1.5
+7001170,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.5
 7001170,"Fiber, insoluble (AOAC 2011.25)",G,2.1
 7001170,Resistant starch,G,0.5
 7001170,Total dietary fiber (AOAC 2011.25),G,4.2
@@ -1662,7 +1662,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001012,"Fiber, soluble",G,0.5
 7001012,"Fiber, insoluble",G,10
 7001012,Low Molecular Weight Dietary Fiber (LMWDF),G,3.3
-7001012,High Molecular Weight Dietary Fiber (HMWDF),G,1.8
+7001012,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.8
 7001012,"Fiber, insoluble (AOAC 2011.25)",G,8.9
 7001012,Resistant starch,G,0.4
 7001012,Total dietary fiber (AOAC 2011.25),G,14
@@ -3357,7 +3357,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001171,"Fiber, soluble",G,0.6
 7001171,"Fiber, insoluble",G,0.4
 7001171,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7001171,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7001171,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7001171,"Fiber, insoluble (AOAC 2011.25)",G,0.5
 7001171,Resistant starch,G,0.3
 7001171,Total dietary fiber (AOAC 2011.25),G,1.9
@@ -3429,7 +3429,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001172,Serine,G,0.21
 7001172,"Amino acids, total",G,4.5
 7001172,Low Molecular Weight Dietary Fiber (LMWDF),G,1.5
-7001172,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7001172,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7001172,"Fiber, insoluble (AOAC 2011.25)",G,1.2
 7001172,Resistant starch,G,0.3
 7001172,Total dietary fiber (AOAC 2011.25),G,3.3
@@ -3563,7 +3563,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001026,"Fiber, soluble",G,0.4
 7001026,"Fiber, insoluble",G,1.9
 7001026,Low Molecular Weight Dietary Fiber (LMWDF),G,1
-7001026,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7001026,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7001026,"Fiber, insoluble (AOAC 2011.25)",G,2.3
 7001026,Resistant starch,G,1.1
 7001026,Total dietary fiber (AOAC 2011.25),G,4.2
@@ -3680,7 +3680,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001174,Fructose,G,2.4
 7001174,Maltose,G,1.4
 7001174,Low Molecular Weight Dietary Fiber (LMWDF),G,1.2
-7001174,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7001174,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7001174,"Fiber, insoluble (AOAC 2011.25)",G,2.5
 7001174,Resistant starch,G,1.4
 7001174,Total dietary fiber (AOAC 2011.25),G,4.6
@@ -3802,7 +3802,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001175,Sucrose,G,0
 7001175,Maltose,G,1.2
 7001175,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7001175,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7001175,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7001175,"Fiber, insoluble (AOAC 2011.25)",G,2
 7001175,Resistant starch,G,1.2
 7001175,Total dietary fiber (AOAC 2011.25),G,3.8
@@ -3847,7 +3847,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001176,"Vitamin C, total ascorbic acid",MG,0
 7001176,Salt equivalent,G,1.3
 7001176,Low Molecular Weight Dietary Fiber (LMWDF),G,1.1
-7001176,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7001176,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7001176,"Fiber, insoluble (AOAC 2011.25)",G,2.7
 7001176,Resistant starch,G,0.9
 7001176,Total dietary fiber (AOAC 2011.25),G,4.7
@@ -4147,7 +4147,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001028,"Fiber, soluble",G,1.1
 7001028,"Fiber, insoluble",G,1.1
 7001028,Low Molecular Weight Dietary Fiber (LMWDF),G,1.6
-7001028,High Molecular Weight Dietary Fiber (HMWDF),G,1.3
+7001028,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.3
 7001028,"Fiber, insoluble (AOAC 2011.25)",G,1
 7001028,Resistant starch,G,0.6
 7001028,Total dietary fiber (AOAC 2011.25),G,3.9
@@ -4272,7 +4272,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001213,Lactose,G,0.1
 7001213,Trehalose,G,0.2
 7001213,Low Molecular Weight Dietary Fiber (LMWDF),G,1.3
-7001213,High Molecular Weight Dietary Fiber (HMWDF),G,1.2
+7001213,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.2
 7001213,"Fiber, insoluble (AOAC 2011.25)",G,1.8
 7001213,Resistant starch,G,0.5
 7001213,Total dietary fiber (AOAC 2011.25),G,4.2
@@ -5666,7 +5666,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001038,"Fiber, soluble",G,0.5
 7001038,"Fiber, insoluble",G,0.7
 7001038,Low Molecular Weight Dietary Fiber (LMWDF),G,1.7
-7001038,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7001038,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7001038,"Fiber, insoluble (AOAC 2011.25)",G,0.8
 7001038,Resistant starch,G,0.3
 7001038,Total dietary fiber (AOAC 2011.25),G,3.6
@@ -5798,7 +5798,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001039,"Fiber, soluble",G,0.2
 7001039,"Fiber, insoluble",G,0.6
 7001039,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7001039,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7001039,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7001039,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7001039,Resistant starch,G,0.1
 7001039,Total dietary fiber (AOAC 2011.25),G,1.3
@@ -5931,7 +5931,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001186,"Fiber, soluble",G,0.5
 7001186,"Fiber, insoluble",G,0.8
 7001186,Low Molecular Weight Dietary Fiber (LMWDF),G,1.9
-7001186,High Molecular Weight Dietary Fiber (HMWDF),G,1.3
+7001186,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.3
 7001186,"Fiber, insoluble (AOAC 2011.25)",G,0.9
 7001186,Resistant starch,G,0.4
 7001186,Total dietary fiber (AOAC 2011.25),G,4.1
@@ -6807,7 +6807,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001047,"Fiber, soluble",G,0.7
 7001047,"Fiber, insoluble",G,1.4
 7001047,Low Molecular Weight Dietary Fiber (LMWDF),G,2.8
-7001047,High Molecular Weight Dietary Fiber (HMWDF),G,1.6
+7001047,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.6
 7001047,"Fiber, insoluble (AOAC 2011.25)",G,1
 7001047,Resistant starch,G,0.4
 7001047,Total dietary fiber (AOAC 2011.25),G,5.4
@@ -6938,7 +6938,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001048,"Fiber, soluble",G,0.5
 7001048,"Fiber, insoluble",G,0.8
 7001048,Low Molecular Weight Dietary Fiber (LMWDF),G,1.5
-7001048,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7001048,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7001048,"Fiber, insoluble (AOAC 2011.25)",G,0.5
 7001048,Resistant starch,G,0.2
 7001048,Total dietary fiber (AOAC 2011.25),G,2.8
@@ -7069,7 +7069,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001187,"Fiber, soluble",G,0.8
 7001187,"Fiber, insoluble",G,1.6
 7001187,Low Molecular Weight Dietary Fiber (LMWDF),G,3.2
-7001187,High Molecular Weight Dietary Fiber (HMWDF),G,1.9
+7001187,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.9
 7001187,"Fiber, insoluble (AOAC 2011.25)",G,1.1
 7001187,Resistant starch,G,0.5
 7001187,Total dietary fiber (AOAC 2011.25),G,6.2
@@ -7202,7 +7202,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001049,"Fiber, soluble",G,0.7
 7001049,"Fiber, insoluble",G,1.1
 7001049,Low Molecular Weight Dietary Fiber (LMWDF),G,1.1
-7001049,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7001049,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7001049,"Fiber, insoluble (AOAC 2011.25)",G,1.3
 7001049,Resistant starch,G,0.8
 7001049,Total dietary fiber (AOAC 2011.25),G,3.1
@@ -7331,7 +7331,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001188,Trehalose,G,0
 7001188,Sorbitol,G,0.2
 7001188,Low Molecular Weight Dietary Fiber (LMWDF),G,1.3
-7001188,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7001188,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7001188,"Fiber, insoluble (AOAC 2011.25)",G,1.5
 7001188,Resistant starch,G,0.8
 7001188,Total dietary fiber (AOAC 2011.25),G,3.6
@@ -7463,7 +7463,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001050,"Fiber, soluble",G,1.6
 7001050,"Fiber, insoluble",G,1.3
 7001050,Low Molecular Weight Dietary Fiber (LMWDF),G,2.6
-7001050,High Molecular Weight Dietary Fiber (HMWDF),G,1.9
+7001050,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.9
 7001050,"Fiber, insoluble (AOAC 2011.25)",G,1.4
 7001050,Resistant starch,G,0.3
 7001050,Total dietary fiber (AOAC 2011.25),G,6
@@ -7595,7 +7595,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001051,"Fiber, soluble",G,0.7
 7001051,"Fiber, insoluble",G,0.9
 7001051,Low Molecular Weight Dietary Fiber (LMWDF),G,1
-7001051,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7001051,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7001051,"Fiber, insoluble (AOAC 2011.25)",G,1
 7001051,Resistant starch,G,0.5
 7001051,Total dietary fiber (AOAC 2011.25),G,2.6
@@ -8520,7 +8520,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001189,Trehalose,G,0
 7001189,Sorbitol,G,0
 7001189,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7001189,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7001189,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7001189,"Fiber, insoluble (AOAC 2011.25)",G,1.1
 7001189,Resistant starch,G,0.5
 7001189,Total dietary fiber (AOAC 2011.25),G,2.6
@@ -8651,7 +8651,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001144,Trehalose,G,0
 7001144,Sorbitol,G,0
 7001144,Low Molecular Weight Dietary Fiber (LMWDF),G,2
-7001144,High Molecular Weight Dietary Fiber (HMWDF),G,1.6
+7001144,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.6
 7001144,"Fiber, insoluble (AOAC 2011.25)",G,1.9
 7001144,Resistant starch,G,0.9
 7001144,Total dietary fiber (AOAC 2011.25),G,5.5
@@ -8986,7 +8986,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001190,Trehalose,G,0.1
 7001190,Sorbitol,G,0
 7001190,Low Molecular Weight Dietary Fiber (LMWDF),G,1
-7001190,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7001190,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7001190,"Fiber, insoluble (AOAC 2011.25)",G,1.2
 7001190,Resistant starch,G,0.6
 7001190,Total dietary fiber (AOAC 2011.25),G,2.7
@@ -9117,7 +9117,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001145,Trehalose,G,0.3
 7001145,Sorbitol,G,0
 7001145,Low Molecular Weight Dietary Fiber (LMWDF),G,2.6
-7001145,High Molecular Weight Dietary Fiber (HMWDF),G,1.8
+7001145,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.8
 7001145,"Fiber, insoluble (AOAC 2011.25)",G,2.1
 7001145,Resistant starch,G,0.8
 7001145,Total dietary fiber (AOAC 2011.25),G,6.5
@@ -9248,7 +9248,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001193,Trehalose,G,0
 7001193,Sorbitol,G,0.2
 7001193,Low Molecular Weight Dietary Fiber (LMWDF),G,3
-7001193,High Molecular Weight Dietary Fiber (HMWDF),G,1.3
+7001193,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.3
 7001193,"Fiber, insoluble (AOAC 2011.25)",G,1.6
 7001193,Resistant starch,G,0.5
 7001193,Total dietary fiber (AOAC 2011.25),G,5.8
@@ -9379,7 +9379,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001201,Trehalose,G,0
 7001201,Sorbitol,G,0
 7001201,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7001201,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7001201,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7001201,"Fiber, insoluble (AOAC 2011.25)",G,0.4
 7001201,Resistant starch,G,0.1
 7001201,Total dietary fiber (AOAC 2011.25),G,1.3
@@ -9510,7 +9510,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001194,Trehalose,G,0
 7001194,Sorbitol,G,0
 7001194,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7001194,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7001194,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7001194,"Fiber, insoluble (AOAC 2011.25)",G,0.8
 7001194,Resistant starch,G,0.4
 7001194,Total dietary fiber (AOAC 2011.25),G,2.2
@@ -9641,7 +9641,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001191,Trehalose,G,0
 7001191,Sorbitol,G,0.2
 7001191,Low Molecular Weight Dietary Fiber (LMWDF),G,3.1
-7001191,High Molecular Weight Dietary Fiber (HMWDF),G,1.5
+7001191,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.5
 7001191,"Fiber, insoluble (AOAC 2011.25)",G,1.5
 7001191,Resistant starch,G,0.5
 7001191,Total dietary fiber (AOAC 2011.25),G,6.1
@@ -9772,7 +9772,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001200,Trehalose,G,0
 7001200,Sorbitol,G,0
 7001200,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7001200,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7001200,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7001200,"Fiber, insoluble (AOAC 2011.25)",G,0.4
 7001200,Resistant starch,G,0.1
 7001200,Total dietary fiber (AOAC 2011.25),G,1.4
@@ -9903,7 +9903,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001192,Trehalose,G,0
 7001192,Sorbitol,G,0
 7001192,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7001192,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7001192,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7001192,"Fiber, insoluble (AOAC 2011.25)",G,0.7
 7001192,Resistant starch,G,0.3
 7001192,Total dietary fiber (AOAC 2011.25),G,1.9
@@ -10037,7 +10037,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001060,"Fiber, soluble",G,1.1
 7001060,"Fiber, insoluble",G,1.1
 7001060,Low Molecular Weight Dietary Fiber (LMWDF),G,2.4
-7001060,High Molecular Weight Dietary Fiber (HMWDF),G,1.4
+7001060,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.4
 7001060,"Fiber, insoluble (AOAC 2011.25)",G,1.9
 7001060,Resistant starch,G,0.4
 7001060,Total dietary fiber (AOAC 2011.25),G,5.7
@@ -10169,7 +10169,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001202,Trehalose,G,0
 7001202,Sorbitol,G,0
 7001202,Low Molecular Weight Dietary Fiber (LMWDF),G,1.4
-7001202,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7001202,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7001202,"Fiber, insoluble (AOAC 2011.25)",G,1.1
 7001202,Resistant starch,G,0.2
 7001202,Total dietary fiber (AOAC 2011.25),G,3.3
@@ -10302,7 +10302,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001061,"Fiber, soluble",G,1.6
 7001061,"Fiber, insoluble",G,1.1
 7001061,Low Molecular Weight Dietary Fiber (LMWDF),G,2.2
-7001061,High Molecular Weight Dietary Fiber (HMWDF),G,2.2
+7001061,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2.2
 7001061,"Fiber, insoluble (AOAC 2011.25)",G,2
 7001061,Resistant starch,G,0.5
 7001061,Total dietary fiber (AOAC 2011.25),G,6.4
@@ -10433,7 +10433,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001203,Trehalose,G,0
 7001203,Sorbitol,G,0
 7001203,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7001203,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7001203,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7001203,"Fiber, insoluble (AOAC 2011.25)",G,0.5
 7001203,Resistant starch,G,0.1
 7001203,Total dietary fiber (AOAC 2011.25),G,1.5
@@ -10564,7 +10564,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001195,Trehalose,G,0
 7001195,Sorbitol,G,0
 7001195,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7001195,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7001195,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7001195,"Fiber, insoluble (AOAC 2011.25)",G,1.3
 7001195,Resistant starch,G,0.4
 7001195,Total dietary fiber (AOAC 2011.25),G,2.5
@@ -10697,7 +10697,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001062,"Fiber, soluble",G,1.3
 7001062,"Fiber, insoluble",G,0.6
 7001062,Low Molecular Weight Dietary Fiber (LMWDF),G,2.6
-7001062,High Molecular Weight Dietary Fiber (HMWDF),G,2
+7001062,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2
 7001062,"Fiber, insoluble (AOAC 2011.25)",G,1.4
 7001062,Resistant starch,G,0.4
 7001062,Total dietary fiber (AOAC 2011.25),G,6
@@ -10828,7 +10828,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001204,Trehalose,G,0
 7001204,Sorbitol,G,0
 7001204,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7001204,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7001204,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7001204,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7001204,Resistant starch,G,0.1
 7001204,Total dietary fiber (AOAC 2011.25),G,1.4
@@ -10958,7 +10958,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001196,Trehalose,G,0
 7001196,Sorbitol,G,0
 7001196,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7001196,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7001196,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7001196,"Fiber, insoluble (AOAC 2011.25)",G,0.9
 7001196,Resistant starch,G,0.4
 7001196,Total dietary fiber (AOAC 2011.25),G,2.4
@@ -11087,7 +11087,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001063,"Fiber, soluble",G,1.4
 7001063,"Fiber, insoluble",G,1.6
 7001063,Low Molecular Weight Dietary Fiber (LMWDF),G,1.6
-7001063,High Molecular Weight Dietary Fiber (HMWDF),G,1.9
+7001063,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.9
 7001063,"Fiber, insoluble (AOAC 2011.25)",G,2
 7001063,Resistant starch,G,0.2
 7001063,Total dietary fiber (AOAC 2011.25),G,5.4
@@ -11215,7 +11215,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001064,"Fiber, soluble",G,0.5
 7001064,"Fiber, insoluble",G,1.2
 7001064,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7001064,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7001064,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7001064,"Fiber, insoluble (AOAC 2011.25)",G,1.7
 7001064,Resistant starch,G,0.4
 7001064,Total dietary fiber (AOAC 2011.25),G,3
@@ -11294,7 +11294,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001173,"Fiber, soluble",G,0.5
 7001173,"Fiber, insoluble",G,1.2
 7001173,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7001173,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7001173,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7001173,"Fiber, insoluble (AOAC 2011.25)",G,1.6
 7001173,Resistant starch,G,0.4
 7001173,Total dietary fiber (AOAC 2011.25),G,2.9
@@ -12587,7 +12587,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001179,Biotin,UG,0.9
 7001179,Salt equivalent,G,1.1
 7001179,Low Molecular Weight Dietary Fiber (LMWDF),G,2.1
-7001179,High Molecular Weight Dietary Fiber (HMWDF),G,1.2
+7001179,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.2
 7001179,"Fiber, insoluble (AOAC 2011.25)",G,1.2
 7001179,Resistant starch,G,0.4
 7001179,Total dietary fiber (AOAC 2011.25),G,4.5
@@ -12634,7 +12634,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001180,Biotin,UG,0.8
 7001180,Salt equivalent,G,0.9
 7001180,Low Molecular Weight Dietary Fiber (LMWDF),G,1.9
-7001180,High Molecular Weight Dietary Fiber (HMWDF),G,1.2
+7001180,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.2
 7001180,"Fiber, insoluble (AOAC 2011.25)",G,1.1
 7001180,Resistant starch,G,0.5
 7001180,Total dietary fiber (AOAC 2011.25),G,4.2
@@ -13214,7 +13214,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001079,"Fiber, soluble",G,1.4
 7001079,"Fiber, insoluble",G,2.1
 7001079,Low Molecular Weight Dietary Fiber (LMWDF),G,1.4
-7001079,High Molecular Weight Dietary Fiber (HMWDF),G,1.8
+7001079,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.8
 7001079,"Fiber, insoluble (AOAC 2011.25)",G,3.4
 7001079,Resistant starch,G,1.1
 7001079,Total dietary fiber (AOAC 2011.25),G,6.5
@@ -14334,7 +14334,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001181,Maltose,G,0
 7001181,Sorbitol,G,0
 7001181,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7001181,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7001181,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7001181,"Fiber, insoluble (AOAC 2011.25)",G,5.4
 7001181,Resistant starch,G,0.2
 7001181,Total dietary fiber (AOAC 2011.25),G,6.5
@@ -14389,7 +14389,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001182,Maltose,G,0
 7001182,Sorbitol,G,0
 7001182,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7001182,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7001182,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7001182,"Fiber, insoluble (AOAC 2011.25)",G,3.9
 7001182,Resistant starch,G,0.2
 7001182,Total dietary fiber (AOAC 2011.25),G,5.6
@@ -15006,7 +15006,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001088,"Fiber, soluble",G,0
 7001088,"Fiber, insoluble",G,0.3
 7001088,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7001088,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7001088,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7001088,"Fiber, insoluble (AOAC 2011.25)",G,0.6
 7001088,Resistant starch,G,0.1
 7001088,Total dietary fiber (AOAC 2011.25),G,1.5
@@ -15389,7 +15389,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001183,Sucrose,G,0.4
 7001183,Sorbitol,G,0
 7001183,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7001183,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7001183,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7001183,"Fiber, insoluble (AOAC 2011.25)",G,2.3
 7001183,Resistant starch,G,0.1
 7001183,Total dietary fiber (AOAC 2011.25),G,3.4
@@ -15436,7 +15436,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001184,Fructose,G,0
 7001184,Sucrose,G,0.3
 7001184,Low Molecular Weight Dietary Fiber (LMWDF),G,1
-7001184,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7001184,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7001184,"Fiber, insoluble (AOAC 2011.25)",G,2
 7001184,Resistant starch,G,0.1
 7001184,Total dietary fiber (AOAC 2011.25),G,3.3
@@ -15498,7 +15498,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001185,"Fiber, soluble",G,0
 7001185,"Fiber, insoluble",G,0.3
 7001185,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7001185,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7001185,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7001185,"Fiber, insoluble (AOAC 2011.25)",G,0.4
 7001185,Resistant starch,G,0.1
 7001185,Total dietary fiber (AOAC 2011.25),G,1.1
@@ -18165,7 +18165,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001214,Trehalose,G,0
 7001214,Sorbitol,G,0
 7001214,Low Molecular Weight Dietary Fiber (LMWDF),G,0.3
-7001214,High Molecular Weight Dietary Fiber (HMWDF),G,0.1
+7001214,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.1
 7001214,"Fiber, insoluble (AOAC 2011.25)",G,0.5
 7001214,Resistant starch,G,0.1
 7001214,Total dietary fiber (AOAC 2011.25),G,0.9
@@ -18293,7 +18293,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001215,Trehalose,G,0
 7001215,Sorbitol,G,0
 7001215,Low Molecular Weight Dietary Fiber (LMWDF),G,0.2
-7001215,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7001215,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7001215,"Fiber, insoluble (AOAC 2011.25)",G,0.2
 7001215,Resistant starch,G,0.1
 7001215,Total dietary fiber (AOAC 2011.25),G,0.5
@@ -21092,7 +21092,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001127,"Fiber, soluble",G,1
 7001127,"Fiber, insoluble",G,1.7
 7001127,Low Molecular Weight Dietary Fiber (LMWDF),G,1.8
-7001127,High Molecular Weight Dietary Fiber (HMWDF),G,1.6
+7001127,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.6
 7001127,"Fiber, insoluble (AOAC 2011.25)",G,2.6
 7001127,Resistant starch,G,0.2
 7001127,Total dietary fiber (AOAC 2011.25),G,6
@@ -21202,7 +21202,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001128,"Fiber, soluble",G,0.5
 7001128,"Fiber, insoluble",G,1.5
 7001128,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7001128,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7001128,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7001128,"Fiber, insoluble (AOAC 2011.25)",G,1.2
 7001128,Resistant starch,G,0.1
 7001128,Total dietary fiber (AOAC 2011.25),G,2.9
@@ -21290,7 +21290,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7001197,"Fiber, soluble",G,1.1
 7001197,"Fiber, insoluble",G,2
 7001197,Low Molecular Weight Dietary Fiber (LMWDF),G,2.1
-7001197,High Molecular Weight Dietary Fiber (HMWDF),G,1.9
+7001197,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.9
 7001197,"Fiber, insoluble (AOAC 2011.25)",G,3
 7001197,Resistant starch,G,0.3
 7001197,Total dietary fiber (AOAC 2011.25),G,6.9
@@ -23297,7 +23297,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002068,Sucrose,G,4.2
 7002068,Maltose,G,0.1
 7002068,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7002068,High Molecular Weight Dietary Fiber (HMWDF),G,1.8
+7002068,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.8
 7002068,"Fiber, insoluble (AOAC 2011.25)",G,8.5
 7002068,Resistant starch,G,0.3
 7002068,Total dietary fiber (AOAC 2011.25),G,11.1
@@ -23426,7 +23426,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002069,Sucrose,G,4.6
 7002069,Maltose,G,0.1
 7002069,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7002069,High Molecular Weight Dietary Fiber (HMWDF),G,3.2
+7002069,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,3.2
 7002069,"Fiber, insoluble (AOAC 2011.25)",G,4.2
 7002069,Resistant starch,G,1.5
 7002069,Total dietary fiber (AOAC 2011.25),G,8.4
@@ -24623,7 +24623,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002008,"Fiber, soluble",G,1.1
 7002008,"Fiber, insoluble",G,2.4
 7002008,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7002008,High Molecular Weight Dietary Fiber (HMWDF),G,1.4
+7002008,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.4
 7002008,"Fiber, insoluble (AOAC 2011.25)",G,2.3
 7002008,Resistant starch,G,0.5
 7002008,Total dietary fiber (AOAC 2011.25),G,4.5
@@ -24759,7 +24759,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002009,"Fiber, soluble",G,2.4
 7002009,"Fiber, insoluble",G,3.5
 7002009,Low Molecular Weight Dietary Fiber (LMWDF),G,1.3
-7002009,High Molecular Weight Dietary Fiber (HMWDF),G,2.6
+7002009,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2.6
 7002009,"Fiber, insoluble (AOAC 2011.25)",G,4.3
 7002009,Resistant starch,G,0.8
 7002009,Total dietary fiber (AOAC 2011.25),G,8.2
@@ -25375,7 +25375,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002012,"Fiber, soluble",G,0.8
 7002012,"Fiber, insoluble",G,1.2
 7002012,Low Molecular Weight Dietary Fiber (LMWDF),G,0.3
-7002012,High Molecular Weight Dietary Fiber (HMWDF),G,5
+7002012,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,5
 7002012,"Fiber, insoluble (AOAC 2011.25)",G,3.3
 7002012,Resistant starch,G,0.1
 7002012,Total dietary fiber (AOAC 2011.25),G,8.7
@@ -26538,7 +26538,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002063,Trehalose,G,0
 7002063,Sorbitol,G,0
 7002063,Low Molecular Weight Dietary Fiber (LMWDF),G,1.3
-7002063,High Molecular Weight Dietary Fiber (HMWDF),G,4.1
+7002063,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,4.1
 7002063,"Fiber, insoluble (AOAC 2011.25)",G,4.4
 7002063,Resistant starch,G,0.1
 7002063,Total dietary fiber (AOAC 2011.25),G,9.8
@@ -26676,7 +26676,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002064,Trehalose,G,0
 7002064,Sorbitol,G,0
 7002064,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7002064,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7002064,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7002064,"Fiber, insoluble (AOAC 2011.25)",G,2.4
 7002064,Resistant starch,G,0.5
 7002064,Total dietary fiber (AOAC 2011.25),G,3.9
@@ -26814,7 +26814,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002065,Trehalose,G,0
 7002065,Sorbitol,G,0
 7002065,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7002065,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7002065,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7002065,"Fiber, insoluble (AOAC 2011.25)",G,2.6
 7002065,Resistant starch,G,0.7
 7002065,Total dietary fiber (AOAC 2011.25),G,4.3
@@ -26954,7 +26954,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002017,"Fiber, soluble",G,0.4
 7002017,"Fiber, insoluble",G,0.8
 7002017,Low Molecular Weight Dietary Fiber (LMWDF),G,1.3
-7002017,High Molecular Weight Dietary Fiber (HMWDF),G,3.6
+7002017,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,3.6
 7002017,"Fiber, insoluble (AOAC 2011.25)",G,4
 7002017,Resistant starch,G,0.1
 7002017,Total dietary fiber (AOAC 2011.25),G,8.9
@@ -27074,7 +27074,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002019,"Fiber, soluble",G,0.5
 7002019,"Fiber, insoluble",G,1.1
 7002019,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7002019,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7002019,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7002019,"Fiber, insoluble (AOAC 2011.25)",G,1.7
 7002019,Resistant starch,G,0.5
 7002019,Total dietary fiber (AOAC 2011.25),G,3.1
@@ -27192,7 +27192,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002018,"Fiber, soluble",G,0.5
 7002018,"Fiber, insoluble",G,1.1
 7002018,Low Molecular Weight Dietary Fiber (LMWDF),G,0.4
-7002018,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7002018,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7002018,"Fiber, insoluble (AOAC 2011.25)",G,2.2
 7002018,Resistant starch,G,0.4
 7002018,Total dietary fiber (AOAC 2011.25),G,3.5
@@ -27334,7 +27334,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002066,"Fiber, soluble",G,0.5
 7002066,"Fiber, insoluble",G,1.1
 7002066,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7002066,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7002066,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7002066,"Fiber, insoluble (AOAC 2011.25)",G,2.2
 7002066,Resistant starch,G,0.5
 7002066,Total dietary fiber (AOAC 2011.25),G,3.5
@@ -27472,7 +27472,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002067,Trehalose,G,0
 7002067,Sorbitol,G,0
 7002067,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7002067,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7002067,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7002067,"Fiber, insoluble (AOAC 2011.25)",G,2.3
 7002067,Resistant starch,G,0.7
 7002067,Total dietary fiber (AOAC 2011.25),G,3.9
@@ -28595,7 +28595,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7002070,Sucrose,G,0
 7002070,Maltose,G,0
 7002070,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7002070,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7002070,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7002070,"Fiber, insoluble (AOAC 2011.25)",G,0
 7002070,Resistant starch,G,1.7
 7002070,Total dietary fiber (AOAC 2011.25),G,0.8
@@ -29758,7 +29758,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7003030,Fructose,G,0.1
 7003030,Sucrose,G,85.1
 7003030,Low Molecular Weight Dietary Fiber (LMWDF),G,8.3
-7003030,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7003030,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7003030,Total dietary fiber (AOAC 2011.25),G,8.3
 7003002,Energy,kJ,1675
 7003002,Energy,KCAL,393
@@ -30426,7 +30426,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7003031,Maltose,G,0
 7003031,Sorbitol,G,0
 7003031,Low Molecular Weight Dietary Fiber (LMWDF),G,0.3
-7003031,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7003031,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7003031,"Fiber, insoluble (AOAC 2011.25)",G,0
 7003031,Resistant starch,G,0
 7003031,Total dietary fiber (AOAC 2011.25),G,0.3
@@ -30475,7 +30475,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7003032,Maltose,G,0
 7003032,Sorbitol,G,16.4
 7003032,Low Molecular Weight Dietary Fiber (LMWDF),G,14
-7003032,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7003032,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7003032,"Fiber, insoluble (AOAC 2011.25)",G,0
 7003032,Resistant starch,G,0
 7003032,Total dietary fiber (AOAC 2011.25),G,14
@@ -31328,7 +31328,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004001,"Fiber, soluble",G,1
 7004001,"Fiber, insoluble",G,14.2
 7004001,Low Molecular Weight Dietary Fiber (LMWDF),G,5.3
-7004001,High Molecular Weight Dietary Fiber (HMWDF),G,2.4
+7004001,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2.4
 7004001,"Fiber, insoluble (AOAC 2011.25)",G,17.1
 7004001,Resistant starch,G,0.6
 7004001,Total dietary fiber (AOAC 2011.25),G,24.8
@@ -31442,7 +31442,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004002,"Fiber, soluble",G,0.8
 7004002,"Fiber, insoluble",G,11.3
 7004002,Low Molecular Weight Dietary Fiber (LMWDF),G,1.7
-7004002,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7004002,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7004002,"Fiber, insoluble (AOAC 2011.25)",G,6.2
 7004002,Resistant starch,G,1.1
 7004002,Total dietary fiber (AOAC 2011.25),G,8.7
@@ -32135,7 +32135,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004111,Sucrose,G,0.1
 7004111,Maltose,G,0
 7004111,Low Molecular Weight Dietary Fiber (LMWDF),G,1.2
-7004111,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7004111,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7004111,"Fiber, insoluble (AOAC 2011.25)",G,6
 7004111,Resistant starch,G,1.5
 7004111,Total dietary fiber (AOAC 2011.25),G,7.9
@@ -33576,7 +33576,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004112,Sorbitol,G,1
 7004112,Mannitol,G,2.9
 7004112,Low Molecular Weight Dietary Fiber (LMWDF),G,2.8
-7004112,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7004112,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7004112,"Fiber, insoluble (AOAC 2011.25)",G,4.6
 7004112,Resistant starch,G,1.4
 7004112,Total dietary fiber (AOAC 2011.25),G,8.2
@@ -34396,7 +34396,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004104,Sucrose,G,7
 7004104,Maltose,G,0
 7004104,Low Molecular Weight Dietary Fiber (LMWDF),G,4
-7004104,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7004104,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7004104,"Fiber, insoluble (AOAC 2011.25)",G,15
 7004104,Resistant starch,G,0
 7004104,Total dietary fiber (AOAC 2011.25),G,20.1
@@ -34525,7 +34525,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004105,Sucrose,G,1.3
 7004105,Maltose,G,0.1
 7004105,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7004105,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7004105,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7004105,"Fiber, insoluble (AOAC 2011.25)",G,6.4
 7004105,Resistant starch,G,0
 7004105,Total dietary fiber (AOAC 2011.25),G,8
@@ -34661,7 +34661,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004023,"Fiber, soluble",G,1.5
 7004023,"Fiber, insoluble",G,16.4
 7004023,Low Molecular Weight Dietary Fiber (LMWDF),G,4.6
-7004023,High Molecular Weight Dietary Fiber (HMWDF),G,1.5
+7004023,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.5
 7004023,"Fiber, insoluble (AOAC 2011.25)",G,15.4
 7004023,Total dietary fiber (AOAC 2011.25),G,21.5
 7004023,Oxalic acid,MG,100
@@ -34794,7 +34794,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004024,"Fiber, soluble",G,0.9
 7004024,"Fiber, insoluble",G,5.8
 7004024,Low Molecular Weight Dietary Fiber (LMWDF),G,1.3
-7004024,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7004024,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7004024,"Fiber, insoluble (AOAC 2011.25)",G,6.4
 7004024,Total dietary fiber (AOAC 2011.25),G,8.5
 7004024,Oxalic acid,MG,0
@@ -35257,7 +35257,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004077,"Fiber, soluble",G,1.4
 7004077,"Fiber, insoluble",G,14.6
 7004077,Low Molecular Weight Dietary Fiber (LMWDF),G,4.4
-7004077,High Molecular Weight Dietary Fiber (HMWDF),G,1.4
+7004077,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.4
 7004077,"Fiber, insoluble (AOAC 2011.25)",G,14.8
 7004077,Resistant starch,G,0.1
 7004077,Total dietary fiber (AOAC 2011.25),G,20.6
@@ -35386,7 +35386,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004106,Sucrose,G,1.4
 7004106,Maltose,G,0.1
 7004106,Low Molecular Weight Dietary Fiber (LMWDF),G,1
-7004106,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7004106,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7004106,"Fiber, insoluble (AOAC 2011.25)",G,6.2
 7004106,Resistant starch,G,0
 7004106,Total dietary fiber (AOAC 2011.25),G,7.9
@@ -36022,7 +36022,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004081,"Fiber, soluble",G,2.3
 7004081,"Fiber, insoluble",G,6.5
 7004081,Low Molecular Weight Dietary Fiber (LMWDF),G,2.3
-7004081,High Molecular Weight Dietary Fiber (HMWDF),G,1.9
+7004081,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.9
 7004081,"Fiber, insoluble (AOAC 2011.25)",G,6.5
 7004081,Total dietary fiber (AOAC 2011.25),G,10.6
 7004082,Energy,kJ,1769
@@ -36285,7 +36285,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004096,Lactose,G,0
 7004096,Trehalose,G,0
 7004096,Low Molecular Weight Dietary Fiber (LMWDF),G,5.5
-7004096,High Molecular Weight Dietary Fiber (HMWDF),G,2.1
+7004096,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2.1
 7004096,"Fiber, insoluble (AOAC 2011.25)",G,13.1
 7004096,Total dietary fiber (AOAC 2011.25),G,20.8
 7004096,Oxalic acid,MG,100
@@ -36909,7 +36909,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004032,"Fiber, soluble",G,0.1
 7004032,"Fiber, insoluble",G,0.3
 7004032,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7004032,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7004032,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7004032,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7004032,Resistant starch,G,0
 7004032,Total dietary fiber (AOAC 2011.25),G,1.1
@@ -37022,7 +37022,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004097,"Fiber, soluble",G,0.1
 7004097,"Fiber, insoluble",G,0.3
 7004097,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7004097,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7004097,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7004097,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7004097,Resistant starch,G,0
 7004097,Total dietary fiber (AOAC 2011.25),G,1.1
@@ -37135,7 +37135,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004098,"Fiber, soluble",G,0.1
 7004098,"Fiber, insoluble",G,0.3
 7004098,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7004098,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7004098,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7004098,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7004098,Resistant starch,G,0
 7004098,Total dietary fiber (AOAC 2011.25),G,1.1
@@ -37246,7 +37246,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004033,"Fiber, soluble",G,0.1
 7004033,"Fiber, insoluble",G,0.3
 7004033,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7004033,High Molecular Weight Dietary Fiber (HMWDF),G,0.1
+7004033,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.1
 7004033,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7004033,Resistant starch,G,0
 7004033,Total dietary fiber (AOAC 2011.25),G,0.9
@@ -37337,7 +37337,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004099,"Fiber, soluble",G,0.1
 7004099,"Fiber, insoluble",G,0.3
 7004099,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7004099,High Molecular Weight Dietary Fiber (HMWDF),G,0.1
+7004099,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.1
 7004099,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7004099,Resistant starch,G,0
 7004099,Total dietary fiber (AOAC 2011.25),G,0.9
@@ -37428,7 +37428,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004100,"Fiber, soluble",G,0.1
 7004100,"Fiber, insoluble",G,0.3
 7004100,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7004100,High Molecular Weight Dietary Fiber (HMWDF),G,0.1
+7004100,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.1
 7004100,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7004100,Resistant starch,G,0
 7004100,Total dietary fiber (AOAC 2011.25),G,0.9
@@ -38027,7 +38027,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004039,"Fiber, soluble",G,0.2
 7004039,"Fiber, insoluble",G,0.5
 7004039,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7004039,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7004039,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7004039,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7004039,Total dietary fiber (AOAC 2011.25),G,0.8
 7004113,Energy,kJ,429
@@ -38151,7 +38151,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004113,Sucrose,G,1
 7004113,Maltose,G,0
 7004113,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7004113,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7004113,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7004113,"Fiber, insoluble (AOAC 2011.25)",G,0.4
 7004113,Resistant starch,G,0
 7004113,Total dietary fiber (AOAC 2011.25),G,1.5
@@ -39681,7 +39681,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004046,"Fiber, soluble",G,2.3
 7004046,"Fiber, insoluble",G,4.4
 7004046,Low Molecular Weight Dietary Fiber (LMWDF),G,1.2
-7004046,High Molecular Weight Dietary Fiber (HMWDF),G,2.7
+7004046,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2.7
 7004046,"Fiber, insoluble (AOAC 2011.25)",G,5.6
 7004046,Total dietary fiber (AOAC 2011.25),G,9.5
 7004047,Energy,kJ,772
@@ -39995,7 +39995,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004114,Sucrose,G,0.2
 7004114,Maltose,G,0.8
 7004114,Low Molecular Weight Dietary Fiber (LMWDF),G,1.6
-7004114,High Molecular Weight Dietary Fiber (HMWDF),G,1.4
+7004114,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.4
 7004114,"Fiber, insoluble (AOAC 2011.25)",G,3.1
 7004114,Resistant starch,G,0
 7004114,Total dietary fiber (AOAC 2011.25),G,6
@@ -40217,7 +40217,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004115,Sucrose,G,0.3
 7004115,Maltose,G,0
 7004115,Low Molecular Weight Dietary Fiber (LMWDF),G,1.6
-7004115,High Molecular Weight Dietary Fiber (HMWDF),G,4.2
+7004115,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,4.2
 7004115,"Fiber, insoluble (AOAC 2011.25)",G,11.4
 7004115,Resistant starch,G,0.2
 7004115,Total dietary fiber (AOAC 2011.25),G,17.2
@@ -40557,7 +40557,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004052,"Fiber, soluble",G,0.2
 7004052,"Fiber, insoluble",G,0
 7004052,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7004052,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7004052,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7004052,"Fiber, insoluble (AOAC 2011.25)",G,0.1
 7004052,Resistant starch,G,0
 7004052,Total dietary fiber (AOAC 2011.25),G,0.9
@@ -40688,7 +40688,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004053,"Fiber, soluble",G,0.2
 7004053,"Fiber, insoluble",G,0.1
 7004053,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7004053,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7004053,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7004053,"Fiber, insoluble (AOAC 2011.25)",G,0
 7004053,Resistant starch,G,0
 7004053,Total dietary fiber (AOAC 2011.25),G,1.1
@@ -40818,7 +40818,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7004054,"Fiber, soluble",G,0.1
 7004054,"Fiber, insoluble",G,0
 7004054,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7004054,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7004054,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7004054,"Fiber, insoluble (AOAC 2011.25)",G,0
 7004054,Resistant starch,G,0
 7004054,Total dietary fiber (AOAC 2011.25),G,1
@@ -46506,7 +46506,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7005046,Lactose,G,0
 7005046,Trehalose,G,0
 7005046,Low Molecular Weight Dietary Fiber (LMWDF),G,1.9
-7005046,High Molecular Weight Dietary Fiber (HMWDF),G,3.8
+7005046,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,3.8
 7005046,"Fiber, insoluble (AOAC 2011.25)",G,31.2
 7005046,Resistant starch,G,0.1
 7005046,Total dietary fiber (AOAC 2011.25),G,36.9
@@ -47185,7 +47185,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7005047,Sucrose,G,0.8
 7005047,Maltose,G,0
 7005047,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7005047,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7005047,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7005047,"Fiber, insoluble (AOAC 2011.25)",G,6.9
 7005047,Resistant starch,G,0.5
 7005047,Total dietary fiber (AOAC 2011.25),G,8.2
@@ -47311,7 +47311,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7005048,Galactose,G,0
 7005048,Sucrose,G,0.6
 7005048,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7005048,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7005048,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7005048,"Fiber, insoluble (AOAC 2011.25)",G,3.8
 7005048,Resistant starch,G,2.1
 7005048,Total dietary fiber (AOAC 2011.25),G,5.1
@@ -47545,7 +47545,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7005027,"Fiber, soluble",G,0.8
 7005027,"Fiber, insoluble",G,6.1
 7005027,Low Molecular Weight Dietary Fiber (LMWDF),G,1.7
-7005027,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7005027,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7005027,"Fiber, insoluble (AOAC 2011.25)",G,5.7
 7005027,Resistant starch,G,0.1
 7005027,Total dietary fiber (AOAC 2011.25),G,7.9
@@ -48354,7 +48354,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7005034,"Fiber, soluble",G,0.5
 7005034,"Fiber, insoluble",G,7
 7005034,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7005034,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7005034,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7005034,"Fiber, insoluble (AOAC 2011.25)",G,7.2
 7005034,Resistant starch,G,0
 7005034,Total dietary fiber (AOAC 2011.25),G,8.5
@@ -48488,7 +48488,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7005035,"Fiber, soluble",G,0.3
 7005035,"Fiber, insoluble",G,6.9
 7005035,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7005035,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7005035,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7005035,"Fiber, insoluble (AOAC 2011.25)",G,9.8
 7005035,Resistant starch,G,0.1
 7005035,Total dietary fiber (AOAC 2011.25),G,11.4
@@ -48856,7 +48856,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7005036,"Fiber, soluble",G,0.5
 7005036,"Fiber, insoluble",G,6.4
 7005036,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7005036,High Molecular Weight Dietary Fiber (HMWDF),G,1
+7005036,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1
 7005036,"Fiber, insoluble (AOAC 2011.25)",G,7.9
 7005036,Resistant starch,G,0
 7005036,Total dietary fiber (AOAC 2011.25),G,9.5
@@ -48988,7 +48988,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7005037,"Fiber, soluble",G,0.6
 7005037,"Fiber, insoluble",G,5.5
 7005037,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7005037,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7005037,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7005037,"Fiber, insoluble (AOAC 2011.25)",G,6
 7005037,Resistant starch,G,0.1
 7005037,Total dietary fiber (AOAC 2011.25),G,7.6
@@ -49321,7 +49321,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006402,Sucrose,G,0
 7006402,Maltose,G,0
 7006402,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006402,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7006402,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7006402,"Fiber, insoluble (AOAC 2011.25)",G,0.5
 7006402,Total dietary fiber (AOAC 2011.25),G,0.8
 7006402,Oxalic acid,MG,300
@@ -50358,7 +50358,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006011,"Fiber, soluble",G,0.6
 7006011,"Fiber, insoluble",G,2
 7006011,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006011,High Molecular Weight Dietary Fiber (HMWDF),G,1.6
+7006011,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.6
 7006011,"Fiber, insoluble (AOAC 2011.25)",G,2.2
 7006011,Resistant starch,G,0
 7006011,Total dietary fiber (AOAC 2011.25),G,3.9
@@ -52073,7 +52073,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006025,"Fiber, soluble",G,0.6
 7006025,"Fiber, insoluble",G,5.3
 7006025,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7006025,High Molecular Weight Dietary Fiber (HMWDF),G,1.5
+7006025,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.5
 7006025,"Fiber, insoluble (AOAC 2011.25)",G,7.1
 7006025,Resistant starch,G,1.2
 7006025,Total dietary fiber (AOAC 2011.25),G,9.3
@@ -52207,7 +52207,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006374,Maltose,G,0
 7006374,Lactose,G,0
 7006374,Low Molecular Weight Dietary Fiber (LMWDF),G,1
-7006374,High Molecular Weight Dietary Fiber (HMWDF),G,1.2
+7006374,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.2
 7006374,"Fiber, insoluble (AOAC 2011.25)",G,8.1
 7006374,Resistant starch,G,1.6
 7006374,Total dietary fiber (AOAC 2011.25),G,10.3
@@ -52341,7 +52341,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006375,Maltose,G,0
 7006375,Lactose,G,0
 7006375,Low Molecular Weight Dietary Fiber (LMWDF),G,0.9
-7006375,High Molecular Weight Dietary Fiber (HMWDF),G,1.3
+7006375,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.3
 7006375,"Fiber, insoluble (AOAC 2011.25)",G,7.2
 7006375,Resistant starch,G,1.5
 7006375,Total dietary fiber (AOAC 2011.25),G,9.3
@@ -53058,7 +53058,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006033,"Fiber, soluble",G,1.6
 7006033,"Fiber, insoluble",G,3.6
 7006033,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006033,High Molecular Weight Dietary Fiber (HMWDF),G,1.7
+7006033,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.7
 7006033,"Fiber, insoluble (AOAC 2011.25)",G,3.7
 7006033,Total dietary fiber (AOAC 2011.25),G,5.4
 7006033,Oxalic acid,MG,100
@@ -54291,7 +54291,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006047,"Fiber, soluble",G,0.8
 7006047,"Fiber, insoluble",G,2.8
 7006047,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006047,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7006047,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7006047,"Fiber, insoluble (AOAC 2011.25)",G,1.8
 7006047,Total dietary fiber (AOAC 2011.25),G,3
 7006048,Energy,kJ,331
@@ -55747,7 +55747,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006061,"Fiber, soluble",G,0.4
 7006061,"Fiber, insoluble",G,1.4
 7006061,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006061,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7006061,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7006061,"Fiber, insoluble (AOAC 2011.25)",G,1.5
 7006061,Total dietary fiber (AOAC 2011.25),G,1.8
 7006061,Oxalic acid,MG,0
@@ -56115,7 +56115,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006403,Fructose,G,1.5
 7006403,Sucrose,G,0.1
 7006403,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006403,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7006403,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7006403,"Fiber, insoluble (AOAC 2011.25)",G,1.7
 7006403,Total dietary fiber (AOAC 2011.25),G,1.9
 7006403,Malic acid,MG,100
@@ -56242,7 +56242,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006404,Fructose,G,1.8
 7006404,Sucrose,G,0.3
 7006404,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006404,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7006404,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7006404,"Fiber, insoluble (AOAC 2011.25)",G,1.7
 7006404,Total dietary fiber (AOAC 2011.25),G,2
 7006404,Malic acid,MG,100
@@ -58060,7 +58060,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006405,"Vitamin C, total ascorbic acid",MG,4
 7006405,Salt equivalent,G,0
 7006405,Low Molecular Weight Dietary Fiber (LMWDF),G,6.1
-7006405,High Molecular Weight Dietary Fiber (HMWDF),G,6.4
+7006405,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,6.4
 7006405,"Fiber, insoluble (AOAC 2011.25)",G,5.8
 7006405,Resistant starch,G,0
 7006405,Total dietary fiber (AOAC 2011.25),G,18.3
@@ -58322,7 +58322,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006385,"Vitamin C, total ascorbic acid",MG,40
 7006385,Salt equivalent,G,0
 7006385,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006385,High Molecular Weight Dietary Fiber (HMWDF),G,0.8
+7006385,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.8
 7006385,"Fiber, insoluble (AOAC 2011.25)",G,3.3
 7006385,Total dietary fiber (AOAC 2011.25),G,4.2
 7006088,Energy,kJ,83
@@ -59028,7 +59028,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006406,"Vitamin C, total ascorbic acid",MG,83
 7006406,Salt equivalent,G,0
 7006406,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006406,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7006406,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7006406,"Fiber, insoluble (AOAC 2011.25)",G,2.4
 7006406,Resistant starch,G,0
 7006406,Total dietary fiber (AOAC 2011.25),G,3.2
@@ -60281,7 +60281,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006386,Fructose,G,0.3
 7006386,Sucrose,G,0
 7006386,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006386,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7006386,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7006386,"Fiber, insoluble (AOAC 2011.25)",G,1.7
 7006386,Resistant starch,G,0
 7006386,Total dietary fiber (AOAC 2011.25),G,1.9
@@ -60872,7 +60872,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006387,"Vitamin C, total ascorbic acid",MG,17
 7006387,Salt equivalent,G,0
 7006387,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006387,High Molecular Weight Dietary Fiber (HMWDF),G,1.5
+7006387,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.5
 7006387,"Fiber, insoluble (AOAC 2011.25)",G,2.4
 7006387,Total dietary fiber (AOAC 2011.25),G,4
 7006113,Energy,kJ,94
@@ -63649,7 +63649,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006388,"Amino acids, total",G,0.94
 7006388,Ammonia,G,0.08
 7006388,Low Molecular Weight Dietary Fiber (LMWDF),G,0.3
-7006388,High Molecular Weight Dietary Fiber (HMWDF),G,1
+7006388,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1
 7006388,"Fiber, insoluble (AOAC 2011.25)",G,5.8
 7006388,Total dietary fiber (AOAC 2011.25),G,7.1
 7006137,Energy,kJ,124
@@ -66465,7 +66465,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006390,"Vitamin C, total ascorbic acid",MG,6
 7006390,Salt equivalent,G,0
 7006390,Low Molecular Weight Dietary Fiber (LMWDF),G,8.2
-7006390,High Molecular Weight Dietary Fiber (HMWDF),G,2.5
+7006390,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2.5
 7006390,"Fiber, insoluble (AOAC 2011.25)",G,6.4
 7006390,Total dietary fiber (AOAC 2011.25),G,17.1
 7006165,Energy,kJ,44
@@ -67855,7 +67855,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006178,"Fiber, soluble",G,0.2
 7006178,"Fiber, insoluble",G,2.6
 7006178,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006178,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7006178,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7006178,"Fiber, insoluble (AOAC 2011.25)",G,4.1
 7006178,Resistant starch,G,0.2
 7006178,Total dietary fiber (AOAC 2011.25),G,4.8
@@ -67987,7 +67987,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006378,Maltose,G,0.1
 7006378,Lactose,G,0
 7006378,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006378,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7006378,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7006378,"Fiber, insoluble (AOAC 2011.25)",G,5.5
 7006378,Resistant starch,G,0.2
 7006378,Total dietary fiber (AOAC 2011.25),G,6.2
@@ -68119,7 +68119,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006379,Maltose,G,0.1
 7006379,Lactose,G,0
 7006379,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006379,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7006379,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7006379,"Fiber, insoluble (AOAC 2011.25)",G,4
 7006379,Resistant starch,G,0.3
 7006379,Total dietary fiber (AOAC 2011.25),G,4.7
@@ -68727,7 +68727,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006391,"Amino acids, total",G,0.91
 7006391,Ammonia,G,0.035
 7006391,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006391,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7006391,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7006391,"Fiber, insoluble (AOAC 2011.25)",G,0.9
 7006391,Total dietary fiber (AOAC 2011.25),G,1.3
 7006370,Energy,kJ,1222
@@ -72220,7 +72220,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006214,"Fiber, soluble",G,0.8
 7006214,"Fiber, insoluble",G,1.9
 7006214,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006214,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7006214,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7006214,"Fiber, insoluble (AOAC 2011.25)",G,2
 7006214,Total dietary fiber (AOAC 2011.25),G,2.8
 7006214,Oxalic acid,MG,0
@@ -72731,7 +72731,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006407,Fructose,G,1.5
 7006407,Sucrose,G,2.1
 7006407,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006407,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7006407,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7006407,"Fiber, insoluble (AOAC 2011.25)",G,2.1
 7006407,Total dietary fiber (AOAC 2011.25),G,2.7
 7006407,Fumaric acid,MG,0
@@ -72859,7 +72859,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006408,Fructose,G,1.6
 7006408,Sucrose,G,2.4
 7006408,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006408,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7006408,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7006408,"Fiber, insoluble (AOAC 2011.25)",G,2.1
 7006408,Total dietary fiber (AOAC 2011.25),G,2.6
 7006408,Fumaric acid,MG,0
@@ -73065,7 +73065,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006216,"Fiber, soluble",G,1
 7006216,"Fiber, insoluble",G,1.8
 7006216,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006216,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7006216,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7006216,"Fiber, insoluble (AOAC 2011.25)",G,2.9
 7006216,Resistant starch,G,0
 7006216,Total dietary fiber (AOAC 2011.25),G,4.1
@@ -73199,7 +73199,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006380,Maltose,G,0
 7006380,Lactose,G,0
 7006380,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006380,High Molecular Weight Dietary Fiber (HMWDF),G,1.5
+7006380,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.5
 7006380,"Fiber, insoluble (AOAC 2011.25)",G,1.9
 7006380,Resistant starch,G,0
 7006380,Total dietary fiber (AOAC 2011.25),G,3.5
@@ -73333,7 +73333,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006381,Maltose,G,0
 7006381,Lactose,G,0
 7006381,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006381,High Molecular Weight Dietary Fiber (HMWDF),G,1.5
+7006381,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.5
 7006381,"Fiber, insoluble (AOAC 2011.25)",G,2.7
 7006381,Resistant starch,G,0
 7006381,Total dietary fiber (AOAC 2011.25),G,4.2
@@ -74063,7 +74063,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006409,"Vitamin C, total ascorbic acid",MG,14
 7006409,Salt equivalent,G,0.1
 7006409,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006409,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7006409,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7006409,"Fiber, insoluble (AOAC 2011.25)",G,2.7
 7006409,Resistant starch,G,0
 7006409,Total dietary fiber (AOAC 2011.25),G,3.9
@@ -75241,7 +75241,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006410,"Vitamin C, total ascorbic acid",MG,27
 7006410,Salt equivalent,G,0
 7006410,Low Molecular Weight Dietary Fiber (LMWDF),G,0.4
-7006410,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7006410,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7006410,"Fiber, insoluble (AOAC 2011.25)",G,2.5
 7006410,Resistant starch,G,0
 7006410,Total dietary fiber (AOAC 2011.25),G,3.3
@@ -75385,7 +75385,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006411,"Vitamin C, total ascorbic acid",MG,12
 7006411,Salt equivalent,G,0
 7006411,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006411,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7006411,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7006411,"Fiber, insoluble (AOAC 2011.25)",G,1.6
 7006411,Resistant starch,G,0
 7006411,Total dietary fiber (AOAC 2011.25),G,1.8
@@ -76511,7 +76511,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006392,"Vitamin C, total ascorbic acid",MG,90
 7006392,Salt equivalent,G,0
 7006392,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006392,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7006392,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7006392,"Fiber, insoluble (AOAC 2011.25)",G,2.8
 7006392,Total dietary fiber (AOAC 2011.25),G,3.1
 7006241,Energy,kJ,86
@@ -77517,7 +77517,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006393,Fructose,G,1.6
 7006393,Sucrose,G,0.1
 7006393,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006393,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7006393,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7006393,"Fiber, insoluble (AOAC 2011.25)",G,0.9
 7006393,Total dietary fiber (AOAC 2011.25),G,1.8
 7006394,Energy,kJ,337
@@ -80310,7 +80310,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006372,"Fiber, soluble",G,0.8
 7006372,"Fiber, insoluble",G,4
 7006372,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006372,High Molecular Weight Dietary Fiber (HMWDF),G,1.3
+7006372,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.3
 7006372,"Fiber, insoluble (AOAC 2011.25)",G,3.1
 7006372,Total dietary fiber (AOAC 2011.25),G,4.5
 7006372,Oxalic acid,MG,500
@@ -86072,7 +86072,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006382,"Vitamin C, total ascorbic acid",MG,9
 7006382,Salt equivalent,G,0.1
 7006382,Low Molecular Weight Dietary Fiber (LMWDF),G,0.3
-7006382,High Molecular Weight Dietary Fiber (HMWDF),G,1
+7006382,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1
 7006382,"Fiber, insoluble (AOAC 2011.25)",G,4.6
 7006382,Resistant starch,G,0.4
 7006382,Total dietary fiber (AOAC 2011.25),G,5.9
@@ -86123,7 +86123,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006383,"Vitamin C, total ascorbic acid",MG,5
 7006383,Salt equivalent,G,0
 7006383,Low Molecular Weight Dietary Fiber (LMWDF),G,0.4
-7006383,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7006383,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7006383,"Fiber, insoluble (AOAC 2011.25)",G,5.1
 7006383,Resistant starch,G,0.5
 7006383,Total dietary fiber (AOAC 2011.25),G,6.5
@@ -86174,7 +86174,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006384,"Vitamin C, total ascorbic acid",MG,6
 7006384,Salt equivalent,G,0.1
 7006384,Low Molecular Weight Dietary Fiber (LMWDF),G,0.3
-7006384,High Molecular Weight Dietary Fiber (HMWDF),G,1.1
+7006384,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.1
 7006384,"Fiber, insoluble (AOAC 2011.25)",G,4.5
 7006384,Resistant starch,G,0.6
 7006384,Total dietary fiber (AOAC 2011.25),G,5.9
@@ -86227,7 +86227,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006399,Fructose,G,1.4
 7006399,Sucrose,G,0.4
 7006399,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7006399,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7006399,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7006399,"Fiber, insoluble (AOAC 2011.25)",G,0.5
 7006399,Total dietary fiber (AOAC 2011.25),G,0.9
 7006400,Energy,kJ,152
@@ -86279,7 +86279,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7006400,Fructose,G,1.6
 7006400,Sucrose,G,2.2
 7006400,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7006400,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7006400,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7006400,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7006400,Total dietary fiber (AOAC 2011.25),G,1
 7007001,Energy,kJ,376
@@ -86421,7 +86421,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7007181,Lactose,G,0
 7007181,Sorbitol,G,0
 7007181,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7007181,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7007181,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7007181,"Fiber, insoluble (AOAC 2011.25)",G,3.8
 7007181,Total dietary fiber (AOAC 2011.25),G,4.7
 7007181,Malic acid,MG,0
@@ -94748,7 +94748,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7007186,PUFA 22:6 n-3 (DHA),G,0
 7007186,"Fatty acid, unknown",G,0.01
 7007186,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7007186,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7007186,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7007186,"Fiber, insoluble (AOAC 2011.25)",G,2
 7007186,Total dietary fiber (AOAC 2011.25),G,2.8
 7007186,Malic acid,MG,500
@@ -94865,7 +94865,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7007182,PUFA 22:6 n-3 (DHA),G,0
 7007182,"Fatty acid, unknown",G,0.059
 7007182,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7007182,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7007182,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7007182,"Fiber, insoluble (AOAC 2011.25)",G,5.8
 7007182,Total dietary fiber (AOAC 2011.25),G,6.4
 7007182,Malic acid,MG,200
@@ -97910,7 +97910,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7007187,Fructose,G,7.9
 7007187,Sucrose,G,0
 7007187,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7007187,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7007187,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7007187,"Fiber, insoluble (AOAC 2011.25)",G,0.5
 7007187,Total dietary fiber (AOAC 2011.25),G,0.9
 7007187,Malic acid,MG,200
@@ -100008,7 +100008,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7007184,Lactose,G,0
 7007184,Sorbitol,G,2.7
 7007184,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7007184,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7007184,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7007184,"Fiber, insoluble (AOAC 2011.25)",G,0.9
 7007184,Total dietary fiber (AOAC 2011.25),G,1.9
 7007184,Malic acid,MG,300
@@ -103241,7 +103241,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008039,"Fiber, soluble",G,0.4
 7008039,"Fiber, insoluble",G,4.1
 7008039,Low Molecular Weight Dietary Fiber (LMWDF),G,0.2
-7008039,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7008039,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7008039,"Fiber, insoluble (AOAC 2011.25)",G,4.2
 7008039,Total dietary fiber (AOAC 2011.25),G,4.9
 7008039,Succinic acid,MG,0
@@ -103609,7 +103609,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008057,Sorbitol,G,0
 7008057,Mannitol,G,0.8
 7008057,Low Molecular Weight Dietary Fiber (LMWDF),G,0.4
-7008057,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7008057,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7008057,"Fiber, insoluble (AOAC 2011.25)",G,3.3
 7008057,Total dietary fiber (AOAC 2011.25),G,4.4
 7008057,Succinic acid,MG,0
@@ -104554,7 +104554,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008016,"Fiber, soluble",G,0.3
 7008016,"Fiber, insoluble",G,3.2
 7008016,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7008016,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7008016,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7008016,"Fiber, insoluble (AOAC 2011.25)",G,2.5
 7008016,Total dietary fiber (AOAC 2011.25),G,3
 7008016,Succinic acid,MG,0
@@ -104690,7 +104690,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008017,"Fiber, soluble",G,0.1
 7008017,"Fiber, insoluble",G,4
 7008017,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7008017,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7008017,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7008017,"Fiber, insoluble (AOAC 2011.25)",G,3.9
 7008017,Total dietary fiber (AOAC 2011.25),G,4.2
 7008017,Succinic acid,MG,0
@@ -104824,7 +104824,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008046,"Fiber, soluble",G,0.3
 7008046,"Fiber, insoluble",G,4
 7008046,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7008046,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7008046,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7008046,"Fiber, insoluble (AOAC 2011.25)",G,3.4
 7008046,Total dietary fiber (AOAC 2011.25),G,3.7
 7008046,Succinic acid,MG,0
@@ -104960,7 +104960,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008055,Trehalose,G,1.8
 7008055,Mannitol,G,0.7
 7008055,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7008055,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7008055,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7008055,"Fiber, insoluble (AOAC 2011.25)",G,5.5
 7008055,Total dietary fiber (AOAC 2011.25),G,6.2
 7008055,Succinic acid,MG,0
@@ -105090,7 +105090,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008056,Trehalose,G,0.6
 7008056,Mannitol,G,0.2
 7008056,Low Molecular Weight Dietary Fiber (LMWDF),G,0.5
-7008056,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7008056,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7008056,"Fiber, insoluble (AOAC 2011.25)",G,3.5
 7008056,Total dietary fiber (AOAC 2011.25),G,4.8
 7008056,Succinic acid,MG,0
@@ -105683,7 +105683,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008058,Trehalose,G,0.6
 7008058,Mannitol,G,0.1
 7008058,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7008058,High Molecular Weight Dietary Fiber (HMWDF),G,0.7
+7008058,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.7
 7008058,"Fiber, insoluble (AOAC 2011.25)",G,1.2
 7008058,Total dietary fiber (AOAC 2011.25),G,1.9
 7008022,Energy,kJ,55
@@ -107782,7 +107782,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7008059,Trehalose,G,0
 7008059,Mannitol,G,1.2
 7008059,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7008059,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7008059,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7008059,"Fiber, insoluble (AOAC 2011.25)",G,2
 7008059,Total dietary fiber (AOAC 2011.25),G,2.5
 7008033,Energy,kJ,76
@@ -112433,7 +112433,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7009040,PUFA 22:5 n-6,G,0
 7009040,PUFA 22:6 n-3 (DHA),G,0
 7009040,Low Molecular Weight Dietary Fiber (LMWDF),G,0.2
-7009040,High Molecular Weight Dietary Fiber (HMWDF),G,29.5
+7009040,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,29.5
 7009040,Total dietary fiber (AOAC 2011.25),G,29.8
 7009041,Energy,kJ,81
 7009041,Energy,KCAL,20
@@ -112550,7 +112550,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7009041,PUFA 22:5 n-6,G,0
 7009041,PUFA 22:6 n-3 (DHA),G,0
 7009041,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7009041,High Molecular Weight Dietary Fiber (HMWDF),G,4.3
+7009041,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,4.3
 7009041,Total dietary fiber (AOAC 2011.25),G,4.3
 7009060,Energy,kJ,43
 7009060,Energy,KCAL,10
@@ -112658,7 +112658,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7009060,PUFA 22:5 n-3 (DPA),G,0
 7009060,PUFA 22:5 n-6,G,0
 7009060,PUFA 22:6 n-3 (DHA),G,0
-7009060,High Molecular Weight Dietary Fiber (HMWDF),G,2.9
+7009060,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2.9
 7009060,Total dietary fiber (AOAC 2011.25),G,2.9
 7009042,Energy,kJ,835
 7009042,Energy,KCAL,200
@@ -113001,7 +113001,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7009044,Lactose,G,0
 7009044,Mannitol,G,0
 7009044,Low Molecular Weight Dietary Fiber (LMWDF),G,0.1
-7009044,High Molecular Weight Dietary Fiber (HMWDF),G,39.1
+7009044,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,39.1
 7009044,Total dietary fiber (AOAC 2011.25),G,39.2
 7009058,Energy,kJ,69
 7009058,Energy,KCAL,17
@@ -113108,7 +113108,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7009058,PUFA 22:5 n-6,G,0
 7009058,PUFA 22:6 n-3 (DHA),G,0
 7009058,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7009058,High Molecular Weight Dietary Fiber (HMWDF),G,3.2
+7009058,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,3.2
 7009058,Total dietary fiber (AOAC 2011.25),G,3.2
 7009059,Energy,kJ,1
 7009059,Energy,KCAL,0
@@ -113144,7 +113144,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7009059,"Vitamin C, total ascorbic acid",MG,0
 7009059,Salt equivalent,G,0.2
 7009059,Low Molecular Weight Dietary Fiber (LMWDF),G,0
-7009059,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7009059,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7009059,Total dietary fiber (AOAC 2011.25),G,0
 7009045,Energy,kJ,68
 7009045,Energy,KCAL,16
@@ -215862,7 +215862,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7015123,"Fiber, soluble",G,0
 7015123,"Fiber, insoluble",G,0.8
 7015123,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7015123,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7015123,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7015123,"Fiber, insoluble (AOAC 2011.25)",G,0.5
 7015123,Resistant starch,G,0.1
 7015123,Total dietary fiber (AOAC 2011.25),G,1.3
@@ -232166,7 +232166,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7015186,Maltose,G,0
 7015186,Lactose,G,3.7
 7015186,Low Molecular Weight Dietary Fiber (LMWDF),G,1.1
-7015186,High Molecular Weight Dietary Fiber (HMWDF),G,1.2
+7015186,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.2
 7015186,"Fiber, insoluble (AOAC 2011.25)",G,5.4
 7015186,Resistant starch,G,0.2
 7015186,Total dietary fiber (AOAC 2011.25),G,7.7
@@ -232307,7 +232307,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7015187,Maltose,G,0
 7015187,Lactose,G,0.3
 7015187,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7015187,High Molecular Weight Dietary Fiber (HMWDF),G,2.1
+7015187,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,2.1
 7015187,"Fiber, insoluble (AOAC 2011.25)",G,10.2
 7015187,Resistant starch,G,0.4
 7015187,Total dietary fiber (AOAC 2011.25),G,13.1
@@ -235716,7 +235716,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7016062,"Vitamin C, total ascorbic acid",MG,310
 7016062,Salt equivalent,G,0
 7016062,Low Molecular Weight Dietary Fiber (LMWDF),G,1.8
-7016062,High Molecular Weight Dietary Fiber (HMWDF),G,6
+7016062,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,6
 7016062,"Fiber, insoluble (AOAC 2011.25)",G,30.7
 7016062,Total dietary fiber (AOAC 2011.25),G,38.5
 7016039,Energy,kJ,1
@@ -235790,7 +235790,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7016063,"Vitamin C, total ascorbic acid",MG,46
 7016063,Salt equivalent,G,0
 7016063,Low Molecular Weight Dietary Fiber (LMWDF),G,2
-7016063,High Molecular Weight Dietary Fiber (HMWDF),G,6.9
+7016063,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,6.9
 7016063,"Fiber, insoluble (AOAC 2011.25)",G,40.4
 7016063,Total dietary fiber (AOAC 2011.25),G,49.3
 7016040,Energy,kJ,1
@@ -242935,7 +242935,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7017144,Maltose,G,0.1
 7017144,Lactose,G,0
 7017144,Low Molecular Weight Dietary Fiber (LMWDF),G,1.1
-7017144,High Molecular Weight Dietary Fiber (HMWDF),G,1.5
+7017144,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.5
 7017144,"Fiber, insoluble (AOAC 2011.25)",G,0.6
 7017144,Resistant starch,G,0.1
 7017144,Total dietary fiber (AOAC 2011.25),G,3.3
@@ -245385,7 +245385,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7017145,Maltose,G,0.1
 7017145,Lactose,G,0
 7017145,Low Molecular Weight Dietary Fiber (LMWDF),G,1
-7017145,High Molecular Weight Dietary Fiber (HMWDF),G,0.9
+7017145,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.9
 7017145,"Fiber, insoluble (AOAC 2011.25)",G,3
 7017145,Resistant starch,G,0.1
 7017145,Total dietary fiber (AOAC 2011.25),G,4.9
@@ -246616,7 +246616,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7017051,"Fiber, soluble",G,1.2
 7017051,"Fiber, insoluble",G,2.5
 7017051,Low Molecular Weight Dietary Fiber (LMWDF),G,1.2
-7017051,High Molecular Weight Dietary Fiber (HMWDF),G,1.7
+7017051,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,1.7
 7017051,"Fiber, insoluble (AOAC 2011.25)",G,3.4
 7017051,Total dietary fiber (AOAC 2011.25),G,6.4
 7017051,Acetic acid,MG,0
@@ -251071,7 +251071,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7018053,Sucrose,G,0.2
 7018053,Maltose,G,0.6
 7018053,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7018053,High Molecular Weight Dietary Fiber (HMWDF),G,0.5
+7018053,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.5
 7018053,"Fiber, insoluble (AOAC 2011.25)",G,1.6
 7018053,Resistant starch,G,0.4
 7018053,Total dietary fiber (AOAC 2011.25),G,2.6
@@ -251206,7 +251206,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7018054,Maltose,G,0.1
 7018054,Lactose,G,0
 7018054,Low Molecular Weight Dietary Fiber (LMWDF),G,0.6
-7018054,High Molecular Weight Dietary Fiber (HMWDF),G,0.4
+7018054,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.4
 7018054,"Fiber, insoluble (AOAC 2011.25)",G,0.6
 7018054,Total dietary fiber (AOAC 2011.25),G,1.7
 7018054,Lactic acid,MG,300
@@ -252377,7 +252377,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7018055,Maltose,G,0.5
 7018055,Lactose,G,0
 7018055,Low Molecular Weight Dietary Fiber (LMWDF),G,1
-7018055,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7018055,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7018055,"Fiber, insoluble (AOAC 2011.25)",G,0.7
 7018055,Total dietary fiber (AOAC 2011.25),G,2.3
 7018055,Lactic acid,MG,0
@@ -252762,7 +252762,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7018014,"Fiber, soluble",G,0.1
 7018014,"Fiber, insoluble",G,0.5
 7018014,Low Molecular Weight Dietary Fiber (LMWDF),G,0.7
-7018014,High Molecular Weight Dietary Fiber (HMWDF),G,0
+7018014,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0
 7018014,"Fiber, insoluble (AOAC 2011.25)",G,0.4
 7018014,Total dietary fiber (AOAC 2011.25),G,1.2
 7018002,Energy,kJ,874
@@ -253072,7 +253072,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7018056,Sucrose,G,1.8
 7018056,Maltose,G,1.5
 7018056,Low Molecular Weight Dietary Fiber (LMWDF),G,1.2
-7018056,High Molecular Weight Dietary Fiber (HMWDF),G,0.6
+7018056,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.6
 7018056,"Fiber, insoluble (AOAC 2011.25)",G,1.7
 7018056,Total dietary fiber (AOAC 2011.25),G,3.5
 7018056,Acetic acid,MG,0
@@ -253185,7 +253185,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7018057,Glucose,G,0.2
 7018057,Sucrose,G,0.8
 7018057,Low Molecular Weight Dietary Fiber (LMWDF),G,0.8
-7018057,High Molecular Weight Dietary Fiber (HMWDF),G,0.3
+7018057,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.3
 7018057,"Fiber, insoluble (AOAC 2011.25)",G,0.7
 7018057,Resistant starch,G,0.2
 7018057,Total dietary fiber (AOAC 2011.25),G,1.9
@@ -253302,7 +253302,7 @@ food_id,nutrient_name,unit,amount_per_100g
 7018049,"Fiber, soluble",G,0.1
 7018049,"Fiber, insoluble",G,0.4
 7018049,Low Molecular Weight Dietary Fiber (LMWDF),G,0.3
-7018049,High Molecular Weight Dietary Fiber (HMWDF),G,0.2
+7018049,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,0.2
 7018049,"Fiber, insoluble (AOAC 2011.25)",G,0.3
 7018049,Total dietary fiber (AOAC 2011.25),G,0.7
 7018039,Energy,kJ,291
