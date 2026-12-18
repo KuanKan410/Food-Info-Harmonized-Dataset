@@ -1,10 +1,10 @@
 ﻿food_id,source_database,name_language,food_name_original,food_name_zh,quality_grade,note
-756-FSVO-G14161,FSVO (Switzerland),en,"Asparagus, with, raw",芦笋，白色，生的,Q2,原文 with 疑为 white（白色）的笔误
+756-FSVO-G14161,FSVO (Switzerland),en,"Asparagus, with, raw",芦笋，生的,Q2,原文 with 疑为 white 的笔误，无法确认；不补写原文未明确的颜色
 756-FSVO-G851,FSVO (Switzerland),en,Berliner pastry,柏林糕点,Q2,Berliner 为德国柏林式糕点（果酱夹心油炸面团），无统一中文名，按字面译
 756-FSVO-G859,FSVO (Switzerland),en,"Biber (Ginger bread type, filled with almond and/or hazelnut)",Biber（姜饼类，杏仁和/或榛子夹心）,Q2,瑞士特色姜饼 Biber，无通行中文名，保留原文
 756-FSVO-G862,FSVO (Switzerland),en,"Birnwegge, pastry with pear",Birnwegge（梨糕点）,Q2,瑞士特色梨糕点 Birnwegge，无通行中文名，保留原文
 756-FSVO-G881,FSVO (Switzerland),en,Biscuit Willisau,威利绍饼干,Q2,Willisau 为瑞士地名，Biscuit Willisau 为瑞士饼干名，音译待核
-756-FSVO-G13395,FSVO (Switzerland),en,"Blanc battu, plain, low fat",法式脱脂鲜酪，原味，低脂,Q2,Blanc battu 为法国鲜奶酪，采用术语表推荐译名法式脱脂鲜酪
+756-FSVO-G13395,FSVO (Switzerland),en,"Blanc battu, plain, low fat",法式鲜奶酪，原味，低脂,Q2,Blanc battu 为搅打法式鲜奶酪，原文仅 low fat，不额外推入脱脂
 756-FSVO-G864,FSVO (Switzerland),en,"Brunsli (chocolate cookie), homemade",Brunsli（巧克力曲奇），自制,Q2,瑞士特色巧克力饼干 Brunsli，无通行中文名，保留原文
 756-FSVO-G49,FSVO (Switzerland),en,Butter of choice,自选黄油,Q2,原文 Butter of choice，指任选类型黄油，具体类型未指明
 756-FSVO-G13417,FSVO (Switzerland),en,"Cake dough, whole (with butter), raw",蛋糕面团，整块（含黄油），生的,Q2,"原文 Cake dough, whole 中 whole 含义不明确（疑为整块/未分份），按字面译"
@@ -36,7 +36,7 @@
 756-FSVO-G14289,FSVO (Switzerland),en,"Meringue, shell",蛋白霜壳,Q2,"原文 Meringue, shell 指壳状蛋白霜（马林糖壳）"
 756-FSVO-G879,FSVO (Switzerland),en,"Milanese cookie, butter, sweet, homemade",米兰曲奇，黄油，甜，自制,Q2,Milanese cookie 为米兰风味黄油甜曲奇，按字面与成分顺序译
 756-FSVO-G655,FSVO (Switzerland),en,"Milk chocolate, filled with cream (gianduja, nougat)",牛奶巧克力，奶油夹心（榛子巧克力酱，牛轧糖）,Q2,gianduja 为意大利榛子牛奶巧克力酱（吉安杜亚）
-756-FSVO-G938,FSVO (Switzerland),en,"Millet, wholemeal flakes",小米，全麦片,Q2,原文 wholemeal flakes 指全谷物压制片；wholemeal 按术语表译全麦，此处实为全谷小米片
+756-FSVO-G938,FSVO (Switzerland),en,"Millet, wholemeal flakes",全谷小米片,Q2,原文 wholemeal flakes 指全谷物压制片；wholemeal 不适用于小米，按全谷小米片译
 756-FSVO-G1087,FSVO (Switzerland),en,Minipic sausage,Minipic 香肠,Q2,瑞士瓦莱州特色香肠，无通行中文名，保留原文
 756-FSVO-G717,FSVO (Switzerland),en,"Mostbröckli (smoked and dried beef), raw",Mostbröckli（熏制干制牛肉），生的,Q2,瑞士特色熏制干牛肉，无通行中文名，保留原文
 756-FSVO-G779,FSVO (Switzerland),en,"Pantli, beef and pork sausage",Pantli（牛肉猪肉香肠）,Q2,瑞士特色香肠，无通行中文名，保留原文
@@ -52,7 +52,7 @@
 756-FSVO-G1086,FSVO (Switzerland),en,Pork sausage (Schweinswurst),猪肉香肠（Schweinswurst）,Q2,Schweinswurst 为瑞士猪肉香肠，保留原文
 756-FSVO-G874,FSVO (Switzerland),en,Prussian cookie,普鲁士曲奇,Q2,Prussian cookie 为传统曲奇名，无通行中文名，按字面译
 756-FSVO-G1662,FSVO (Switzerland),en,"Pumpkin piccata, prepared",南瓜皮卡塔，预制,Q2,piccata 为意式柠檬刺山柑黄油煎制法，音译皮卡塔，无通行中文名
-756-FSVO-G477,FSVO (Switzerland),en,"Raisins, dried (grape)/ sultanas",葡萄干，干制（葡萄）/无核葡萄干（苏丹娜）,Q2,"原文 Raisins, dried (grape)/ sultanas；sultanas 为无核葡萄干（苏丹娜）"
+756-FSVO-G477,FSVO (Switzerland),en,"Raisins, dried (grape)/ sultanas",葡萄干（葡萄）/无核葡萄干（苏丹娜）,Q2,"原文 Raisins, dried (grape)/ sultanas；Raisins 即葡萄干，dried 不再重复译「干制」；sultanas 为无核葡萄干（苏丹娜）"
 756-FSVO-G917,FSVO (Switzerland),en,Rascal (Shortbread cookie with jam),Rascal（夹果酱的酥饼曲奇）,Q2,Rascal 为瑞士夹果酱酥饼曲奇，无通行中文名，保留原文
 756-FSVO-G1117,FSVO (Switzerland),en,Raw cured meat raw (average),生腌肉，生的（平均）,Q2,原文 Raw cured meat raw (average)，首词 raw 指生腌肉类别，末词 raw 为状态
 756-FSVO-G1115,FSVO (Switzerland),en,Raw sausages with interrupted maturation (average),生香肠，成熟中断（平均）,Q2,原文 with interrupted maturation 指成熟（发酵）过程中断的生香肠

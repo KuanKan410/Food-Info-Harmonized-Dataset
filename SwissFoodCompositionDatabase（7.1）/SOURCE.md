@@ -32,7 +32,7 @@ Swiss Food Composition Database, Federal Food Safety and Veterinary Office (FSVO
   (30 vol%)). Generic rows keep source order (1,216) and are followed by
   Branded rows in source order (30): 1,246 unique IDs.
 - `source_database=FSVO (Switzerland)`, `countries=CH`, `name_language=en`.
-- `publication_date=2026-07-01` (source version date 01.07.2026).
+- `publication_date=2026-07-01` (source version date 01.07.2026) in both `foods.csv` and `translation/foods_zh.csv`.
 - `food_category_id` is empty (the source `Category` column is an English
   folder path, not a harmonized Food Info category ID).
 - `nutrient_count` is recomputed from `food_nutrients.csv`: 8–45
@@ -144,7 +144,9 @@ Mapping details: `scripts/ch/maps/ch_nutrients.csv`; review:
   duplicate `food_name_zh` groups = 0.
 - Q2 review: 139 initial Q2 entries → 24 `promote_Q1` + 1
   `fix_translation_promote_Q1` = 25 promoted to Q1, 6 retranslated; plus 1
-  extra Q1→Q2 consistency fix (Nutella), giving final Q1 1,131 / Q2 115 /
+  extra Q1→Q2 consistency fix (Nutella) now recorded in
+  `Q2_REVIEW_RESOLVED.csv` as `reclassify_Q2` (140 resolved rows total
+  covering all final Q2/Q3 entries), giving final Q1 1,131 / Q2 115 /
   Q3 0. Details are in `translation/audit/Q2_REVIEW.csv`,
   `Q2_REVIEW_RESOLVED.csv`, `phrase_consistency.csv` and `qa_report.md`
   (local, not committed).

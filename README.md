@@ -10,10 +10,7 @@
   并入氨基酸、脂肪酸、炭水化物等 5 张分表。
 - **韩国国家标准食品成分 DB 10.4**：농촌진흥청（RDA）《국가표준식품성분 DB 10.4》，
   收录 131 个营养列（含食盐当量，排除废弃率）。
-- **Swiss Food Composition Database 7.1**：瑞士联邦食品安全与兽医局（Federal Food Safety
-  and Veterinary Office, FSVO）《Swiss Food Composition Database V 7.1（01.07.2026）》，
-  英文工作簿，收录 Generic Foods 1,216 条与 Branded foods 30 条（26 条矿泉水、4 条酒精饮料），
-  共 1,246 条、45 个营养列。
+- **瑞士食品成分数据库（Swiss Food Composition Database 7.1）**：瑞士联邦食品安全与兽医局（Federal Food Safety and Veterinary Office, FSVO）发布的 V 7.1（01.07.2026）英文工作簿（官方入口见 [naehrwertdaten.ch](https://naehrwertdaten.ch/en/)），收录 Generic Foods 1,216 条与 Branded foods 30 条（26 条矿泉水、4 条酒精饮料），共 1,246 条食物、45 个营养列。
 
 七个来源统一整理为相同的 `foods.csv` + `food_nutrients.csv` 长表 schema（每 100 g 可食部），
 并在各库 `translation/` 下提供简体中文翻译、`quality_grade` 质量分级与 `note` 复核注释；
@@ -35,7 +32,12 @@
 | SwissFoodCompositionDatabase（7.1） | 瑞士 | 1,246 | 1,246 | Q1=90.8% / Q2=9.2% / Q3=0% | ✅ 完成 |
 
 合计已翻译 30,871 条食物名，1,959,710 行营养值。
-日本库 `foods.csv` 的 `food_category_id`、`publication_date` 留空；`nutrient_count` 已按 `food_nutrients.csv` 回填（20–151，均值 99.83）。韩国库 `foods.csv` 的 `food_category_id`、`publication_date` 留空；`nutrient_count` 已按 `food_nutrients.csv` 回填（6–131，均值 91.44）。瑞士库 `foods.csv` 的 `food_category_id` 留空、`publication_date` 为 `2026-07-01`；`nutrient_count` 已按 `food_nutrients.csv` 回填（8–45，均值 43.82）。
+
+各库 `foods.csv` 的类别、日期与营养计数说明：
+
+- 日本库：`food_category_id`、`publication_date` 留空；`nutrient_count` 已按 `food_nutrients.csv` 回填（20–151，均值 99.83）。
+- 韩国库：`food_category_id`、`publication_date` 留空；`nutrient_count` 已按 `food_nutrients.csv` 回填（6–131，均值 91.44）。
+- 瑞士库：`food_category_id` 留空，`publication_date` 为 `2026-07-01`；`nutrient_count` 已按 `food_nutrients.csv` 回填（8–45，均值 43.82）。
 
 ## 目录结构
 
@@ -103,7 +105,7 @@
 ├── SwissFoodCompositionDatabase（7.1）/
 │   ├── LICENSE            FSVO terms_by（Open use. Must provide the source）
 │   ├── SOURCE.md          来源与署名
-│   ├── foods.csv          原始数据
+│   ├── foods.csv          原始数据（Generic 1,216 + Branded 30）
 │   ├── food_nutrients.csv 原始数据（45 个营养列）
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（1,246 行）
@@ -116,7 +118,7 @@
 
 `food_id` 为字符串主键，格式为 `<ISO 3166-1 三位数字码>-<数据集代码>-<源内 ID>`：
 `840-USDA-<源ID>`、`036-AUSNUT-<源ID>`、`250-CIQUAL-<源ID>`、`826-COFID-<源ID>`、
-`392-MEXT-<食品番号>`、`410-RDA-<DB10.4 색인>`；现行瑞士库为
+`392-MEXT-<食品番号>`、`410-RDA-<DB10.4 색인>`；瑞士库为
 `756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded）。数据集代码注册表见
 `dataset_registry.csv`；旧整数 `food_id` 到新字符串 `food_id` 的迁移映射见
 `food_id_map.csv`（仅覆盖原先使用旧整数 ID 的六个库 29,625 行，瑞士库自创建起即使用字符串 ID，不在此映射中）。
@@ -136,7 +138,7 @@ Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、
 
 韩国食品标准成分表（10.4）沿用同一流程：3,366 条按 7 块（481×6 + 480）串行翻译后合并；`food_id` 规则为 `410-RDA-<DB10.4 색인>`（`source_database=RDA (Korea)`、`countries=KR`、`name_language=ko`）；术语锁定「생것→生的、말린것→干制、삶은것→水煮、데친것→焯水、구운것→烤制、찐것→蒸制、볶은것→炒制、튀긴것→油炸」及 등심→外脊 / 안심→里脊 等部位词，跨块短语审计一致；Q2 691 条复核全部维持 Q2（韩国品种名、肉类细分部位、无通行中文名的鱼类与地方食品等保留原文并附依据）；合并后 `food_name_zh` 同名冲突 0。营养素表基于主表 `국가표준식품성분 Database 10.4` 的 131 个营养列（列 5–135，`폐기율` 列 136 排除；`식염상당량` 列为 `Salt equivalent||G`），映射到共享词表：114 对共享、7 对复用 JP-only、10 对 KR-only（5 confirmed / 5 provisional），共 307,785 行、131 个 (营养素, 单位) 组合；括号推定值保留数值、`Tr`/`(Tr)` 按 0、`-` 缺失不输出、`(6,229)` 千分位去逗号、浮点噪声规范化；氨基酸与个别脂肪酸按 `mg→g`（÷1000）精确换算，单位仅用 G/MG/UG/KCAL；`nutrient_count` 已回填（6–131，均值 91.44）。
 
-瑞士食品成分数据库（7.1）沿用同一流程并基于英文工作簿：1,246 条按 3 块（416 + 415 + 415）翻译后合并，覆盖 Generic Foods（1,216 条）与 Branded foods（30 条：26 条矿泉水、4 条酒精饮料）；`food_id` 规则为 `756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded）（`source_database=FSVO (Switzerland)`、`countries=CH`、`name_language=en`、`publication_date=2026-07-01`、`food_category_id` 留空）；术语锁定「raw→生的、steamed→蒸制、baked→烘焙、roasted→烤制、fried→油炸」等状态词，Branded 品牌名保留原文或通行音译并记 Q2；合并后 `food_name_zh` 同名冲突 0。Q2 复核从初始 139 条（Q3 0）中提升 25 条至 Q1（24 条 `promote_Q1` + 1 条 `fix_translation_promote_Q1`）、改译 6 条（含升 Q1 的 G1053），另统一 1 条 Q1→Q2（Nutella），最终 Q1=1,131 / Q2=115 / Q3=0；明细见本地审计文件（不入库，`.gitignore`）。营养素表基于工作簿 45 个营养列（源列 8–140，每列后附 `Derivation of value`/`Source`），映射为 45 个 (营养素, 单位) 对：39 个共享四库词、4 个复用 JP-only（`Carbohydrate, available, by difference||G`、`Salt equivalent||G`、`Carotene, beta equivalent||UG`、`Niacin equivalent||MG`）、2 个 CH-only 新词（`Chloride||MG` 氯（Cl）为 confirmed、`Vitamin A, RE||UG` 维生素A（视黄醇当量 RE）为 provisional，待上游统一）；共 54,603 行（Generic 53,575 + Branded 1,028），按每 100 g 可食部；`tr.` 与 `<x` 记 `0`（486 + 453 个单元格）、`n.d.`/空/`-` 缺失不输出（1,467 个单元格）、浮点噪声与科学计数法规范化（如 `74.099999999999994`→`74.1`）；按 FIHD 原 schema 不增加 `Derivation`/`Source` 列，估算与计算值（`Estimation` 7,983、`Automated calculation` 9,334、`Calculation on the basis of ingredients` 21,338、`-` 15,948）均保留数值不丢弃；仅 ID 1539（`756-FSVO-G1539`）的 `Matrix unit` 为空，按 100 g 可食部处理，不做 Density/ml 换算；`nutrient_count` 已回填（8–45，均值 43.82；Generic 8–45 均值 44.06，Branded 10–41 均值 34.27）。
+瑞士食品成分数据库（7.1）沿用同一流程并基于英文工作簿：1,246 条按 3 块（416 + 415 + 415）翻译后合并，覆盖 Generic Foods（1,216 条）与 Branded foods（30 条：26 条矿泉水、4 条酒精饮料）；`food_id` 规则为 `756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded），`source_database=FSVO (Switzerland)`、`countries=CH`、`name_language=en`、`publication_date=2026-07-01`、`food_category_id` 留空；术语锁定「raw→生的、steamed→蒸制、baked→烘焙、roasted→烤制、fried→油炸（煎制语境译「煎制」）」等状态词，Branded 品牌名保留原文或通行音译并记 Q2，合并后 `food_name_zh` 同名冲突 0。Q2 复核从初始 139 条（Q3 0）中提升 25 条至 Q1（24 条 `promote_Q1` + 1 条 `fix_translation_promote_Q1`）、初版改译 6 条（含升 Q1 的 G1053），另统一 1 条 Q1→Q2（Nutella，台账共 140 条），最终 Q1=1,131 / Q2=115 / Q3=0；明细见本地审计文件（不入库，`.gitignore`）。营养素表基于工作簿 45 个营养列映射为 45 个 (营养素, 单位) 对（39 个共享四库词、4 个复用 JP-only、2 个 CH-only 新词），共 54,603 行（Generic 53,575 + Branded 1,028）；`tr.` 与 `<x` 记 `0`、`n.d.`/空/`-` 缺失不输出，估算与计算值均保留且按 FIHD 原 schema 不增加 `Derivation`/`Source` 列，`nutrient_count` 已回填（8–45，均值 43.82）、仅 ID 1539 的 `Matrix unit` 为空按 100 g 可食部处理；详见 `SOURCE.md` 与本地 `translation/audit/qa_report.md`。
 
 ## Q2 / Q3 复核清单
 
@@ -170,7 +172,7 @@ Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、
 | CoFID | Open Government Licence v3.0 | **必须**：OGL v3.0 声明 |
 | 日本食品標準成分表（八訂） | 政府標準利用規約（第2.0版，CC BY 4.0 兼容） | **必须**：文部科学省「日本食品標準成分表2020年版（八訂）増補2023年」 |
 | 국가표준식품성분표（10.4） | 공공누리 제1유형（KOGL Type 1，출처표시） | **必须**：농촌진흥청, 2026. 국가표준식품성분 DB 10.4. https://koreanfood.rda.go.kr |
-| SwissFoodCompositionDatabase（7.1） | terms_by（Open use. Must provide the source） | **必须**：Swiss Food Composition Database, Federal Food Safety and Veterinary Office (FSVO), naehrwertdaten.ch, Version 7.1 (01.07.2026) |
+| SwissFoodCompositionDatabase（7.1） | terms_by（Open use. Must provide the source，须注明来源） | **必须**：Swiss Food Composition Database, Federal Food Safety and Veterinary Office (FSVO), naehrwertdaten.ch, Version 7.1 (01.07.2026) |
 
 完整法律文本见各库 `LICENSE` 文件，汇总见 `NOTICE` 文件（已含日本 MEXT、韩国 RDA、瑞士 FSVO 章节）。
 
