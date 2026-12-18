@@ -1,0 +1,1247 @@
+food_id,source_database,countries,name_language,food_name,food_category_id,nutrient_count,publication_date
+756-FSVO-G10533,FSVO (Switzerland),CH,en,Agar Agar,,15,2026-07-01
+756-FSVO-G10536,FSVO (Switzerland),CH,en,Agave syrup,,40,2026-07-01
+756-FSVO-G273,FSVO (Switzerland),CH,en,Almond,,45,2026-07-01
+756-FSVO-G14113,FSVO (Switzerland),CH,en,"Almond drink, plain",,45,2026-07-01
+756-FSVO-G14131,FSVO (Switzerland),CH,en,"Almond drink, plain, with calcium and vitamin fortified",,45,2026-07-01
+756-FSVO-G278,FSVO (Switzerland),CH,en,"Almond, dry roasted, salted",,45,2026-07-01
+756-FSVO-G269,FSVO (Switzerland),CH,en,"Almond, roasted, salted",,45,2026-07-01
+756-FSVO-G13398,FSVO (Switzerland),CH,en,"Amaranth, seed, cooked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G13397,FSVO (Switzerland),CH,en,"Amaranth, seed, raw",,44,2026-07-01
+756-FSVO-G868,FSVO (Switzerland),CH,en,Amaretti (hard),,45,2026-07-01
+756-FSVO-G14295,FSVO (Switzerland),CH,en,Amaretti (soft),,45,2026-07-01
+756-FSVO-G10532,FSVO (Switzerland),CH,en,Anchovis paste,,45,2026-07-01
+756-FSVO-G554,FSVO (Switzerland),CH,en,"Appenzeller, at least 15% fidm",,45,2026-07-01
+756-FSVO-G553,FSVO (Switzerland),CH,en,"Appenzeller, at least 45% fidm",,45,2026-07-01
+756-FSVO-G568,FSVO (Switzerland),CH,en,Apple juice,,40,2026-07-01
+756-FSVO-G1480,FSVO (Switzerland),CH,en,"Apple pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1479,FSVO (Switzerland),CH,en,"Apple pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G378,FSVO (Switzerland),CH,en,"Apple, fresh",,45,2026-07-01
+756-FSVO-G435,FSVO (Switzerland),CH,en,"Apple, peeled, dried",,41,2026-07-01
+756-FSVO-G1049,FSVO (Switzerland),CH,en,"Apple, stewed, drained (without addition of sugar)",,45,2026-07-01
+756-FSVO-G627,FSVO (Switzerland),CH,en,"Applesauce, sweetened, canned",,35,2026-07-01
+756-FSVO-G628,FSVO (Switzerland),CH,en,"Applesauce, unsweetened, canned",,35,2026-07-01
+756-FSVO-G621,FSVO (Switzerland),CH,en,"Apricot in syrup, canned, drained",,41,2026-07-01
+756-FSVO-G1482,FSVO (Switzerland),CH,en,"Apricot pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1481,FSVO (Switzerland),CH,en,"Apricot pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G14097,FSVO (Switzerland),CH,en,"Apricot with sweetener, canned, drained",,45,2026-07-01
+756-FSVO-G469,FSVO (Switzerland),CH,en,"Apricot, dried",,45,2026-07-01
+756-FSVO-G379,FSVO (Switzerland),CH,en,"Apricot, raw",,45,2026-07-01
+756-FSVO-G1051,FSVO (Switzerland),CH,en,"Apricot, stewed, drained (without addition of sugar)",,45,2026-07-01
+756-FSVO-G13449,FSVO (Switzerland),CH,en,"Artichoke, heart, canned, drained",,43,2026-07-01
+756-FSVO-G443,FSVO (Switzerland),CH,en,"Asparagus (white or green), raw",,45,2026-07-01
+756-FSVO-G1024,FSVO (Switzerland),CH,en,"Asparagus (white or green), steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G14162,FSVO (Switzerland),CH,en,"Asparagus, green, raw",,45,2026-07-01
+756-FSVO-G14161,FSVO (Switzerland),CH,en,"Asparagus, with, raw",,45,2026-07-01
+756-FSVO-G380,FSVO (Switzerland),CH,en,"Avocado, fresh",,45,2026-07-01
+756-FSVO-G704,FSVO (Switzerland),CH,en,Bacon for cooking,,45,2026-07-01
+756-FSVO-G707,FSVO (Switzerland),CH,en,"Bacon, raw",,45,2026-07-01
+756-FSVO-G845,FSVO (Switzerland),CH,en,Baguette,,45,2026-07-01
+756-FSVO-G13455,FSVO (Switzerland),CH,en,Balsamic vinegar,,41,2026-07-01
+756-FSVO-G1577,FSVO (Switzerland),CH,en,"Bami Goreng, prepared",,45,2026-07-01
+756-FSVO-G741,FSVO (Switzerland),CH,en,"Banana, dried",,40,2026-07-01
+756-FSVO-G740,FSVO (Switzerland),CH,en,"Banana, dried (banana chips)",,40,2026-07-01
+756-FSVO-G381,FSVO (Switzerland),CH,en,"Banana, raw",,45,2026-07-01
+756-FSVO-G13937,FSVO (Switzerland),CH,en,Barbecue sauce,,45,2026-07-01
+756-FSVO-G739,FSVO (Switzerland),CH,en,Barley flakes,,45,2026-07-01
+756-FSVO-G1587,FSVO (Switzerland),CH,en,"Barley risotto, cooked",,45,2026-07-01
+756-FSVO-G464,FSVO (Switzerland),CH,en,"Basil, raw",,39,2026-07-01
+756-FSVO-G1248,FSVO (Switzerland),CH,en,Basler Leckerli (Swiss biscuit from Basel),,45,2026-07-01
+756-FSVO-G473,FSVO (Switzerland),CH,en,"Bean, green, dried",,44,2026-07-01
+756-FSVO-G353,FSVO (Switzerland),CH,en,"Bean, green, raw",,45,2026-07-01
+756-FSVO-G12981,FSVO (Switzerland),CH,en,"Béchamel sauce, home-made",,45,2026-07-01
+756-FSVO-G1103,FSVO (Switzerland),CH,en,"Beef (average excluding offal, chop), raw",,45,2026-07-01
+756-FSVO-G1672,FSVO (Switzerland),CH,en,"Beef ragout with sauce, prepared",,45,2026-07-01
+756-FSVO-G14280,FSVO (Switzerland),CH,en,"Beef tartare, prepared",,45,2026-07-01
+756-FSVO-G13292,FSVO (Switzerland),CH,en,"Beef, boiling meat lean, cooked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G13291,FSVO (Switzerland),CH,en,"Beef, boiling meat with fat, cooked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G36,FSVO (Switzerland),CH,en,"Beef, boiling meat, lean, raw",,44,2026-07-01
+756-FSVO-G35,FSVO (Switzerland),CH,en,"Beef, boiling meat, with fat, raw",,44,2026-07-01
+756-FSVO-G1072,FSVO (Switzerland),CH,en,"Beef, breast, cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G719,FSVO (Switzerland),CH,en,"Beef, breast, raw",,45,2026-07-01
+756-FSVO-G37,FSVO (Switzerland),CH,en,"Beef, chopped, raw",,44,2026-07-01
+756-FSVO-G13258,FSVO (Switzerland),CH,en,"Beef, entrcôte, steak, pan fried ""medium"" (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G30,FSVO (Switzerland),CH,en,"Beef, entrecôte, steak, raw",,45,2026-07-01
+756-FSVO-G34,FSVO (Switzerland),CH,en,"Beef, eye of round, raw",,44,2026-07-01
+756-FSVO-G13262,FSVO (Switzerland),CH,en,"Beef, Filet, fried in oven ""medium"" (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G639,FSVO (Switzerland),CH,en,"Beef, filet, raw",,45,2026-07-01
+756-FSVO-G657,FSVO (Switzerland),CH,en,"Beef, liver, raw",,45,2026-07-01
+756-FSVO-G6,FSVO (Switzerland),CH,en,"Beef, minced, lean, raw",,45,2026-07-01
+756-FSVO-G13297,FSVO (Switzerland),CH,en,"Beef, minced, pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G14237,FSVO (Switzerland),CH,en,"Beef, minced, raw",,45,2026-07-01
+756-FSVO-G32,FSVO (Switzerland),CH,en,"Beef, prime rib, raw",,44,2026-07-01
+756-FSVO-G648,FSVO (Switzerland),CH,en,"Beef, ragout (goulash), raw",,45,2026-07-01
+756-FSVO-G38,FSVO (Switzerland),CH,en,"Beef, ragout, raw",,44,2026-07-01
+756-FSVO-G640,FSVO (Switzerland),CH,en,"Beef, round, schnitzel, raw",,45,2026-07-01
+756-FSVO-G638,FSVO (Switzerland),CH,en,"Beef, shoulder (roast), raw",,45,2026-07-01
+756-FSVO-G1075,FSVO (Switzerland),CH,en,"Beef, shoulder, medium roast in oven (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1074,FSVO (Switzerland),CH,en,"Beef, shoulder, rare roast in oven (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1076,FSVO (Switzerland),CH,en,"Beef, shoulder, well done roast in oven (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G656,FSVO (Switzerland),CH,en,"Beef, tongue, raw",,45,2026-07-01
+756-FSVO-G1183,FSVO (Switzerland),CH,en,Beer shandy (average),,44,2026-07-01
+756-FSVO-G817,FSVO (Switzerland),CH,en,"Beer, five grain",,43,2026-07-01
+756-FSVO-G816,FSVO (Switzerland),CH,en,"Beer, lager",,44,2026-07-01
+756-FSVO-G13420,FSVO (Switzerland),CH,en,"Beer, non-alcoholic",,44,2026-07-01
+756-FSVO-G451,FSVO (Switzerland),CH,en,"Beetroot, raw",,45,2026-07-01
+756-FSVO-G1019,FSVO (Switzerland),CH,en,"Beetroot, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G359,FSVO (Switzerland),CH,en,"Bell pepper, green, raw",,45,2026-07-01
+756-FSVO-G1017,FSVO (Switzerland),CH,en,"Bell pepper, green, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G360,FSVO (Switzerland),CH,en,"Bell pepper, red, raw",,45,2026-07-01
+756-FSVO-G1018,FSVO (Switzerland),CH,en,"Bell pepper, red, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G851,FSVO (Switzerland),CH,en,Berliner pastry,,44,2026-07-01
+756-FSVO-G1211,FSVO (Switzerland),CH,en,Bernese alp cheese,,19,2026-07-01
+756-FSVO-G1212,FSVO (Switzerland),CH,en,Bernese cheese for slicing,,22,2026-07-01
+756-FSVO-G790,FSVO (Switzerland),CH,en,Bernese tongue sausage,,44,2026-07-01
+756-FSVO-G1122,FSVO (Switzerland),CH,en,"Berries (average), cooked (without addition of sugar)",,45,2026-07-01
+756-FSVO-G1119,FSVO (Switzerland),CH,en,"Berries (average), raw",,45,2026-07-01
+756-FSVO-G859,FSVO (Switzerland),CH,en,"Biber (Ginger bread type, filled with almond and/or hazelnut)",,45,2026-07-01
+756-FSVO-G789,FSVO (Switzerland),CH,en,"Bierwurst (coarse heat-treated, cured & smoked sausage, beef and pork)",,44,2026-07-01
+756-FSVO-G1198,FSVO (Switzerland),CH,en,"Birchermüesli, prepared (no sugar added)",,44,2026-07-01
+756-FSVO-G862,FSVO (Switzerland),CH,en,"Birnwegge, pastry with pear",,41,2026-07-01
+756-FSVO-G881,FSVO (Switzerland),CH,en,Biscuit Willisau,,45,2026-07-01
+756-FSVO-G883,FSVO (Switzerland),CH,en,Black forest cake,,44,2026-07-01
+756-FSVO-G778,FSVO (Switzerland),CH,en,Black pudding,,43,2026-07-01
+756-FSVO-G452,FSVO (Switzerland),CH,en,"Black salsify, raw",,45,2026-07-01
+756-FSVO-G1023,FSVO (Switzerland),CH,en,"Black salsify, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1485,FSVO (Switzerland),CH,en,"Blackberry pie, homemade (with sweet short pastry base)",,45,2026-07-01
+756-FSVO-G1596,FSVO (Switzerland),CH,en,"Blackberry pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1594,FSVO (Switzerland),CH,en,"Blackberry pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G383,FSVO (Switzerland),CH,en,"Blackberry, fresh",,45,2026-07-01
+756-FSVO-G13395,FSVO (Switzerland),CH,en,"Blanc battu, plain, low fat",,44,2026-07-01
+756-FSVO-G1191,FSVO (Switzerland),CH,en,Blue cheese (average),,45,2026-07-01
+756-FSVO-G14101,FSVO (Switzerland),CH,en,"Blueberry, freeze-dried",,39,2026-07-01
+756-FSVO-G389,FSVO (Switzerland),CH,en,"Blueberry, raw",,45,2026-07-01
+756-FSVO-G1697,FSVO (Switzerland),CH,en,"Boiling meat salad, prepared",,44,2026-07-01
+756-FSVO-G668,FSVO (Switzerland),CH,en,"Bouillon, meat, prepared",,39,2026-07-01
+756-FSVO-G665,FSVO (Switzerland),CH,en,"Bouillon, poultry, prepared",,39,2026-07-01
+756-FSVO-G664,FSVO (Switzerland),CH,en,"Bouillon, vegetable, prepared",,39,2026-07-01
+756-FSVO-G1460,FSVO (Switzerland),CH,en,"Braided bread, wholemeal, made with butter",,45,2026-07-01
+756-FSVO-G820,FSVO (Switzerland),CH,en,Braided white bread made with butter,,45,2026-07-01
+756-FSVO-G279,FSVO (Switzerland),CH,en,Brazil nut,,45,2026-07-01
+756-FSVO-G10446,FSVO (Switzerland),CH,en,Bread (average),,45,2026-07-01
+756-FSVO-G14109,FSVO (Switzerland),CH,en,"Bread for toasting, dark or multigrain",,45,2026-07-01
+756-FSVO-G827,FSVO (Switzerland),CH,en,"Bread for toasting, white, made with butter",,45,2026-07-01
+756-FSVO-G826,FSVO (Switzerland),CH,en,"Bread for toasting, white, made with vegetable oil",,45,2026-07-01
+756-FSVO-G825,FSVO (Switzerland),CH,en,"Bread for toasting, wholemeal",,45,2026-07-01
+756-FSVO-G842,FSVO (Switzerland),CH,en,Bread roll (semi white),,45,2026-07-01
+756-FSVO-G843,FSVO (Switzerland),CH,en,Bread roll from St. Gallen (semi white),,45,2026-07-01
+756-FSVO-G14038,FSVO (Switzerland),CH,en,Bread roll with chocolate,,44,2026-07-01
+756-FSVO-G844,FSVO (Switzerland),CH,en,"Bread roll, white",,45,2026-07-01
+756-FSVO-G831,FSVO (Switzerland),CH,en,Bread with walnuts,,45,2026-07-01
+756-FSVO-G750,FSVO (Switzerland),CH,en,Breadcrumbs,,45,2026-07-01
+756-FSVO-G705,FSVO (Switzerland),CH,en,Bresaola (cured beef),,44,2026-07-01
+756-FSVO-G613,FSVO (Switzerland),CH,en,"Brie, at least 45% fidm",,44,2026-07-01
+756-FSVO-G616,FSVO (Switzerland),CH,en,"Brie, at least 50% fidm",,44,2026-07-01
+756-FSVO-G351,FSVO (Switzerland),CH,en,"Broccoli, raw",,45,2026-07-01
+756-FSVO-G1005,FSVO (Switzerland),CH,en,"Broccoli, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G829,FSVO (Switzerland),CH,en,Brown bread,,45,2026-07-01
+756-FSVO-G14077,FSVO (Switzerland),CH,en,Brown bread (with iodized salt),,45,2026-07-01
+756-FSVO-G864,FSVO (Switzerland),CH,en,"Brunsli (chocolate cookie), homemade",,45,2026-07-01
+756-FSVO-G1021,FSVO (Switzerland),CH,en,"Brussel sprouts, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G363,FSVO (Switzerland),CH,en,"Brussels sprouts, raw",,45,2026-07-01
+756-FSVO-G420,FSVO (Switzerland),CH,en,Buckwheat flour,,45,2026-07-01
+756-FSVO-G421,FSVO (Switzerland),CH,en,"Buckwheat, grain peeled",,45,2026-07-01
+756-FSVO-G14250,FSVO (Switzerland),CH,en,"Burger patty (beef), homemade, pan fried (without added fat)",,45,2026-07-01
+756-FSVO-G1583,FSVO (Switzerland),CH,en,"Burger patty (beef), homemade, pan fried in HOLL rapeseed oil",,45,2026-07-01
+756-FSVO-G14115,FSVO (Switzerland),CH,en,"Burger, vegan, based on soy or pea protein, raw",,43,2026-07-01
+756-FSVO-G901,FSVO (Switzerland),CH,en,Butter cake,,45,2026-07-01
+756-FSVO-G836,FSVO (Switzerland),CH,en,"Butter croissant, white",,45,2026-07-01
+756-FSVO-G834,FSVO (Switzerland),CH,en,"Butter croissant, wholemeal",,45,2026-07-01
+756-FSVO-G49,FSVO (Switzerland),CH,en,Butter of choice,,45,2026-07-01
+756-FSVO-G191,FSVO (Switzerland),CH,en,"Butter, 40% fat",,44,2026-07-01
+756-FSVO-G60,FSVO (Switzerland),CH,en,"Butter, cheese dairy",,44,2026-07-01
+756-FSVO-G50,FSVO (Switzerland),CH,en,"Butter, clarified",,45,2026-07-01
+756-FSVO-G14297,FSVO (Switzerland),CH,en,"Butter, salted",,45,2026-07-01
+756-FSVO-G448,FSVO (Switzerland),CH,en,"Butterhead lettuce, raw",,45,2026-07-01
+756-FSVO-G529,FSVO (Switzerland),CH,en,Buttermilk,,44,2026-07-01
+756-FSVO-G781,FSVO (Switzerland),CH,en,Cabbage sausage,,44,2026-07-01
+756-FSVO-G10582,FSVO (Switzerland),CH,en,"Cabbage vegetables (average), boiled (without addition of salt and fat)",,45,2026-07-01
+756-FSVO-G1167,FSVO (Switzerland),CH,en,"Cabbage vegetables (average), raw",,45,2026-07-01
+756-FSVO-G1176,FSVO (Switzerland),CH,en,"Cake dough (with butter), raw",,45,2026-07-01
+756-FSVO-G906,FSVO (Switzerland),CH,en,"Cake dough (with vegetable fat), raw",,45,2026-07-01
+756-FSVO-G13417,FSVO (Switzerland),CH,en,"Cake dough, whole (with butter), raw",,45,2026-07-01
+756-FSVO-G13416,FSVO (Switzerland),CH,en,"Cake dough, whole (with vegetable fat), raw",,45,2026-07-01
+756-FSVO-G877,FSVO (Switzerland),CH,en,Cake financier,,45,2026-07-01
+756-FSVO-G916,FSVO (Switzerland),CH,en,Cake with carrots,,45,2026-07-01
+756-FSVO-G10486,FSVO (Switzerland),CH,en,Calimocho (red wine mixed with cola),,44,2026-07-01
+756-FSVO-G622,FSVO (Switzerland),CH,en,"Camembert, at least 25% fidm",,44,2026-07-01
+756-FSVO-G614,FSVO (Switzerland),CH,en,"Camembert, at least 45% fidm",,45,2026-07-01
+756-FSVO-G619,FSVO (Switzerland),CH,en,"Camembert, at least 50% fidm",,44,2026-07-01
+756-FSVO-G13486,FSVO (Switzerland),CH,en,Candied chestnut,,45,2026-07-01
+756-FSVO-G856,FSVO (Switzerland),CH,en,Candied lemon peel,,39,2026-07-01
+756-FSVO-G855,FSVO (Switzerland),CH,en,Candied orange peel,,39,2026-07-01
+756-FSVO-G953,FSVO (Switzerland),CH,en,"Candy, toffee",,39,2026-07-01
+756-FSVO-G1644,FSVO (Switzerland),CH,en,"Cannelloni filled with meat, prepared",,45,2026-07-01
+756-FSVO-G1646,FSVO (Switzerland),CH,en,"Cannelloni filled with spinach and ricotta, prepared",,45,2026-07-01
+756-FSVO-G14282,FSVO (Switzerland),CH,en,"Capers, pickled in vinegar",,43,2026-07-01
+756-FSVO-G1121,FSVO (Switzerland),CH,en,"Cappuccino (without chocolate powder), no sugar added",,45,2026-07-01
+756-FSVO-G1692,FSVO (Switzerland),CH,en,"Capuns, prepared",,45,2026-07-01
+756-FSVO-G14060,FSVO (Switzerland),CH,en,Carnival pastry,,45,2026-07-01
+756-FSVO-G566,FSVO (Switzerland),CH,en,Carrot juice,,39,2026-07-01
+756-FSVO-G355,FSVO (Switzerland),CH,en,"Carrot, raw",,45,2026-07-01
+756-FSVO-G1002,FSVO (Switzerland),CH,en,"Carrot, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G275,FSVO (Switzerland),CH,en,Cashew nut,,45,2026-07-01
+756-FSVO-G350,FSVO (Switzerland),CH,en,"Cauliflower, raw",,45,2026-07-01
+756-FSVO-G1004,FSVO (Switzerland),CH,en,"Cauliflower, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1660,FSVO (Switzerland),CH,en,"Celeriac piccata, prepared",,44,2026-07-01
+756-FSVO-G1655,FSVO (Switzerland),CH,en,"Celeriac slices, breaded, prepared",,44,2026-07-01
+756-FSVO-G357,FSVO (Switzerland),CH,en,"Celeriac, raw",,45,2026-07-01
+756-FSVO-G1013,FSVO (Switzerland),CH,en,"Celeriac, steamed",,45,2026-07-01
+756-FSVO-G366,FSVO (Switzerland),CH,en,"Celery, raw",,45,2026-07-01
+756-FSVO-G1026,FSVO (Switzerland),CH,en,"Celery, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G13448,FSVO (Switzerland),CH,en,"Cereal bar, with chocolate coating",,44,2026-07-01
+756-FSVO-G13488,FSVO (Switzerland),CH,en,"Cereal bar, without cover and filling",,45,2026-07-01
+756-FSVO-G14143,FSVO (Switzerland),CH,en,"Cereal bites, filled with chocolate and hazelnuts",,42,2026-07-01
+756-FSVO-G1696,FSVO (Switzerland),CH,en,Cereal flakes (average),,45,2026-07-01
+756-FSVO-G14153,FSVO (Switzerland),CH,en,Cereal flakes from wholemeal wheat and rice with chocolate,,44,2026-07-01
+756-FSVO-G14154,FSVO (Switzerland),CH,en,Cereal flakes from wholemeal wheat and rice with red fruits,,43,2026-07-01
+756-FSVO-G14138,FSVO (Switzerland),CH,en,"Cereal flakes from wholemeal wheat and rice, plain",,45,2026-07-01
+756-FSVO-G1081,FSVO (Switzerland),CH,en,Cervelat (Swiss sausage),,45,2026-07-01
+756-FSVO-G376,FSVO (Switzerland),CH,en,"Chanterelle, raw",,40,2026-07-01
+756-FSVO-G1038,FSVO (Switzerland),CH,en,"Chanterelle, stewed (without addition of fat and salt)",,40,2026-07-01
+756-FSVO-G1569,FSVO (Switzerland),CH,en,"Cheese and sausage salad, prepared",,44,2026-07-01
+756-FSVO-G1601,FSVO (Switzerland),CH,en,"Cheese bread slices, prepared",,45,2026-07-01
+756-FSVO-G1196,FSVO (Switzerland),CH,en,Cheese grated,,45,2026-07-01
+756-FSVO-G14152,FSVO (Switzerland),CH,en,"Cheese substitute, made from cashew nut",,44,2026-07-01
+756-FSVO-G14151,FSVO (Switzerland),CH,en,"Cheese substitute, made from coconut oil and starch",,44,2026-07-01
+756-FSVO-G14024,FSVO (Switzerland),CH,en,Cheeseburger,,45,2026-07-01
+756-FSVO-G882,FSVO (Switzerland),CH,en,Cherry pie from Zug,,44,2026-07-01
+756-FSVO-G1546,FSVO (Switzerland),CH,en,"Cherry pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1545,FSVO (Switzerland),CH,en,"Cherry pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G394,FSVO (Switzerland),CH,en,"Cherry, raw",,45,2026-07-01
+756-FSVO-G1052,FSVO (Switzerland),CH,en,"Cherry, stewed, drained (without addition of sugar)",,45,2026-07-01
+756-FSVO-G14300,FSVO (Switzerland),CH,en,Chestnut puree (for vermicelli),,45,2026-07-01
+756-FSVO-G272,FSVO (Switzerland),CH,en,"Chestnut, raw",,44,2026-07-01
+756-FSVO-G14301,FSVO (Switzerland),CH,en,"Chestnut, roasted",,45,2026-07-01
+756-FSVO-G13457,FSVO (Switzerland),CH,en,Chia seed,,45,2026-07-01
+756-FSVO-G1674,FSVO (Switzerland),CH,en,"Chicken chopped with curry sauce, homemade",,45,2026-07-01
+756-FSVO-G1070,FSVO (Switzerland),CH,en,"Chicken egg, whole, hard boiled",,45,2026-07-01
+756-FSVO-G20,FSVO (Switzerland),CH,en,"Chicken, breast, with skin, raw",,44,2026-07-01
+756-FSVO-G22,FSVO (Switzerland),CH,en,"Chicken, breast, without skin, raw",,45,2026-07-01
+756-FSVO-G13276,FSVO (Switzerland),CH,en,"Chicken, brest (schnitzel, ground), pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G13310,FSVO (Switzerland),CH,en,"Chicken, leg with skin, roasted (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G24,FSVO (Switzerland),CH,en,"Chicken, leg, with skin, raw",,44,2026-07-01
+756-FSVO-G26,FSVO (Switzerland),CH,en,"Chicken, leg, without skin, raw",,44,2026-07-01
+756-FSVO-G13309,FSVO (Switzerland),CH,en,"Chicken, whole with skin, roasted (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G711,FSVO (Switzerland),CH,en,"Chicken, whole, with skin, raw",,45,2026-07-01
+756-FSVO-G13460,FSVO (Switzerland),CH,en,Chickenburger,,45,2026-07-01
+756-FSVO-G1059,FSVO (Switzerland),CH,en,"Chickpea, cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G439,FSVO (Switzerland),CH,en,"Chickpea, dried",,45,2026-07-01
+756-FSVO-G447,FSVO (Switzerland),CH,en,"Chicory, raw",,45,2026-07-01
+756-FSVO-G1006,FSVO (Switzerland),CH,en,"Chicory, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1648,FSVO (Switzerland),CH,en,"Chili con carne, prepared",,45,2026-07-01
+756-FSVO-G437,FSVO (Switzerland),CH,en,"Chinese cabbage, raw",,45,2026-07-01
+756-FSVO-G1007,FSVO (Switzerland),CH,en,"Chinese cabbage, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G374,FSVO (Switzerland),CH,en,"Chives, fresh",,39,2026-07-01
+756-FSVO-G889,FSVO (Switzerland),CH,en,Chocolate cake/ ring cake/ -muffin,,45,2026-07-01
+756-FSVO-G14008,FSVO (Switzerland),CH,en,Chocolate cookie,,45,2026-07-01
+756-FSVO-G14214,FSVO (Switzerland),CH,en,"Chocolate drink, with sugar, powder",,44,2026-07-01
+756-FSVO-G14230,FSVO (Switzerland),CH,en,Chocolate fondant,,45,2026-07-01
+756-FSVO-G14035,FSVO (Switzerland),CH,en,Chocolate meringues,,45,2026-07-01
+756-FSVO-G14039,FSVO (Switzerland),CH,en,Chocolate meringues with chocolate base,,44,2026-07-01
+756-FSVO-G14302,FSVO (Switzerland),CH,en,"Chocolate mousse, home made",,45,2026-07-01
+756-FSVO-G960,FSVO (Switzerland),CH,en,Chocolate powder,,44,2026-07-01
+756-FSVO-G807,FSVO (Switzerland),CH,en,Chocolate sauce,,44,2026-07-01
+756-FSVO-G196,FSVO (Switzerland),CH,en,"Chocolate, dark",,45,2026-07-01
+756-FSVO-G197,FSVO (Switzerland),CH,en,"Chocolate, white",,41,2026-07-01
+756-FSVO-G13322,FSVO (Switzerland),CH,en,"chop (average of veal, pork, lamb), pan fried (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G1107,FSVO (Switzerland),CH,en,"Chop (average of veal, pork, lamb), raw",,44,2026-07-01
+756-FSVO-G14146,FSVO (Switzerland),CH,en,"Chopped/pulled meat substitute, vegan, based on soy or pea protein, raw",,45,2026-07-01
+756-FSVO-G867,FSVO (Switzerland),CH,en,"Chräbeli (aniseed cookie), homemade",,45,2026-07-01
+756-FSVO-G512,FSVO (Switzerland),CH,en,"Cider, 4 vol%",,44,2026-07-01
+756-FSVO-G513,FSVO (Switzerland),CH,en,"Cider, 6.2 vol%",,44,2026-07-01
+756-FSVO-G911,FSVO (Switzerland),CH,en,Cinnamon,,40,2026-07-01
+756-FSVO-G876,FSVO (Switzerland),CH,en,"Cinnamon cookie, star-shaped, homemade",,45,2026-07-01
+756-FSVO-G1126,FSVO (Switzerland),CH,en,"Citrus fruits (average), raw",,45,2026-07-01
+756-FSVO-G1683,FSVO (Switzerland),CH,en,"Cocktail sauce with rapeseed mayonnaise, home-made",,45,2026-07-01
+756-FSVO-G14303,FSVO (Switzerland),CH,en,Coco macaroon,,45,2026-07-01
+756-FSVO-G888,FSVO (Switzerland),CH,en,"Coco macaroon, homemade",,45,2026-07-01
+756-FSVO-G14220,FSVO (Switzerland),CH,en,"Cocoa beverage, with sugar, prepared (with milk)",,44,2026-07-01
+756-FSVO-G978,FSVO (Switzerland),CH,en,"Cocoa powder, deoiled, without sugar",,45,2026-07-01
+756-FSVO-G581,FSVO (Switzerland),CH,en,"Cocoa powder, without sugar",,45,2026-07-01
+756-FSVO-G284,FSVO (Switzerland),CH,en,Coconut,,45,2026-07-01
+756-FSVO-G14124,FSVO (Switzerland),CH,en,"Coconut drink, plain",,45,2026-07-01
+756-FSVO-G14132,FSVO (Switzerland),CH,en,"Coconut drink, plain with calcium and vitamin fortified",,45,2026-07-01
+756-FSVO-G601,FSVO (Switzerland),CH,en,Coconut fat,,45,2026-07-01
+756-FSVO-G13458,FSVO (Switzerland),CH,en,Coconut milk,,45,2026-07-01
+756-FSVO-G13907,FSVO (Switzerland),CH,en,Coconut water,,45,2026-07-01
+756-FSVO-G742,FSVO (Switzerland),CH,en,"Coconut, dried (coco flakes)",,45,2026-07-01
+756-FSVO-G13350,FSVO (Switzerland),CH,en,"Cod, filet, steamed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G285,FSVO (Switzerland),CH,en,"Cod, raw",,45,2026-07-01
+756-FSVO-G69,FSVO (Switzerland),CH,en,Coffee cream UHT,,44,2026-07-01
+756-FSVO-G1188,FSVO (Switzerland),CH,en,"Coffee with coffee cream, no sugar added",,44,2026-07-01
+756-FSVO-G994,FSVO (Switzerland),CH,en,"Coffee, black, no sugar added",,45,2026-07-01
+756-FSVO-G983,FSVO (Switzerland),CH,en,"Coffee, instant, powder",,40,2026-07-01
+756-FSVO-G498,FSVO (Switzerland),CH,en,"Cola beverage, sweetened",,44,2026-07-01
+756-FSVO-G499,FSVO (Switzerland),CH,en,"Cola beverage, with sweetener",,44,2026-07-01
+756-FSVO-G10353,FSVO (Switzerland),CH,en,Cold cuts (average),,44,2026-07-01
+756-FSVO-G1573,FSVO (Switzerland),CH,en,"Coleslaw salad, prepared",,44,2026-07-01
+756-FSVO-G13388,FSVO (Switzerland),CH,en,"Common bean (all types), mature seed, cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G13387,FSVO (Switzerland),CH,en,"Common bean (all types), mature seed, dried",,45,2026-07-01
+756-FSVO-G526,FSVO (Switzerland),CH,en,"Condensed milk, sweetened",,44,2026-07-01
+756-FSVO-G527,FSVO (Switzerland),CH,en,"Condensed milk, unsweetened",,45,2026-07-01
+756-FSVO-G1118,FSVO (Switzerland),CH,en,Cooked cured meat (average),,45,2026-07-01
+756-FSVO-G1116,FSVO (Switzerland),CH,en,Cooked sausages (average),,44,2026-07-01
+756-FSVO-G1113,FSVO (Switzerland),CH,en,Cooked sausages not smoked (average),,44,2026-07-01
+756-FSVO-G1112,FSVO (Switzerland),CH,en,Cooked smoked sausages (average),,45,2026-07-01
+756-FSVO-G51,FSVO (Switzerland),CH,en,Cooking butter,,45,2026-07-01
+756-FSVO-G715,FSVO (Switzerland),CH,en,Coppa (cured pork meat),,45,2026-07-01
+756-FSVO-G14290,FSVO (Switzerland),CH,en,"Cordon bleu from chicken, fried",,45,2026-07-01
+756-FSVO-G1650,FSVO (Switzerland),CH,en,"Cordon bleu from pork schnitzel, fried",,45,2026-07-01
+756-FSVO-G1649,FSVO (Switzerland),CH,en,"Cordon bleu from veal schnitzel, fried",,45,2026-07-01
+756-FSVO-G14136,FSVO (Switzerland),CH,en,"Corn balls, crispy with honey",,45,2026-07-01
+756-FSVO-G14144,FSVO (Switzerland),CH,en,Corn flakes with sugar coated,,45,2026-07-01
+756-FSVO-G412,FSVO (Switzerland),CH,en,Corn germ oil,,45,2026-07-01
+756-FSVO-G1619,FSVO (Switzerland),CH,en,"Corn semolina, cooked",,44,2026-07-01
+756-FSVO-G425,FSVO (Switzerland),CH,en,"Corn semolina, dried",,44,2026-07-01
+756-FSVO-G14298,FSVO (Switzerland),CH,en,"Corn waffle, plain",,45,2026-07-01
+756-FSVO-G940,FSVO (Switzerland),CH,en,Cornflakes,,45,2026-07-01
+756-FSVO-G758,FSVO (Switzerland),CH,en,Cotechino (pork sausage),,44,2026-07-01
+756-FSVO-G505,FSVO (Switzerland),CH,en,Cottage cheese,,44,2026-07-01
+756-FSVO-G1093,FSVO (Switzerland),CH,en,Cotto (meat product),,40,2026-07-01
+756-FSVO-G14191,FSVO (Switzerland),CH,en,"Couscous (precooked durum wheat semolina), cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G64,FSVO (Switzerland),CH,en,"Cow milk, skimmed, UHT",,45,2026-07-01
+756-FSVO-G950,FSVO (Switzerland),CH,en,"Cracker, salty snacks",,39,2026-07-01
+756-FSVO-G987,FSVO (Switzerland),CH,en,"Cranberry, fresh",,45,2026-07-01
+756-FSVO-G1195,FSVO (Switzerland),CH,en,Cream (average),,45,2026-07-01
+756-FSVO-G567,FSVO (Switzerland),CH,en,"Cream cheese, min. 60% fidm",,44,2026-07-01
+756-FSVO-G924,FSVO (Switzerland),CH,en,Cream slice,,45,2026-07-01
+756-FSVO-G65,FSVO (Switzerland),CH,en,"Cream, 35% fat, pasteurized",,45,2026-07-01
+756-FSVO-G66,FSVO (Switzerland),CH,en,"Cream, 35% fat, UHT",,45,2026-07-01
+756-FSVO-G798,FSVO (Switzerland),CH,en,"Cream, at least 45 % milk fat, pasteurized",,44,2026-07-01
+756-FSVO-G67,FSVO (Switzerland),CH,en,"Cream, pasteurized, 25% fat",,44,2026-07-01
+756-FSVO-G68,FSVO (Switzerland),CH,en,"Cream, UHT",,44,2026-07-01
+756-FSVO-G918,FSVO (Switzerland),CH,en,"Crispbread, wholemeal",,45,2026-07-01
+756-FSVO-G920,FSVO (Switzerland),CH,en,"Crispbread, wholemeal, with linseeds",,45,2026-07-01
+756-FSVO-G919,FSVO (Switzerland),CH,en,"Crispbread, wholemeal, with sesame",,45,2026-07-01
+756-FSVO-G10406,FSVO (Switzerland),CH,en,Croissant (average),,45,2026-07-01
+756-FSVO-G913,FSVO (Switzerland),CH,en,"Croissant filled with nuts, puff pastry",,45,2026-07-01
+756-FSVO-G914,FSVO (Switzerland),CH,en,"Croissant filled with nuts, yeast dough",,45,2026-07-01
+756-FSVO-G835,FSVO (Switzerland),CH,en,"Croissant, pretzel (with iodized salt)",,45,2026-07-01
+756-FSVO-G14056,FSVO (Switzerland),CH,en,"Croque Monsieur, Hot Sandwich with cheese and ham",,44,2026-07-01
+756-FSVO-G491,FSVO (Switzerland),CH,en,"Cucumber, pickled",,44,2026-07-01
+756-FSVO-G354,FSVO (Switzerland),CH,en,"Cucumber, raw",,45,2026-07-01
+756-FSVO-G1182,FSVO (Switzerland),CH,en,"Curd cheese puff pastry (with butter), raw",,44,2026-07-01
+756-FSVO-G1181,FSVO (Switzerland),CH,en,"Curd cheese puff pastry (with vegetable fat), raw",,44,2026-07-01
+756-FSVO-G13501,FSVO (Switzerland),CH,en,"Curd, with fruits, with sugar",,44,2026-07-01
+756-FSVO-G70,FSVO (Switzerland),CH,en,Curds min. 40% fidm,,44,2026-07-01
+756-FSVO-G71,FSVO (Switzerland),CH,en,Curds with at most 10% fidm,,44,2026-07-01
+756-FSVO-G571,FSVO (Switzerland),CH,en,"Curds, plain, half fat",,44,2026-07-01
+756-FSVO-G392,FSVO (Switzerland),CH,en,"Currant, black, raw",,45,2026-07-01
+756-FSVO-G391,FSVO (Switzerland),CH,en,"Currant, red, raw",,45,2026-07-01
+756-FSVO-G384,FSVO (Switzerland),CH,en,"Date, dried",,45,2026-07-01
+756-FSVO-G487,FSVO (Switzerland),CH,en,"Deer (average), raw",,44,2026-07-01
+756-FSVO-G12,FSVO (Switzerland),CH,en,"Deer, entrecôte, raw",,43,2026-07-01
+756-FSVO-G14233,FSVO (Switzerland),CH,en,Donut with chocolate glaze,,45,2026-07-01
+756-FSVO-G13419,FSVO (Switzerland),CH,en,Dough for french pizza from Alsace,,45,2026-07-01
+756-FSVO-G14208,FSVO (Switzerland),CH,en,"Dough for french pizza from Alsace, baked",,45,2026-07-01
+756-FSVO-G709,FSVO (Switzerland),CH,en,"Dried meat (Hobel-, Bündner-, Walliser-, Tessiner- dried meat)",,45,2026-07-01
+756-FSVO-G47,FSVO (Switzerland),CH,en,Drinking water (average Switzerland),,45,2026-07-01
+756-FSVO-G10535,FSVO (Switzerland),CH,en,Dulce de Leche,,45,2026-07-01
+756-FSVO-G423,FSVO (Switzerland),CH,en,Durum wheat semolina,,45,2026-07-01
+756-FSVO-G14192,FSVO (Switzerland),CH,en,"Durum wheat, precooked hulled grain, cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G14160,FSVO (Switzerland),CH,en,"Edamame (immature soy bean), shelled, frozen",,44,2026-07-01
+756-FSVO-G455,FSVO (Switzerland),CH,en,"Edible boletus, fresh",,40,2026-07-01
+756-FSVO-G1040,FSVO (Switzerland),CH,en,"Edible boletus, stewed (without addition of fat and salt)",,40,2026-07-01
+756-FSVO-G517,FSVO (Switzerland),CH,en,"Egg liqueur, 16.5 vol%",,39,2026-07-01
+756-FSVO-G411,FSVO (Switzerland),CH,en,"Egg white, raw",,45,2026-07-01
+756-FSVO-G410,FSVO (Switzerland),CH,en,"Egg yolk, raw",,45,2026-07-01
+756-FSVO-G290,FSVO (Switzerland),CH,en,"Egg, raw",,45,2026-07-01
+756-FSVO-G1659,FSVO (Switzerland),CH,en,"Eggplant piccata, prepared",,45,2026-07-01
+756-FSVO-G1658,FSVO (Switzerland),CH,en,"Eggplant slices, breaded, prepared",,45,2026-07-01
+756-FSVO-G349,FSVO (Switzerland),CH,en,"Eggplant, raw",,45,2026-07-01
+756-FSVO-G1653,FSVO (Switzerland),CH,en,"Eggplant, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1003,FSVO (Switzerland),CH,en,"Eggplant, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G436,FSVO (Switzerland),CH,en,"Elderberry, raw",,44,2026-07-01
+756-FSVO-G555,FSVO (Switzerland),CH,en,"Emmentaler cheese, at least 45% fidm",,45,2026-07-01
+756-FSVO-G467,FSVO (Switzerland),CH,en,"Endive, raw",,45,2026-07-01
+756-FSVO-G13436,FSVO (Switzerland),CH,en,"Energy Drink with caffeine, taurine and vitamins with sweetener",,45,2026-07-01
+756-FSVO-G13465,FSVO (Switzerland),CH,en,"Energy Drink with caffeine, taurine and vitamins, with sugar",,45,2026-07-01
+756-FSVO-G14052,FSVO (Switzerland),CH,en,"Escalope (average of beef, veal, pork, poultry), breaded, fried",,45,2026-07-01
+756-FSVO-G13319,FSVO (Switzerland),CH,en,"Escalope (average of beef, veal, pork, poultry), pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1101,FSVO (Switzerland),CH,en,"Escalope (average of beef, veal, pork, poultry), raw",,45,2026-07-01
+756-FSVO-G1190,FSVO (Switzerland),CH,en,"Espresso with coffee cream, no sugar added",,44,2026-07-01
+756-FSVO-G765,FSVO (Switzerland),CH,en,"Eurasian perch, raw",,45,2026-07-01
+756-FSVO-G13384,FSVO (Switzerland),CH,en,Ewe's milk,,43,2026-07-01
+756-FSVO-G14066,FSVO (Switzerland),CH,en,Falafel (deep fried in HOLL rapeseed oil),,45,2026-07-01
+756-FSVO-G1268,FSVO (Switzerland),CH,en,Farmers' bread,,45,2026-07-01
+756-FSVO-G352,FSVO (Switzerland),CH,en,"Fennel, raw",,45,2026-07-01
+756-FSVO-G1008,FSVO (Switzerland),CH,en,"Fennel, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1269,FSVO (Switzerland),CH,en,Fermented dough,,45,2026-07-01
+756-FSVO-G539,FSVO (Switzerland),CH,en,"Feta, cow milk",,44,2026-07-01
+756-FSVO-G549,FSVO (Switzerland),CH,en,"Feta, ewe-/goat milk",,44,2026-07-01
+756-FSVO-G387,FSVO (Switzerland),CH,en,"Fig, dried",,45,2026-07-01
+756-FSVO-G386,FSVO (Switzerland),CH,en,"Fig, fresh",,45,2026-07-01
+756-FSVO-G13345,FSVO (Switzerland),CH,en,"Fish (average), filet, steamed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1098,FSVO (Switzerland),CH,en,"Fish (average), raw",,45,2026-07-01
+756-FSVO-G773,FSVO (Switzerland),CH,en,"Fish fingers (sticks), breaded and pre deep fried",,45,2026-07-01
+756-FSVO-G1168,FSVO (Switzerland),CH,en,"Fish fingers/sticks (breaded and pre deep fried), fried in HOLL rapeseed oil",,43,2026-07-01
+756-FSVO-G1169,FSVO (Switzerland),CH,en,"Fish fingers/sticks (breaded and pre deep fried), oven baked (without addition of fat)",,45,2026-07-01
+756-FSVO-G414,FSVO (Switzerland),CH,en,"Fish product, anchovy in oil, drained",,45,2026-07-01
+756-FSVO-G413,FSVO (Switzerland),CH,en,"Fish product, sardine in oil, drained",,45,2026-07-01
+756-FSVO-G760,FSVO (Switzerland),CH,en,"Fish, hake, raw",,45,2026-07-01
+756-FSVO-G415,FSVO (Switzerland),CH,en,"Fish, plaice, raw",,45,2026-07-01
+756-FSVO-G754,FSVO (Switzerland),CH,en,"Fish, pollock (saithe), raw",,45,2026-07-01
+756-FSVO-G757,FSVO (Switzerland),CH,en,"Fish, sardine, raw",,45,2026-07-01
+756-FSVO-G755,FSVO (Switzerland),CH,en,"Fish, sole, raw",,45,2026-07-01
+756-FSVO-G756,FSVO (Switzerland),CH,en,"Fish, tuna, raw",,45,2026-07-01
+756-FSVO-G13461,FSVO (Switzerland),CH,en,Fishburger,,44,2026-07-01
+756-FSVO-G1185,FSVO (Switzerland),CH,en,"Flat white (little milk), no sugar added",,45,2026-07-01
+756-FSVO-G1186,FSVO (Switzerland),CH,en,"Flat white (much milk), no sugar added",,45,2026-07-01
+756-FSVO-G1187,FSVO (Switzerland),CH,en,"Flat white, no sugar added",,45,2026-07-01
+756-FSVO-G13405,FSVO (Switzerland),CH,en,"Flaxseed oil, cold pressed",,45,2026-07-01
+756-FSVO-G14007,FSVO (Switzerland),CH,en,Florentine,,43,2026-07-01
+756-FSVO-G13351,FSVO (Switzerland),CH,en,"Flounder, filet, steamed (without addition of fat and Salt)",,45,2026-07-01
+756-FSVO-G481,FSVO (Switzerland),CH,en,"Flounder, raw",,45,2026-07-01
+756-FSVO-G1135,FSVO (Switzerland),CH,en,Flour (average),,45,2026-07-01
+756-FSVO-G1524,FSVO (Switzerland),CH,en,"Flour omelette filled with mushrooms, prepared",,44,2026-07-01
+756-FSVO-G1525,FSVO (Switzerland),CH,en,"Flour omelette filled with vegetables, prepared",,45,2026-07-01
+756-FSVO-G14266,FSVO (Switzerland),CH,en,"Flour omelette with apple, prepared",,39,2026-07-01
+756-FSVO-G1527,FSVO (Switzerland),CH,en,"Flour omelette with bacon, prepared",,45,2026-07-01
+756-FSVO-G1523,FSVO (Switzerland),CH,en,"Flour omelette with cheese, prepared",,45,2026-07-01
+756-FSVO-G1526,FSVO (Switzerland),CH,en,"Flour omelette with ham, prepared",,45,2026-07-01
+756-FSVO-G1695,FSVO (Switzerland),CH,en,"Flour omelette with Nutella, prepared",,45,2026-07-01
+756-FSVO-G1694,FSVO (Switzerland),CH,en,"Flour omelette with sugar and cinnamon, prepared",,45,2026-07-01
+756-FSVO-G1522,FSVO (Switzerland),CH,en,"Flour omelette, homemade, prepared",,45,2026-07-01
+756-FSVO-G1136,FSVO (Switzerland),CH,en,"Flour, white and semi-white (average)",,45,2026-07-01
+756-FSVO-G1475,FSVO (Switzerland),CH,en,"Fondue moitié-moitié, prepared",,45,2026-07-01
+756-FSVO-G797,FSVO (Switzerland),CH,en,"Fondue, prepared",,45,2026-07-01
+756-FSVO-G1476,FSVO (Switzerland),CH,en,"Fondue, prepared with cider",,45,2026-07-01
+756-FSVO-G10450,FSVO (Switzerland),CH,en,"French fries (baked in the oven), unsalted",,45,2026-07-01
+756-FSVO-G10449,FSVO (Switzerland),CH,en,"French fries (deep fried in HO sunflower oil), unsalted",,45,2026-07-01
+756-FSVO-G818,FSVO (Switzerland),CH,en,"French fries for oven, deep-frozen",,45,2026-07-01
+756-FSVO-G1503,FSVO (Switzerland),CH,en,"French omelette with bacon, prepared",,45,2026-07-01
+756-FSVO-G1502,FSVO (Switzerland),CH,en,"French omelette with cheese, prepared",,45,2026-07-01
+756-FSVO-G1501,FSVO (Switzerland),CH,en,"French omelette with ham, prepared",,45,2026-07-01
+756-FSVO-G1500,FSVO (Switzerland),CH,en,"French omelette, prepared",,45,2026-07-01
+756-FSVO-G1504,FSVO (Switzerland),CH,en,"French pizza from Alsace, baked",,44,2026-07-01
+756-FSVO-G1515,FSVO (Switzerland),CH,en,French toast unsweetened,,45,2026-07-01
+756-FSVO-G13926,FSVO (Switzerland),CH,en,"Fresh goat's cheese, spreadable",,45,2026-07-01
+756-FSVO-G1120,FSVO (Switzerland),CH,en,"Fruit (average), dried",,41,2026-07-01
+756-FSVO-G775,FSVO (Switzerland),CH,en,"Fruit cocktail in syrup, canned, drained",,45,2026-07-01
+756-FSVO-G777,FSVO (Switzerland),CH,en,"Fruit cocktail with sweetener, canned, drained",,45,2026-07-01
+756-FSVO-G1130,FSVO (Switzerland),CH,en,"Fruit juice (average), no sugar added",,40,2026-07-01
+756-FSVO-G1131,FSVO (Switzerland),CH,en,"Fruit juice diluted (average, 60% juice - 40% water), no sugar added",,40,2026-07-01
+756-FSVO-G10456,FSVO (Switzerland),CH,en,"Fruit pie (average), homemade",,44,2026-07-01
+756-FSVO-G10454,FSVO (Switzerland),CH,en,"Fruit pie with cake dough (average), homemade",,45,2026-07-01
+756-FSVO-G10453,FSVO (Switzerland),CH,en,"Fruit pie with puff pastry (average), homemade",,45,2026-07-01
+756-FSVO-G10455,FSVO (Switzerland),CH,en,Fruit pie with sweet short pastry base (average),,45,2026-07-01
+756-FSVO-G14270,FSVO (Switzerland),CH,en,Fruit tart,,45,2026-07-01
+756-FSVO-G1124,FSVO (Switzerland),CH,en,"Fruits (average), cooked (without addition of sugar)",,45,2026-07-01
+756-FSVO-G1123,FSVO (Switzerland),CH,en,"Fruits, raw (average)",,45,2026-07-01
+756-FSVO-G13281,FSVO (Switzerland),CH,en,"Game meat (average), cooked (without addition of fat and Salt)",,44,2026-07-01
+756-FSVO-G1125,FSVO (Switzerland),CH,en,"Game meat (average), raw",,44,2026-07-01
+756-FSVO-G356,FSVO (Switzerland),CH,en,"Garlic, raw",,45,2026-07-01
+756-FSVO-G14002,FSVO (Switzerland),CH,en,Gazpacho,,42,2026-07-01
+756-FSVO-G14239,FSVO (Switzerland),CH,en,"Ginger, root, raw",,44,2026-07-01
+756-FSVO-G768,FSVO (Switzerland),CH,en,Glucose,,44,2026-07-01
+756-FSVO-G687,FSVO (Switzerland),CH,en,"Goat (average), raw",,44,2026-07-01
+756-FSVO-G528,FSVO (Switzerland),CH,en,Goat milk,,44,2026-07-01
+756-FSVO-G400,FSVO (Switzerland),CH,en,"Gooseberry, raw",,45,2026-07-01
+756-FSVO-G483,FSVO (Switzerland),CH,en,Gorgonzola,,45,2026-07-01
+756-FSVO-G684,FSVO (Switzerland),CH,en,Goulash soup,,39,2026-07-01
+756-FSVO-G573,FSVO (Switzerland),CH,en,Grape juice,,40,2026-07-01
+756-FSVO-G592,FSVO (Switzerland),CH,en,Grape seed oil,,45,2026-07-01
+756-FSVO-G478,FSVO (Switzerland),CH,en,"Grape, green, fresh",,45,2026-07-01
+756-FSVO-G388,FSVO (Switzerland),CH,en,"Grapefruit (white or red), raw",,45,2026-07-01
+756-FSVO-G669,FSVO (Switzerland),CH,en,Graubünden barley soup,,39,2026-07-01
+756-FSVO-G651,FSVO (Switzerland),CH,en,"Gravy, brown",,39,2026-07-01
+756-FSVO-G650,FSVO (Switzerland),CH,en,"Gravy, thickened",,39,2026-07-01
+756-FSVO-G14068,FSVO (Switzerland),CH,en,"Green bean, dried, soaked, steamed (without addition of salt)",,44,2026-07-01
+756-FSVO-G1009,FSVO (Switzerland),CH,en,"Green bean, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G14219,FSVO (Switzerland),CH,en,"Green pea, frozen",,45,2026-07-01
+756-FSVO-G369,FSVO (Switzerland),CH,en,"Green pea, raw",,45,2026-07-01
+756-FSVO-G1010,FSVO (Switzerland),CH,en,"Green pea, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1011,FSVO (Switzerland),CH,en,"Green peas (canned), heated (without addition of salt)",,44,2026-07-01
+756-FSVO-G1034,FSVO (Switzerland),CH,en,"Green peas and carrots (canned), heated (without addition of salt)",,45,2026-07-01
+756-FSVO-G815,FSVO (Switzerland),CH,en,"Green peas and carrots, canned",,45,2026-07-01
+756-FSVO-G630,FSVO (Switzerland),CH,en,"Green peas, canned",,44,2026-07-01
+756-FSVO-G530,FSVO (Switzerland),CH,en,"Greyerzer, at least 45% fidm",,45,2026-07-01
+756-FSVO-G14213,FSVO (Switzerland),CH,en,Grissini,,45,2026-07-01
+756-FSVO-G1272,FSVO (Switzerland),CH,en,Grittibänz (Swiss bread man),,45,2026-07-01
+756-FSVO-G653,FSVO (Switzerland),CH,en,Ground meat sauce,,39,2026-07-01
+756-FSVO-G14292,FSVO (Switzerland),CH,en,"Guacamole, homemade",,45,2026-07-01
+756-FSVO-G13997,FSVO (Switzerland),CH,en,"Guacamole, pre-packaged",,45,2026-07-01
+756-FSVO-G753,FSVO (Switzerland),CH,en,"Halibut, Atlantic, raw",,45,2026-07-01
+756-FSVO-G13446,FSVO (Switzerland),CH,en,Ham croissant,,44,2026-07-01
+756-FSVO-G691,FSVO (Switzerland),CH,en,"Ham, cooked",,45,2026-07-01
+756-FSVO-G693,FSVO (Switzerland),CH,en,"Ham, raw",,45,2026-07-01
+756-FSVO-G14025,FSVO (Switzerland),CH,en,"Hamburger, double",,45,2026-07-01
+756-FSVO-G1193,FSVO (Switzerland),CH,en,"Hard and semi hard cheese, full fat (average)",,45,2026-07-01
+756-FSVO-G952,FSVO (Switzerland),CH,en,Hard caramels,,39,2026-07-01
+756-FSVO-G13329,FSVO (Switzerland),CH,en,"Hare (Durchschnitt), cooked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G16,FSVO (Switzerland),CH,en,"Hare, filet, raw",,42,2026-07-01
+756-FSVO-G486,FSVO (Switzerland),CH,en,"Hare, fresh",,45,2026-07-01
+756-FSVO-G686,FSVO (Switzerland),CH,en,"Hare, meat, raw",,44,2026-07-01
+756-FSVO-G270,FSVO (Switzerland),CH,en,Hazelnut,,45,2026-07-01
+756-FSVO-G703,FSVO (Switzerland),CH,en,Hazelnut-chocolate spread,,45,2026-07-01
+756-FSVO-G903,FSVO (Switzerland),CH,en,Hazelnut cookie,,39,2026-07-01
+756-FSVO-G869,FSVO (Switzerland),CH,en,"Hazelnut macaroon, homemade",,45,2026-07-01
+756-FSVO-G14108,FSVO (Switzerland),CH,en,Hazelnut oil,,45,2026-07-01
+756-FSVO-G14091,FSVO (Switzerland),CH,en,Hempseed oil,,44,2026-07-01
+756-FSVO-G666,FSVO (Switzerland),CH,en,Hollandaise sauce,,39,2026-07-01
+756-FSVO-G472,FSVO (Switzerland),CH,en,"Honey, from flowers",,39,2026-07-01
+756-FSVO-G1670,FSVO (Switzerland),CH,en,"Horse ragout with sauce, prepared",,44,2026-07-01
+756-FSVO-G13328,FSVO (Switzerland),CH,en,"Horse, filet, pan fried (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G685,FSVO (Switzerland),CH,en,"Horse, filet, raw",,44,2026-07-01
+756-FSVO-G1590,FSVO (Switzerland),CH,en,Hot Dog in white bread with ketchup and mustard,,44,2026-07-01
+756-FSVO-G14055,FSVO (Switzerland),CH,en,Hummus,,45,2026-07-01
+756-FSVO-G652,FSVO (Switzerland),CH,en,Huntsman sauce,,39,2026-07-01
+756-FSVO-G13960,FSVO (Switzerland),CH,en,"Ice cream bar or stick, chocolate coated",,44,2026-07-01
+756-FSVO-G13959,FSVO (Switzerland),CH,en,Ice cream cone,,45,2026-07-01
+756-FSVO-G694,FSVO (Switzerland),CH,en,"Ice cream, dairy, fruit",,44,2026-07-01
+756-FSVO-G14206,FSVO (Switzerland),CH,en,"Ice cream, with flavor",,45,2026-07-01
+756-FSVO-G804,FSVO (Switzerland),CH,en,"Ice Tea, sweetened",,44,2026-07-01
+756-FSVO-G459,FSVO (Switzerland),CH,en,"Iceberg lettuce, raw",,45,2026-07-01
+756-FSVO-G696,FSVO (Switzerland),CH,en,Jam,,40,2026-07-01
+756-FSVO-G697,FSVO (Switzerland),CH,en,"Jam, low calorie with sweetener",,39,2026-07-01
+756-FSVO-G951,FSVO (Switzerland),CH,en,Jelly babies with fruit essence,,39,2026-07-01
+756-FSVO-G13442,FSVO (Switzerland),CH,en,"Jerusalem artichoke, cooked (without addition of salt)",,45,2026-07-01
+756-FSVO-G13441,FSVO (Switzerland),CH,en,"Jerusalem artichoke, raw",,45,2026-07-01
+756-FSVO-G583,FSVO (Switzerland),CH,en,Kakaobutter,,45,2026-07-01
+756-FSVO-G393,FSVO (Switzerland),CH,en,"Kaki, raw",,45,2026-07-01
+756-FSVO-G13400,FSVO (Switzerland),CH,en,"Kale, raw",,45,2026-07-01
+756-FSVO-G13401,FSVO (Switzerland),CH,en,"Kale, stewed (without addition of salt and fat)",,45,2026-07-01
+756-FSVO-G1572,FSVO (Switzerland),CH,en,Kebab in pita bread,,44,2026-07-01
+756-FSVO-G635,FSVO (Switzerland),CH,en,Ketchup,,40,2026-07-01
+756-FSVO-G395,FSVO (Switzerland),CH,en,"Kiwi fruit, raw",,45,2026-07-01
+756-FSVO-G449,FSVO (Switzerland),CH,en,"Kohlrabi, raw",,45,2026-07-01
+756-FSVO-G1014,FSVO (Switzerland),CH,en,"Kohlrabi, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G852,FSVO (Switzerland),CH,en,Ladyfinger cookie,,44,2026-07-01
+756-FSVO-G372,FSVO (Switzerland),CH,en,"Lamb's lettuce, raw",,44,2026-07-01
+756-FSVO-G1110,FSVO (Switzerland),CH,en,"Lamb (average excluding offal, chop), raw",,45,2026-07-01
+756-FSVO-G5,FSVO (Switzerland),CH,en,"Lamb (sheep), cutlet, raw (Switzerland)",,44,2026-07-01
+756-FSVO-G13273,FSVO (Switzerland),CH,en,"lamb (sheep), filet, pan fried ""medium"" (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G675,FSVO (Switzerland),CH,en,"Lamb (sheep), filet, raw",,45,2026-07-01
+756-FSVO-G17,FSVO (Switzerland),CH,en,"Lamb (sheep), filet, raw (Australia, New Zealand)",,44,2026-07-01
+756-FSVO-G4,FSVO (Switzerland),CH,en,"Lamb (sheep), leg, raw (Switzerland, New Zealand)",,44,2026-07-01
+756-FSVO-G18,FSVO (Switzerland),CH,en,"Lamb (sheep), racks, raw (Australia, New Zealand)",,44,2026-07-01
+756-FSVO-G1673,FSVO (Switzerland),CH,en,"Lamb ragout with sauce, prepared",,45,2026-07-01
+756-FSVO-G13304,FSVO (Switzerland),CH,en,"Lamb, leg, roast (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G19,FSVO (Switzerland),CH,en,"Lamb, ragout, raw (Switzerland)",,44,2026-07-01
+756-FSVO-G1090,FSVO (Switzerland),CH,en,Landjäger sausage,,45,2026-07-01
+756-FSVO-G1184,FSVO (Switzerland),CH,en,"Latte macchiato, no sugar added",,45,2026-07-01
+756-FSVO-G1127,FSVO (Switzerland),CH,en,"Leafy salad (average), raw",,45,2026-07-01
+756-FSVO-G1164,FSVO (Switzerland),CH,en,"Leafy vegetables (average excluding salads), boiled (without addition of salt and fat)",,45,2026-07-01
+756-FSVO-G1165,FSVO (Switzerland),CH,en,"Leafy vegetables (average excluding salads), steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1166,FSVO (Switzerland),CH,en,"Leafy vegetables (average excluding salads), stewed (without addition of salt and fat)",,45,2026-07-01
+756-FSVO-G14287,FSVO (Switzerland),CH,en,Lebkuchen,,45,2026-07-01
+756-FSVO-G358,FSVO (Switzerland),CH,en,"Leek, raw",,44,2026-07-01
+756-FSVO-G1015,FSVO (Switzerland),CH,en,"Leek, stewed (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G1134,FSVO (Switzerland),CH,en,"Legumes/Pulses (average), cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1133,FSVO (Switzerland),CH,en,"Legumes/Pulses, (average) dried",,45,2026-07-01
+756-FSVO-G10534,FSVO (Switzerland),CH,en,Lemon Curd,,45,2026-07-01
+756-FSVO-G605,FSVO (Switzerland),CH,en,Lemon juice,,40,2026-07-01
+756-FSVO-G13951,FSVO (Switzerland),CH,en,Lemon peel,,44,2026-07-01
+756-FSVO-G398,FSVO (Switzerland),CH,en,"Lemon, fresh",,45,2026-07-01
+756-FSVO-G13386,FSVO (Switzerland),CH,en,"Lentil, split, cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G13385,FSVO (Switzerland),CH,en,"Lentil, split, dried",,45,2026-07-01
+756-FSVO-G1060,FSVO (Switzerland),CH,en,"Lentil, whole, cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G370,FSVO (Switzerland),CH,en,"Lentil, whole, dried",,45,2026-07-01
+756-FSVO-G531,FSVO (Switzerland),CH,en,Limburger (Münster) cheese,,44,2026-07-01
+756-FSVO-G277,FSVO (Switzerland),CH,en,Linseed,,45,2026-07-01
+756-FSVO-G14286,FSVO (Switzerland),CH,en,Linzertorte (Pastry base covered with raspberry sweetmeat),,45,2026-07-01
+756-FSVO-G13883,FSVO (Switzerland),CH,en,"Litchi, raw",,45,2026-07-01
+756-FSVO-G13320,FSVO (Switzerland),CH,en,"Liver (average of beef, veal, pork), pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G10377,FSVO (Switzerland),CH,en,"Liver (average of beef, veal, pork), raw",,45,2026-07-01
+756-FSVO-G776,FSVO (Switzerland),CH,en,Liver sausage,,44,2026-07-01
+756-FSVO-G786,FSVO (Switzerland),CH,en,Luganighe,,44,2026-07-01
+756-FSVO-G1084,FSVO (Switzerland),CH,en,Luncheon meat,,45,2026-07-01
+756-FSVO-G832,FSVO (Switzerland),CH,en,Lye roll (with iodized salt),,45,2026-07-01
+756-FSVO-G1083,FSVO (Switzerland),CH,en,Lyoner sausage,,41,2026-07-01
+756-FSVO-G1092,FSVO (Switzerland),CH,en,Lyoner sausage (poultry),,41,2026-07-01
+756-FSVO-G1478,FSVO (Switzerland),CH,en,"Macaroni from the alps, prepared",,45,2026-07-01
+756-FSVO-G878,FSVO (Switzerland),CH,en,Madeleine biscuit (with butter),,45,2026-07-01
+756-FSVO-G14117,FSVO (Switzerland),CH,en,Madeleine biscuit (with vegetable oil),,45,2026-07-01
+756-FSVO-G426,FSVO (Switzerland),CH,en,Maize starch,,40,2026-07-01
+756-FSVO-G13434,FSVO (Switzerland),CH,en,"Malt drink with cocoa, with vitamin and mineral fortified, powder",,44,2026-07-01
+756-FSVO-G14050,FSVO (Switzerland),CH,en,"Malt drink with cocoa, with vitamin and mineral fortified, prepared (with milk)",,44,2026-07-01
+756-FSVO-G397,FSVO (Switzerland),CH,en,"Mandarin, fresh",,45,2026-07-01
+756-FSVO-G13884,FSVO (Switzerland),CH,en,"Mango, dried",,41,2026-07-01
+756-FSVO-G396,FSVO (Switzerland),CH,en,"Mango, fresh",,45,2026-07-01
+756-FSVO-G14054,FSVO (Switzerland),CH,en,"Manioc, tuber, cooked (without addition of salt)",,45,2026-07-01
+756-FSVO-G13918,FSVO (Switzerland),CH,en,"Manioc, tuber, raw",,45,2026-07-01
+756-FSVO-G14093,FSVO (Switzerland),CH,en,Maple syrup,,41,2026-07-01
+756-FSVO-G898,FSVO (Switzerland),CH,en,Marble cake,,44,2026-07-01
+756-FSVO-G209,FSVO (Switzerland),CH,en,"Margarine, 35 - 40 % fat",,45,2026-07-01
+756-FSVO-G208,FSVO (Switzerland),CH,en,"Margarine, without butter, 70 - 80 % Fett",,45,2026-07-01
+756-FSVO-G14288,FSVO (Switzerland),CH,en,Marzipan,,45,2026-07-01
+756-FSVO-G866,FSVO (Switzerland),CH,en,"Mashed potatoes, instant, prepared (with water and butter)",,44,2026-07-01
+756-FSVO-G1519,FSVO (Switzerland),CH,en,"Mashed potatoes, prepared (with cream and butter)",,45,2026-07-01
+756-FSVO-G863,FSVO (Switzerland),CH,en,"Mashed potatoes, prepared (with full fat milk and butter)",,45,2026-07-01
+756-FSVO-G1518,FSVO (Switzerland),CH,en,"Mashed potatoes, prepared (with half skimmed milk and butter)",,45,2026-07-01
+756-FSVO-G771,FSVO (Switzerland),CH,en,Mayonnaise,,44,2026-07-01
+756-FSVO-G1682,FSVO (Switzerland),CH,en,"Mayonnaise with rapeseed oil, home-made",,45,2026-07-01
+756-FSVO-G772,FSVO (Switzerland),CH,en,"Mayonnaise, low calorie",,40,2026-07-01
+756-FSVO-G1111,FSVO (Switzerland),CH,en,"Meat (average excluding offal), raw",,44,2026-07-01
+756-FSVO-G1664,FSVO (Switzerland),CH,en,"Meat lasagne, prepared",,45,2026-07-01
+756-FSVO-G1582,FSVO (Switzerland),CH,en,"Meat loaf, homemade, baked in the oven",,45,2026-07-01
+756-FSVO-G13318,FSVO (Switzerland),CH,en,"Meat, chopped (average of beef, veal, pork, poultry), pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1104,FSVO (Switzerland),CH,en,"Meat, chopped (average of beef, veal, pork, poultry), raw",,45,2026-07-01
+756-FSVO-G399,FSVO (Switzerland),CH,en,"Melon, cantaloupe (sweet melon), raw",,45,2026-07-01
+756-FSVO-G14289,FSVO (Switzerland),CH,en,"Meringue, shell",,45,2026-07-01
+756-FSVO-G879,FSVO (Switzerland),CH,en,"Milanese cookie, butter, sweet, homemade",,45,2026-07-01
+756-FSVO-G1194,FSVO (Switzerland),CH,en,Milk (average),,45,2026-07-01
+756-FSVO-G195,FSVO (Switzerland),CH,en,Milk chocolate,,44,2026-07-01
+756-FSVO-G642,FSVO (Switzerland),CH,en,Milk chocolate filled with nuts (chocolate bar),,45,2026-07-01
+756-FSVO-G643,FSVO (Switzerland),CH,en,"Milk chocolate with almond, honey, nougat",,45,2026-07-01
+756-FSVO-G612,FSVO (Switzerland),CH,en,Milk chocolate with nuts,,45,2026-07-01
+756-FSVO-G641,FSVO (Switzerland),CH,en,"Milk chocolate with raisins, nuts, almonds",,45,2026-07-01
+756-FSVO-G654,FSVO (Switzerland),CH,en,"Milk chocolate, filled with alcohol",,45,2026-07-01
+756-FSVO-G655,FSVO (Switzerland),CH,en,"Milk chocolate, filled with cream (gianduja, nougat)",,45,2026-07-01
+756-FSVO-G59,FSVO (Switzerland),CH,en,"Milk partially skimmed, pasteurized",,45,2026-07-01
+756-FSVO-G61,FSVO (Switzerland),CH,en,"Milk partially skimmed, UHT",,45,2026-07-01
+756-FSVO-G13399,FSVO (Switzerland),CH,en,"Milk, half skimmed 1.5 % fat, UHT",,45,2026-07-01
+756-FSVO-G1586,FSVO (Switzerland),CH,en,"Millet risotto, cooked",,45,2026-07-01
+756-FSVO-G422,FSVO (Switzerland),CH,en,"Millet, grain peeled",,45,2026-07-01
+756-FSVO-G938,FSVO (Switzerland),CH,en,"Millet, wholemeal flakes",,45,2026-07-01
+756-FSVO-G13317,FSVO (Switzerland),CH,en,"Minced meat (average of beef, veal, pork, chicken), pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1105,FSVO (Switzerland),CH,en,"Minced meat (average of beef, veal, pork, chicken), raw",,45,2026-07-01
+756-FSVO-G14145,FSVO (Switzerland),CH,en,"Minced meat substitute, vegan,  based on soy or pea protein, raw",,45,2026-07-01
+756-FSVO-G14112,FSVO (Switzerland),CH,en,"Minced/pieces/escalope, vegetarian, based on mycoprotein, raw",,44,2026-07-01
+756-FSVO-G671,FSVO (Switzerland),CH,en,Minestrone,,37,2026-07-01
+756-FSVO-G1087,FSVO (Switzerland),CH,en,Minipic sausage,,45,2026-07-01
+756-FSVO-G1053,FSVO (Switzerland),CH,en,"Mirabelle plum, stewed, drained (without addition of sugar)",,45,2026-07-01
+756-FSVO-G732,FSVO (Switzerland),CH,en,Molasses,,39,2026-07-01
+756-FSVO-G761,FSVO (Switzerland),CH,en,"Molluscs, blue mussel, raw",,45,2026-07-01
+756-FSVO-G457,FSVO (Switzerland),CH,en,"Morel, fresh",,40,2026-07-01
+756-FSVO-G1039,FSVO (Switzerland),CH,en,"Morel, stewed (without addition of fat and salt)",,40,2026-07-01
+756-FSVO-G819,FSVO (Switzerland),CH,en,Mortadella,,44,2026-07-01
+756-FSVO-G717,FSVO (Switzerland),CH,en,"Mostbröckli (smoked and dried beef), raw",,45,2026-07-01
+756-FSVO-G82,FSVO (Switzerland),CH,en,Mozzarella,,44,2026-07-01
+756-FSVO-G14123,FSVO (Switzerland),CH,en,"Muesli mix, crunchy, fortified with vitamin and mineral",,43,2026-07-01
+756-FSVO-G942,FSVO (Switzerland),CH,en,"Mueslimix, cereal with fruits and nuts, sweetened",,45,2026-07-01
+756-FSVO-G943,FSVO (Switzerland),CH,en,"Müeslimix, cereal with fruits and nuts, unsweetened",,45,2026-07-01
+756-FSVO-G948,FSVO (Switzerland),CH,en,"Mueslimix, crunchy with chocolate",,44,2026-07-01
+756-FSVO-G945,FSVO (Switzerland),CH,en,"Mueslimix, crunchy with fruits, sweetened",,45,2026-07-01
+756-FSVO-G944,FSVO (Switzerland),CH,en,"Mueslimix, crunchy with nuts and seeds, sweetened",,45,2026-07-01
+756-FSVO-G14104,FSVO (Switzerland),CH,en,"Müeslimix, crunchy, sweetened (average)",,44,2026-07-01
+756-FSVO-G1128,FSVO (Switzerland),CH,en,"Mushroom (average), raw",,40,2026-07-01
+756-FSVO-G1129,FSVO (Switzerland),CH,en,"Mushroom (average), stewed (without addition of fat and salt)",,40,2026-07-01
+756-FSVO-G1585,FSVO (Switzerland),CH,en,"Mushroom risotto, prepared",,44,2026-07-01
+756-FSVO-G683,FSVO (Switzerland),CH,en,"Mushroom sauce, thickened",,45,2026-07-01
+756-FSVO-G688,FSVO (Switzerland),CH,en,Mushroom soup,,39,2026-07-01
+756-FSVO-G629,FSVO (Switzerland),CH,en,"Mushroom, canned",,39,2026-07-01
+756-FSVO-G375,FSVO (Switzerland),CH,en,"Mushroom, raw",,45,2026-07-01
+756-FSVO-G1037,FSVO (Switzerland),CH,en,"Mushroom, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G13977,FSVO (Switzerland),CH,en,"Mussel, cooked",,44,2026-07-01
+756-FSVO-G13464,FSVO (Switzerland),CH,en,Mustard,,44,2026-07-01
+756-FSVO-G1579,FSVO (Switzerland),CH,en,"Nasi Goreng, prepared",,44,2026-07-01
+756-FSVO-G404,FSVO (Switzerland),CH,en,"Nectarine, fresh",,45,2026-07-01
+756-FSVO-G767,FSVO (Switzerland),CH,en,"Norway lobster, raw",,45,2026-07-01
+756-FSVO-G14148,FSVO (Switzerland),CH,en,"Nugget, vegan, based on plant protein, raw",,44,2026-07-01
+756-FSVO-G915,FSVO (Switzerland),CH,en,Nut roll with yeast dough,,45,2026-07-01
+756-FSVO-G14294,FSVO (Switzerland),CH,en,Nut sticks,,45,2026-07-01
+756-FSVO-G871,FSVO (Switzerland),CH,en,"Nut sticks, homemade",,45,2026-07-01
+756-FSVO-G902,FSVO (Switzerland),CH,en,Nut tart from Engadin,,45,2026-07-01
+756-FSVO-G769,FSVO (Switzerland),CH,en,"Oat bran, raw",,44,2026-07-01
+756-FSVO-G14114,FSVO (Switzerland),CH,en,"Oat drink, plain",,45,2026-07-01
+756-FSVO-G14130,FSVO (Switzerland),CH,en,"Oat drink, plain, with calcium and vitamin fortified",,45,2026-07-01
+756-FSVO-G198,FSVO (Switzerland),CH,en,Oat flakes,,45,2026-07-01
+756-FSVO-G591,FSVO (Switzerland),CH,en,Olive oil,,45,2026-07-01
+756-FSVO-G493,FSVO (Switzerland),CH,en,"Olive, black",,43,2026-07-01
+756-FSVO-G492,FSVO (Switzerland),CH,en,"Olive, green, in brine, drained",,45,2026-07-01
+756-FSVO-G1616,FSVO (Switzerland),CH,en,"Onion quiche, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1615,FSVO (Switzerland),CH,en,"Onion quiche, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G368,FSVO (Switzerland),CH,en,"Onion, raw",,45,2026-07-01
+756-FSVO-G1036,FSVO (Switzerland),CH,en,"Onion, roasted, brown (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1035,FSVO (Switzerland),CH,en,"Onion, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G576,FSVO (Switzerland),CH,en,Orange juice,,40,2026-07-01
+756-FSVO-G572,FSVO (Switzerland),CH,en,Orange nectar,,39,2026-07-01
+756-FSVO-G405,FSVO (Switzerland),CH,en,"Orange, fresh",,45,2026-07-01
+756-FSVO-G708,FSVO (Switzerland),CH,en,"Palm oil, palm fat",,45,2026-07-01
+756-FSVO-G202,FSVO (Switzerland),CH,en,Panettone,,43,2026-07-01
+756-FSVO-G779,FSVO (Switzerland),CH,en,"Pantli, beef and pork sausage",,44,2026-07-01
+756-FSVO-G13440,FSVO (Switzerland),CH,en,"Papaya, ripe, raw",,45,2026-07-01
+756-FSVO-G663,FSVO (Switzerland),CH,en,Paprika (spice),,39,2026-07-01
+756-FSVO-G482,FSVO (Switzerland),CH,en,Parmesan cheese,,45,2026-07-01
+756-FSVO-G373,FSVO (Switzerland),CH,en,"Parsley, fresh",,39,2026-07-01
+756-FSVO-G13443,FSVO (Switzerland),CH,en,"Parsnip, cooked (without addition of salt)",,45,2026-07-01
+756-FSVO-G13439,FSVO (Switzerland),CH,en,"Parsnip, raw",,45,2026-07-01
+756-FSVO-G986,FSVO (Switzerland),CH,en,"Passion fruit, fresh",,45,2026-07-01
+756-FSVO-G1063,FSVO (Switzerland),CH,en,"Pasta egg-free, cooked in salted water (uniodised)",,45,2026-07-01
+756-FSVO-G800,FSVO (Switzerland),CH,en,"Pasta egg-free, dry",,45,2026-07-01
+756-FSVO-G1611,FSVO (Switzerland),CH,en,"Pasta gratin with ham, prepared",,44,2026-07-01
+756-FSVO-G1598,FSVO (Switzerland),CH,en,Pasta salad with French dressing,,44,2026-07-01
+756-FSVO-G1597,FSVO (Switzerland),CH,en,Pasta salat with Italian dressing,,45,2026-07-01
+756-FSVO-G1062,FSVO (Switzerland),CH,en,"Pasta with egg, cooked in salted water (uniodised)",,43,2026-07-01
+756-FSVO-G799,FSVO (Switzerland),CH,en,"Pasta with egg, dry",,43,2026-07-01
+756-FSVO-G13462,FSVO (Switzerland),CH,en,"Pasta, fresh, filled with meat, cooked",,45,2026-07-01
+756-FSVO-G13498,FSVO (Switzerland),CH,en,"Pasta, fresh, filled with spinach and ricotta, cooked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G13489,FSVO (Switzerland),CH,en,"Pasta, fresh, filled with spinach and ricotta, raw",,44,2026-07-01
+756-FSVO-G13390,FSVO (Switzerland),CH,en,"Pea, mature seed, split, cooked (wothout addition of fat and salt)",,45,2026-07-01
+756-FSVO-G13389,FSVO (Switzerland),CH,en,"Pea, mature seed, split, dried",,45,2026-07-01
+756-FSVO-G624,FSVO (Switzerland),CH,en,"Peach in syrup, canned, drained",,45,2026-07-01
+756-FSVO-G625,FSVO (Switzerland),CH,en,"Peach with sweetener, canned, drained",,45,2026-07-01
+756-FSVO-G401,FSVO (Switzerland),CH,en,"Peach, yellow, fresh",,45,2026-07-01
+756-FSVO-G282,FSVO (Switzerland),CH,en,Peanut,,45,2026-07-01
+756-FSVO-G751,FSVO (Switzerland),CH,en,Peanut butter,,45,2026-07-01
+756-FSVO-G681,FSVO (Switzerland),CH,en,Peanut curls,,40,2026-07-01
+756-FSVO-G596,FSVO (Switzerland),CH,en,Peanut oil,,45,2026-07-01
+756-FSVO-G14267,FSVO (Switzerland),CH,en,"Peanut, chocolate coated",,39,2026-07-01
+756-FSVO-G14092,FSVO (Switzerland),CH,en,"Peanut, roasted, salted",,45,2026-07-01
+756-FSVO-G14238,FSVO (Switzerland),CH,en,"Peanut,grilled, without salt",,42,2026-07-01
+756-FSVO-G620,FSVO (Switzerland),CH,en,"Pear in syrup, canned, drained",,41,2026-07-01
+756-FSVO-G562,FSVO (Switzerland),CH,en,Pear juice,,39,2026-07-01
+756-FSVO-G1484,FSVO (Switzerland),CH,en,"Pear pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1483,FSVO (Switzerland),CH,en,"Pear pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G14098,FSVO (Switzerland),CH,en,"Pear with sweetener, canned, drained",,45,2026-07-01
+756-FSVO-G433,FSVO (Switzerland),CH,en,"Pear, dried",,41,2026-07-01
+756-FSVO-G382,FSVO (Switzerland),CH,en,"Pear, raw",,45,2026-07-01
+756-FSVO-G1050,FSVO (Switzerland),CH,en,"Pear, stewed, drained (without addition of sugar)",,45,2026-07-01
+756-FSVO-G429,FSVO (Switzerland),CH,en,Pearl barley,,45,2026-07-01
+756-FSVO-G14200,FSVO (Switzerland),CH,en,"Pearl barley, cooked in salted water (uniodised)",,45,2026-07-01
+756-FSVO-G494,FSVO (Switzerland),CH,en,"Pearl onion, pickled",,43,2026-07-01
+756-FSVO-G787,FSVO (Switzerland),CH,en,Peasant's Schüblig,,44,2026-07-01
+756-FSVO-G884,FSVO (Switzerland),CH,en,"Peiti Beurre with chocolate, cookie",,44,2026-07-01
+756-FSVO-G463,FSVO (Switzerland),CH,en,"Peppermint, fresh",,39,2026-07-01
+756-FSVO-G13459,FSVO (Switzerland),CH,en,"Pesto sauce, green",,45,2026-07-01
+756-FSVO-G13447,FSVO (Switzerland),CH,en,"Pesto sauce, red",,44,2026-07-01
+756-FSVO-G14074,FSVO (Switzerland),CH,en,"Petit Beurre, cookie",,45,2026-07-01
+756-FSVO-G14067,FSVO (Switzerland),CH,en,"Petit beurre, wholemeal cookie",,45,2026-07-01
+756-FSVO-G416,FSVO (Switzerland),CH,en,"Pike, raw",,45,2026-07-01
+756-FSVO-G283,FSVO (Switzerland),CH,en,Pine nuts,,45,2026-07-01
+756-FSVO-G14094,FSVO (Switzerland),CH,en,"Pineapple in pineapple juice, canned, drained",,41,2026-07-01
+756-FSVO-G14095,FSVO (Switzerland),CH,en,"Pineapple in pineapple juice, canned, not drained",,41,2026-07-01
+756-FSVO-G617,FSVO (Switzerland),CH,en,"Pineapple in syrup, canned, drained",,41,2026-07-01
+756-FSVO-G13880,FSVO (Switzerland),CH,en,Pineapple juice,,40,2026-07-01
+756-FSVO-G14096,FSVO (Switzerland),CH,en,"Pineapple with sweetener, canned, drained",,45,2026-07-01
+756-FSVO-G377,FSVO (Switzerland),CH,en,"Pineapple, fresh",,45,2026-07-01
+756-FSVO-G274,FSVO (Switzerland),CH,en,"Pistachio, dried",,45,2026-07-01
+756-FSVO-G1533,FSVO (Switzerland),CH,en,"Pizza Calzone, baked",,44,2026-07-01
+756-FSVO-G907,FSVO (Switzerland),CH,en,"Pizza doug ( with olive oil), raw",,45,2026-07-01
+756-FSVO-G14158,FSVO (Switzerland),CH,en,"Pizza dough (with olive oil), baked",,45,2026-07-01
+756-FSVO-G1534,FSVO (Switzerland),CH,en,"Pizza Hawaii, baked",,44,2026-07-01
+756-FSVO-G1535,FSVO (Switzerland),CH,en,"Pizza Margherita, baked",,44,2026-07-01
+756-FSVO-G1539,FSVO (Switzerland),CH,en,"Pizza with four cheeses, baked",,44,2026-07-01
+756-FSVO-G1537,FSVO (Switzerland),CH,en,"Pizza with ham and mushrooms, baked",,44,2026-07-01
+756-FSVO-G1538,FSVO (Switzerland),CH,en,"Pizza with ham, baked",,44,2026-07-01
+756-FSVO-G1536,FSVO (Switzerland),CH,en,"Pizza with mascarpone and rocket, baked",,44,2026-07-01
+756-FSVO-G1532,FSVO (Switzerland),CH,en,"Pizza with tuna, baked",,44,2026-07-01
+756-FSVO-G1540,FSVO (Switzerland),CH,en,"Pizza with vegetables, baked",,44,2026-07-01
+756-FSVO-G1530,FSVO (Switzerland),CH,en,"Plum pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1528,FSVO (Switzerland),CH,en,"Plum pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G474,FSVO (Switzerland),CH,en,"Plum, fresh",,45,2026-07-01
+756-FSVO-G1054,FSVO (Switzerland),CH,en,"Plum, stewed, drained (without addition of sugar)",,45,2026-07-01
+756-FSVO-G10546,FSVO (Switzerland),CH,en,"Polenta nera (made from corn semolina and buckwheat flour,) cooked",,44,2026-07-01
+756-FSVO-G13882,FSVO (Switzerland),CH,en,"Pomegranate, raw",,45,2026-07-01
+756-FSVO-G12982,FSVO (Switzerland),CH,en,Pommes Chips,,45,2026-07-01
+756-FSVO-G424,FSVO (Switzerland),CH,en,Popcorn,,40,2026-07-01
+756-FSVO-G1668,FSVO (Switzerland),CH,en,"Porc piccata, prepared",,44,2026-07-01
+756-FSVO-G1102,FSVO (Switzerland),CH,en,"Pork (average excluding offal, chop, knuckle), raw",,45,2026-07-01
+756-FSVO-G594,FSVO (Switzerland),CH,en,Pork lard,,45,2026-07-01
+756-FSVO-G1671,FSVO (Switzerland),CH,en,"Pork ragout with sauce, prepared",,44,2026-07-01
+756-FSVO-G1085,FSVO (Switzerland),CH,en,Pork sausage (Schweinsbratwurst),,44,2026-07-01
+756-FSVO-G1086,FSVO (Switzerland),CH,en,Pork sausage (Schweinswurst),,41,2026-07-01
+756-FSVO-G14089,FSVO (Switzerland),CH,en,"Pork sausage, grilled (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G13283,FSVO (Switzerland),CH,en,"Pork, chop, pan fried (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G8,FSVO (Switzerland),CH,en,"Pork, chop, raw",,44,2026-07-01
+756-FSVO-G13285,FSVO (Switzerland),CH,en,"Pork, chopped, pan fried (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G40,FSVO (Switzerland),CH,en,"Pork, chopped, raw",,44,2026-07-01
+756-FSVO-G1077,FSVO (Switzerland),CH,en,"Pork, chuck, medium, roast in oven (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G676,FSVO (Switzerland),CH,en,"Pork, chuck, roast, raw",,45,2026-07-01
+756-FSVO-G1079,FSVO (Switzerland),CH,en,"Pork, chuck, well done, roast in oven (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G43,FSVO (Switzerland),CH,en,"Pork, eye of round, raw",,44,2026-07-01
+756-FSVO-G13269,FSVO (Switzerland),CH,en,"Pork, filet, pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G677,FSVO (Switzerland),CH,en,"Pork, filet, raw1",,45,2026-07-01
+756-FSVO-G692,FSVO (Switzerland),CH,en,"Pork, ham from shoulder, cooked",,45,2026-07-01
+756-FSVO-G13289,FSVO (Switzerland),CH,en,"Pork, knuckle, braised (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G678,FSVO (Switzerland),CH,en,"Pork, knuckle, raw",,45,2026-07-01
+756-FSVO-G689,FSVO (Switzerland),CH,en,"Pork, liver, raw",,45,2026-07-01
+756-FSVO-G701,FSVO (Switzerland),CH,en,"Pork, loin, cured, raw",,44,2026-07-01
+756-FSVO-G42,FSVO (Switzerland),CH,en,"Pork, loin, raw",,44,2026-07-01
+756-FSVO-G7,FSVO (Switzerland),CH,en,"Pork, minced, raw",,44,2026-07-01
+756-FSVO-G9,FSVO (Switzerland),CH,en,"Pork, ragout, raw",,44,2026-07-01
+756-FSVO-G13270,FSVO (Switzerland),CH,en,"Pork, round, schnitzel, pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G679,FSVO (Switzerland),CH,en,"Pork, round, schnitzel, raw",,45,2026-07-01
+756-FSVO-G39,FSVO (Switzerland),CH,en,"Pork, spare ribs, raw",,44,2026-07-01
+756-FSVO-G13284,FSVO (Switzerland),CH,en,"Pork, throat, pan fried (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G41,FSVO (Switzerland),CH,en,"Pork, throat, raw",,44,2026-07-01
+756-FSVO-G1511,FSVO (Switzerland),CH,en,"Porridge, prepared (with full fat milk, without addition of sugar)",,45,2026-07-01
+756-FSVO-G1512,FSVO (Switzerland),CH,en,"Porridge, prepared (with partially skimmed milk, without addition of sugar)",,45,2026-07-01
+756-FSVO-G516,FSVO (Switzerland),CH,en,"Port, 18.5 vol%",,44,2026-07-01
+756-FSVO-G12983,FSVO (Switzerland),CH,en,Potato chips fat reduced,,45,2026-07-01
+756-FSVO-G860,FSVO (Switzerland),CH,en,Potato flakes with milk powder and salt (instant mashed potatoes),,44,2026-07-01
+756-FSVO-G14197,FSVO (Switzerland),CH,en,"Potato gnocchi, cooked",,44,2026-07-01
+756-FSVO-G1516,FSVO (Switzerland),CH,en,Potato salad with mayonnaise yogurt dressing,,44,2026-07-01
+756-FSVO-G1517,FSVO (Switzerland),CH,en,Potato salad with oil and vinagre dressing,,44,2026-07-01
+756-FSVO-G497,FSVO (Switzerland),CH,en,Potato starch,,40,2026-07-01
+756-FSVO-G14259,FSVO (Switzerland),CH,en,"Potato, new, with skin, boiled (without salt)",,44,2026-07-01
+756-FSVO-G813,FSVO (Switzerland),CH,en,"Potato, peeled, raw",,45,2026-07-01
+756-FSVO-G1057,FSVO (Switzerland),CH,en,"Potatoe, peeled, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G14258,FSVO (Switzerland),CH,en,"Potatoe, with skin, baked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G1599,FSVO (Switzerland),CH,en,"Potatoes au gratin ""dauphinois"", prepared",,45,2026-07-01
+756-FSVO-G1600,FSVO (Switzerland),CH,en,"Potatoes au gratin ""savoyard"", prepared",,45,2026-07-01
+756-FSVO-G1100,FSVO (Switzerland),CH,en,"Poultry (average excluding offal), raw",,45,2026-07-01
+756-FSVO-G1109,FSVO (Switzerland),CH,en,"Poultry with skin (average), raw",,45,2026-07-01
+756-FSVO-G1108,FSVO (Switzerland),CH,en,"Poultry without skin (average excluding offal), raw",,45,2026-07-01
+756-FSVO-G14296,FSVO (Switzerland),CH,en,Pretzel sticks (dry lye pretzel),,44,2026-07-01
+756-FSVO-G558,FSVO (Switzerland),CH,en,"Processed cheese, 15% fidm, slice",,44,2026-07-01
+756-FSVO-G560,FSVO (Switzerland),CH,en,"Processed cheese, 15% fidm, spreadable",,44,2026-07-01
+756-FSVO-G559,FSVO (Switzerland),CH,en,"Processed cheese, 45% fidm, slice",,44,2026-07-01
+756-FSVO-G561,FSVO (Switzerland),CH,en,"Processed cheese, 45% fidm, spreadable",,44,2026-07-01
+756-FSVO-G563,FSVO (Switzerland),CH,en,"Processed cheese, 50% fidm, slice",,44,2026-07-01
+756-FSVO-G565,FSVO (Switzerland),CH,en,"Processed cheese, 50% fidm, spreadable",,44,2026-07-01
+756-FSVO-G1531,FSVO (Switzerland),CH,en,"Prune plum pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1529,FSVO (Switzerland),CH,en,"Prune plum pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G479,FSVO (Switzerland),CH,en,"Prune plum, fresh",,45,2026-07-01
+756-FSVO-G1056,FSVO (Switzerland),CH,en,"Prune plum, stewed, drained (without addition of sugar)",,45,2026-07-01
+756-FSVO-G475,FSVO (Switzerland),CH,en,"Prune, dried",,41,2026-07-01
+756-FSVO-G874,FSVO (Switzerland),CH,en,Prussian cookie,,45,2026-07-01
+756-FSVO-G806,FSVO (Switzerland),CH,en,"Pudding, caramel",,44,2026-07-01
+756-FSVO-G810,FSVO (Switzerland),CH,en,"Pudding, chocolate",,44,2026-07-01
+756-FSVO-G809,FSVO (Switzerland),CH,en,"Pudding, vanilla",,44,2026-07-01
+756-FSVO-G13445,FSVO (Switzerland),CH,en,"Puff pastry (with vegetable fat), raw",,45,2026-07-01
+756-FSVO-G928,FSVO (Switzerland),CH,en,Puff pastry sticks,,45,2026-07-01
+756-FSVO-G904,FSVO (Switzerland),CH,en,"Puff pastry, home-made (with butter), raw",,45,2026-07-01
+756-FSVO-G905,FSVO (Switzerland),CH,en,"Puff pastry, home-made (with vegetable fat), raw",,45,2026-07-01
+756-FSVO-G14141,FSVO (Switzerland),CH,en,Puffed or extruded cereals with cocoa or chocolate,,45,2026-07-01
+756-FSVO-G14137,FSVO (Switzerland),CH,en,"Puffed rice, crispy",,45,2026-07-01
+756-FSVO-G14139,FSVO (Switzerland),CH,en,Puffed wheat with honey or other sugars,,45,2026-07-01
+756-FSVO-G1662,FSVO (Switzerland),CH,en,"Pumpkin piccata, prepared",,44,2026-07-01
+756-FSVO-G13404,FSVO (Switzerland),CH,en,Pumpkin seed oil,,45,2026-07-01
+756-FSVO-G276,FSVO (Switzerland),CH,en,Pumpkin seeds,,45,2026-07-01
+756-FSVO-G480,FSVO (Switzerland),CH,en,"Pumpkin, raw",,44,2026-07-01
+756-FSVO-G1020,FSVO (Switzerland),CH,en,"Pumpkin, steamed (without addition of salt)",,44,2026-07-01
+756-FSVO-G1541,FSVO (Switzerland),CH,en,"Quiche Lorraine, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1542,FSVO (Switzerland),CH,en,"Quiche Lorraine, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G1055,FSVO (Switzerland),CH,en,"Quince, cooked, drained (without addition of sugar)",,45,2026-07-01
+756-FSVO-G476,FSVO (Switzerland),CH,en,"Quince, fresh",,45,2026-07-01
+756-FSVO-G13396,FSVO (Switzerland),CH,en,"Quinoa, cooked (without addition of salt and fat)",,45,2026-07-01
+756-FSVO-G13394,FSVO (Switzerland),CH,en,"Quinoa, raw",,45,2026-07-01
+756-FSVO-G532,FSVO (Switzerland),CH,en,Raclette cheese,,45,2026-07-01
+756-FSVO-G458,FSVO (Switzerland),CH,en,"Radicchio red, raw",,41,2026-07-01
+756-FSVO-G361,FSVO (Switzerland),CH,en,"Radish, raw",,45,2026-07-01
+756-FSVO-G456,FSVO (Switzerland),CH,en,"Radish, red, raw",,45,2026-07-01
+756-FSVO-G477,FSVO (Switzerland),CH,en,"Raisins, dried (grape)/ sultanas",,45,2026-07-01
+756-FSVO-G600,FSVO (Switzerland),CH,en,Rapeseed oil,,45,2026-07-01
+756-FSVO-G1069,FSVO (Switzerland),CH,en,"Rapeseed oil HOLL (high oleic, low linolenic)",,45,2026-07-01
+756-FSVO-G917,FSVO (Switzerland),CH,en,Rascal (Shortbread cookie with jam),,45,2026-07-01
+756-FSVO-G390,FSVO (Switzerland),CH,en,"Raspberry, raw",,45,2026-07-01
+756-FSVO-G1665,FSVO (Switzerland),CH,en,"Ratatouille, prepared",,44,2026-07-01
+756-FSVO-G1117,FSVO (Switzerland),CH,en,Raw cured meat raw (average),,45,2026-07-01
+756-FSVO-G1114,FSVO (Switzerland),CH,en,Raw sausages (average),,45,2026-07-01
+756-FSVO-G1115,FSVO (Switzerland),CH,en,Raw sausages with interrupted maturation (average),,45,2026-07-01
+756-FSVO-G533,FSVO (Switzerland),CH,en,Reblochon cheese,,44,2026-07-01
+756-FSVO-G364,FSVO (Switzerland),CH,en,"Red cabbage, raw",,45,2026-07-01
+756-FSVO-G1022,FSVO (Switzerland),CH,en,"Red cabbage, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1592,FSVO (Switzerland),CH,en,"Red currant pie, homemade (with sweet short pastry base)",,45,2026-07-01
+756-FSVO-G1595,FSVO (Switzerland),CH,en,"Red currant pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1593,FSVO (Switzerland),CH,en,"Red currant pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G13477,FSVO (Switzerland),CH,en,"Rhubarb compote, with sugar",,45,2026-07-01
+756-FSVO-G1548,FSVO (Switzerland),CH,en,"Rhubarb pie, homemade, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1547,FSVO (Switzerland),CH,en,"Rhubarb pie, homemade, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G362,FSVO (Switzerland),CH,en,"Rhubarb, raw",,45,2026-07-01
+756-FSVO-G13450,FSVO (Switzerland),CH,en,"Rice drink, plain",,45,2026-07-01
+756-FSVO-G14133,FSVO (Switzerland),CH,en,"Rice drink, plain with calcium fortified",,45,2026-07-01
+756-FSVO-G1065,FSVO (Switzerland),CH,en,"Rice parboiled, cooked in salted water (uniodised)",,44,2026-07-01
+756-FSVO-G419,FSVO (Switzerland),CH,en,"Rice parboiled, raw",,44,2026-07-01
+756-FSVO-G1066,FSVO (Switzerland),CH,en,"Rice polished, cooked in salted water (uniodised)",,45,2026-07-01
+756-FSVO-G427,FSVO (Switzerland),CH,en,"Rice polished, raw",,45,2026-07-01
+756-FSVO-G1514,FSVO (Switzerland),CH,en,"Rice pudding, prepared (with full fat milk, without addition of sugar)",,45,2026-07-01
+756-FSVO-G1513,FSVO (Switzerland),CH,en,"Rice pudding, prepared (with partially skimmed milk, without addition of sugar)",,45,2026-07-01
+756-FSVO-G428,FSVO (Switzerland),CH,en,"Rice unpolished (wholemeal), raw",,44,2026-07-01
+756-FSVO-G1067,FSVO (Switzerland),CH,en,"Rice unpolished, cooked in salted water (uniodised)",,44,2026-07-01
+756-FSVO-G14255,FSVO (Switzerland),CH,en,"Risotto with cheese, homemade",,45,2026-07-01
+756-FSVO-G10567,FSVO (Switzerland),CH,en,"Risotto with tomatoes, homemade",,45,2026-07-01
+756-FSVO-G1584,FSVO (Switzerland),CH,en,"Risotto without cheese, prepared",,45,2026-07-01
+756-FSVO-G1189,FSVO (Switzerland),CH,en,"Ristretto with coffee cream, no sugar added",,44,2026-07-01
+756-FSVO-G1675,FSVO (Switzerland),CH,en,"Riz Casimir with chicken, prepared",,44,2026-07-01
+756-FSVO-G1677,FSVO (Switzerland),CH,en,"Riz Casimir with veal, prepared",,44,2026-07-01
+756-FSVO-G468,FSVO (Switzerland),CH,en,"Rocket, raw",,45,2026-07-01
+756-FSVO-G28,FSVO (Switzerland),CH,en,"Roe (deer), ragout, raw",,43,2026-07-01
+756-FSVO-G29,FSVO (Switzerland),CH,en,"Roe (deer), schnitzel, raw",,43,2026-07-01
+756-FSVO-G13333,FSVO (Switzerland),CH,en,"Rolled smoked ham, cooked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G805,FSVO (Switzerland),CH,en,Rollmops (pickled herring),,45,2026-07-01
+756-FSVO-G718,FSVO (Switzerland),CH,en,"Rollschinken, cured and smoked pork meat",,45,2026-07-01
+756-FSVO-G441,FSVO (Switzerland),CH,en,Romaine lettuce (cos lettuce),,45,2026-07-01
+756-FSVO-G1161,FSVO (Switzerland),CH,en,"Root and tuber vegetables (average), boiled (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1267,FSVO (Switzerland),CH,en,"Root and tuber vegetables (average), raw",,45,2026-07-01
+756-FSVO-G1162,FSVO (Switzerland),CH,en,"Root and tuber vegetables (average), steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1163,FSVO (Switzerland),CH,en,"Root and tuber vegetables (average), stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G484,FSVO (Switzerland),CH,en,Roquefort cheese,,45,2026-07-01
+756-FSVO-G14269,FSVO (Switzerland),CH,en,"Rosemary, dried",,39,2026-07-01
+756-FSVO-G462,FSVO (Switzerland),CH,en,"Rosemary, fresh",,39,2026-07-01
+756-FSVO-G858,FSVO (Switzerland),CH,en,"Rosti (shredded potatoes), unprepared",,45,2026-07-01
+756-FSVO-G930,FSVO (Switzerland),CH,en,Rusk,,45,2026-07-01
+756-FSVO-G929,FSVO (Switzerland),CH,en,Rusk wholemeal,,45,2026-07-01
+756-FSVO-G1607,FSVO (Switzerland),CH,en,"Russian salad, prepared",,45,2026-07-01
+756-FSVO-G824,FSVO (Switzerland),CH,en,Rye bread from Valais,,45,2026-07-01
+756-FSVO-G846,FSVO (Switzerland),CH,en,Rye bread with rye grist,,45,2026-07-01
+756-FSVO-G830,FSVO (Switzerland),CH,en,Rye bread with sour dough,,45,2026-07-01
+756-FSVO-G749,FSVO (Switzerland),CH,en,Rye flour (wholemeal) Type 1800,,45,2026-07-01
+756-FSVO-G752,FSVO (Switzerland),CH,en,Rye flour Type 1050,,45,2026-07-01
+756-FSVO-G748,FSVO (Switzerland),CH,en,Rye flour Type 815,,45,2026-07-01
+756-FSVO-G589,FSVO (Switzerland),CH,en,Safflower oil,,45,2026-07-01
+756-FSVO-G461,FSVO (Switzerland),CH,en,"Sage, raw",,39,2026-07-01
+756-FSVO-G1201,FSVO (Switzerland),CH,en,"Salad dressing french style, home-made (with rapeseed oil)",,44,2026-07-01
+756-FSVO-G1200,FSVO (Switzerland),CH,en,"Salad dressing italian style, home-made (with olive oil)",,45,2026-07-01
+756-FSVO-G14273,FSVO (Switzerland),CH,en,"Salad dressing with yogurt, home-made",,44,2026-07-01
+756-FSVO-G13503,FSVO (Switzerland),CH,en,"Salad dressing, french style",,45,2026-07-01
+756-FSVO-G13502,FSVO (Switzerland),CH,en,"Salad dressing, italienisch style",,45,2026-07-01
+756-FSVO-G783,FSVO (Switzerland),CH,en,Salametti,,44,2026-07-01
+756-FSVO-G1091,FSVO (Switzerland),CH,en,Salami,,45,2026-07-01
+756-FSVO-G1094,FSVO (Switzerland),CH,en,"Salami ""budget"" type",,45,2026-07-01
+756-FSVO-G13354,FSVO (Switzerland),CH,en,"Salmon, cultured, filet, steamed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G194,FSVO (Switzerland),CH,en,"Salmon, cultured, raw",,45,2026-07-01
+756-FSVO-G193,FSVO (Switzerland),CH,en,"Salmon, smoked",,44,2026-07-01
+756-FSVO-G210,FSVO (Switzerland),CH,en,"Salmon, wild, raw",,45,2026-07-01
+756-FSVO-G1089,FSVO (Switzerland),CH,en,Salsiz sausage,,45,2026-07-01
+756-FSVO-G14088,FSVO (Switzerland),CH,en,"Salt, himalaya salt",,42,2026-07-01
+756-FSVO-G14087,FSVO (Switzerland),CH,en,"Salt, sea salt, fleur de sel",,43,2026-07-01
+756-FSVO-G14086,FSVO (Switzerland),CH,en,"Salt, sea salt, standard, white, without iodine and fluoride added",,44,2026-07-01
+756-FSVO-G1687,FSVO (Switzerland),CH,en,"Saltimbocca, pan fried in rapeseed oil HOLL",,45,2026-07-01
+756-FSVO-G10562,FSVO (Switzerland),CH,en,"Samosa, deep-fried",,45,2026-07-01
+756-FSVO-G1551,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with cold cuts,,44,2026-07-01
+756-FSVO-G1553,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with dried meat,,44,2026-07-01
+756-FSVO-G1557,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with ham,,44,2026-07-01
+756-FSVO-G1505,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with luncheon meat,,45,2026-07-01
+756-FSVO-G1561,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with mozzarella,,44,2026-07-01
+756-FSVO-G1549,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with raw ham,,45,2026-07-01
+756-FSVO-G1555,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with salami,,44,2026-07-01
+756-FSVO-G1559,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with semi hard cheese,,44,2026-07-01
+756-FSVO-G1521,FSVO (Switzerland),CH,en,Sandwich (baguette bread) with soft cheese,,44,2026-07-01
+756-FSVO-G1552,FSVO (Switzerland),CH,en,Sandwich (brown bread) with cold cuts,,44,2026-07-01
+756-FSVO-G1554,FSVO (Switzerland),CH,en,Sandwich (brown bread) with dried meat,,44,2026-07-01
+756-FSVO-G1558,FSVO (Switzerland),CH,en,Sandwich (brown bread) with ham,,44,2026-07-01
+756-FSVO-G1506,FSVO (Switzerland),CH,en,Sandwich (brown bread) with luncheon meat,,45,2026-07-01
+756-FSVO-G1562,FSVO (Switzerland),CH,en,Sandwich (brown bread) with mozzarella,,44,2026-07-01
+756-FSVO-G1550,FSVO (Switzerland),CH,en,Sandwich (brown bread) with raw ham,,45,2026-07-01
+756-FSVO-G1556,FSVO (Switzerland),CH,en,Sandwich (brown bread) with salami,,44,2026-07-01
+756-FSVO-G1560,FSVO (Switzerland),CH,en,Sandwich (brown bread) with semi hard cheese,,44,2026-07-01
+756-FSVO-G1520,FSVO (Switzerland),CH,en,Sandwich (brown bread) with soft cheese,,44,2026-07-01
+756-FSVO-G13978,FSVO (Switzerland),CH,en,"Sardine, in tomatosauce, canned",,45,2026-07-01
+756-FSVO-G780,FSVO (Switzerland),CH,en,Saucisson sausage,,44,2026-07-01
+756-FSVO-G13341,FSVO (Switzerland),CH,en,"Saucisson sausage, cooked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G647,FSVO (Switzerland),CH,en,"Sauerkraut, pickled",,39,2026-07-01
+756-FSVO-G1568,FSVO (Switzerland),CH,en,"Sausage salad, prepared",,44,2026-07-01
+756-FSVO-G1088,FSVO (Switzerland),CH,en,Sausage Vaudois,,41,2026-07-01
+756-FSVO-G1080,FSVO (Switzerland),CH,en,"Sausage, veal",,41,2026-07-01
+756-FSVO-G14183,FSVO (Switzerland),CH,en,"Sausage, veal, grilled (without addition of fat and salt)",,41,2026-07-01
+756-FSVO-G14149,FSVO (Switzerland),CH,en,"Sausage, vegan, made from tofu or soy protein",,44,2026-07-01
+756-FSVO-G14150,FSVO (Switzerland),CH,en,"Sausage,vegan, made from seitan or wheat protein",,43,2026-07-01
+756-FSVO-G1543,FSVO (Switzerland),CH,en,"Savoury cheese quiche, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1544,FSVO (Switzerland),CH,en,"Savoury cheese quiche, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G454,FSVO (Switzerland),CH,en,"Savoy cabbage, raw",,44,2026-07-01
+756-FSVO-G1030,FSVO (Switzerland),CH,en,"Savoy cabbage, steamed (without addition of salt)",,44,2026-07-01
+756-FSVO-G552,FSVO (Switzerland),CH,en,Sbrinz,,45,2026-07-01
+756-FSVO-G507,FSVO (Switzerland),CH,en,Schabziger (Swiss green cheese),,44,2026-07-01
+756-FSVO-G1685,FSVO (Switzerland),CH,en,Schnitzel bread with cocktail sauce,,45,2026-07-01
+756-FSVO-G1686,FSVO (Switzerland),CH,en,Schnitzel bread with tartare sauce,,45,2026-07-01
+756-FSVO-G791,FSVO (Switzerland),CH,en,Schützenwurst sausage,,44,2026-07-01
+756-FSVO-G1603,FSVO (Switzerland),CH,en,"Scrambled egg with herbs, prepared",,45,2026-07-01
+756-FSVO-G1605,FSVO (Switzerland),CH,en,"Scrambled eggs with cheese, prepared",,45,2026-07-01
+756-FSVO-G1606,FSVO (Switzerland),CH,en,"Scrambled eggs with ham, prepared",,45,2026-07-01
+756-FSVO-G1604,FSVO (Switzerland),CH,en,"Scrambled eggs with mushrooms, prepared",,45,2026-07-01
+756-FSVO-G1602,FSVO (Switzerland),CH,en,"Scrambled eggs, prepared",,45,2026-07-01
+756-FSVO-G13466,FSVO (Switzerland),CH,en,"Seaweed, Nori, dried",,43,2026-07-01
+756-FSVO-G1170,FSVO (Switzerland),CH,en,"Seeds, kernels, nuts (average), unsalted",,45,2026-07-01
+756-FSVO-G14118,FSVO (Switzerland),CH,en,Seitan,,45,2026-07-01
+756-FSVO-G833,FSVO (Switzerland),CH,en,Semi-white bread,,45,2026-07-01
+756-FSVO-G14078,FSVO (Switzerland),CH,en,Semi-white bread (with iodized salt),,45,2026-07-01
+756-FSVO-G1463,FSVO (Switzerland),CH,en,"Semmeli (bread roll, white)",,45,2026-07-01
+756-FSVO-G14248,FSVO (Switzerland),CH,en,Semolina pudding with sugar,,45,2026-07-01
+756-FSVO-G1510,FSVO (Switzerland),CH,en,"Semolina pudding, prepared (with full fat milk, without addition of sugar)",,45,2026-07-01
+756-FSVO-G1509,FSVO (Switzerland),CH,en,"Semolina pudding, prepared (with partially skimmed milk, without addition of sugar)",,45,2026-07-01
+756-FSVO-G1508,FSVO (Switzerland),CH,en,"Semolina slice, prepared (with full fat milk)",,45,2026-07-01
+756-FSVO-G1507,FSVO (Switzerland),CH,en,"Semolina slice, prepared (with partially skimmed milk)",,45,2026-07-01
+756-FSVO-G14107,FSVO (Switzerland),CH,en,Sesame oil,,45,2026-07-01
+756-FSVO-G280,FSVO (Switzerland),CH,en,Sesame seeds whole,,45,2026-07-01
+756-FSVO-G408,FSVO (Switzerland),CH,en,"Sesame seeds, peeled",,45,2026-07-01
+756-FSVO-G14281,FSVO (Switzerland),CH,en,"Shallot, raw",,43,2026-07-01
+756-FSVO-G1099,FSVO (Switzerland),CH,en,"Shellfish (average), raw",,45,2026-07-01
+756-FSVO-G515,FSVO (Switzerland),CH,en,"Sherry, 18.5 vol%",,44,2026-07-01
+756-FSVO-G875,FSVO (Switzerland),CH,en,"Short bread cookie (Sablé), homemade",,45,2026-07-01
+756-FSVO-G14044,FSVO (Switzerland),CH,en,"Short pastry base (with butter), sweet, baked",,45,2026-07-01
+756-FSVO-G14043,FSVO (Switzerland),CH,en,"Short pastry base (with butter), sweet, raw",,45,2026-07-01
+756-FSVO-G14045,FSVO (Switzerland),CH,en,"Short pastry base (with vegetable fat), sweet, baked",,45,2026-07-01
+756-FSVO-G909,FSVO (Switzerland),CH,en,"Short pastry base (with vegetable fat), sweet, raw",,45,2026-07-01
+756-FSVO-G1498,FSVO (Switzerland),CH,en,"Shrimp cocktail, prepared",,45,2026-07-01
+756-FSVO-G14293,FSVO (Switzerland),CH,en,"Shrimp, peeled, cooked",,44,2026-07-01
+756-FSVO-G766,FSVO (Switzerland),CH,en,"Shrimp, peeled, raw (fresh or frozen)",,45,2026-07-01
+756-FSVO-G578,FSVO (Switzerland),CH,en,Skimmed milk powder,,45,2026-07-01
+756-FSVO-G954,FSVO (Switzerland),CH,en,Soft caramel candies,,39,2026-07-01
+756-FSVO-G1197,FSVO (Switzerland),CH,en,Soft cheese (average without fat reduced products),,44,2026-07-01
+756-FSVO-G13391,FSVO (Switzerland),CH,en,"Soft cheese, 45 to 54.9% fidm",,44,2026-07-01
+756-FSVO-G631,FSVO (Switzerland),CH,en,"Soft cheese, 60% fidm",,44,2026-07-01
+756-FSVO-G13392,FSVO (Switzerland),CH,en,"Soft cheese, at least 55% fidm",,44,2026-07-01
+756-FSVO-G485,FSVO (Switzerland),CH,en,"Soft cheese, Mascarpone",,44,2026-07-01
+756-FSVO-G595,FSVO (Switzerland),CH,en,"Soft drink, with flavor, sweetened",,44,2026-07-01
+756-FSVO-G13924,FSVO (Switzerland),CH,en,Soft goat's cheese,,45,2026-07-01
+756-FSVO-G10561,FSVO (Switzerland),CH,en,"Somosa, baked",,45,2026-07-01
+756-FSVO-G892,FSVO (Switzerland),CH,en,"Sorbet, fruit",,39,2026-07-01
+756-FSVO-G574,FSVO (Switzerland),CH,en,Sour cream (crème fraîche) 35% fat,,44,2026-07-01
+756-FSVO-G575,FSVO (Switzerland),CH,en,Sour cream 15% fat,,44,2026-07-01
+756-FSVO-G14223,FSVO (Switzerland),CH,en,"Soy drink, chocolate",,44,2026-07-01
+756-FSVO-G13456,FSVO (Switzerland),CH,en,Soy sauce,,41,2026-07-01
+756-FSVO-G72,FSVO (Switzerland),CH,en,"Soya drink, plain",,45,2026-07-01
+756-FSVO-G14129,FSVO (Switzerland),CH,en,"Soya drink, plain, with calcium and vitamin fortified",,45,2026-07-01
+756-FSVO-G996,FSVO (Switzerland),CH,en,"Soya flour, defatted",,45,2026-07-01
+756-FSVO-G995,FSVO (Switzerland),CH,en,"Soya flour, full fat",,45,2026-07-01
+756-FSVO-G14147,FSVO (Switzerland),CH,en,"Soya, textured (pieces, minced), dried",,45,2026-07-01
+756-FSVO-G603,FSVO (Switzerland),CH,en,Soybean oil,,45,2026-07-01
+756-FSVO-G466,FSVO (Switzerland),CH,en,Soybean sprouts,,39,2026-07-01
+756-FSVO-G1061,FSVO (Switzerland),CH,en,"Soybean, cooked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G442,FSVO (Switzerland),CH,en,"Soybean, dried",,45,2026-07-01
+756-FSVO-G551,FSVO (Switzerland),CH,en,"Sparkling wine, champagne",,44,2026-07-01
+756-FSVO-G1399,FSVO (Switzerland),CH,en,Spätzle flour,,45,2026-07-01
+756-FSVO-G14180,FSVO (Switzerland),CH,en,"Spätzli, cooked, drained, homemade",,45,2026-07-01
+756-FSVO-G14198,FSVO (Switzerland),CH,en,"Spätzli, fried (without added fat and salt)",,45,2026-07-01
+756-FSVO-G14184,FSVO (Switzerland),CH,en,"Spätzli, fried with butter",,45,2026-07-01
+756-FSVO-G1043,FSVO (Switzerland),CH,en,"Spelt, fine flour (type 550)",,45,2026-07-01
+756-FSVO-G1041,FSVO (Switzerland),CH,en,"Spelt, flour ""Ruch"" (type 1100)",,27,2026-07-01
+756-FSVO-G1042,FSVO (Switzerland),CH,en,"Spelt, wholemeal flour (type 1900)",,44,2026-07-01
+756-FSVO-G14240,FSVO (Switzerland),CH,en,"Spinach in cream sauce, cooked",,44,2026-07-01
+756-FSVO-G1566,FSVO (Switzerland),CH,en,"Spinach quiche, baked (with cake dough)",,44,2026-07-01
+756-FSVO-G1567,FSVO (Switzerland),CH,en,"Spinach quiche, baked (with puff pastry)",,44,2026-07-01
+756-FSVO-G365,FSVO (Switzerland),CH,en,"Spinach, raw",,45,2026-07-01
+756-FSVO-G1025,FSVO (Switzerland),CH,en,"Spinach, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G646,FSVO (Switzerland),CH,en,"Spirits, 40 vol% (e.g. Vodka, gin)",,44,2026-07-01
+756-FSVO-G518,FSVO (Switzerland),CH,en,"Spirits, grain, 40% vol (e.g. whisky)",,44,2026-07-01
+756-FSVO-G644,FSVO (Switzerland),CH,en,"Spirits, Kirsch, Cherry Schnaps",,44,2026-07-01
+756-FSVO-G520,FSVO (Switzerland),CH,en,"Spirits, sugar cane (e.g. rum)",,44,2026-07-01
+756-FSVO-G519,FSVO (Switzerland),CH,en,"Spirits, wine (e.g. cognac, brandy)",,44,2026-07-01
+756-FSVO-G14207,FSVO (Switzerland),CH,en,"Spreadable cream cheese preparation (around 20 % fat), plain",,44,2026-07-01
+756-FSVO-G14061,FSVO (Switzerland),CH,en,"Spring roll, deep fried",,45,2026-07-01
+756-FSVO-G1656,FSVO (Switzerland),CH,en,"Squash slices, breaded, prepared",,44,2026-07-01
+756-FSVO-G764,FSVO (Switzerland),CH,en,"Squid, raw",,45,2026-07-01
+756-FSVO-G792,FSVO (Switzerland),CH,en,St. Gall Schüblig sausage,,44,2026-07-01
+756-FSVO-G570,FSVO (Switzerland),CH,en,St. Paulin cheese,,44,2026-07-01
+756-FSVO-G385,FSVO (Switzerland),CH,en,"Strawberry, fresh",,45,2026-07-01
+756-FSVO-G13418,FSVO (Switzerland),CH,en,"Strudel dough, raw",,45,2026-07-01
+756-FSVO-G465,FSVO (Switzerland),CH,en,"Sugar loaf chicory, raw",,44,2026-07-01
+756-FSVO-G438,FSVO (Switzerland),CH,en,"Sugar pea, raw",,45,2026-07-01
+756-FSVO-G1012,FSVO (Switzerland),CH,en,"Sugar pea, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G471,FSVO (Switzerland),CH,en,"Sugar, brown",,45,2026-07-01
+756-FSVO-G470,FSVO (Switzerland),CH,en,"Sugar, white",,45,2026-07-01
+756-FSVO-G598,FSVO (Switzerland),CH,en,Sunflower oil,,45,2026-07-01
+756-FSVO-G1068,FSVO (Switzerland),CH,en,"Sunflower oil HO (high oleic), refined",,45,2026-07-01
+756-FSVO-G281,FSVO (Switzerland),CH,en,Sunflower seeds,,45,2026-07-01
+756-FSVO-G770,FSVO (Switzerland),CH,en,Surimi,,45,2026-07-01
+756-FSVO-G1033,FSVO (Switzerland),CH,en,"Sweet corn (canned), heated (without addition of salt)",,44,2026-07-01
+756-FSVO-G632,FSVO (Switzerland),CH,en,Sweet corn canned,,44,2026-07-01
+756-FSVO-G633,FSVO (Switzerland),CH,en,"Sweet corn cob, pickled",,40,2026-07-01
+756-FSVO-G432,FSVO (Switzerland),CH,en,"Sweet corn, raw",,43,2026-07-01
+756-FSVO-G1032,FSVO (Switzerland),CH,en,"Sweet corn, steamed",,43,2026-07-01
+756-FSVO-G14262,FSVO (Switzerland),CH,en,"Sweet potato, baked (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G13406,FSVO (Switzerland),CH,en,"Sweet potato, raw",,45,2026-07-01
+756-FSVO-G13407,FSVO (Switzerland),CH,en,"Sweet potato, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G602,FSVO (Switzerland),CH,en,Sweet whey,,44,2026-07-01
+756-FSVO-G450,FSVO (Switzerland),CH,en,"Swiss chard, raw",,43,2026-07-01
+756-FSVO-G1016,FSVO (Switzerland),CH,en,"Swiss chard, steamed (without addition of salt)",,43,2026-07-01
+756-FSVO-G569,FSVO (Switzerland),CH,en,Syrup undiluted,,40,2026-07-01
+756-FSVO-G1132,FSVO (Switzerland),CH,en,"Syrup, ready to drink (dilution 1:5.5)",,45,2026-07-01
+756-FSVO-G762,FSVO (Switzerland),CH,en,Table salt iodized,,45,2026-07-01
+756-FSVO-G10457,FSVO (Switzerland),CH,en,Table salt iodized and fluoridized,,45,2026-07-01
+756-FSVO-G634,FSVO (Switzerland),CH,en,Table salt without iodine and fluoride,,45,2026-07-01
+756-FSVO-G1609,FSVO (Switzerland),CH,en,"Taboulé, prepared (with Bulgur)",,44,2026-07-01
+756-FSVO-G1610,FSVO (Switzerland),CH,en,"Taboulé, prepared (with Couscous)",,45,2026-07-01
+756-FSVO-G1684,FSVO (Switzerland),CH,en,"Tartare sauce with rapeseed mayonnaise, home-made",,45,2026-07-01
+756-FSVO-G14231,FSVO (Switzerland),CH,en,Tarte au citron,,44,2026-07-01
+756-FSVO-G803,FSVO (Switzerland),CH,en,"Tea, no sugar added",,44,2026-07-01
+756-FSVO-G14251,FSVO (Switzerland),CH,en,"Tempeh, plain",,45,2026-07-01
+756-FSVO-G774,FSVO (Switzerland),CH,en,Terrine de campagne,,44,2026-07-01
+756-FSVO-G796,FSVO (Switzerland),CH,en,"Terrine, game meat",,44,2026-07-01
+756-FSVO-G495,FSVO (Switzerland),CH,en,Tête de Moine,,45,2026-07-01
+756-FSVO-G13956,FSVO (Switzerland),CH,en,Thickened pear juice,,44,2026-07-01
+756-FSVO-G1496,FSVO (Switzerland),CH,en,"Thin pancakes with bacon, prepared",,45,2026-07-01
+756-FSVO-G1489,FSVO (Switzerland),CH,en,"Thin pancakes with camembert cheese, prepared",,45,2026-07-01
+756-FSVO-G1495,FSVO (Switzerland),CH,en,"Thin pancakes with ham, prepared",,45,2026-07-01
+756-FSVO-G1491,FSVO (Switzerland),CH,en,"Thin pancakes with mushrooms, prepared",,44,2026-07-01
+756-FSVO-G1494,FSVO (Switzerland),CH,en,"Thin pancakes with Nutella, prepared",,45,2026-07-01
+756-FSVO-G1488,FSVO (Switzerland),CH,en,"Thin pancakes with sugar and cinnamon, prepared",,45,2026-07-01
+756-FSVO-G1493,FSVO (Switzerland),CH,en,"Thin pancakes with vegetable filling, prepared",,45,2026-07-01
+756-FSVO-G1487,FSVO (Switzerland),CH,en,"Thin pancakes, prepared",,45,2026-07-01
+756-FSVO-G460,FSVO (Switzerland),CH,en,"Thyme, fresh",,39,2026-07-01
+756-FSVO-G556,FSVO (Switzerland),CH,en,"Tilsiter, pasteurized milk, at least 45% fidm",,45,2026-07-01
+756-FSVO-G557,FSVO (Switzerland),CH,en,"Tilsiter, raw milk, at least 45% fidm",,45,2026-07-01
+756-FSVO-G14023,FSVO (Switzerland),CH,en,Tiramisu,,43,2026-07-01
+756-FSVO-G14120,FSVO (Switzerland),CH,en,"Tofu ferm, plain (produced with calcium salt)",,45,2026-07-01
+756-FSVO-G14119,FSVO (Switzerland),CH,en,"Tofu, ferm, plain (produced with nigari)",,45,2026-07-01
+756-FSVO-G13437,FSVO (Switzerland),CH,en,"Tofu, firm, plain (average)",,45,2026-07-01
+756-FSVO-G14167,FSVO (Switzerland),CH,en,"Tofu, firm, plain (average), roasted (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G13438,FSVO (Switzerland),CH,en,"Tofu, silken (soft), plain",,45,2026-07-01
+756-FSVO-G14090,FSVO (Switzerland),CH,en,"Tofu, smoked (average)",,44,2026-07-01
+756-FSVO-G14168,FSVO (Switzerland),CH,en,"Tofu, smoked (average), roasted (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G14122,FSVO (Switzerland),CH,en,"Tofu, smoked (produced with calcium salt)",,44,2026-07-01
+756-FSVO-G14121,FSVO (Switzerland),CH,en,"Tofu, smoked (produced with nigari)",,44,2026-07-01
+756-FSVO-G564,FSVO (Switzerland),CH,en,Tomato juice,,45,2026-07-01
+756-FSVO-G636,FSVO (Switzerland),CH,en,Tomato paste,,45,2026-07-01
+756-FSVO-G1618,FSVO (Switzerland),CH,en,"Tomato quiche, baked (with cake dough)",,45,2026-07-01
+756-FSVO-G1617,FSVO (Switzerland),CH,en,"Tomato quiche, baked (with puff pastry)",,45,2026-07-01
+756-FSVO-G667,FSVO (Switzerland),CH,en,Tomato sauce,,40,2026-07-01
+756-FSVO-G670,FSVO (Switzerland),CH,en,Tomato soup,,44,2026-07-01
+756-FSVO-G13463,FSVO (Switzerland),CH,en,"Tomato, dried",,43,2026-07-01
+756-FSVO-G13490,FSVO (Switzerland),CH,en,"Tomato, dried, in oil, drained",,41,2026-07-01
+756-FSVO-G637,FSVO (Switzerland),CH,en,"Tomato, peeled (pelati), canned",,45,2026-07-01
+756-FSVO-G348,FSVO (Switzerland),CH,en,"Tomato, raw",,45,2026-07-01
+756-FSVO-G1027,FSVO (Switzerland),CH,en,"Tomato, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G615,FSVO (Switzerland),CH,en,Tomme cheese,,44,2026-07-01
+756-FSVO-G10378,FSVO (Switzerland),CH,en,"Tongue (average of veal and beef), raw",,45,2026-07-01
+756-FSVO-G932,FSVO (Switzerland),CH,en,"Tortilla chips, corn-based",,40,2026-07-01
+756-FSVO-G289,FSVO (Switzerland),CH,en,"Trout, raw",,43,2026-07-01
+756-FSVO-G13976,FSVO (Switzerland),CH,en,"Trout, smoked",,45,2026-07-01
+756-FSVO-G13349,FSVO (Switzerland),CH,en,"Trout, whole, boiled (without addition of fat and salt)",,43,2026-07-01
+756-FSVO-G418,FSVO (Switzerland),CH,en,"Tuna in oil, drained",,45,2026-07-01
+756-FSVO-G417,FSVO (Switzerland),CH,en,"Tuna in water, drained",,45,2026-07-01
+756-FSVO-G1613,FSVO (Switzerland),CH,en,Tuna salad on oil-vinagre-dressing (made from tuna in water),,44,2026-07-01
+756-FSVO-G14291,FSVO (Switzerland),CH,en,"Turkey breast, cured, cooked, sliced",,45,2026-07-01
+756-FSVO-G713,FSVO (Switzerland),CH,en,"Turkey, breast (schnitzel, ground), raw",,45,2026-07-01
+756-FSVO-G13275,FSVO (Switzerland),CH,en,"Turkey, brest, schnitzel, ground, pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G887,FSVO (Switzerland),CH,en,Tyrolese cake,,45,2026-07-01
+756-FSVO-G14003,FSVO (Switzerland),CH,en,Tzatziki,,44,2026-07-01
+756-FSVO-G536,FSVO (Switzerland),CH,en,Vacherin Fribourgeois,,45,2026-07-01
+756-FSVO-G534,FSVO (Switzerland),CH,en,Vacherin Mont d'or,,44,2026-07-01
+756-FSVO-G13413,FSVO (Switzerland),CH,en,"Vanille cream, home-made, cooked",,45,2026-07-01
+756-FSVO-G1106,FSVO (Switzerland),CH,en,"Veal (average excluding offal, chop), raw",,45,2026-07-01
+756-FSVO-G1676,FSVO (Switzerland),CH,en,"Veal chopped with curry sauce, homemade",,45,2026-07-01
+756-FSVO-G1667,FSVO (Switzerland),CH,en,"Veal piccata, prepared",,45,2026-07-01
+756-FSVO-G1669,FSVO (Switzerland),CH,en,"Veal ragout with gravy, prepared",,45,2026-07-01
+756-FSVO-G13316,FSVO (Switzerland),CH,en,"Veal schnitzel, pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1681,FSVO (Switzerland),CH,en,"Veal schnitzel, pan fried in rapeseed oil HOLL",,45,2026-07-01
+756-FSVO-G1071,FSVO (Switzerland),CH,en,"Veal, breast, cooked (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G1,FSVO (Switzerland),CH,en,"Veal, breast, raw",,44,2026-07-01
+756-FSVO-G2,FSVO (Switzerland),CH,en,"Veal, chop, raw",,44,2026-07-01
+756-FSVO-G13325,FSVO (Switzerland),CH,en,"Veal, chopped, pan fried  (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-G13,FSVO (Switzerland),CH,en,"Veal, chopped, raw",,44,2026-07-01
+756-FSVO-G14,FSVO (Switzerland),CH,en,"Veal, eye of round, raw",,44,2026-07-01
+756-FSVO-G660,FSVO (Switzerland),CH,en,"Veal, filet, raw",,45,2026-07-01
+756-FSVO-G3,FSVO (Switzerland),CH,en,"Veal, filet, steak, raw",,44,2026-07-01
+756-FSVO-G673,FSVO (Switzerland),CH,en,"Veal, kidney, raw",,45,2026-07-01
+756-FSVO-G13377,FSVO (Switzerland),CH,en,"Veal, knuckle, braised (whitout addition of fat and salt)",,45,2026-07-01
+756-FSVO-G661,FSVO (Switzerland),CH,en,"Veal, knuckle, raw",,45,2026-07-01
+756-FSVO-G10,FSVO (Switzerland),CH,en,"Veal, liver, raw",,44,2026-07-01
+756-FSVO-G11,FSVO (Switzerland),CH,en,"Veal, minced, raw",,44,2026-07-01
+756-FSVO-G15,FSVO (Switzerland),CH,en,"Veal, ragout, raw",,44,2026-07-01
+756-FSVO-G662,FSVO (Switzerland),CH,en,"Veal, round, schnitzel, raw",,45,2026-07-01
+756-FSVO-G1073,FSVO (Switzerland),CH,en,"Veal, shoulder, roast in oven (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G658,FSVO (Switzerland),CH,en,"Veal, shoulder, roast, raw",,45,2026-07-01
+756-FSVO-G672,FSVO (Switzerland),CH,en,"Veal, sweetbread, raw",,45,2026-07-01
+756-FSVO-G674,FSVO (Switzerland),CH,en,"Veal, tongue, raw",,45,2026-07-01
+756-FSVO-G13324,FSVO (Switzerland),CH,en,"Veal,steak, pan fried (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G1580,FSVO (Switzerland),CH,en,"Vegetable au gratin, baked",,45,2026-07-01
+756-FSVO-G1666,FSVO (Switzerland),CH,en,"Vegetable lasagne, prepared",,44,2026-07-01
+756-FSVO-G14193,FSVO (Switzerland),CH,en,"Vegetables (average), boiled (without addition of salt and fat)",,44,2026-07-01
+756-FSVO-G1152,FSVO (Switzerland),CH,en,"Vegetables (average), raw",,44,2026-07-01
+756-FSVO-G514,FSVO (Switzerland),CH,en,"Vermouth, 15 vol%",,44,2026-07-01
+756-FSVO-G1202,FSVO (Switzerland),CH,en,Vinaigrette dressing (with rapeseed oil),,45,2026-07-01
+756-FSVO-G1693,FSVO (Switzerland),CH,en,Vinegar,,39,2026-07-01
+756-FSVO-G1199,FSVO (Switzerland),CH,en,"Vinegar-oil-salad dressing, home-made (with rapeseed oil)",,44,2026-07-01
+756-FSVO-G1680,FSVO (Switzerland),CH,en,Vitello tonnato with garnish,,44,2026-07-01
+756-FSVO-G1679,FSVO (Switzerland),CH,en,Vitello tonnato without garnish,,44,2026-07-01
+756-FSVO-G14304,FSVO (Switzerland),CH,en,"Wafer, filled and coated with chocolate",,44,2026-07-01
+756-FSVO-G14016,FSVO (Switzerland),CH,en,"Waffle, fresh",,43,2026-07-01
+756-FSVO-G271,FSVO (Switzerland),CH,en,Walnut,,45,2026-07-01
+756-FSVO-G13402,FSVO (Switzerland),CH,en,Walnut oil,,45,2026-07-01
+756-FSVO-G10542,FSVO (Switzerland),CH,en,Wasabi Paste,,8,2026-07-01
+756-FSVO-G371,FSVO (Switzerland),CH,en,"Water cress, raw",,45,2026-07-01
+756-FSVO-G893,FSVO (Switzerland),CH,en,Water ice,,39,2026-07-01
+756-FSVO-G402,FSVO (Switzerland),CH,en,"Watermelon, fresh",,45,2026-07-01
+756-FSVO-G822,FSVO (Switzerland),CH,en,"Weggli, bread roll made with butter",,45,2026-07-01
+756-FSVO-G1273,FSVO (Switzerland),CH,en,Weisswurst (veal sausage),,44,2026-07-01
+756-FSVO-G431,FSVO (Switzerland),CH,en,"Wheat bran, raw",,44,2026-07-01
+756-FSVO-G204,FSVO (Switzerland),CH,en,"Wheat flour, bakery, type 550",,45,2026-07-01
+756-FSVO-G203,FSVO (Switzerland),CH,en,"Wheat flour, high ash, type 1100",,45,2026-07-01
+756-FSVO-G207,FSVO (Switzerland),CH,en,"Wheat flour, semi white, type 720",,45,2026-07-01
+756-FSVO-G205,FSVO (Switzerland),CH,en,"Wheat flour, white, type 400",,45,2026-07-01
+756-FSVO-G206,FSVO (Switzerland),CH,en,"Wheat flour, wholemeal, type 1700",,45,2026-07-01
+756-FSVO-G430,FSVO (Switzerland),CH,en,Wheat germ,,44,2026-07-01
+756-FSVO-G593,FSVO (Switzerland),CH,en,Wheat germ oil,,45,2026-07-01
+756-FSVO-G1588,FSVO (Switzerland),CH,en,"Wheat risotto, cooked",,45,2026-07-01
+756-FSVO-G897,FSVO (Switzerland),CH,en,Wheat starch,,40,2026-07-01
+756-FSVO-G939,FSVO (Switzerland),CH,en,Wheat wolemeal flakes,,45,2026-07-01
+756-FSVO-G734,FSVO (Switzerland),CH,en,"Wheat, soft, whole grain",,45,2026-07-01
+756-FSVO-G823,FSVO (Switzerland),CH,en,White bread,,45,2026-07-01
+756-FSVO-G828,FSVO (Switzerland),CH,en,White bread from Ticino,,45,2026-07-01
+756-FSVO-G453,FSVO (Switzerland),CH,en,"White cabbage, raw",,45,2026-07-01
+756-FSVO-G1028,FSVO (Switzerland),CH,en,"White cabbage, steamed (without addition of salt)",,45,2026-07-01
+756-FSVO-G1029,FSVO (Switzerland),CH,en,"White cabbage, stewed (without addition of fat and salt)",,45,2026-07-01
+756-FSVO-G211,FSVO (Switzerland),CH,en,"Whitefish, raw",,43,2026-07-01
+756-FSVO-G585,FSVO (Switzerland),CH,en,Whole milk powder,,45,2026-07-01
+756-FSVO-G14126,FSVO (Switzerland),CH,en,"Whole milk, 3.5 % Fat, UHT",,45,2026-07-01
+756-FSVO-G62,FSVO (Switzerland),CH,en,"Whole milk, pasteurized",,45,2026-07-01
+756-FSVO-G63,FSVO (Switzerland),CH,en,"Whole milk, UHT",,45,2026-07-01
+756-FSVO-G1064,FSVO (Switzerland),CH,en,"Wholemeal pasta egg-free, cooked in salted water (uniodised)",,44,2026-07-01
+756-FSVO-G801,FSVO (Switzerland),CH,en,"Wholemeal pasta egg-free, dry",,44,2026-07-01
+756-FSVO-G802,FSVO (Switzerland),CH,en,Wholemeal rice waffles,,45,2026-07-01
+756-FSVO-G14278,FSVO (Switzerland),CH,en,Wholemeal rice waffles with honey or fruit,,45,2026-07-01
+756-FSVO-G14277,FSVO (Switzerland),CH,en,Wholemeal rice waffles with sweet coating,,44,2026-07-01
+756-FSVO-G821,FSVO (Switzerland),CH,en,Wholewheat bread,,45,2026-07-01
+756-FSVO-G1082,FSVO (Switzerland),CH,en,Wienerli (Swiss sausage),,45,2026-07-01
+756-FSVO-G14221,FSVO (Switzerland),CH,en,Wienerli (Swiss sausage) in pastry,,44,2026-07-01
+756-FSVO-G1589,FSVO (Switzerland),CH,en,"Wienerli (Swiss sausage), cooked",,45,2026-07-01
+756-FSVO-G489,FSVO (Switzerland),CH,en,"Wild boar, raw",,45,2026-07-01
+756-FSVO-G509,FSVO (Switzerland),CH,en,"Wine red, 12 vol%",,44,2026-07-01
+756-FSVO-G10477,FSVO (Switzerland),CH,en,"Wine red, 13.5 vol%",,20,2026-07-01
+756-FSVO-G508,FSVO (Switzerland),CH,en,"Wine red, 9 vol%",,44,2026-07-01
+756-FSVO-G510,FSVO (Switzerland),CH,en,"Wine white, 11 vol%",,44,2026-07-01
+756-FSVO-G511,FSVO (Switzerland),CH,en,"Wine white, 12.5 vol%",,44,2026-07-01
+756-FSVO-G10478,FSVO (Switzerland),CH,en,"Wine white, spritzer, sour",,44,2026-07-01
+756-FSVO-G10479,FSVO (Switzerland),CH,en,"Wine white, spritzer, sweet",,44,2026-07-01
+756-FSVO-G13939,FSVO (Switzerland),CH,en,Worcestershire sauce,,40,2026-07-01
+756-FSVO-G763,FSVO (Switzerland),CH,en,"Yeast (baking), pressed",,41,2026-07-01
+756-FSVO-G910,FSVO (Switzerland),CH,en,"Yeast dough (with butter), sweet, raw",,45,2026-07-01
+756-FSVO-G1177,FSVO (Switzerland),CH,en,"Yeast dough (with vegetable fat), sweet, raw",,45,2026-07-01
+756-FSVO-G839,FSVO (Switzerland),CH,en,"Yeast, dried",,38,2026-07-01
+756-FSVO-G403,FSVO (Switzerland),CH,en,"Yellow plum, fresh",,45,2026-07-01
+756-FSVO-G1192,FSVO (Switzerland),CH,en,Yoghurt with added sugar (average),,44,2026-07-01
+756-FSVO-G58,FSVO (Switzerland),CH,en,"Yogurt Bifidus, plain",,44,2026-07-01
+756-FSVO-G14135,FSVO (Switzerland),CH,en,Yogurt butter,,44,2026-07-01
+756-FSVO-G1612,FSVO (Switzerland),CH,en,Yogurt dressing (without oil),,44,2026-07-01
+756-FSVO-G590,FSVO (Switzerland),CH,en,"Yogurt flavored, low fat, with sweetener",,44,2026-07-01
+756-FSVO-G52,FSVO (Switzerland),CH,en,Yogurt natural,,44,2026-07-01
+756-FSVO-G14174,FSVO (Switzerland),CH,en,"Yogurt substitute, almond based, with fruits or flavour, with sugar",,44,2026-07-01
+756-FSVO-G14171,FSVO (Switzerland),CH,en,"Yogurt substitute, based on almond, plain",,43,2026-07-01
+756-FSVO-G14170,FSVO (Switzerland),CH,en,"Yogurt substitute, based on coconut, plain",,44,2026-07-01
+756-FSVO-G14172,FSVO (Switzerland),CH,en,"Yogurt substitute, based on coconut, with fruits or flavour, with sugar",,43,2026-07-01
+756-FSVO-G13451,FSVO (Switzerland),CH,en,"Yogurt substitute, soy-based, plain",,44,2026-07-01
+756-FSVO-G13452,FSVO (Switzerland),CH,en,"Yogurt substitute, soy-based, plain, with calcium and vitamin fortified",,43,2026-07-01
+756-FSVO-G13453,FSVO (Switzerland),CH,en,"Yogurt substitute, soy-based, with fruits or flavour, with sugar",,45,2026-07-01
+756-FSVO-G13454,FSVO (Switzerland),CH,en,"Yogurt substitute, soy-based. with fruit or flavour, with sugar, with calcium and vitamins fortified",,44,2026-07-01
+756-FSVO-G14204,FSVO (Switzerland),CH,en,"Yogurt with cream, plain",,44,2026-07-01
+756-FSVO-G14205,FSVO (Switzerland),CH,en,"Yogurt with cream, with fruits or flavour, sweetened",,44,2026-07-01
+756-FSVO-G588,FSVO (Switzerland),CH,en,"Yogurt with fruit, low fat, with sweetener",,44,2026-07-01
+756-FSVO-G54,FSVO (Switzerland),CH,en,"Yogurt, chocolate",,44,2026-07-01
+756-FSVO-G55,FSVO (Switzerland),CH,en,"Yogurt, hazelnut",,44,2026-07-01
+756-FSVO-G587,FSVO (Switzerland),CH,en,"Yogurt, low fat",,44,2026-07-01
+756-FSVO-G57,FSVO (Switzerland),CH,en,"Yogurt, mocca",,44,2026-07-01
+756-FSVO-G99,FSVO (Switzerland),CH,en,"Yogurt, mocca, organic",,43,2026-07-01
+756-FSVO-G53,FSVO (Switzerland),CH,en,"Yogurt, strawberry",,44,2026-07-01
+756-FSVO-G56,FSVO (Switzerland),CH,en,"Yogurt, vanilla",,44,2026-07-01
+756-FSVO-G759,FSVO (Switzerland),CH,en,Zampone,,44,2026-07-01
+756-FSVO-G506,FSVO (Switzerland),CH,en,Ziger white,,44,2026-07-01
+756-FSVO-G1661,FSVO (Switzerland),CH,en,"Zucchini piccata, prepared",,44,2026-07-01
+756-FSVO-G1657,FSVO (Switzerland),CH,en,"Zucchini slices, breaded, prepared",,45,2026-07-01
+756-FSVO-G367,FSVO (Switzerland),CH,en,"Zucchini, raw",,44,2026-07-01
+756-FSVO-G1654,FSVO (Switzerland),CH,en,"Zucchini, steamed (without addition of salt)",,44,2026-07-01
+756-FSVO-G1031,FSVO (Switzerland),CH,en,"Zucchini, stewed (without addition of fat and salt)",,44,2026-07-01
+756-FSVO-B1253,FSVO (Switzerland),CH,en,Amaro Ramazzotti (30 vol%),,10,2026-07-01
+756-FSVO-B1262,FSVO (Switzerland),CH,en,Malibu Coconut (21 vol%),,10,2026-07-01
+756-FSVO-B1178,FSVO (Switzerland),CH,en,Mineral water Badoit (St Galmier),,39,2026-07-01
+756-FSVO-B1045,FSVO (Switzerland),CH,en,"Mineral water, Acqua Panna",,37,2026-07-01
+756-FSVO-B538,FSVO (Switzerland),CH,en,"Mineral water, Adelbodner",,40,2026-07-01
+756-FSVO-B1171,FSVO (Switzerland),CH,en,"Mineral water, Adello",,40,2026-07-01
+756-FSVO-B540,FSVO (Switzerland),CH,en,"Mineral water, Allegra (Malix)",,40,2026-07-01
+756-FSVO-B1096,FSVO (Switzerland),CH,en,"Mineral water, Appenzell (Gontenbad)",,29,2026-07-01
+756-FSVO-B73,FSVO (Switzerland),CH,en,"Mineral water, Aproz (Aproz)",,37,2026-07-01
+756-FSVO-B104,FSVO (Switzerland),CH,en,"Mineral water, Aquella (Bouillets)",,37,2026-07-01
+756-FSVO-B541,FSVO (Switzerland),CH,en,"Mineral water, Arkina",,40,2026-07-01
+756-FSVO-B501,FSVO (Switzerland),CH,en,"Mineral water, Contrex",,39,2026-07-01
+756-FSVO-B1172,FSVO (Switzerland),CH,en,"Mineral water, Cristallo (Lostorf)",,40,2026-07-01
+756-FSVO-B1044,FSVO (Switzerland),CH,en,"Mineral water, Elmer",,40,2026-07-01
+756-FSVO-B48,FSVO (Switzerland),CH,en,"Mineral water, Eptinger",,40,2026-07-01
+756-FSVO-B521,FSVO (Switzerland),CH,en,"Mineral water, Evian (Cachat)",,40,2026-07-01
+756-FSVO-B522,FSVO (Switzerland),CH,en,"Mineral water, Henniez",,40,2026-07-01
+756-FSVO-B1173,FSVO (Switzerland),CH,en,"Mineral water, Knutwiler",,40,2026-07-01
+756-FSVO-B523,FSVO (Switzerland),CH,en,"Mineral water, Passugger (Theophilquelle)",,40,2026-07-01
+756-FSVO-B524,FSVO (Switzerland),CH,en,"Mineral water, Perrier",,39,2026-07-01
+756-FSVO-B537,FSVO (Switzerland),CH,en,"Mineral water, Rhäzünser",,39,2026-07-01
+756-FSVO-B525,FSVO (Switzerland),CH,en,"Mineral water, San Pellegrino",,40,2026-07-01
+756-FSVO-B1095,FSVO (Switzerland),CH,en,"Mineral water, Valais (Montis)",,27,2026-07-01
+756-FSVO-B45,FSVO (Switzerland),CH,en,"Mineral water, Valser Classic/Naturelle (St. Petersquelle)",,39,2026-07-01
+756-FSVO-B1047,FSVO (Switzerland),CH,en,"Mineral water, Valser Silence (St. Paulsquelle)",,26,2026-07-01
+756-FSVO-B535,FSVO (Switzerland),CH,en,"Mineral water, Vittel",,39,2026-07-01
+756-FSVO-B550,FSVO (Switzerland),CH,en,"Mineral water, Volvic",,41,2026-07-01
+756-FSVO-B548,FSVO (Switzerland),CH,en,"Mineral water, Zurzacher",,40,2026-07-01
+756-FSVO-B1263,FSVO (Switzerland),CH,en,Pastis 51 de Marseille (45 vol%),,10,2026-07-01
+756-FSVO-B1265,FSVO (Switzerland),CH,en,Suze (20 vol%),,10,2026-07-01
