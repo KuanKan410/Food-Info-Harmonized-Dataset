@@ -1,194 +1,194 @@
 ﻿food_id,source_database,name_language,food_name_original,food_name_zh,quality_grade,note
-9011727,CoFID (UK),,"Pasta, egg, white, tagliatelle, fresh, boiled in unsalted water",意面，蛋，白，意式宽面（tagliatelle），新鲜，无盐水煮,Q2,tagliatelle
-9011736,CoFID (UK),,"Pasta, ravioli, meat filling, canned in tomato sauce",意面，意式馄饨（ravioli），肉馅，番茄酱罐装,Q2,ravioli
-9011739,CoFID (UK),,Jaffa cakes,佳发蛋糕（Jaffa cakes）,Q2,Jaffa cakes
-9011805,CoFID (UK),,Fig Rolls,无花果卷,Q2,Fig Rolls
-9011835,CoFID (UK),,"Cake, battenberg, retail",巴滕堡蛋糕，零售,Q2,battenberg
-9011837,CoFID (UK),,"Shortcake, caramel, chocolate covered, retail",酥饼，焦糖，裹巧克力，零售,Q2,Shortcake
-9011838,CoFID (UK),,"Eccles cakes, retail",埃克尔斯糕，零售,Q2,Eccles cakes
-9011878,CoFID (UK),,"Rice, white, Italian Arborio risotto, raw",白米，意大利阿尔博里奥（Arborio）意式烩饭，生的,Q2,Arborio
-9011879,CoFID (UK),,"Rice, white, Italian ""Arborio"" risotto, boiled in unsalted water",白米，意大利阿尔博里奥（Arborio）意式烩饭，无盐水煮,Q2,Arborio
-9011896,CoFID (UK),,"Flour, gram",面粉，鹰嘴豆粉,Q2,gram
-9011899,CoFID (UK),,"Flour, gari (cassava flour)",面粉，加里粉（木薯粉）,Q2,gari
-9011904,CoFID (UK),,"Wheat, bulgur, raw",小麦，布格麦（bulgur），生的,Q2,bulgur
-9011905,CoFID (UK),,"Polenta, hydrated, raw",意式玉米糊（polenta），复水，生的,Q2,polenta
-9011910,CoFID (UK),,"Bread, naan, peshwari naan, takeaway and retail",面包，馕，佩什瓦里馕，外卖与零售,Q2,peshwari naan
-9011911,CoFID (UK),,"Puri, homemade",普里饼，家庭自制,Q2,Puri
-9011912,CoFID (UK),,"Mooli paratha, homemade",萝卜印度千层饼，家庭自制,Q2,Mooli paratha
-9011915,CoFID (UK),,"Sevyian, homemade",印度细面（seviyan），家庭自制,Q2,Sevyian
-9011916,CoFID (UK),,Cake rusks,蛋糕面包干,Q2,Cake rusks
-9011923,CoFID (UK),,"Bread, white, crusty bloomer, unsliced, fresh, large",白面包，脆皮圆顶面包，未切片，新鲜，大,Q2,crusty bloomer
-9011977,CoFID (UK),,"Bread, white, farmhouse or split tin",白面包，农舍型或开口吐司,Q2,farmhouse or split tin
-9011989,CoFID (UK),,"Crumpets, toasted",烤松饼（crumpet），烘烤,Q2,Crumpets
-9011998,CoFID (UK),,"Papadums, takeaway",帕帕丹脆饼，外卖,Q2,Papadums
-9012132,CoFID (UK),,"Cheese, Caerphilly",卡菲利奶酪,Q2,Caerphilly
-9012152,CoFID (UK),,"Cheese, Derby",德比奶酪,Q2,Derby
-9012164,CoFID (UK),,"Cheese, Gruyere",格吕耶尔奶酪,Q2,Gruyere
-9012175,CoFID (UK),,"Cheese, Red Windsor",红温莎奶酪,Q2,Red Windsor
-9012177,CoFID (UK),,"Cheese, Roquefort",罗克福奶酪,Q2,Roquefort
-9012232,CoFID (UK),,"Fruit fool, homemade",水果奶油甜点，家庭自制,Q2,Fruit fool
-9012334,CoFID (UK),,"Cream, fresh, double, including Jersey cream",双倍鲜奶油，含泽西奶油,Q2,Jersey cream
-9012337,CoFID (UK),,"Cream, dairy, extra thick (24% fat)",奶油，乳制品，特浓稠（24% 脂肪）,Q2,extra thick
-9012373,CoFID (UK),,"Lassi, sweetened",拉西酸奶饮品，加糖,Q2,Lassi
-9012394,CoFID (UK),,"Pie, banoffee",派，香蕉太妃,Q2,banoffee
-9012408,CoFID (UK),,"Torte, fruit",托特蛋糕，水果,Q2,Torte
-9012467,CoFID (UK),,"Sambar, homemade",桑巴汤，家庭自制,Q2,Sambar
-9012468,CoFID (UK),,"Urad dahl, homemade",乌拉德达尔豆糊，家庭自制,Q2,Urad dahl
-9012485,CoFID (UK),,"Cheese, Red Leicester",红莱斯特奶酪,Q2,Red Leicester
-9012486,CoFID (UK),,"Cheese, White Cheshire",白柴郡奶酪,Q2,White Cheshire
-9012487,CoFID (UK),,"Cheese, Double Gloucester",双格洛斯特奶酪,Q2,Double Gloucester
-9012488,CoFID (UK),,"Cheese, Lancashire",兰开夏奶酪,Q2,Lancashire
-9012489,CoFID (UK),,"Cheese, Wensleydale",温斯利代尔奶酪,Q2,Wensleydale
-9012490,CoFID (UK),,"Cheese, Mascarpone",马斯卡彭奶酪,Q2,Mascarpone
-9012493,CoFID (UK),,"Cheese, Emmental",埃门塔尔奶酪,Q2,Emmental
-9012494,CoFID (UK),,"Cheese, Dolcelatte, rind removed",多尔切拉特奶酪，去外皮,Q2,Dolcelatte
-9012495,CoFID (UK),,"Cheese, Paneer",帕尼尔奶酪,Q2,Paneer
-9012496,CoFID (UK),,"Cheese, Halloumi",哈罗米奶酪,Q2,Halloumi
-9012525,CoFID (UK),,"Cheese, Feta",菲达奶酪,Q2,Feta
-9012531,CoFID (UK),,"Yogurt, whole milk, twin pot, thick and creamy with fruit",全脂酸奶，双杯装，浓稠绵滑含水果,Q2,thick and creamy
-9012547,CoFID (UK),,Tzatziki,希腊酸奶黄瓜酱,Q2,Tzatziki
-9012556,CoFID (UK),,"Banana split, homemade",香蕉船，家庭自制,Q2,Banana split
-9012557,CoFID (UK),,"Blancmange, homemade",牛奶冻，家庭自制,Q2,Blancmange
-9012594,CoFID (UK),,"Peach melba, homemade",蜜桃梅尔巴，家庭自制,Q2,Peach melba
-9012605,CoFID (UK),,"Knickerbocker glory, homemade",尼克博克圣代，家庭自制,Q2,Knickerbocker glory
-9012606,CoFID (UK),,"Kulfi, homemade",库尔菲冰淇淋，家庭自制,Q2,Kulfi
-9012951,CoFID (UK),,"Macaroon, homemade",椰蓉蛋白饼，家庭自制,Q2,Macaroon
-9013049,CoFID (UK),,"Beans, balor, ends trimmed, raw",豆类，巴洛豆（balor），修去两端，生的,Q2,balor
-9013100,CoFID (UK),,"Beans, papri, raw",帕普里豆（papri），生的,Q2,papri
-9013250,CoFID (UK),,"Gourd, kantola, raw",康托拉瓜（kantola），生的,Q2,kantola
-9013256,CoFID (UK),,"Gourd, tinda, raw",印度圆瓜（tinda），生的,Q2,tinda
-9013277,CoFID (UK),,"Marrow, parwal, raw",帕瓦尔瓜，生的,Q2,parwal
-9013279,CoFID (UK),,"Matoki, raw",马托基芭蕉，生的,Q2,Matoki
-9013315,CoFID (UK),,"Patra leaves, raw",帕特拉叶，生的,Q2,Patra leaves
-9013375,CoFID (UK),,"Tannia, raw",箭叶黄体芋（tannia），生的,Q2,tannia
-9013562,CoFID (UK),,"Peas, marrowfat, canned, re-heated, drained",大粒豌豆（marrowfat），罐装，重新加热，沥干,Q2,marrowfat
-9013588,CoFID (UK),,"Matoki, boiled in unsalted water",马托基芭蕉，无盐水煮,Q2,Matoki
-9013829,CoFID (UK),,Garam masala,印度综合香料（garam masala）,Q2,garam masala
-9014039,CoFID (UK),,"Avocado, Fuerte, flesh only",富尔特鳄梨，仅肉,Q2,Fuerte
-9014040,CoFID (UK),,"Avocado, Fuerte, flesh only, weighed with skin and stone",富尔特鳄梨，仅肉，连皮连核称重,Q2,Fuerte
-9014043,CoFID (UK),,"Babaco, flesh only",芭芭可果，仅肉,Q2,Babaco
-9014069,CoFID (UK),,"Cherries, West Indian, flesh only",西印度樱桃，仅肉,Q2,West Indian cherry
-9014077,CoFID (UK),,"Damsons, flesh and skin, raw",达姆森李，肉与皮，生的,Q2,Damsons
-9014078,CoFID (UK),,"Damsons, flesh and skin, raw, weighed with stones",达姆森李，肉与皮，生的，连核称重,Q2,Damsons
-9014079,CoFID (UK),,"Damsons, stewed with sugar",达姆森李，加糖炖煮,Q2,Damsons
-9014080,CoFID (UK),,"Damsons, stewed with sugar, weighed with stones",达姆森李，加糖炖煮，连核称重,Q2,Damsons
-9014081,CoFID (UK),,"Damsons, stewed without sugar",达姆森李，无糖炖煮,Q2,Damsons
-9014082,CoFID (UK),,"Damsons, stewed without sugar, weighed with stones",达姆森李，无糖炖煮，连核称重,Q2,Damsons
-9014090,CoFID (UK),,"Feijoa, flesh only",费约果，仅肉,Q2,Feijoa
-9014145,CoFID (UK),,"Mammie apple, flesh only",曼密苹果（mammea），仅肉,Q2,Mammie apple
-9014159,CoFID (UK),,"Melon, Galia, flesh only",加利亚甜瓜，仅肉,Q2,Galia
-9014160,CoFID (UK),,"Melon, Galia, flesh only, weighed whole",加利亚甜瓜，仅肉，整只称重,Q2,Galia
-9014161,CoFID (UK),,"Melon, Galia, flesh only, weighed with skin",加利亚甜瓜，仅肉，连皮称重,Q2,Galia
-9014177,CoFID (UK),,"Ortaniques, flesh only",奥坦尼克柑橘（ortanique），仅肉,Q2,ortanique
-9014205,CoFID (UK),,"Pears, Nashi, flesh and skin, raw",纳西梨，肉与皮，生的,Q2,Nashi
-9014206,CoFID (UK),,"Pears, Nashi, flesh and skin, raw, weighed with core",纳西梨，肉与皮，生的，连果心称重,Q2,Nashi
-9014220,CoFID (UK),,"Plums, Victoria, flesh and skin, raw",维多利亚李，肉与皮，生的,Q2,Victoria
-9014221,CoFID (UK),,"Plums, Victoria, flesh and skin, raw, weighed with stones",维多利亚李，肉与皮，生的，连核称重,Q2,Victoria
-9014222,CoFID (UK),,"Plums, Victoria, stewed without sugar",维多利亚李，无糖炖煮,Q2,Victoria
-9014223,CoFID (UK),,"Plums, Victoria, stewed without sugar, weighed with stones",维多利亚李，无糖炖煮，连核称重,Q2,Victoria
-9014386,CoFID (UK),,"Avocado, Hass, flesh only",哈斯鳄梨，仅肉,Q2,Hass
-9014387,CoFID (UK),,"Avocado, Hass, flesh only, weighed with skin and stone",哈斯鳄梨，仅肉，连皮连核称重,Q2,Hass
-9015016,CoFID (UK),,"Bhaji, cabbage and spinach",巴吉（bhaji），卷心菜与菠菜,Q2,bhaji
-9015021,CoFID (UK),,"Bhaji, cauliflower, potato and pea, with butter",巴吉（bhaji），花椰菜，马铃薯豌豆，加黄油,Q2,bhaji
-9015022,CoFID (UK),,"Bhaji, cauliflower, potato and pea, with vegetable oil",巴吉（bhaji），花椰菜，马铃薯豌豆，加植物油,Q2,bhaji
-9015040,CoFID (UK),,"Bhaji, potato, spinach and cauliflower, homemade",巴吉（bhaji），马铃薯，菠菜与花椰菜，家庭自制,Q2,bhaji
-9015262,CoFID (UK),,Quorn korma,阔恩科尔马（Quorn korma）,Q2,Quorn korma
-9015397,CoFID (UK),,"Bhaji, cabbage and potato, with rapeseed oil, homemade",巴吉（bhaji），卷心菜马铃薯，加菜籽油，家庭自制,Q2,bhaji
-9015511,CoFID (UK),,"Dal Dhokari, homemade",达尔多卡里（dal dhokari），家庭自制,Q2,dal dhokari
-9015513,CoFID (UK),,"Dosa, filling, vegetable, homemade",多萨饼（dosa），馅料，蔬菜，家庭自制,Q2,dosa
-9015528,CoFID (UK),,"Khichadi, with butter ghee",基奇迪豆饭，加酥油（ghee）,Q2,khichadi
-9015529,CoFID (UK),,"Khichadi, with vegetable oil",基奇迪豆饭，加植物油,Q2,khichadi
-9015620,CoFID (UK),,"Pakora, vegetable, takeaway and restaurant",帕科拉（pakora），蔬菜，外卖与餐厅,Q2,pakora
-9015626,CoFID (UK),,"Tinda subji, homemade",印度圆瓜咖喱（tinda subji），家庭自制,Q2,tinda subji
-9015629,CoFID (UK),,"Saag, homemade",萨格（saag），家庭自制,Q2,saag
-9015640,CoFID (UK),,"Chilli, vegetable, homemade",蔬菜辣味炖菜（chilli），家庭自制,Q2,Chilli
-9015641,CoFID (UK),,"Curry, chick pea dhal, homemade",咖喱，鹰嘴豆达尔（dhal），家庭自制,Q2,dhal
-9015652,CoFID (UK),,"Moussaka, vegetable, retail",穆萨卡（moussaka），蔬菜，零售,Q2,moussaka
-9015653,CoFID (UK),,"Pakora/bhajia, vegetable, retail",帕科拉/巴吉（pakora/bhajia），蔬菜，零售,Q2,pakora/bhajia
-9015669,CoFID (UK),,"Bhaji, aubergine and potato, homemade",巴吉（bhaji），茄子与马铃薯，家庭自制,Q2,bhaji
-9015670,CoFID (UK),,"Bhaji, aubergine, pea, potato and cauliflower, homemade",巴吉（bhaji），茄子，豌豆，马铃薯花椰菜，家庭自制,Q2,bhaji
-9015671,CoFID (UK),,"Bhaji, cabbage, homemade",巴吉（bhaji），卷心菜，家庭自制,Q2,bhaji
-9015672,CoFID (UK),,"Bhaji, cabbage and pea, with butter ghee, homemade",巴吉（bhaji），卷心菜豌豆，加酥油（ghee），家庭自制,Q2,bhaji
-9015673,CoFID (UK),,"Bhaji, cabbage and pea, with rapeseed oil, homemade",巴吉（bhaji），卷心菜豌豆，加菜籽油，家庭自制,Q2,bhaji
-9015674,CoFID (UK),,"Bhaji, cabbage and potato, with butter, homemade",巴吉（bhaji），卷心菜马铃薯，加黄油，家庭自制,Q2,bhaji
-9015675,CoFID (UK),,"Bhaji, cabbage and potato, with vegetable oil",巴吉（bhaji），卷心菜马铃薯，加植物油,Q2,bhaji
-9015676,CoFID (UK),,"Bhaji, carrot, potato and pea, with butter, homemade",巴吉（bhaji），胡萝卜，马铃薯豌豆，加黄油，家庭自制,Q2,bhaji
-9015677,CoFID (UK),,"Bhaji, carrot, potato and pea, with vegetable oil, homemade",巴吉（bhaji），胡萝卜，马铃薯豌豆，加植物油，家庭自制,Q2,bhaji
-9015678,CoFID (UK),,"Bhaji, cauliflower, homemade",巴吉（bhaji），花椰菜，家庭自制,Q2,bhaji
-9015679,CoFID (UK),,"Bhaji, cauliflower and potato, homemade",巴吉（bhaji），花椰菜马铃薯，家庭自制,Q2,bhaji
-9015680,CoFID (UK),,"Bhaji, cauliflower and vegetable, homemade",巴吉（bhaji），花椰菜与蔬菜，家庭自制,Q2,bhaji
-9015681,CoFID (UK),,"Bhaji, mushroom, homemade",巴吉（bhaji），蘑菇，家庭自制,Q2,bhaji
-9015682,CoFID (UK),,"Bhaji, mustard leaves, homemade",巴吉（bhaji），芥菜叶，家庭自制,Q2,bhaji
-9015683,CoFID (UK),,"Bhaji, mustard leaves and spinach, homemade",巴吉（bhaji），芥菜叶与菠菜，家庭自制,Q2,bhaji
-9015687,CoFID (UK),,"Bhaji, pea, homemade",巴吉（bhaji），豌豆，家庭自制,Q2,bhaji
-9015688,CoFID (UK),,"Bhaji, potato and fenugreek leaves, homemade",巴吉（bhaji），马铃薯与葫芦巴叶，家庭自制,Q2,bhaji
-9015689,CoFID (UK),,"Bhaji, potato and green pepper, homemade",巴吉（bhaji），马铃薯与青椒，家庭自制,Q2,bhaji
-9015690,CoFID (UK),,"Bhaji, potato and onion, homemade",巴吉（bhaji），马铃薯与洋葱，家庭自制,Q2,bhaji
-9015691,CoFID (UK),,"Bhaji, potato, onion and mushroom, homemade",巴吉（bhaji），马铃薯，洋葱与蘑菇，家庭自制,Q2,bhaji
-9015692,CoFID (UK),,"Bhaji, potato, with butter ghee, homemade",巴吉（bhaji），马铃薯，加酥油（ghee），家庭自制,Q2,bhaji
-9015693,CoFID (UK),,"Bhaji, potato, with vegetable oil, homemade",巴吉（bhaji），马铃薯，加植物油，家庭自制,Q2,bhaji
-9015694,CoFID (UK),,"Bhaji, spinach, homemade",巴吉（bhaji），菠菜，家庭自制,Q2,bhaji
-9015695,CoFID (UK),,"Bhaji, spinach and potato, homemade",巴吉（bhaji），菠菜马铃薯，家庭自制,Q2,bhaji
-9015696,CoFID (UK),,"Bhaji, turnip, homemade",巴吉（bhaji），芜菁，家庭自制,Q2,bhaji
-9015697,CoFID (UK),,"Bhaji, turnip and onion, homemade",巴吉（bhaji），芜菁与洋葱，家庭自制,Q2,bhaji
-9015706,CoFID (UK),,"Callaloo and cho cho, homemade",卡拉卢与佛手瓜，家庭自制,Q2,callaloo
-9015707,CoFID (UK),,"Callaloo and okra, homemade",卡拉卢与秋葵，家庭自制,Q2,callaloo
-9015719,CoFID (UK),,"Chilli, bean and lentil, homemade",豆与小扁豆辣味炖菜（chilli），家庭自制,Q2,Chilli
-9015720,CoFID (UK),,"Chilli, Quorn, homemade",阔恩（Quorn）辣味炖菜，家庭自制,Q2,Chilli；Quorn
-9015723,CoFID (UK),,"Coo-coo, homemade",库库（coo-coo），家庭自制,Q2,coo-coo
-9015734,CoFID (UK),,"Moussaka, vegetable, homemade",穆萨卡（moussaka），蔬菜，家庭自制,Q2,moussaka
-9015740,CoFID (UK),,"Curry, cabbage, masala, homemade",咖喱，卷心菜，玛莎拉，家庭自制,Q2,masala
-9015755,CoFID (UK),,"Curry, green bean, masala, homemade",咖喱，四季豆，玛莎拉，家庭自制,Q2,masala
-9015774,CoFID (UK),,"Curry, dudhi, kofta, homemade",咖喱，瓠瓜（dudhi），科夫塔丸，家庭自制,Q2,dudhi；kofta
-9015787,CoFID (UK),,"Curry, spinach and potato, masala, homemade",咖喱，菠菜马铃薯，玛莎拉，家庭自制,Q2,masala
-9015788,CoFID (UK),,"Curry, tinda gourd and potato, homemade",咖喱，印度圆瓜（tinda）与马铃薯，家庭自制,Q2,tinda
-9015795,CoFID (UK),,"Falafel, fried in rapeseed oil, homemade",法拉费，用菜籽油煎炸，家庭自制,Q2,falafel
-9015806,CoFID (UK),,"Fu-fu, sweet potato, homemade",富富（fufu），红薯，家庭自制,Q2,fufu
-9015807,CoFID (UK),,"Fu-fu, yam, homemade",富富（fufu），山药，家庭自制,Q2,fufu
-9015809,CoFID (UK),,Khadhi,卡迪（khadhi）,Q2,khadhi
-9015810,CoFID (UK),,Khatiyu,卡蒂尤（khatiyu）,Q2,khatiyu
-9015822,CoFID (UK),,"Mchicha, homemade",姆奇查（mchicha），家庭自制,Q2,mchicha
-9015826,CoFID (UK),,"Pakora/bhajia, aubergine, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），茄子，用植物油煎炸，家庭自制,Q2,pakora/bhajia
-9015827,CoFID (UK),,"Pakora/bhajia, cauliflower, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），花椰菜，用植物油煎炸，家庭自制,Q2,pakora/bhajia
-9015828,CoFID (UK),,"Pakora/bhajia, onion, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），洋葱，用植物油煎炸，家庭自制,Q2,pakora/bhajia
-9015829,CoFID (UK),,"Pakora/bhajia, potato and cauliflower, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），马铃薯花椰菜，用植物油煎炸，家庭自制,Q2,pakora/bhajia
-9015830,CoFID (UK),,"Pakora/bhajia, potato, carrot and pea, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），马铃薯，胡萝卜与豌豆，用植物油煎炸，家庭自制,Q2,pakora/bhajia
-9015831,CoFID (UK),,"Pakora/bhajia, potato, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），马铃薯，用植物油煎炸，家庭自制,Q2,pakora/bhajia
-9015832,CoFID (UK),,"Pakora/bhajia, spinach, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），菠菜，用植物油煎炸，家庭自制,Q2,pakora/bhajia
-9015878,CoFID (UK),,"Salad, Waldorf",沙拉，华尔道夫,Q2,Waldorf
-9015885,CoFID (UK),,Tabouleh,塔布勒沙拉（tabouleh）,Q2,tabouleh
-9016001,CoFID (UK),,"Ayr, raw",艾尔鱼（ayr），生的,Q2,ayr
-9016003,CoFID (UK),,"Bele, raw",贝勒鱼（bele），生的,Q2,bele
-9016004,CoFID (UK),,"Boal, raw",博阿尔鱼（boal），生的,Q2,boal
-9016011,CoFID (UK),,"Chital, raw",奇塔尔鱼（chital），生的,Q2,chital
-9016081,CoFID (UK),,"Kalabasu, raw",卡拉巴苏鱼（kalabasu），生的,Q2,kalabasu
-9016132,CoFID (UK),,"Rohu, raw",露胡鱼（rohu），生的,Q2,rohu
-9016169,CoFID (UK),,"Bacha, raw",巴查鱼（bacha），生的,Q2,bacha
-9016184,CoFID (UK),,"Hilsa, raw",希尔萨鱼（hilsa），生的,Q2,hilsa
-9016185,CoFID (UK),,"Jackfish, raw",杰克鱼（jackfish），生的,Q2,jackfish
-9016186,CoFID (UK),,"Katla, raw",卡特拉鱼（katla），生的,Q2,katla
-9016365,CoFID (UK),,"Curry, Prawn bhuna, takeaway",普纳咖喱虾（prawn bhuna），外卖,Q2,Prawn bhuna
-9016382,CoFID (UK),,"Pangasius, flesh only, raw",巴丁鱼（pangasius），仅肉，生的,Q2,Pangasius
-9016432,CoFID (UK),,"Pangasius, flesh only, baked",巴丁鱼（pangasius），仅肉，烤制,Q2,Pangasius
-9016433,CoFID (UK),,"Pangasius, flesh only, poached",巴丁鱼（pangasius），仅肉，水波煮,Q2,Pangasius
-9016449,CoFID (UK),,Taramasalata,塔拉马沙拉酱（taramasalata）,Q2,Taramasalata
-9017234,CoFID (UK),,Port,波特酒,Q2,Port
-9017619,CoFID (UK),,"Sauce, pasta, tomato based, napoletana",酱汁，意面，番茄基，那不勒斯式,Q2,napoletana
-9017625,CoFID (UK),,"Sauce, pasta, carbonara type",酱汁，意面，卡邦尼型,Q2,carbonara
-9017642,CoFID (UK),,"Potato snacks, pringle-type, fried in vegetable oil",马铃薯小吃，品客型，用植物油煎炸,Q2,Pringle
-9017702,CoFID (UK),,Piccalilli,皮卡利利酱,Q2,Piccalilli
-9017722,CoFID (UK),,Tartare sauce,塔塔酱,Q2,Tartare sauce
-9017723,CoFID (UK),,Worcestershire sauce,伍斯特酱,Q2,Worcestershire sauce
-9111030,CoFID (UK),,"Bannocks, made with beremeal, homemade",班诺克饼，用大麦粉制作，家庭自制,Q2,beremeal
-9111036,CoFID (UK),,"Brandy snaps, homemade",白兰地脆卷（brandy snap），家庭自制,Q2,brandy snap
-9111043,CoFID (UK),,"Chelsea buns, homemade",切尔西面包（Chelsea bun），家庭自制,Q2,Chelsea bun
-9111050,CoFID (UK),,"Choux buns, homemade",泡芙面包（choux bun），家庭自制,Q2,choux bun
-9111065,CoFID (UK),,"Pudding, Eve's pudding, homemade",布丁，夏娃布丁（Eve's pudding），家庭自制,Q2,Eve's pudding
-9111084,CoFID (UK),,"Hot cross buns, homemade",十字面包（hot cross bun），家庭自制,Q2,hot cross bun
-9111088,CoFID (UK),,"Jellabi, homemade",贾拉比（jellabi），家庭自制,Q2,jellabi
-9111097,CoFID (UK),,"Pudding, Queen of Puddings, homemade",布丁，布丁女王（Queen of Puddings），家庭自制,Q2,Queen of Puddings
-9111101,CoFID (UK),,"Pakoras, homemade",帕科拉（pakora），家庭自制,Q2,pakora
-9111105,CoFID (UK),,"Pinni, homemade",皮尼（pinni），家庭自制,Q2,pinni
-9111109,CoFID (UK),,"Rock cakes, homemade",岩石蛋糕（rock cake），家庭自制,Q2,rock cake
-9111111,CoFID (UK),,"Rum baba, homemade",朗姆酒巴巴（rum baba），家庭自制,Q2,rum baba
-9111122,CoFID (UK),,"Pudding, spotted dick, homemade",布丁，斑点迪克（spotted dick），家庭自制,Q2,spotted dick
+826-COFID-9011727,CoFID (UK),,"Pasta, egg, white, tagliatelle, fresh, boiled in unsalted water",意面，蛋，白，意式宽面（tagliatelle），新鲜，无盐水煮,Q2,tagliatelle
+826-COFID-9011736,CoFID (UK),,"Pasta, ravioli, meat filling, canned in tomato sauce",意面，意式馄饨（ravioli），肉馅，番茄酱罐装,Q2,ravioli
+826-COFID-9011739,CoFID (UK),,Jaffa cakes,佳发蛋糕（Jaffa cakes）,Q2,Jaffa cakes
+826-COFID-9011805,CoFID (UK),,Fig Rolls,无花果卷,Q2,Fig Rolls
+826-COFID-9011835,CoFID (UK),,"Cake, battenberg, retail",巴滕堡蛋糕，零售,Q2,battenberg
+826-COFID-9011837,CoFID (UK),,"Shortcake, caramel, chocolate covered, retail",酥饼，焦糖，裹巧克力，零售,Q2,Shortcake
+826-COFID-9011838,CoFID (UK),,"Eccles cakes, retail",埃克尔斯糕，零售,Q2,Eccles cakes
+826-COFID-9011878,CoFID (UK),,"Rice, white, Italian Arborio risotto, raw",白米，意大利阿尔博里奥（Arborio）意式烩饭，生的,Q2,Arborio
+826-COFID-9011879,CoFID (UK),,"Rice, white, Italian ""Arborio"" risotto, boiled in unsalted water",白米，意大利阿尔博里奥（Arborio）意式烩饭，无盐水煮,Q2,Arborio
+826-COFID-9011896,CoFID (UK),,"Flour, gram",面粉，鹰嘴豆粉,Q2,gram
+826-COFID-9011899,CoFID (UK),,"Flour, gari (cassava flour)",面粉，加里粉（木薯粉）,Q2,gari
+826-COFID-9011904,CoFID (UK),,"Wheat, bulgur, raw",小麦，布格麦（bulgur），生的,Q2,bulgur
+826-COFID-9011905,CoFID (UK),,"Polenta, hydrated, raw",意式玉米糊（polenta），复水，生的,Q2,polenta
+826-COFID-9011910,CoFID (UK),,"Bread, naan, peshwari naan, takeaway and retail",面包，馕，佩什瓦里馕，外卖与零售,Q2,peshwari naan
+826-COFID-9011911,CoFID (UK),,"Puri, homemade",普里饼，家庭自制,Q2,Puri
+826-COFID-9011912,CoFID (UK),,"Mooli paratha, homemade",萝卜印度千层饼，家庭自制,Q2,Mooli paratha
+826-COFID-9011915,CoFID (UK),,"Sevyian, homemade",印度细面（seviyan），家庭自制,Q2,Sevyian
+826-COFID-9011916,CoFID (UK),,Cake rusks,蛋糕面包干,Q2,Cake rusks
+826-COFID-9011923,CoFID (UK),,"Bread, white, crusty bloomer, unsliced, fresh, large",白面包，脆皮圆顶面包，未切片，新鲜，大,Q2,crusty bloomer
+826-COFID-9011977,CoFID (UK),,"Bread, white, farmhouse or split tin",白面包，农舍型或开口吐司,Q2,farmhouse or split tin
+826-COFID-9011989,CoFID (UK),,"Crumpets, toasted",烤松饼（crumpet），烘烤,Q2,Crumpets
+826-COFID-9011998,CoFID (UK),,"Papadums, takeaway",帕帕丹脆饼，外卖,Q2,Papadums
+826-COFID-9012132,CoFID (UK),,"Cheese, Caerphilly",卡菲利奶酪,Q2,Caerphilly
+826-COFID-9012152,CoFID (UK),,"Cheese, Derby",德比奶酪,Q2,Derby
+826-COFID-9012164,CoFID (UK),,"Cheese, Gruyere",格吕耶尔奶酪,Q2,Gruyere
+826-COFID-9012175,CoFID (UK),,"Cheese, Red Windsor",红温莎奶酪,Q2,Red Windsor
+826-COFID-9012177,CoFID (UK),,"Cheese, Roquefort",罗克福奶酪,Q2,Roquefort
+826-COFID-9012232,CoFID (UK),,"Fruit fool, homemade",水果奶油甜点，家庭自制,Q2,Fruit fool
+826-COFID-9012334,CoFID (UK),,"Cream, fresh, double, including Jersey cream",双倍鲜奶油，含泽西奶油,Q2,Jersey cream
+826-COFID-9012337,CoFID (UK),,"Cream, dairy, extra thick (24% fat)",奶油，乳制品，特浓稠（24% 脂肪）,Q2,extra thick
+826-COFID-9012373,CoFID (UK),,"Lassi, sweetened",拉西酸奶饮品，加糖,Q2,Lassi
+826-COFID-9012394,CoFID (UK),,"Pie, banoffee",派，香蕉太妃,Q2,banoffee
+826-COFID-9012408,CoFID (UK),,"Torte, fruit",托特蛋糕，水果,Q2,Torte
+826-COFID-9012467,CoFID (UK),,"Sambar, homemade",桑巴汤，家庭自制,Q2,Sambar
+826-COFID-9012468,CoFID (UK),,"Urad dahl, homemade",乌拉德达尔豆糊，家庭自制,Q2,Urad dahl
+826-COFID-9012485,CoFID (UK),,"Cheese, Red Leicester",红莱斯特奶酪,Q2,Red Leicester
+826-COFID-9012486,CoFID (UK),,"Cheese, White Cheshire",白柴郡奶酪,Q2,White Cheshire
+826-COFID-9012487,CoFID (UK),,"Cheese, Double Gloucester",双格洛斯特奶酪,Q2,Double Gloucester
+826-COFID-9012488,CoFID (UK),,"Cheese, Lancashire",兰开夏奶酪,Q2,Lancashire
+826-COFID-9012489,CoFID (UK),,"Cheese, Wensleydale",温斯利代尔奶酪,Q2,Wensleydale
+826-COFID-9012490,CoFID (UK),,"Cheese, Mascarpone",马斯卡彭奶酪,Q2,Mascarpone
+826-COFID-9012493,CoFID (UK),,"Cheese, Emmental",埃门塔尔奶酪,Q2,Emmental
+826-COFID-9012494,CoFID (UK),,"Cheese, Dolcelatte, rind removed",多尔切拉特奶酪，去外皮,Q2,Dolcelatte
+826-COFID-9012495,CoFID (UK),,"Cheese, Paneer",帕尼尔奶酪,Q2,Paneer
+826-COFID-9012496,CoFID (UK),,"Cheese, Halloumi",哈罗米奶酪,Q2,Halloumi
+826-COFID-9012525,CoFID (UK),,"Cheese, Feta",菲达奶酪,Q2,Feta
+826-COFID-9012531,CoFID (UK),,"Yogurt, whole milk, twin pot, thick and creamy with fruit",全脂酸奶，双杯装，浓稠绵滑含水果,Q2,thick and creamy
+826-COFID-9012547,CoFID (UK),,Tzatziki,希腊酸奶黄瓜酱,Q2,Tzatziki
+826-COFID-9012556,CoFID (UK),,"Banana split, homemade",香蕉船，家庭自制,Q2,Banana split
+826-COFID-9012557,CoFID (UK),,"Blancmange, homemade",牛奶冻，家庭自制,Q2,Blancmange
+826-COFID-9012594,CoFID (UK),,"Peach melba, homemade",蜜桃梅尔巴，家庭自制,Q2,Peach melba
+826-COFID-9012605,CoFID (UK),,"Knickerbocker glory, homemade",尼克博克圣代，家庭自制,Q2,Knickerbocker glory
+826-COFID-9012606,CoFID (UK),,"Kulfi, homemade",库尔菲冰淇淋，家庭自制,Q2,Kulfi
+826-COFID-9012951,CoFID (UK),,"Macaroon, homemade",椰蓉蛋白饼，家庭自制,Q2,Macaroon
+826-COFID-9013049,CoFID (UK),,"Beans, balor, ends trimmed, raw",豆类，巴洛豆（balor），修去两端，生的,Q2,balor
+826-COFID-9013100,CoFID (UK),,"Beans, papri, raw",帕普里豆（papri），生的,Q2,papri
+826-COFID-9013250,CoFID (UK),,"Gourd, kantola, raw",康托拉瓜（kantola），生的,Q2,kantola
+826-COFID-9013256,CoFID (UK),,"Gourd, tinda, raw",印度圆瓜（tinda），生的,Q2,tinda
+826-COFID-9013277,CoFID (UK),,"Marrow, parwal, raw",帕瓦尔瓜，生的,Q2,parwal
+826-COFID-9013279,CoFID (UK),,"Matoki, raw",马托基芭蕉，生的,Q2,Matoki
+826-COFID-9013315,CoFID (UK),,"Patra leaves, raw",帕特拉叶，生的,Q2,Patra leaves
+826-COFID-9013375,CoFID (UK),,"Tannia, raw",箭叶黄体芋（tannia），生的,Q2,tannia
+826-COFID-9013562,CoFID (UK),,"Peas, marrowfat, canned, re-heated, drained",大粒豌豆（marrowfat），罐装，重新加热，沥干,Q2,marrowfat
+826-COFID-9013588,CoFID (UK),,"Matoki, boiled in unsalted water",马托基芭蕉，无盐水煮,Q2,Matoki
+826-COFID-9013829,CoFID (UK),,Garam masala,印度综合香料（garam masala）,Q2,garam masala
+826-COFID-9014039,CoFID (UK),,"Avocado, Fuerte, flesh only",富尔特鳄梨，仅肉,Q2,Fuerte
+826-COFID-9014040,CoFID (UK),,"Avocado, Fuerte, flesh only, weighed with skin and stone",富尔特鳄梨，仅肉，连皮连核称重,Q2,Fuerte
+826-COFID-9014043,CoFID (UK),,"Babaco, flesh only",芭芭可果，仅肉,Q2,Babaco
+826-COFID-9014069,CoFID (UK),,"Cherries, West Indian, flesh only",西印度樱桃，仅肉,Q2,West Indian cherry
+826-COFID-9014077,CoFID (UK),,"Damsons, flesh and skin, raw",达姆森李，肉与皮，生的,Q2,Damsons
+826-COFID-9014078,CoFID (UK),,"Damsons, flesh and skin, raw, weighed with stones",达姆森李，肉与皮，生的，连核称重,Q2,Damsons
+826-COFID-9014079,CoFID (UK),,"Damsons, stewed with sugar",达姆森李，加糖炖煮,Q2,Damsons
+826-COFID-9014080,CoFID (UK),,"Damsons, stewed with sugar, weighed with stones",达姆森李，加糖炖煮，连核称重,Q2,Damsons
+826-COFID-9014081,CoFID (UK),,"Damsons, stewed without sugar",达姆森李，无糖炖煮,Q2,Damsons
+826-COFID-9014082,CoFID (UK),,"Damsons, stewed without sugar, weighed with stones",达姆森李，无糖炖煮，连核称重,Q2,Damsons
+826-COFID-9014090,CoFID (UK),,"Feijoa, flesh only",费约果，仅肉,Q2,Feijoa
+826-COFID-9014145,CoFID (UK),,"Mammie apple, flesh only",曼密苹果（mammea），仅肉,Q2,Mammie apple
+826-COFID-9014159,CoFID (UK),,"Melon, Galia, flesh only",加利亚甜瓜，仅肉,Q2,Galia
+826-COFID-9014160,CoFID (UK),,"Melon, Galia, flesh only, weighed whole",加利亚甜瓜，仅肉，整只称重,Q2,Galia
+826-COFID-9014161,CoFID (UK),,"Melon, Galia, flesh only, weighed with skin",加利亚甜瓜，仅肉，连皮称重,Q2,Galia
+826-COFID-9014177,CoFID (UK),,"Ortaniques, flesh only",奥坦尼克柑橘（ortanique），仅肉,Q2,ortanique
+826-COFID-9014205,CoFID (UK),,"Pears, Nashi, flesh and skin, raw",纳西梨，肉与皮，生的,Q2,Nashi
+826-COFID-9014206,CoFID (UK),,"Pears, Nashi, flesh and skin, raw, weighed with core",纳西梨，肉与皮，生的，连果心称重,Q2,Nashi
+826-COFID-9014220,CoFID (UK),,"Plums, Victoria, flesh and skin, raw",维多利亚李，肉与皮，生的,Q2,Victoria
+826-COFID-9014221,CoFID (UK),,"Plums, Victoria, flesh and skin, raw, weighed with stones",维多利亚李，肉与皮，生的，连核称重,Q2,Victoria
+826-COFID-9014222,CoFID (UK),,"Plums, Victoria, stewed without sugar",维多利亚李，无糖炖煮,Q2,Victoria
+826-COFID-9014223,CoFID (UK),,"Plums, Victoria, stewed without sugar, weighed with stones",维多利亚李，无糖炖煮，连核称重,Q2,Victoria
+826-COFID-9014386,CoFID (UK),,"Avocado, Hass, flesh only",哈斯鳄梨，仅肉,Q2,Hass
+826-COFID-9014387,CoFID (UK),,"Avocado, Hass, flesh only, weighed with skin and stone",哈斯鳄梨，仅肉，连皮连核称重,Q2,Hass
+826-COFID-9015016,CoFID (UK),,"Bhaji, cabbage and spinach",巴吉（bhaji），卷心菜与菠菜,Q2,bhaji
+826-COFID-9015021,CoFID (UK),,"Bhaji, cauliflower, potato and pea, with butter",巴吉（bhaji），花椰菜，马铃薯豌豆，加黄油,Q2,bhaji
+826-COFID-9015022,CoFID (UK),,"Bhaji, cauliflower, potato and pea, with vegetable oil",巴吉（bhaji），花椰菜，马铃薯豌豆，加植物油,Q2,bhaji
+826-COFID-9015040,CoFID (UK),,"Bhaji, potato, spinach and cauliflower, homemade",巴吉（bhaji），马铃薯，菠菜与花椰菜，家庭自制,Q2,bhaji
+826-COFID-9015262,CoFID (UK),,Quorn korma,阔恩科尔马（Quorn korma）,Q2,Quorn korma
+826-COFID-9015397,CoFID (UK),,"Bhaji, cabbage and potato, with rapeseed oil, homemade",巴吉（bhaji），卷心菜马铃薯，加菜籽油，家庭自制,Q2,bhaji
+826-COFID-9015511,CoFID (UK),,"Dal Dhokari, homemade",达尔多卡里（dal dhokari），家庭自制,Q2,dal dhokari
+826-COFID-9015513,CoFID (UK),,"Dosa, filling, vegetable, homemade",多萨饼（dosa），馅料，蔬菜，家庭自制,Q2,dosa
+826-COFID-9015528,CoFID (UK),,"Khichadi, with butter ghee",基奇迪豆饭，加酥油（ghee）,Q2,khichadi
+826-COFID-9015529,CoFID (UK),,"Khichadi, with vegetable oil",基奇迪豆饭，加植物油,Q2,khichadi
+826-COFID-9015620,CoFID (UK),,"Pakora, vegetable, takeaway and restaurant",帕科拉（pakora），蔬菜，外卖与餐厅,Q2,pakora
+826-COFID-9015626,CoFID (UK),,"Tinda subji, homemade",印度圆瓜咖喱（tinda subji），家庭自制,Q2,tinda subji
+826-COFID-9015629,CoFID (UK),,"Saag, homemade",萨格（saag），家庭自制,Q2,saag
+826-COFID-9015640,CoFID (UK),,"Chilli, vegetable, homemade",蔬菜辣味炖菜（chilli），家庭自制,Q2,Chilli
+826-COFID-9015641,CoFID (UK),,"Curry, chick pea dhal, homemade",咖喱，鹰嘴豆达尔（dhal），家庭自制,Q2,dhal
+826-COFID-9015652,CoFID (UK),,"Moussaka, vegetable, retail",穆萨卡（moussaka），蔬菜，零售,Q2,moussaka
+826-COFID-9015653,CoFID (UK),,"Pakora/bhajia, vegetable, retail",帕科拉/巴吉（pakora/bhajia），蔬菜，零售,Q2,pakora/bhajia
+826-COFID-9015669,CoFID (UK),,"Bhaji, aubergine and potato, homemade",巴吉（bhaji），茄子与马铃薯，家庭自制,Q2,bhaji
+826-COFID-9015670,CoFID (UK),,"Bhaji, aubergine, pea, potato and cauliflower, homemade",巴吉（bhaji），茄子，豌豆，马铃薯花椰菜，家庭自制,Q2,bhaji
+826-COFID-9015671,CoFID (UK),,"Bhaji, cabbage, homemade",巴吉（bhaji），卷心菜，家庭自制,Q2,bhaji
+826-COFID-9015672,CoFID (UK),,"Bhaji, cabbage and pea, with butter ghee, homemade",巴吉（bhaji），卷心菜豌豆，加酥油（ghee），家庭自制,Q2,bhaji
+826-COFID-9015673,CoFID (UK),,"Bhaji, cabbage and pea, with rapeseed oil, homemade",巴吉（bhaji），卷心菜豌豆，加菜籽油，家庭自制,Q2,bhaji
+826-COFID-9015674,CoFID (UK),,"Bhaji, cabbage and potato, with butter, homemade",巴吉（bhaji），卷心菜马铃薯，加黄油，家庭自制,Q2,bhaji
+826-COFID-9015675,CoFID (UK),,"Bhaji, cabbage and potato, with vegetable oil",巴吉（bhaji），卷心菜马铃薯，加植物油,Q2,bhaji
+826-COFID-9015676,CoFID (UK),,"Bhaji, carrot, potato and pea, with butter, homemade",巴吉（bhaji），胡萝卜，马铃薯豌豆，加黄油，家庭自制,Q2,bhaji
+826-COFID-9015677,CoFID (UK),,"Bhaji, carrot, potato and pea, with vegetable oil, homemade",巴吉（bhaji），胡萝卜，马铃薯豌豆，加植物油，家庭自制,Q2,bhaji
+826-COFID-9015678,CoFID (UK),,"Bhaji, cauliflower, homemade",巴吉（bhaji），花椰菜，家庭自制,Q2,bhaji
+826-COFID-9015679,CoFID (UK),,"Bhaji, cauliflower and potato, homemade",巴吉（bhaji），花椰菜马铃薯，家庭自制,Q2,bhaji
+826-COFID-9015680,CoFID (UK),,"Bhaji, cauliflower and vegetable, homemade",巴吉（bhaji），花椰菜与蔬菜，家庭自制,Q2,bhaji
+826-COFID-9015681,CoFID (UK),,"Bhaji, mushroom, homemade",巴吉（bhaji），蘑菇，家庭自制,Q2,bhaji
+826-COFID-9015682,CoFID (UK),,"Bhaji, mustard leaves, homemade",巴吉（bhaji），芥菜叶，家庭自制,Q2,bhaji
+826-COFID-9015683,CoFID (UK),,"Bhaji, mustard leaves and spinach, homemade",巴吉（bhaji），芥菜叶与菠菜，家庭自制,Q2,bhaji
+826-COFID-9015687,CoFID (UK),,"Bhaji, pea, homemade",巴吉（bhaji），豌豆，家庭自制,Q2,bhaji
+826-COFID-9015688,CoFID (UK),,"Bhaji, potato and fenugreek leaves, homemade",巴吉（bhaji），马铃薯与葫芦巴叶，家庭自制,Q2,bhaji
+826-COFID-9015689,CoFID (UK),,"Bhaji, potato and green pepper, homemade",巴吉（bhaji），马铃薯与青椒，家庭自制,Q2,bhaji
+826-COFID-9015690,CoFID (UK),,"Bhaji, potato and onion, homemade",巴吉（bhaji），马铃薯与洋葱，家庭自制,Q2,bhaji
+826-COFID-9015691,CoFID (UK),,"Bhaji, potato, onion and mushroom, homemade",巴吉（bhaji），马铃薯，洋葱与蘑菇，家庭自制,Q2,bhaji
+826-COFID-9015692,CoFID (UK),,"Bhaji, potato, with butter ghee, homemade",巴吉（bhaji），马铃薯，加酥油（ghee），家庭自制,Q2,bhaji
+826-COFID-9015693,CoFID (UK),,"Bhaji, potato, with vegetable oil, homemade",巴吉（bhaji），马铃薯，加植物油，家庭自制,Q2,bhaji
+826-COFID-9015694,CoFID (UK),,"Bhaji, spinach, homemade",巴吉（bhaji），菠菜，家庭自制,Q2,bhaji
+826-COFID-9015695,CoFID (UK),,"Bhaji, spinach and potato, homemade",巴吉（bhaji），菠菜马铃薯，家庭自制,Q2,bhaji
+826-COFID-9015696,CoFID (UK),,"Bhaji, turnip, homemade",巴吉（bhaji），芜菁，家庭自制,Q2,bhaji
+826-COFID-9015697,CoFID (UK),,"Bhaji, turnip and onion, homemade",巴吉（bhaji），芜菁与洋葱，家庭自制,Q2,bhaji
+826-COFID-9015706,CoFID (UK),,"Callaloo and cho cho, homemade",卡拉卢与佛手瓜，家庭自制,Q2,callaloo
+826-COFID-9015707,CoFID (UK),,"Callaloo and okra, homemade",卡拉卢与秋葵，家庭自制,Q2,callaloo
+826-COFID-9015719,CoFID (UK),,"Chilli, bean and lentil, homemade",豆与小扁豆辣味炖菜（chilli），家庭自制,Q2,Chilli
+826-COFID-9015720,CoFID (UK),,"Chilli, Quorn, homemade",阔恩（Quorn）辣味炖菜，家庭自制,Q2,Chilli；Quorn
+826-COFID-9015723,CoFID (UK),,"Coo-coo, homemade",库库（coo-coo），家庭自制,Q2,coo-coo
+826-COFID-9015734,CoFID (UK),,"Moussaka, vegetable, homemade",穆萨卡（moussaka），蔬菜，家庭自制,Q2,moussaka
+826-COFID-9015740,CoFID (UK),,"Curry, cabbage, masala, homemade",咖喱，卷心菜，玛莎拉，家庭自制,Q2,masala
+826-COFID-9015755,CoFID (UK),,"Curry, green bean, masala, homemade",咖喱，四季豆，玛莎拉，家庭自制,Q2,masala
+826-COFID-9015774,CoFID (UK),,"Curry, dudhi, kofta, homemade",咖喱，瓠瓜（dudhi），科夫塔丸，家庭自制,Q2,dudhi；kofta
+826-COFID-9015787,CoFID (UK),,"Curry, spinach and potato, masala, homemade",咖喱，菠菜马铃薯，玛莎拉，家庭自制,Q2,masala
+826-COFID-9015788,CoFID (UK),,"Curry, tinda gourd and potato, homemade",咖喱，印度圆瓜（tinda）与马铃薯，家庭自制,Q2,tinda
+826-COFID-9015795,CoFID (UK),,"Falafel, fried in rapeseed oil, homemade",法拉费，用菜籽油煎炸，家庭自制,Q2,falafel
+826-COFID-9015806,CoFID (UK),,"Fu-fu, sweet potato, homemade",富富（fufu），红薯，家庭自制,Q2,fufu
+826-COFID-9015807,CoFID (UK),,"Fu-fu, yam, homemade",富富（fufu），山药，家庭自制,Q2,fufu
+826-COFID-9015809,CoFID (UK),,Khadhi,卡迪（khadhi）,Q2,khadhi
+826-COFID-9015810,CoFID (UK),,Khatiyu,卡蒂尤（khatiyu）,Q2,khatiyu
+826-COFID-9015822,CoFID (UK),,"Mchicha, homemade",姆奇查（mchicha），家庭自制,Q2,mchicha
+826-COFID-9015826,CoFID (UK),,"Pakora/bhajia, aubergine, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），茄子，用植物油煎炸，家庭自制,Q2,pakora/bhajia
+826-COFID-9015827,CoFID (UK),,"Pakora/bhajia, cauliflower, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），花椰菜，用植物油煎炸，家庭自制,Q2,pakora/bhajia
+826-COFID-9015828,CoFID (UK),,"Pakora/bhajia, onion, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），洋葱，用植物油煎炸，家庭自制,Q2,pakora/bhajia
+826-COFID-9015829,CoFID (UK),,"Pakora/bhajia, potato and cauliflower, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），马铃薯花椰菜，用植物油煎炸，家庭自制,Q2,pakora/bhajia
+826-COFID-9015830,CoFID (UK),,"Pakora/bhajia, potato, carrot and pea, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），马铃薯，胡萝卜与豌豆，用植物油煎炸，家庭自制,Q2,pakora/bhajia
+826-COFID-9015831,CoFID (UK),,"Pakora/bhajia, potato, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），马铃薯，用植物油煎炸，家庭自制,Q2,pakora/bhajia
+826-COFID-9015832,CoFID (UK),,"Pakora/bhajia, spinach, fried in vegetable oil, homemade",帕科拉/巴吉（pakora/bhajia），菠菜，用植物油煎炸，家庭自制,Q2,pakora/bhajia
+826-COFID-9015878,CoFID (UK),,"Salad, Waldorf",沙拉，华尔道夫,Q2,Waldorf
+826-COFID-9015885,CoFID (UK),,Tabouleh,塔布勒沙拉（tabouleh）,Q2,tabouleh
+826-COFID-9016001,CoFID (UK),,"Ayr, raw",艾尔鱼（ayr），生的,Q2,ayr
+826-COFID-9016003,CoFID (UK),,"Bele, raw",贝勒鱼（bele），生的,Q2,bele
+826-COFID-9016004,CoFID (UK),,"Boal, raw",博阿尔鱼（boal），生的,Q2,boal
+826-COFID-9016011,CoFID (UK),,"Chital, raw",奇塔尔鱼（chital），生的,Q2,chital
+826-COFID-9016081,CoFID (UK),,"Kalabasu, raw",卡拉巴苏鱼（kalabasu），生的,Q2,kalabasu
+826-COFID-9016132,CoFID (UK),,"Rohu, raw",露胡鱼（rohu），生的,Q2,rohu
+826-COFID-9016169,CoFID (UK),,"Bacha, raw",巴查鱼（bacha），生的,Q2,bacha
+826-COFID-9016184,CoFID (UK),,"Hilsa, raw",希尔萨鱼（hilsa），生的,Q2,hilsa
+826-COFID-9016185,CoFID (UK),,"Jackfish, raw",杰克鱼（jackfish），生的,Q2,jackfish
+826-COFID-9016186,CoFID (UK),,"Katla, raw",卡特拉鱼（katla），生的,Q2,katla
+826-COFID-9016365,CoFID (UK),,"Curry, Prawn bhuna, takeaway",普纳咖喱虾（prawn bhuna），外卖,Q2,Prawn bhuna
+826-COFID-9016382,CoFID (UK),,"Pangasius, flesh only, raw",巴丁鱼（pangasius），仅肉，生的,Q2,Pangasius
+826-COFID-9016432,CoFID (UK),,"Pangasius, flesh only, baked",巴丁鱼（pangasius），仅肉，烤制,Q2,Pangasius
+826-COFID-9016433,CoFID (UK),,"Pangasius, flesh only, poached",巴丁鱼（pangasius），仅肉，水波煮,Q2,Pangasius
+826-COFID-9016449,CoFID (UK),,Taramasalata,塔拉马沙拉酱（taramasalata）,Q2,Taramasalata
+826-COFID-9017234,CoFID (UK),,Port,波特酒,Q2,Port
+826-COFID-9017619,CoFID (UK),,"Sauce, pasta, tomato based, napoletana",酱汁，意面，番茄基，那不勒斯式,Q2,napoletana
+826-COFID-9017625,CoFID (UK),,"Sauce, pasta, carbonara type",酱汁，意面，卡邦尼型,Q2,carbonara
+826-COFID-9017642,CoFID (UK),,"Potato snacks, pringle-type, fried in vegetable oil",马铃薯小吃，品客型，用植物油煎炸,Q2,Pringle
+826-COFID-9017702,CoFID (UK),,Piccalilli,皮卡利利酱,Q2,Piccalilli
+826-COFID-9017722,CoFID (UK),,Tartare sauce,塔塔酱,Q2,Tartare sauce
+826-COFID-9017723,CoFID (UK),,Worcestershire sauce,伍斯特酱,Q2,Worcestershire sauce
+826-COFID-9111030,CoFID (UK),,"Bannocks, made with beremeal, homemade",班诺克饼，用大麦粉制作，家庭自制,Q2,beremeal
+826-COFID-9111036,CoFID (UK),,"Brandy snaps, homemade",白兰地脆卷（brandy snap），家庭自制,Q2,brandy snap
+826-COFID-9111043,CoFID (UK),,"Chelsea buns, homemade",切尔西面包（Chelsea bun），家庭自制,Q2,Chelsea bun
+826-COFID-9111050,CoFID (UK),,"Choux buns, homemade",泡芙面包（choux bun），家庭自制,Q2,choux bun
+826-COFID-9111065,CoFID (UK),,"Pudding, Eve's pudding, homemade",布丁，夏娃布丁（Eve's pudding），家庭自制,Q2,Eve's pudding
+826-COFID-9111084,CoFID (UK),,"Hot cross buns, homemade",十字面包（hot cross bun），家庭自制,Q2,hot cross bun
+826-COFID-9111088,CoFID (UK),,"Jellabi, homemade",贾拉比（jellabi），家庭自制,Q2,jellabi
+826-COFID-9111097,CoFID (UK),,"Pudding, Queen of Puddings, homemade",布丁，布丁女王（Queen of Puddings），家庭自制,Q2,Queen of Puddings
+826-COFID-9111101,CoFID (UK),,"Pakoras, homemade",帕科拉（pakora），家庭自制,Q2,pakora
+826-COFID-9111105,CoFID (UK),,"Pinni, homemade",皮尼（pinni），家庭自制,Q2,pinni
+826-COFID-9111109,CoFID (UK),,"Rock cakes, homemade",岩石蛋糕（rock cake），家庭自制,Q2,rock cake
+826-COFID-9111111,CoFID (UK),,"Rum baba, homemade",朗姆酒巴巴（rum baba），家庭自制,Q2,rum baba
+826-COFID-9111122,CoFID (UK),,"Pudding, spotted dick, homemade",布丁，斑点迪克（spotted dick），家庭自制,Q2,spotted dick

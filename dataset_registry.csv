@@ -1,0 +1,8 @@
+dataset_code,iso_numeric,source_database,official_name,official_url,code_basis,status
+USDA,840,USDA FoodData Central,USDA FoodData Central,https://fdc.nal.usda.gov,official abbreviation,active
+AUSNUT,036,AUSNUT (Australia),AUSNUT 2011-13,https://www.foodstandards.gov.au/science/monitoringnutrients/ausnut/Pages/default.aspx,official dataset name,active
+CIQUAL,250,Ciqual (France),Ciqual French food composition table,https://ciqual.anses.fr,official name normalized to uppercase,active
+COFID,826,CoFID (UK),McCance & Widdowson's Composition of Foods Integrated Dataset (CoFID) 2021,https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid,official stylization normalized to uppercase,active
+MEXT,392,MEXT (Japan),"Standard Tables of Food Composition in Japan 2020 (8th revised ed., 2023 supplement)",https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html,publisher official English abbreviation,active
+RDA,410,RDA (Korea),Korean Food Composition Database 10.4,https://koreanfood.rda.go.kr,publisher official English abbreviation,active
+FSVO,756,FSVO (Switzerland),Swiss Food Composition Database 7.1,https://naehrwertdaten.ch/en/,publisher official English abbreviation,planned

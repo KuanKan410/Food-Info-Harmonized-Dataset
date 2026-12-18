@@ -26,9 +26,9 @@ Rural Development Administration, 2026. Korean Food Composition Database 10.4. h
 
 ## Metadata notes
 
-- `food_id = 8000000 + DB10.4 색인` (source `DB10.4 색인` column A, 1–3613,
-  non-consecutive; 3,366 unique values; last row `8003270`; max `food_id`
-  `8003613`).
+- `food_id = 410-RDA-<DB10.4 색인>` (ISO 3166-1 numeric 410 + dataset code + source `DB10.4 색인` column A, 1–3613,
+  non-consecutive; 3,366 unique values; last row `410-RDA-3270`; max `food_id`
+  `410-RDA-3613`).
 - `source_database=RDA (Korea)`, `countries=KR`, `name_language=ko`.
 - `food_category_id` and `publication_date` are empty (the source does not
   provide harmonized category IDs or a single publication date).

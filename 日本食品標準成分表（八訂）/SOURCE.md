@@ -24,7 +24,7 @@ nutrient names and units are harmonized to the Food Info vocabulary.
 
 ## Metadata notes
 
-- `food_id = 7000000 + 食品番号` (source food number, zero-padded 5 digits).
+- `food_id = 392-MEXT-<食品番号>` (ISO 3166-1 numeric 392 + dataset code + source food number; e.g. `392-MEXT-1001`).
 - `source_database=MEXT (Japan)`, `countries=JP`, `name_language=ja`.
 - `food_category_id` and `publication_date` are empty (the source does not
   provide harmonized category IDs or a single publication date).
