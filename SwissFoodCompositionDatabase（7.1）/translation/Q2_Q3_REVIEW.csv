@@ -1,0 +1,116 @@
+﻿food_id,source_database,name_language,food_name_original,food_name_zh,quality_grade,note
+756-FSVO-G14161,FSVO (Switzerland),en,"Asparagus, with, raw",芦笋，白色，生的,Q2,原文 with 疑为 white（白色）的笔误
+756-FSVO-G851,FSVO (Switzerland),en,Berliner pastry,柏林糕点,Q2,Berliner 为德国柏林式糕点（果酱夹心油炸面团），无统一中文名，按字面译
+756-FSVO-G859,FSVO (Switzerland),en,"Biber (Ginger bread type, filled with almond and/or hazelnut)",Biber（姜饼类，杏仁和/或榛子夹心）,Q2,瑞士特色姜饼 Biber，无通行中文名，保留原文
+756-FSVO-G862,FSVO (Switzerland),en,"Birnwegge, pastry with pear",Birnwegge（梨糕点）,Q2,瑞士特色梨糕点 Birnwegge，无通行中文名，保留原文
+756-FSVO-G881,FSVO (Switzerland),en,Biscuit Willisau,威利绍饼干,Q2,Willisau 为瑞士地名，Biscuit Willisau 为瑞士饼干名，音译待核
+756-FSVO-G13395,FSVO (Switzerland),en,"Blanc battu, plain, low fat",法式脱脂鲜酪，原味，低脂,Q2,Blanc battu 为法国鲜奶酪，采用术语表推荐译名法式脱脂鲜酪
+756-FSVO-G864,FSVO (Switzerland),en,"Brunsli (chocolate cookie), homemade",Brunsli（巧克力曲奇），自制,Q2,瑞士特色巧克力饼干 Brunsli，无通行中文名，保留原文
+756-FSVO-G49,FSVO (Switzerland),en,Butter of choice,自选黄油,Q2,原文 Butter of choice，指任选类型黄油，具体类型未指明
+756-FSVO-G13417,FSVO (Switzerland),en,"Cake dough, whole (with butter), raw",蛋糕面团，整块（含黄油），生的,Q2,"原文 Cake dough, whole 中 whole 含义不明确（疑为整块/未分份），按字面译"
+756-FSVO-G13416,FSVO (Switzerland),en,"Cake dough, whole (with vegetable fat), raw",蛋糕面团，整块（含植物脂），生的,Q2,"原文 Cake dough, whole 中 whole 含义不明确（疑为整块/未分份），按字面译"
+756-FSVO-G1692,FSVO (Switzerland),en,"Capuns, prepared",Capuns，预制,Q2,瑞士格劳宾登州传统菜肴，无通行中文名，保留原文
+756-FSVO-G14060,FSVO (Switzerland),en,Carnival pastry,狂欢节糕点,Q2,原文仅作 Carnival pastry，未指明具体糕点种类，按字面译
+756-FSVO-G1660,FSVO (Switzerland),en,"Celeriac piccata, prepared",根芹皮卡塔，预制,Q2,piccata 为意式/瑞士式煎制法（常裹面包屑煎制），音译皮卡塔，无通行中文名
+756-FSVO-G14300,FSVO (Switzerland),en,Chestnut puree (for vermicelli),栗子泥（制细条用）,Q2,原文 (for vermicelli) 指瑞士甜点 Vermicelles 用栗子泥挤成细条状，按字面译
+756-FSVO-G867,FSVO (Switzerland),en,"Chräbeli (aniseed cookie), homemade",Chräbeli（茴香曲奇），自制,Q2,瑞士特色茴香饼干 Chräbeli，无通行中文名，保留原文
+756-FSVO-G14303,FSVO (Switzerland),en,Coco macaroon,椰蓉蛋白霜饼,Q2,Coco macaroon 为椰蓉蛋白霜饼干（macaroon），采用描述性译名
+756-FSVO-G888,FSVO (Switzerland),en,"Coco macaroon, homemade",椰蓉蛋白霜饼，自制,Q2,Coco macaroon 为椰蓉蛋白霜饼干（macaroon），采用描述性译名
+756-FSVO-G758,FSVO (Switzerland),en,Cotechino (pork sausage),Cotechino（猪肉香肠）,Q2,意大利猪肉香肠 Cotechino，无通行中文名，保留原文
+756-FSVO-G1093,FSVO (Switzerland),en,Cotto (meat product),Cotto（肉制品）,Q2,意大利式熟制肉制品 Cotto，无通行中文名，保留原文
+756-FSVO-G924,FSVO (Switzerland),en,Cream slice,奶油夹心酥皮点心,Q2,Cream slice（瑞士 Cremeschnitte 类奶油酥皮糕点），描述性意译
+756-FSVO-G10535,FSVO (Switzerland),en,Dulce de Leche,焦糖牛奶酱,Q2,Dulce de Leche 为拉美甜牛奶酱，描述性意译焦糖牛奶酱
+756-FSVO-G1659,FSVO (Switzerland),en,"Eggplant piccata, prepared",茄子皮卡塔，预制,Q2,piccata 为意式/瑞士式煎制法（常裹面包屑煎制），音译皮卡塔，无通行中文名
+756-FSVO-G14007,FSVO (Switzerland),en,Florentine,佛罗伦萨饼干,Q2,Florentine 为杏仁焦糖酥脆饼干（法式 Florentin），无统一中文名
+756-FSVO-G1695,FSVO (Switzerland),en,"Flour omelette with Nutella, prepared",面粉煎蛋饼，加 Nutella，预制,Q2,Nutella 为品牌名（榛子巧克力酱），保留原文
+756-FSVO-G1475,FSVO (Switzerland),en,"Fondue moitié-moitié, prepared",芝士火锅（moitié-moitié），预制,Q2,moitié-moitié 为瑞士芝士火锅做法名（两种奶酪各半），保留原名
+756-FSVO-G14213,FSVO (Switzerland),en,Grissini,格里西尼面包棒,Q2,Grissini 为意大利细长面包棒，音译格里西尼
+756-FSVO-G1272,FSVO (Switzerland),en,Grittibänz (Swiss bread man),Grittibänz（瑞士人形面包）,Q2,瑞士特色人形甜面包，无通行中文名，保留原文
+756-FSVO-G869,FSVO (Switzerland),en,"Hazelnut macaroon, homemade",榛子蛋白饼，自制,Q2,macaroon 指蛋白坚果酥饼（非意式马卡龙），此处为榛子版
+756-FSVO-G472,FSVO (Switzerland),en,"Honey, from flowers",花源蜂蜜,Q2,原文 from flowers 指花源蜂蜜（Blütenhonig），非花蜜（nectar）
+756-FSVO-G694,FSVO (Switzerland),en,"Ice cream, dairy, fruit",乳制水果冰淇淋,Q2,"原文 Ice cream, dairy, fruit，指乳基水果冰淇淋，按成分顺序译"
+756-FSVO-G951,FSVO (Switzerland),en,Jelly babies with fruit essence,婴儿形果味软糖（Jelly babies）,Q2,Jelly babies 为婴儿形水果软糖，保留原文；fruit essence 指水果香精
+756-FSVO-G1090,FSVO (Switzerland),en,Landjäger sausage,兰德耶格香肠,Q2,瑞士风干香肠，音译兰德耶格
+756-FSVO-G14287,FSVO (Switzerland),en,Lebkuchen,姜饼（Lebkuchen）,Q2,Lebkuchen 为德语姜饼名，保留原文
+756-FSVO-G786,FSVO (Switzerland),en,Luganighe,Luganighe（瑞士提契诺香肠）,Q2,瑞士提契诺地区特色香肠，无通行中文名，保留原文
+756-FSVO-G14289,FSVO (Switzerland),en,"Meringue, shell",蛋白霜壳,Q2,"原文 Meringue, shell 指壳状蛋白霜（马林糖壳）"
+756-FSVO-G879,FSVO (Switzerland),en,"Milanese cookie, butter, sweet, homemade",米兰曲奇，黄油，甜，自制,Q2,Milanese cookie 为米兰风味黄油甜曲奇，按字面与成分顺序译
+756-FSVO-G655,FSVO (Switzerland),en,"Milk chocolate, filled with cream (gianduja, nougat)",牛奶巧克力，奶油夹心（榛子巧克力酱，牛轧糖）,Q2,gianduja 为意大利榛子牛奶巧克力酱（吉安杜亚）
+756-FSVO-G938,FSVO (Switzerland),en,"Millet, wholemeal flakes",小米，全麦片,Q2,原文 wholemeal flakes 指全谷物压制片；wholemeal 按术语表译全麦，此处实为全谷小米片
+756-FSVO-G1087,FSVO (Switzerland),en,Minipic sausage,Minipic 香肠,Q2,瑞士瓦莱州特色香肠，无通行中文名，保留原文
+756-FSVO-G717,FSVO (Switzerland),en,"Mostbröckli (smoked and dried beef), raw",Mostbröckli（熏制干制牛肉），生的,Q2,瑞士特色熏制干牛肉，无通行中文名，保留原文
+756-FSVO-G779,FSVO (Switzerland),en,"Pantli, beef and pork sausage",Pantli（牛肉猪肉香肠）,Q2,瑞士特色香肠，无通行中文名，保留原文
+756-FSVO-G681,FSVO (Switzerland),en,Peanut curls,花生卷,Q2,原文 Peanut curls 指卷状花生小吃，无通行中文名，按字面译
+756-FSVO-G787,FSVO (Switzerland),en,Peasant's Schüblig,农夫 Schüblig 香肠,Q2,Schüblig 为瑞士地方香肠名，无通行中文名，保留原文
+756-FSVO-G884,FSVO (Switzerland),en,"Peiti Beurre with chocolate, cookie",巧克力小黄油曲奇（Petit Beurre）,Q2,原文写作 Peiti Beurre，应为 Petit Beurre（法式小黄油饼干）笔误
+756-FSVO-G13447,FSVO (Switzerland),en,"Pesto sauce, red",红青酱（番茄罗勒酱）,Q2,pesto rosso 即红青酱，通常以番茄和罗勒制成
+756-FSVO-G14074,FSVO (Switzerland),en,"Petit Beurre, cookie",小黄油曲奇（Petit Beurre）,Q2,Petit Beurre 为法式小黄油饼干，保留原文
+756-FSVO-G14067,FSVO (Switzerland),en,"Petit beurre, wholemeal cookie",全麦小黄油曲奇（Petit Beurre）,Q2,Petit Beurre 为法式小黄油饼干，保留原文；全麦
+756-FSVO-G1533,FSVO (Switzerland),en,"Pizza Calzone, baked",披萨饺（Calzone），烘焙,Q2,Calzone 为意式折叠披萨（披萨饺），保留原文
+756-FSVO-G1668,FSVO (Switzerland),en,"Porc piccata, prepared",猪肉皮卡塔，预制,Q2,原文 Porc 为 Pork（猪肉）笔误；piccata 为意式柠檬刺山柑黄油煎制法，音译皮卡塔
+756-FSVO-G1085,FSVO (Switzerland),en,Pork sausage (Schweinsbratwurst),猪肉香肠（Schweinsbratwurst）,Q2,Schweinsbratwurst 为瑞士/德国猪肉烤香肠，保留原文
+756-FSVO-G1086,FSVO (Switzerland),en,Pork sausage (Schweinswurst),猪肉香肠（Schweinswurst）,Q2,Schweinswurst 为瑞士猪肉香肠，保留原文
+756-FSVO-G874,FSVO (Switzerland),en,Prussian cookie,普鲁士曲奇,Q2,Prussian cookie 为传统曲奇名，无通行中文名，按字面译
+756-FSVO-G1662,FSVO (Switzerland),en,"Pumpkin piccata, prepared",南瓜皮卡塔，预制,Q2,piccata 为意式柠檬刺山柑黄油煎制法，音译皮卡塔，无通行中文名
+756-FSVO-G477,FSVO (Switzerland),en,"Raisins, dried (grape)/ sultanas",葡萄干，干制（葡萄）/无核葡萄干（苏丹娜）,Q2,"原文 Raisins, dried (grape)/ sultanas；sultanas 为无核葡萄干（苏丹娜）"
+756-FSVO-G917,FSVO (Switzerland),en,Rascal (Shortbread cookie with jam),Rascal（夹果酱的酥饼曲奇）,Q2,Rascal 为瑞士夹果酱酥饼曲奇，无通行中文名，保留原文
+756-FSVO-G1117,FSVO (Switzerland),en,Raw cured meat raw (average),生腌肉，生的（平均）,Q2,原文 Raw cured meat raw (average)，首词 raw 指生腌肉类别，末词 raw 为状态
+756-FSVO-G1115,FSVO (Switzerland),en,Raw sausages with interrupted maturation (average),生香肠，成熟中断（平均）,Q2,原文 with interrupted maturation 指成熟（发酵）过程中断的生香肠
+756-FSVO-G1675,FSVO (Switzerland),en,"Riz Casimir with chicken, prepared",Riz Casimir 配鸡肉，预制,Q2,Riz Casimir 为瑞士咖喱酱米饭菜肴，无通行中文名，保留原文
+756-FSVO-G1677,FSVO (Switzerland),en,"Riz Casimir with veal, prepared",Riz Casimir 配犊牛肉，预制,Q2,Riz Casimir 为瑞士咖喱酱米饭菜肴，无通行中文名，保留原文
+756-FSVO-G783,FSVO (Switzerland),en,Salametti,Salametti 香肠,Q2,Salametti 为瑞士小萨拉米香肠，无通行中文名，保留原文
+756-FSVO-G1094,FSVO (Switzerland),en,"Salami ""budget"" type","萨拉米香肠，""budget"" 类型",Q2,"原文引号内 ""budget"" 指平价/经济型"
+756-FSVO-G1089,FSVO (Switzerland),en,Salsiz sausage,Salsiz 香肠,Q2,Salsiz 为瑞士格劳宾登州地方风干香肠，无通行中文名，保留原文
+756-FSVO-G1687,FSVO (Switzerland),en,"Saltimbocca, pan fried in rapeseed oil HOLL",Saltimbocca（意式煎小牛肉），以 HOLL 菜籽油煎制,Q2,"Saltimbocca 为意大利小牛肉菜肴，无通行中文名，保留原文；HOLL = high oleic, low linolenic（高油酸低亚麻酸）"
+756-FSVO-G780,FSVO (Switzerland),en,Saucisson sausage,萨西松香肠,Q2,Saucisson 为瑞士风干香肠（法语 saucisson 即香肠），音译萨西松，保留原文待核
+756-FSVO-G13341,FSVO (Switzerland),en,"Saucisson sausage, cooked (without addition of fat and salt)",萨西松香肠，熟制（无脂肪和盐添加）,Q2,Saucisson 为瑞士风干香肠，音译萨西松，保留原文待核
+756-FSVO-G552,FSVO (Switzerland),en,Sbrinz,Sbrinz 奶酪,Q2,Sbrinz 为瑞士传统硬质奶酪，无通行中文名，保留原文
+756-FSVO-G1685,FSVO (Switzerland),en,Schnitzel bread with cocktail sauce,薄肉排面包配鸡尾酒酱,Q2,Schnitzel bread 为瑞士薄肉排面包（三明治），无通行中文名，按字面直译
+756-FSVO-G1686,FSVO (Switzerland),en,Schnitzel bread with tartare sauce,薄肉排面包配塔塔酱,Q2,Schnitzel bread 为瑞士薄肉排面包（三明治），无通行中文名，按字面直译
+756-FSVO-G791,FSVO (Switzerland),en,Schützenwurst sausage,Schützenwurst 香肠,Q2,Schützenwurst 为瑞士地方香肠名，无通行中文名，保留原文
+756-FSVO-G1463,FSVO (Switzerland),en,"Semmeli (bread roll, white)",Semmeli（白小圆面包）,Q2,Semmeli 为瑞士德语区白小圆面包，无通行中文名，保留原文
+756-FSVO-G1498,FSVO (Switzerland),en,"Shrimp cocktail, prepared",虾仁鸡尾沙拉，预制,Q2,Shrimp cocktail 为西式虾仁冷盘（常配鸡尾酒酱），按语义译为虾仁鸡尾沙拉
+756-FSVO-G1041,FSVO (Switzerland),en,"Spelt, flour ""Ruch"" (type 1100)","斯佩尔特小麦，面粉 ""Ruch""（type 1100）",Q2,"原文 ""Ruch"" 为瑞士面粉类型名（Ruchmehl，高出粉率面粉），无通行中文名，保留原文"
+756-FSVO-G1656,FSVO (Switzerland),en,"Squash slices, breaded, prepared",南瓜片，裹面包屑，预制,Q2,原文 Squash 为葫芦科瓜类泛称（可能指南瓜），品种待核；按南瓜译以区别于 Zucchini（西葫芦）
+756-FSVO-G792,FSVO (Switzerland),en,St. Gall Schüblig sausage,圣加仑 Schüblig 香肠,Q2,St. Gall 指瑞士圣加仑州；Schüblig 为瑞士地方香肠名，无通行中文名，保留原文
+756-FSVO-G465,FSVO (Switzerland),en,"Sugar loaf chicory, raw",结球菊苣，生的,Q2,Sugar loaf chicory 为菊苣的一种（叶球似糖面包形），无通行中文名，按形态译作结球菊苣，待核
+756-FSVO-G1494,FSVO (Switzerland),en,"Thin pancakes with Nutella, prepared",薄煎饼，加 Nutella，预制,Q2,Nutella 为品牌名（榛子巧克力酱），保留原文
+756-FSVO-G536,FSVO (Switzerland),en,Vacherin Fribourgeois,瓦什兰弗里堡奶酪（Vacherin Fribourgeois）,Q2,Vacherin Fribourgeois 为瑞士弗里堡州奶酪，无通行中文名，音译并保留原文待核
+756-FSVO-G1106,FSVO (Switzerland),en,"Veal (average excluding offal, chop), raw",犊牛肉（平均，不含内脏，肉排），生的,Q2,"原文括号 average excluding offal, chop 语义不明（是否同时排除肉排待核）"
+756-FSVO-G1667,FSVO (Switzerland),en,"Veal piccata, prepared",犊牛肉皮卡塔，预制,Q2,piccata 为意式柠檬刺山柑黄油煎制法，音译皮卡塔，无通行中文名
+756-FSVO-G1680,FSVO (Switzerland),en,Vitello tonnato with garnish,Vitello tonnato（金枪鱼酱小牛肉），带配菜,Q2,Vitello tonnato 为意大利金枪鱼酱小牛肉冷盘，无通行中文名，保留原文并附语义译名
+756-FSVO-G1679,FSVO (Switzerland),en,Vitello tonnato without garnish,Vitello tonnato（金枪鱼酱小牛肉），不带配菜,Q2,Vitello tonnato 为意大利金枪鱼酱小牛肉冷盘，无通行中文名，保留原文并附语义译名
+756-FSVO-G822,FSVO (Switzerland),en,"Weggli, bread roll made with butter",Weggli（黄油小圆面包）,Q2,Weggli 为瑞士德语区黄油小圆面包，无通行中文名，保留原文
+756-FSVO-G759,FSVO (Switzerland),en,Zampone,Zampone（意式填馅猪蹄）,Q2,Zampone 为意大利传统填馅猪蹄（synonyms: Stuffed porc foot，原文 porc 为 pork 笔误），无通行中文名，保留原文
+756-FSVO-G506,FSVO (Switzerland),en,Ziger white,Ziger 白奶酪,Q2,Ziger 为瑞士乳清鲜奶酪，无通行中文名，保留原文
+756-FSVO-G1661,FSVO (Switzerland),en,"Zucchini piccata, prepared",西葫芦皮卡塔，预制,Q2,piccata 为意式柠檬刺山柑黄油煎制法，音译皮卡塔，无通行中文名
+756-FSVO-B1253,FSVO (Switzerland),en,Amaro Ramazzotti (30 vol%),Amaro Ramazzotti（30 vol%）,Q2,品牌名 Amaro Ramazzotti 保留原文（意大利苦味利口酒）；30 vol% 为酒精度
+756-FSVO-B1262,FSVO (Switzerland),en,Malibu Coconut (21 vol%),Malibu Coconut（21 vol%）,Q2,品牌名 Malibu Coconut 保留原文（椰子风味利口酒）；21 vol% 为酒精度
+756-FSVO-B1178,FSVO (Switzerland),en,Mineral water Badoit (St Galmier),矿泉水，Badoit（St Galmier）,Q2,品牌名 Badoit 保留原文；St Galmier 为产地/泉眼名，保留原文
+756-FSVO-B1045,FSVO (Switzerland),en,"Mineral water, Acqua Panna",矿泉水，Acqua Panna,Q2,品牌名 Acqua Panna 保留原文
+756-FSVO-B538,FSVO (Switzerland),en,"Mineral water, Adelbodner",矿泉水，Adelbodner,Q2,品牌名 Adelbodner 保留原文
+756-FSVO-B1171,FSVO (Switzerland),en,"Mineral water, Adello",矿泉水，Adello,Q2,品牌名 Adello 保留原文
+756-FSVO-B540,FSVO (Switzerland),en,"Mineral water, Allegra (Malix)",矿泉水，Allegra（Malix）,Q2,品牌名 Allegra 保留原文；Malix 为产地/泉眼名，保留原文
+756-FSVO-B1096,FSVO (Switzerland),en,"Mineral water, Appenzell (Gontenbad)",矿泉水，Appenzell（Gontenbad）,Q2,品牌名 Appenzell 保留原文；Gontenbad 为产地/泉眼名，保留原文
+756-FSVO-B73,FSVO (Switzerland),en,"Mineral water, Aproz (Aproz)",矿泉水，Aproz（Aproz）,Q2,品牌名 Aproz 保留原文；括号内为产地名，保留原文
+756-FSVO-B104,FSVO (Switzerland),en,"Mineral water, Aquella (Bouillets)",矿泉水，Aquella（Bouillets）,Q2,品牌名 Aquella 保留原文；Bouillets 为产地/泉眼名，保留原文
+756-FSVO-B541,FSVO (Switzerland),en,"Mineral water, Arkina",矿泉水，Arkina,Q2,品牌名 Arkina 保留原文
+756-FSVO-B501,FSVO (Switzerland),en,"Mineral water, Contrex",矿泉水，Contrex,Q2,品牌名 Contrex 保留原文
+756-FSVO-B1172,FSVO (Switzerland),en,"Mineral water, Cristallo (Lostorf)",矿泉水，Cristallo（Lostorf）,Q2,品牌名 Cristallo 保留原文；Lostorf 为产地/泉眼名，保留原文
+756-FSVO-B1044,FSVO (Switzerland),en,"Mineral water, Elmer",矿泉水，Elmer,Q2,品牌名 Elmer 保留原文
+756-FSVO-B48,FSVO (Switzerland),en,"Mineral water, Eptinger",矿泉水，Eptinger,Q2,品牌名 Eptinger 保留原文
+756-FSVO-B521,FSVO (Switzerland),en,"Mineral water, Evian (Cachat)",矿泉水，Evian（Cachat）,Q2,品牌名 Evian 保留原文（中文通行译名依云）；Cachat 为泉眼名，保留原文
+756-FSVO-B522,FSVO (Switzerland),en,"Mineral water, Henniez",矿泉水，Henniez,Q2,品牌名 Henniez 保留原文
+756-FSVO-B1173,FSVO (Switzerland),en,"Mineral water, Knutwiler",矿泉水，Knutwiler,Q2,品牌名 Knutwiler 保留原文
+756-FSVO-B523,FSVO (Switzerland),en,"Mineral water, Passugger (Theophilquelle)",矿泉水，Passugger（Theophilquelle）,Q2,品牌名 Passugger 保留原文；Theophilquelle 为泉眼名，保留原文
+756-FSVO-B524,FSVO (Switzerland),en,"Mineral water, Perrier",矿泉水，Perrier,Q2,品牌名 Perrier 保留原文（中文通行译名巴黎水）
+756-FSVO-B537,FSVO (Switzerland),en,"Mineral water, Rhäzünser",矿泉水，Rhäzünser,Q2,品牌名 Rhäzünser 保留原文
+756-FSVO-B525,FSVO (Switzerland),en,"Mineral water, San Pellegrino",矿泉水，San Pellegrino,Q2,品牌名 San Pellegrino 保留原文（中文常称圣培露）
+756-FSVO-B1095,FSVO (Switzerland),en,"Mineral water, Valais (Montis)",矿泉水，Valais（Montis）,Q2,品牌名 Valais 保留原文；Montis 为泉眼/子品牌名，保留原文
+756-FSVO-B45,FSVO (Switzerland),en,"Mineral water, Valser Classic/Naturelle (St. Petersquelle)",矿泉水，Valser Classic/Naturelle（St. Petersquelle）,Q2,品牌名 Valser Classic/Naturelle 保留原文；St. Petersquelle 为泉眼名，保留原文
+756-FSVO-B1047,FSVO (Switzerland),en,"Mineral water, Valser Silence (St. Paulsquelle)",矿泉水，Valser Silence（St. Paulsquelle）,Q2,品牌名 Valser Silence 保留原文；St. Paulsquelle 为泉眼名，保留原文
+756-FSVO-B535,FSVO (Switzerland),en,"Mineral water, Vittel",矿泉水，Vittel,Q2,品牌名 Vittel 保留原文（中文通行译名维特尔）
+756-FSVO-B550,FSVO (Switzerland),en,"Mineral water, Volvic",矿泉水，Volvic,Q2,品牌名 Volvic 保留原文（中文通行译名富维克）
+756-FSVO-B548,FSVO (Switzerland),en,"Mineral water, Zurzacher",矿泉水，Zurzacher,Q2,品牌名 Zurzacher 保留原文
+756-FSVO-B1263,FSVO (Switzerland),en,Pastis 51 de Marseille (45 vol%),Pastis 51 de Marseille（45 vol%）,Q2,品牌名 Pastis 51 de Marseille 保留原文（法国马赛茴香酒）；45 vol% 为酒精度
+756-FSVO-B1265,FSVO (Switzerland),en,Suze (20 vol%),Suze（20 vol%）,Q2,品牌名 Suze 保留原文（法国龙胆利口酒）；20 vol% 为酒精度

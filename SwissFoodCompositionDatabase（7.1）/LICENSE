@@ -1,0 +1,90 @@
+# SwissFoodCompositionDatabase（7.1） — Licence / Terms of Use
+
+## Source
+
+- Dataset: Swiss Food Composition Database V 7.1 (01.07.2026), Excel workbook
+  (English edition; the official site also publishes German, French and
+  Italian editions)
+- Publisher: Federal Food Safety and Veterinary Office (FSVO), Switzerland
+  (Bundesamt für Lebensmittelsicherheit und Veterinärwesen BLV)
+- Official source: https://naehrwertdaten.ch/en/
+- Download page: https://naehrwertdaten.ch/en/downloads/
+- opendata.swiss dataset: `naehrwerte_lebensmittel` —
+  https://opendata.swiss/en/dataset/naehrwerte_lebensmittel
+- Scope included here: `Generic Foods` (1,216 entries) and `Branded foods`
+  (30 entries: 26 mineral waters and 4 alcoholic beverages), 1,246 foods total
+- Workbook used: `sources/CH/Swiss_food_composition_database.xlsx`
+  (SHA-256 `323bae2eecd639d2c3b3bf3797d30b1426ccb0253fb62810f522778b38089196`)
+
+## Licence
+
+The Swiss Food Composition Database is published under the opendata.swiss
+terms of use `terms_by` — **Open use. Must provide the source.** (see the
+opendata.swiss terms of use, `terms_by`: open use including commercial use,
+provided that the source is acknowledged).
+
+The official download page states:
+
+> The Swiss Food Composition Database can be downloaded as an Excel file. The
+> file contains Version 7.1. Downloading is free of charge and the data may
+> also be used for commercial purposes (e.g. integration into food composition
+> calculation software or nutrition diary app) and scientific purposes,
+> subject to acknowledgment of the source.
+
+Required attribution (author, title, link and version):
+
+Swiss Food Composition Database, Federal Food Safety and Veterinary Office (FSVO), naehrwertdaten.ch, Version 7.1 (01.07.2026)
+
+> "Swiss Food Composition Database, Federal Food Safety and Veterinary Office (FSVO), naehrwertdaten.ch, Version 7.1 (01.07.2026)"
+
+## Notes on the official pages
+
+- The official `Legal information` page carries a general website copyright
+  notice for the Federal authorities of the Swiss Confederation (text,
+  pictures, photographs and other data on the Federal websites; downloading or
+  printing does not transfer ownership, and written permission must be obtained
+  in advance from the rights holders for further reproduction). Its wording
+  differs from the dataset-specific terms on the download page and in the
+  opendata.swiss metadata.
+- For this dataset, the data-specific terms stated on the official download
+  page and the opendata.swiss metadata (`terms_by`, dataset
+  `naehrwerte_lebensmittel`) are taken as the governing data terms. This
+  repository is not affiliated with, endorsed by, or sponsored by FSVO; the
+  required attribution does not imply official endorsement.
+- `Branded foods` (30 entries: 26 mineral waters and 4 alcoholic beverages) is
+  included alongside `Generic Foods`. Brand and product names remain the
+  property of their respective owners.
+
+## Compilation and translation in this repository
+
+The harmonized schema, nutrient mapping, and Chinese translations produced for
+this repository are released under Creative Commons Attribution 4.0
+International (CC-BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The underlying source values remain governed by the FSVO / opendata.swiss
+`terms_by` terms above. Nothing in this repository licence overrides or relaxes
+the source terms.
+
+## Preserved official snapshots
+
+The official pages and metadata consulted on 2026-12-18 are preserved locally
+under `sources/CH/`:
+
+- `_downloads.html` — official download page (Version 7.1, free download,
+  commercial and scientific use subject to acknowledgment of the source)
+- `_versions.html` — Versions and Updates (V 7.1 - 01.07.2026)
+- `_legal.html` — official `Legal information` page
+- `_terms_of_use.html` — opendata.swiss terms of use (including `terms_by`)
+- `_opendata_swiss.json` — opendata.swiss dataset metadata for
+  `naehrwerte_lebensmittel`
+- `CHECKSUMS.sha256` — SHA-256 checksums for the workbook and the five
+  snapshot files
+
+## Official terms
+
+This file is a summary, not a substitute for the official terms. The official
+wording published by FSVO and opendata.swiss prevails:
+
+- https://naehrwertdaten.ch/en/
+- https://naehrwertdaten.ch/en/downloads/
+- https://opendata.swiss/en/dataset/naehrwerte_lebensmittel
